@@ -5318,6 +5318,20 @@ No plano CD, o participante contribui com R\$ 1.000 por mês por 25 anos. Com re
 
 Para o participante, as perguntas são: *quem assume o risco*? *Qual a taxa de juros atuarial*? *Qual o custo total*? *Há portabilidade*? Para o sistema, a pressão é demográfica (mais idosos por trabalhador) e de juros. As regras do RGPS e da previdência complementar foram alteradas por reformas recentes; confira as regras vigentes junto aos órgãos competentes (INSS e PREVIC).
 
+== Títulos de Capitalização: Quanto Custa a Chance de Ganhar
+
+=== Como funciona
+
+O *título de capitalização* combina *poupança* e *sorteios*: o cliente paga contribuições (únicas ou mensais) e, ao final do prazo, recebe de volta *uma parcela* do que pagou, atualizada por um índice de remuneração; o restante cobre *sorteios* e *despesas* da empresa. É regulamentado e supervisionado pela *SUSEP*. Exemplo ilustrativo: 12 parcelas mensais de R\$ 100 (total R\$ 1.200) e *resgate de R\$ 900* no final (75% do valor pago), mais a participação em sorteios mensais.
+
+=== O custo implícito
+
+Sem considerar prêmios de sorteios, o investidor paga R\$ 100 por mês durante 12 meses e recebe R\$ 900 no fim. A *taxa de retorno implícita* é negativa, de cerca de *−4,5% ao mês* (aproximadamente −42,6% ao ano, considerando as parcelas pagas no início de cada mês). Para comparar, aplicar os mesmos R\$ 100 por mês em uma aplicação que renda 0,6% ao mês levaria a cerca de *R\$ 1.248* ao final; a diferença para o resgate de R\$ 900 é de *R\$ 348*, o *custo* da chance de ganhar prêmios e das despesas. Para que o título compense, o *valor esperado dos prêmios* deveria ser de cerca de R\$ 348 por título, o que raramente ocorre: a esperança de prêmios é, por construção, menor, já que a empresa também cobre custos e margem. O título é, portanto, um *produto de consumo de sorteio com disciplina de poupança*, e não um investimento.
+
+=== Quando faz sentido e cuidados
+
+Pode servir como *poupança forçada* para quem não tem disciplina, ou em *modalidades com finalidades específicas* (garantia de aluguel, por exemplo), mas comparado com aplicações de baixo risco o custo é alto. Antes de contratar: leia *prazo de carência de resgate*, *percentual de resgate*, *índice de atualização*, *quantidade de sorteios* e *taxas*; verifique o *registro na SUSEP*; e compare o *valor total pago* com o *valor de resgate garantido*. Os números do exemplo são ilustrativos e não representam um produto real.
+
 == Estudo de Caso Resolvido: Catástrofe e Resseguro
 
 *Situação.* Uma seguradora de patrimonial tem *10.000 apólices* com prêmio comercial de *R\$ 1.333,33* (prêmios de R\$ 13,33 milhões; sinistros esperados de R\$ 10 milhões; despesas próprias de 25% dos prêmios). Um evento climático extremo causa *R\$ 18 milhões de sinistros*. Ela tem *quota share de 30%* (com comissão de resseguro de 25% sobre o prêmio cedido) e *stop loss* que cobre a parcela dos sinistros retidos acima de R\$ 12 milhões.
