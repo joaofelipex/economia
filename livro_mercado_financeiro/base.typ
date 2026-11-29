@@ -1128,7 +1128,7 @@ As sociedades por ações modernas nasceram no século XVII, com a Companhia Hol
 === Direitos do acionista
 
 - *Dividendos:* Pelo estatuto e pela Lei das S.A., há *dividendo mínimo obrigatório* (em geral 25% do lucro líquido ajustado, se o estatuto não dispuser de outra forma).
-- *JCP (Juros sobre Capital Próprio):* Remuneração ao acionista calculada com base na TJLP sobre o patrimônio líquido; é *dedutível* do IR da empresa e sujeita a *retenção de 17,5%* na fonte para o acionista (norma de origem: Lei 9.249/1995, art. 9º, § 2º; a alíquota era de 15% até 2025 e foi elevada pela Lei Complementar 224/2025, com efeitos desde 1º/1/2026, conforme o texto consolidado da lei publicado pela Câmara dos Deputados).
+- *JCP (Juros sobre Capital Próprio):* Remuneração ao acionista calculada com base na TJLP sobre o patrimônio líquido; é *dedutível* do IR da empresa e sujeita a *retenção de 17,5%* na fonte para o acionista (norma de origem: Lei 9.249/1995, art. 9º, § 2º; a alíquota era de 15% até 2025 e foi elevada pela Lei Complementar 224/2025 (art. 8º, lido no texto original publicado pela Câmara dos Deputados), com efeitos desde 1º/1/2026).
 - *Voto:* ON votam; PN geralmente não, mas têm prioridade nos proventos.
 - *Direito de preferência* na subscrição e *direito de retirada* em certos casos.
 - *Tag along:* Garantido por lei a ON em 80% do preço pago ao controlador; os segmentos Novo Mercado e Nível 2 oferecem 100%.
