@@ -8056,7 +8056,7 @@ Um investidor compara, para um prazo de *800 dias* (IR de 15%), um CDB de *105% 
   columns: (auto, 1.7fr, 1.4fr),
   header: ([Episódio], [O que aconteceu], [Lição tributária]),
   [Brasil, 2004], [A Lei 11.033 criou a tabela regressiva e isentou LCI, LCA, CRI e CRA para pessoa física, estimulando o mercado de crédito privado e imobiliário], [Isenções podem direcionar capital e criar produtos],
-  [Brasil, 2012], [A regra de remuneração da poupança mudou quando a Selic ficou abaixo de 8,5% ao ano], [Regras de produtos se adaptam ao ciclo de juros],
+  [Brasil, 2012], [A regra de remuneração da poupança mudou quando a meta Selic ficou em 8,5% ao ano ou menos (Lei 12.703/2012: nesse caso, TR mais 70% da meta Selic; acima disso, TR mais 0,5% ao mês, conforme o texto da lei lido na Câmara dos Deputados)], [Regras de produtos se adaptam ao ciclo de juros],
   [Brasil, 2023], [A Lei 14.754 passou a tributar fundos fechados e exclusivos com come-cotas e criou regras para investimentos no exterior], [Estruturas de planejamento podem perder o benefício por mudança de lei],
   [Brasil, 2025], [Uma medida provisória (MP 1.303/2025) propôs tributar de forma mais uniforme LCI, LCA, FIIs e outros e perdeu a vigência em 8/10/2025, sem votação (registro do Congresso Nacional: prazo esgotado, art. 62, §§ 7º e 11, da Constituição); a tributação descrita neste capítulo segue valendo], [Propostas de mudança geram incerteza; acompanhe o processo legislativo],
   [Brasil, 2025–2026], [Uma reforma da renda ampliou a isenção para rendas mais baixas e previu tributação de dividendos acima de certos valores, a partir de 2026], [A tributação de dividendos pode mudar o retorno líquido de ações],
