@@ -5447,6 +5447,28 @@ O sinistro de R\$ 7,5 milhões ultrapassa a cobertura total (R\$ 5 milhões): a 
 
 O prêmio de R\$ 0,35 milhão é o *custo da estabilidade*: a seguradora abre mão de parte do lucro esperado para proteger o capital contra um sinistro raro e grande. Se a perda esperada coberta pelo ressegurador for menor que o prêmio (como é de esperar, já que o ressegurador cobra margem), a seguradora *paga para reduzir risco*. A escolha de retenção e limite equilibra *custo*, *capital exigido* (menos risco, menos capital) e *capacidade de absorver perdas*. Em catástrofes (furacões, enchentes), usam-se estruturas adicionais; o *risco de crédito do ressegurador* e a *concentração em poucos resseguradores* também devem ser monitorados. Os números são ilustrativos.
 
+== Longevidade em Números: a Lei de Gompertz, a Expectativa de Vida e o Preço de uma Renda Vitalícia
+
+*Nota:* esta seção usa uma *tábua teórica* (lei de Gompertz) com parâmetros hipotéticos, para ilustrar a matemática; ela *não* substitui as tábuas oficiais de mortalidade (do IBGE ou de mercado), usadas na precificação real.
+
+=== A lei de Gompertz
+
+Um modelo clássico da mortalidade adulta supõe que a *taxa instantânea de morte* cresce exponencialmente com a idade: $mu(x) = B c^x$. A probabilidade de sobreviver $t$ anos a partir da idade $x_0$ é $ S(x_0, t) = exp(-B c^(x_0) (c^t - 1) / ln c) $. Com $B = "2,5" times 10^(-5)$ e $c = "1,095"$, uma pessoa de 65 anos tem as seguintes probabilidades de sobreviver até:
+
+#tabela(
+  columns: (auto, auto),
+  header: ([Idade], [Probabilidade de sobreviver]),
+  [75 anos], [86,2%],
+  [85 anos], [59,7%],
+  [95 anos], [24,0%],
+)
+
+A *expectativa de vida adicional* aos 65 anos nesse modelo é de cerca de 22,2 anos. Para um casal de 65 anos, a probabilidade de *ao menos um* dos dois estar vivo aos 90 é de 66,2%, bem maior que a de cada um isolado (41,9%): é o *risco de longevidade do casal*, que o planejamento deve considerar.
+
+=== Preço de uma renda vitalícia
+
+O valor presente de uma renda anual de R\$ 12.000 (R\$ 1.000 por mês), paga no início de cada ano enquanto a pessoa viver, com taxa real de 4%, é de $sum 12.000 times S(65, t) / (1 + r)^t approx$ R\$ 173.273. Uma renda *certa de 20 anos* tem valor presente de R\$ 169.607: a vitalícia custa 2,2% mais nesse modelo, porque paga por mais tempo para quem sobrevive, mas deixa de pagar para quem morre cedo. A vitalícia *transfere o risco de longevidade* à seguradora (*mutualização*: quem morre cedo financia, em parte, quem vive muito), enquanto a renda certa por prazo fixo pode *acabar antes da pessoa*. Por isso rendas vitalícias complementam planos de previdência; as regras de produtos e a tributação devem ser conferidas.
+
 == Estudo de Caso Resolvido: Catástrofe e Resseguro
 
 *Situação.* Uma seguradora de patrimonial tem *10.000 apólices* com prêmio comercial de *R\$ 1.333,33* (prêmios de R\$ 13,33 milhões; sinistros esperados de R\$ 10 milhões; despesas próprias de 25% dos prêmios). Um evento climático extremo causa *R\$ 18 milhões de sinistros*. Ela tem *quota share de 30%* (com comissão de resseguro de 25% sobre o prêmio cedido) e *stop loss* que cobre a parcela dos sinistros retidos acima de R\$ 12 milhões.
