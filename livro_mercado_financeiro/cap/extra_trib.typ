@@ -42,3 +42,21 @@ Além do imposto de renda, o investidor precisa conhecer a *reforma do consumo*,
 
 As fontes divergem sobre os detalhes das alíquotas de 2027 e 2028; confira os textos oficiais antes de usar qualquer percentual. Efeitos práticos para o investidor: *margens* de setores que hoje têm tributação cumulativa ou benefícios podem mudar; *créditos tributários* mais amplos tendem a reduzir o custo em cadeia; *FIIs, fundos e operações financeiras* têm regimes específicos e tratamentos que dependem da regulamentação em curso. Esta seção não detalha alíquotas finais, que ainda dependem de definições e de regulamentação posterior.
 
+
+
+== Planejamento Tributário Legal: PGBL, Ordem de Resgates e Prejuízos
+
+*Nota:* esta seção ilustra *mecanismos*; as alíquotas e regras citadas (inclusive a dedução de até 12% do rendimento tributável no PGBL, conferida na FAQ da Receita) mudam e dependem da situação de cada contribuinte. Consulte um contador antes de decidir.
+
+=== O benefício do PGBL em números
+
+A dedução de aportes ao PGBL reduz o imposto devido na declaração (no modelo completo) e adia a tributação para o resgate. Considere um contribuinte com alíquota marginal de 27,5% que aporta R\$ 24.000 por ano por 20 anos, com retorno de 8% ao ano. A dedução devolve (como redução do imposto) R\$ 6.600 por ano, de modo que o *custo líquido* anual do aporte é de R\$ 17.400. O saldo ao fim de 20 anos é de cerca de *R\$ 1.098.287*. Pela tabela regressiva (alíquota de 10% para recursos com mais de 10 anos de acumulação; as contribuições mais recentes pagam mais), o imposto no resgate é de cerca de R\$ 109.829 e o valor líquido, de cerca de *R\$ 988.458*. Aplicando os mesmos *R\$ 17.400* por ano em um investimento comum (renda fixa) com o mesmo retorno bruto e imposto de 15% sobre os ganhos no fim, o valor líquido é de cerca de *R\$ 729.019*: o PGBL termina *36% acima* (ou o investimento comum, 26% abaixo). O ganho vem de dois efeitos: a *dedução* (aporta-se R\$ 24.000 com custo de R\$ 17.400) e o *diferimento* do imposto. Se, na retirada, a alíquota fosse de 27,5% (tabela progressiva), o líquido do PGBL cairia a cerca de R\$ 796.258, ainda acima do investimento comum, mas com uma vantagem muito menor. O benefício *diminui* com alíquota marginal baixa e para quem não declara no modelo completo.
+
+=== Ordem de resgates e escolha de produtos
+
+Como a renda fixa e os fundos de longo prazo têm *alíquotas regressivas* com o tempo, resgatar primeiro o que *já alcançou a menor alíquota* ou o que *não tem benefício a perder* (e preservar o que ainda está em faixa mais alta) reduz o imposto. Produtos *isentos* (LCI, LCA, poupança, FIIs nas condições da lei) pesam diferentemente no *rendimento líquido* e devem ser comparados com a *taxa equivalente* (veja o capítulo 5). Fundos com *come-cotas* têm o imposto antecipado e *perdem o efeito de composição* em relação a títulos sem come-cotas.
+
+=== Compensação de prejuízos
+
+Nas operações em bolsa, os prejuízos são compensados *dentro da mesma modalidade* (operações comuns com operações comuns, day trade com day trade) e sem prazo para uso, desde que *registrados* nas apurações; o prejuízo não registrado se perde para fins de compensação. Por isso o *controle de notas de corretagem e apurações mensais* tem valor financeiro, e o uso de planilhas ou de plataformas que apuram o imposto reduz o risco de erro.
+
