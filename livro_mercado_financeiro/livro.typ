@@ -10792,6 +10792,40 @@ Resumo das principais fórmulas do livro, agrupadas por área. Em todas, as taxa
   [Cap rate], [$"Renda líquida" / "Valor do imóvel"$],
 )
 
+#heading(level: 2, numbering: none)[A.7 Fórmulas adicionais dos capítulos]
+
+#tabela(
+  columns: (1.4fr, 2fr),
+  header: ([Conceito], [Fórmula]),
+  [Equação de Fisher], [$(1 + i) = (1 + r)(1 + pi^e)$],
+  [Equação de Euler (utilidade log)], [$c_2 / c_1 = beta (1 + r)$],
+  [Dívida/PIB], [$d_(t+1) = d_t (1 + r) / (1 + g) - "pb"$],
+  [Lei de Okun], [$Delta u = -beta (g - g^*)$],
+  [Multiplicador monetário], [$M = B (1 + c) / (c + r)$],
+  [Teoria quantitativa], [$M V = P Y$],
+  [VaR e ES normais], [$"VaR" = z_alpha sigma V$ e $"ES" = sigma phi(z_alpha) / (1 - alpha) V$],
+  [Cornish-Fisher], [$z_"CF" = z + (z^2 - 1) S / 6 + (z^3 - 3 z) K / 24 - (2 z^3 - 5 z) S^2 / 36$],
+  [EWMA], [$sigma_t^2 = lambda sigma_(t-1)^2 + (1 - lambda) r_(t-1)^2$],
+  [Kupiec (razão de verossimilhança)], [$"LR" = -2 [ ln((1-p)^(N-x) p^x) - ln((1-hat(p))^(N-x) hat(p)^x) ]$],
+  [Risco de uma carteira equiponderada], [$sigma_p = sigma sqrt(1/n + (1 - 1/n) rho)$],
+  [Black-Litterman], [$mu = Pi + tau Sigma P^T (tau P Sigma P^T + Omega)^(-1) (Q - P Pi)$],
+  [Retornos de equilíbrio], [$Pi = delta Sigma w$],
+  [Carteira tangente], [$w prop Sigma^(-1) (mu - r_f)$],
+  [Fórmula do preço a termo], [$F = S e^((r + u - y) T)$],
+  [Perda impermanente (produto constante)], [$"PI" = 2 sqrt(r) / (1 + r) - 1$],
+  [Prêmio puro com franquia (exponencial)], [$E[(X - d)^+] = m e^(-d/m)$],
+  [Credibilidade de Bühlmann], [$P = Z overline(x) + (1 - Z) mu$, $Z = n/(n + k)$],
+  [Perda esperada de crédito], [$"EL" = "PD" times "LGD" times "EAD"$],
+  [LCR], [$"HQLA" / ("Saídas" - "Entradas") >= 100%$],
+  [Z-Score de Altman], [$"1,2" X_1 + "1,4" X_2 + "3,3" X_3 + "0,6" X_4 + X_5$],
+  [GAO], [$"Margem de contribuição" / "EBIT"$],
+  [PMR, PME, PMP], [$"Contas a receber"/"Receita" times 360$; $"Estoques"/"CMV" times 360$; $"Fornecedores"/"CMV" times 360$],
+  [Razão de variância], [$"VR"(2) = 1 + rho_1$],
+  [Spread de Glosten-Milgrom], [$"spread" = mu (V_H - V_L)$],
+  [Lucro por ação após fusão], [$("LL"_A + "LL"_B) / ("Ações"_A + "Ações novas")$],
+  [VET (câmbio)], [$("Valor" times "cotação" times (1 + "spread") times (1 + "IOF") + "tarifa") / "Valor"$],
+)
+
 #heading(level: 1, numbering: none)[Apêndice B — Glossário]
 
 #set par(justify: false)
