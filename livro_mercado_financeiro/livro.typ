@@ -9514,6 +9514,30 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 22. Por exemplo: ter reserva de liquidez; evitar alavancagem excessiva; diversificar por classe, país e moeda; rebalancear; desconfiar de promessas de retorno garantido; não depender de prever crises; manter horizonte longo e aportes regulares.
 
 
+== Do Padrão-Ouro ao Dinheiro Fiduciário e Três Episódios que Moldaram o Mercado
+
+*Nota:* as datas e os valores desta seção vêm da minha memória de fontes históricas e *não foram conferidos em fonte oficial nesta sessão*; confira-os antes de citá-los.
+
+=== Padrão-ouro e Bretton Woods
+
+No *padrão-ouro clássico* (aproximadamente de 1870 a 1914), as moedas eram conversíveis em ouro a paridades fixas, o que limitava a expansão monetária e dava estabilidade cambial, ao custo de pouca flexibilidade diante de crises. Depois das duas guerras, o acordo de *Bretton Woods* (1944) criou um sistema em que as moedas tinham paridade fixa em relação ao dólar e o dólar era convertível em ouro a *US\$ 35 por onça*; nasceram o *FMI* e o *Banco Mundial*. Em agosto de 1971, os Estados Unidos suspenderam a conversibilidade do dólar em ouro (o "choque Nixon"), e na década de 1970 as principais moedas passaram a flutuar. Desde então o mundo vive o regime de *moeda fiduciária* (sem lastro em ouro), em que o banco central controla a oferta de moeda e o câmbio é determinado pelo mercado ou administrado por cada país.
+
+=== A quebra de 1929 e a lentidão da recuperação
+
+O índice Dow Jones chegou ao pico de cerca de *381* pontos em setembro de 1929, caiu em outubro de 1929 (dias conhecidos como "quinta-feira negra" e "terça-feira negra") e atingiu a mínima de cerca de *41* pontos em julho de 1932. A queda de pico a vale foi de aproximadamente *89%*, e para recuperar o patamar anterior seria necessária uma alta de cerca de *825%*, o que só ocorreu em meados da década de 1950. A lição matemática (perdas profundas exigem ganhos desproporcionais) e a lição institucional (a crise levou à criação da SEC e à regulação do mercado de capitais nos Estados Unidos) permanecem.
+
+=== A bolha das pontocom
+
+O índice Nasdaq atingiu o pico de cerca de *5.049* pontos em março de 2000, em meio ao entusiasmo com empresas de internet de lucros incertos e avaliações baseadas em audiência e crescimento, e caiu para cerca de *1.114* pontos em outubro de 2002. A queda foi de cerca de *78%*; recuperar o pico exigiria alta de cerca de *353%*, o que levou cerca de 15 anos. Muitas empresas desapareceram, outras (que sobreviveram) tornaram-se gigantes: a bolha destruiu valor de empresas, não a tecnologia. A lição para o investidor é a distância entre *preço pago* e *fundamentos*, e entre a *tecnologia* e o *retorno do acionista*.
+
+=== Moeda e inflação no Brasil: Cruzado e Real
+
+O *Plano Cruzado* (fevereiro de 1986) congelou preços e criou o cruzado, mas o congelamento sem ajuste fiscal e monetário gerou desabastecimento e a inflação voltou. O *Plano Real* (1994) adotou uma transição por meio da *URV* (unidade de referência de valor), que alinhou preços antes da troca de moeda em 1º de julho de 1994, apoiada em âncora cambial inicial, política monetária restritiva e reformas fiscais. A diferença entre os planos ilustra que a estabilização exige *coerência de política econômica*, e não apenas mudança de moeda ou controle de preços.
+
+=== Fraude contábil e confiança: o caso Americanas
+
+Em janeiro de 2023, a varejista Americanas revelou "inconsistências contábeis" de cerca de R\$ 20 bilhões, e logo pediu recuperação judicial, com forte impacto sobre acionistas, credores e o mercado de crédito privado. O caso reforçou a importância de *governança, auditoria independente e análise de qualidade dos lucros* (como a conversão em caixa, vista no capítulo de contabilidade) e a de *diversificar* e limitar a concentração em um único emissor. Os detalhes do caso (valores, responsabilidades, desfecho) devem ser conferidos em fontes oficiais atualizadas.
+
 == Estudo de Caso Resolvido: Uma Carteira 60/40 em 2008
 
 *Situação.* Um investidor tem *R\$ 1.000.000*: 60% em ações e 40% em títulos de renda fixa. Em um episódio de crise do porte de 2008, suponha que as ações caiam *55%* e a renda fixa de qualidade suba *10%*.
