@@ -326,6 +326,33 @@ Uma família precisa repor R\$ 8.000 por mês (valores de hoje) por 15 anos, com
 
 Para necessidade *temporária* (enquanto há filhos dependentes e dívidas), o *seguro temporário* costuma ser bem mais barato que o de vida inteira; para necessidade *permanente* (sucessão, impostos sobre herança), a cobertura de longo prazo pode fazer sentido. Confira *carência*, *exclusões* (profissões e esportes de risco, doenças preexistentes), *beneficiários* e a *solidez da seguradora*; a decisão de comprar seguro é mais prioritária que a escolha do produto e deve vir *antes* de investir em ativos de maior risco. Os números aqui são ilustrativos.
 
+== Quitando Dívidas: Avalanche, Bola de Neve e a Armadilha do Pagamento Mínimo
+
+=== O cenário
+
+Uma família deve R\$ 46.000 em quatro dívidas e paga os mínimos, mais R\$ 1.500 por mês de reforço que pode direcionar a uma delas:
+
+#tabela(
+  columns: (1.4fr, auto, auto, auto),
+  header: ([Dívida], [Saldo], [Juros], [Pagamento mínimo]),
+  [Cartão (rotativo)], [R\$ 8.000], [12,0% ao mês], [R\$ 300],
+  [Cheque especial], [R\$ 3.000], [8,0% ao mês], [R\$ 100],
+  [Empréstimo pessoal], [R\$ 15.000], [3,0% ao mês], [R\$ 500],
+  [Financiamento do carro], [R\$ 20.000], [1,5% ao mês], [R\$ 800],
+)
+
+=== A armadilha do mínimo
+
+No cartão, o juro do primeiro mês é de R\$ 8.000 × 12% = R\$ 960, *maior que o pagamento mínimo de R\$ 300*: se só o mínimo for pago, o saldo *cresce* a cada mês e a dívida nunca se extingue (em uma simulação sem o reforço, o saldo explode). Enquanto houver dívida com juros altos, *pagar o mínimo equivale a financiar o juro*.
+
+=== Avalanche contra bola de neve
+
+Na estratégia *avalanche*, o reforço vai primeiro para a dívida de *maior juro* (cartão, depois cheque especial, e assim por diante). Na *bola de neve*, vai para a de *menor saldo* (cheque especial, cartão, empréstimo, carro), que dá vitórias rápidas e motivação. A simulação mensal desses cenários, com os pagamentos mínimos liberados em cada dívida quitada reaplicados na seguinte, dá: *avalanche: 20 meses e R\$ 16.635,52 de juros totais*; *bola de neve: 21 meses e R\$ 18.902,13 de juros totais*. A avalanche economiza *R\$ 2.266,61* em juros e um mês de prazo, e a bola de neve só vale se a *motivação* fizer a diferença entre cumprir e abandonar o plano.
+
+=== Além das duas estratégias
+
+*Trocar dívida cara por barata* (portabilidade, consignado ou refinanciamento a juros menores) pode reduzir o custo mais do que qualquer ordem de pagamento; *negociar* descontos à vista em dívidas atrasadas; *parar de criar nova dívida* (cortar o uso do rotativo); e *manter uma reserva mínima* para não voltar ao cartão diante de um imprevisto. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Um Casal de 35 Anos
 
 *Situação.* Um casal de 35 anos tem renda líquida de *R\$ 12.000*, despesas de *R\$ 7.500*, dívida de cartão de *R\$ 6.000* (14% ao mês), reserva de *R\$ 15.000* e meta de aposentar-se aos 65 anos com renda de *R\$ 6.000 por mês* em valores de hoje (retorno real de 4% ao ano).
