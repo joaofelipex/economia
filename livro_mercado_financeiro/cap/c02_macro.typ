@@ -379,6 +379,20 @@ O IPCA separa *preços livres* (formados no mercado) e *preços administrados* (
 
 O IGP-M é uma média ponderada de três índices: preços ao produtor (*IPA*, peso de cerca de 60%), ao consumidor (*IPC*, cerca de 30%) e da construção (*INCC*, cerca de 10%); confira a metodologia vigente da FGV. Com IPA de 2%, IPC de 4% e INCC de 5%, o IGP-M é $0,6 times 2 + 0,3 times 4 + 0,1 times 5 = 2,9%$. Como o IPA responde a commodities e câmbio, o IGP-M é mais volátil que o IPCA e pode divergir bastante dele, razão pela qual muitos contratos de aluguel passaram a usar o IPCA como indexador.
 
+== Moeda e Crédito: Base Monetária, Multiplicador e Teoria Quantitativa
+
+=== De onde vem a moeda
+
+A *base monetária* é o passivo monetário do banco central: papel-moeda em poder do público e reservas dos bancos no banco central. A maior parte da moeda que circula, porém, é *moeda escritural* (depósitos), criada quando bancos concedem crédito: um empréstimo gera um depósito na conta do tomador. O banco só precisa manter uma fração dos depósitos como reserva, de modo que a oferta de moeda é um *múltiplo* da base: $ M = B times (1 + c) / (c + r) $, em que $c$ é a razão papel-moeda/depósitos (preferência do público por dinheiro vivo) e $r$ a razão de reservas/depósitos (compulsório mais excesso). Com base de R\$ 400 bilhões, $c$ = 10% e $r$ = 25%, o multiplicador é de 1,10/0,35 = *3,14* e os meios de pagamento somam R\$ 1.257 bilhões: depósitos de R\$ 1.143 bilhões, papel-moeda de R\$ 114 bilhões e reservas de R\$ 286 bilhões.
+
+=== A cadeia de depósitos
+
+No caso simples sem vazamento para dinheiro vivo, um depósito de R\$ 100 com reserva de 25% permite emprestar R\$ 75, que viram novo depósito em outro banco, e assim sucessivamente: o total de depósitos gerados tende a $100 / 0,25 = $ R\$ 400. O multiplicador é *menor* na prática, porque parte da moeda vaza para papel-moeda ou fica como excesso de reservas; e é *instável*, porque depende do apetite dos bancos por emprestar e da demanda por crédito. Por isso os bancos centrais modernos controlam a *taxa de juros* (Selic) e deixam a quantidade de moeda se ajustar, em vez de controlar a base diretamente.
+
+=== Agregados monetários e teoria quantitativa
+
+Os *agregados monetários* (M1 a M4, na classificação do Banco Central) agrupam ativos por liquidez, dos mais líquidos (papel-moeda e depósitos à vista) aos menos (títulos e depósitos de prazo); confira as definições vigentes. A *teoria quantitativa da moeda* afirma que $ M V = P Y $, em que $V$ é a velocidade de circulação, $P$ o nível de preços e $Y$ o produto real. Com PIB nominal de R\$ 12.000 bilhões e meios de pagamento de R\$ 1.257 bilhões, a velocidade é de 9,55. Se a moeda crescer 8% e o produto real 2%, com velocidade constante, os preços sobem cerca de 5,9%; se a velocidade cair 3%, a inflação resultante é de 2,7%. A relação é *útil no longo prazo*, mas a velocidade varia (inovações como o Pix e cartões alteram o uso da moeda), de modo que a ligação de curto prazo entre moeda e inflação é *instável*. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Lendo uma Decisão do Copom
 
 *Situação.* O IPCA acumulado em 12 meses é de 5,5%, a meta é de 3% (teto da banda de 4,5%), as expectativas do Focus para os próximos 12 meses estão em 4,8% e a Selic está em 15%. O hiato do produto é próximo de zero.
