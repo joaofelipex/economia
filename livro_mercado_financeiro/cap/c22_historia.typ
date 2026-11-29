@@ -348,6 +348,27 @@ Bernard Madoff operou durante décadas uma *pirâmide* (esquema Ponzi), pagando 
 
 A corretora de criptoativos *FTX* pediu falência em novembro de 2022, depois de ficar claro que recursos de clientes haviam sido usados em operações de empresa ligada ao mesmo grupo. O caso reuniu *conflito de interesses*, *falta de segregação patrimonial*, *governança fraca* e ausência de supervisão. A lição: *quem custodia os seus ativos* e *como eles estão segregados* são perguntas centrais; o capítulo de criptoativos e o de regulação detalham a diferença entre ativos mantidos pelo cliente e ativos em custódia de terceiros.
 
+== A Âncora Cambial e a Apreciação Real: a Aritmética por Trás das Crises Cambiais
+
+=== O mecanismo
+
+Muitos planos de estabilização usaram uma *âncora cambial*: o câmbio nominal fica fixo (ou desvaliza menos que a inflação) para segurar a inflação doméstica. O custo é a *apreciação real*: se a inflação interna é maior que a externa e o câmbio nominal não se ajusta, os preços do país ficam *cada vez mais altos em dólares*. O câmbio real varia na proporção $ ((1 + pi) / (1 + pi^*))^t $. Com inflação interna de 10% ao ano, inflação externa de 3% e câmbio nominal fixo, o acumulado é:
+
+#tabela(
+  columns: (auto, auto),
+  header: ([Anos], [Apreciação real acumulada (preços internos em dólares) e alta do dólar necessária para restaurar a paridade]),
+  [1], [6,8%],
+  [2], [14,1%],
+  [3], [21,8%],
+  [4], [30,1%],
+)
+
+Em quatro anos, os preços internos ficam 30,1% mais altos em dólares, e para restaurar a competitividade original o dólar teria de subir esse mesmo percentual em relação ao câmbio fixo.
+
+=== Consequências
+
+A *apreciação real* encarece as exportações e barateia as importações: o *déficit em conta corrente* aumenta e precisa ser financiado por entrada de capital (que atrai investidores pelos juros altos, mas é *volátil*). Quando o financiamento seca (como nas crises do México em 1994, da Ásia em 1997, da Rússia em 1998 e na desvalorização brasileira de 1999), o *ajuste é abrupto*: o câmbio salta, a inflação reage e os juros sobem. Regimes de *câmbio flutuante* com *metas de inflação* e *reservas* amortecem esses choques, ao custo de maior volatilidade do câmbio. A lição histórica é de que uma âncora cambial funciona *como transição curta*, e não como regime permanente, se a inflação interna não convergir à externa. Os números são ilustrativos; os episódios históricos citados devem ser conferidos em fontes especializadas.
+
 == Estudo de Caso Resolvido: Uma Carteira 60/40 em 2008
 
 *Situação.* Um investidor tem *R\$ 1.000.000*: 60% em ações e 40% em títulos de renda fixa. Em um episódio de crise do porte de 2008, suponha que as ações caiam *55%* e a renda fixa de qualidade suba *10%*.

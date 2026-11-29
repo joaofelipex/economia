@@ -9197,6 +9197,28 @@ Como a renda fixa e os fundos de longo prazo têm *alíquotas regressivas* com o
 Nas operações em bolsa, os prejuízos são compensados *dentro da mesma modalidade* (operações comuns com operações comuns, day trade com day trade) e sem prazo para uso, desde que *registrados* nas apurações; o prejuízo não registrado se perde para fins de compensação. Por isso o *controle de notas de corretagem e apurações mensais* tem valor financeiro, e o uso de planilhas ou de plataformas que apuram o imposto reduz o risco de erro.
 
 
+
+== Day Trade em Três Meses: Apuração, Compensação de Prejuízos e DARF
+
+*Nota:* o exemplo usa regras gerais conferidas anteriormente nesta sessão (alíquota de 20% no day trade e retenção de 1% sobre o ganho, compensação separada por modalidade); o *cálculo exato* do IRRF e da apuração segue normas da Receita, e este exemplo é *simplificado* (retenção de 1% sobre cada resultado positivo). Confira sempre o cálculo na declaração e nas notas de corretagem.
+
+=== O exemplo
+
+Um investidor realiza operações de day trade com os resultados diários abaixo (R\$): janeiro 1.500, -400, 800; fevereiro -2.000, 500; março 1.200, 900, -300, 1.000. A cada mês, apura-se o resultado líquido, compensa-se o prejuízo acumulado de meses anteriores, aplica-se 20% e abate-se o IRRF retido.
+
+#tabela(
+  columns: (auto, auto, auto, auto, auto, auto, auto, auto),
+  header: ([Mês], [Resultado], [IRRF retido], [Base após compensação], [Imposto (20%)], [DARF a pagar], [Prejuízo a compensar], [Crédito de IRRF a usar]),
+  [Janeiro], [R\$ 1.900], [R\$ 23,00], [R\$ 1.900], [R\$ 380,00], [R\$ 357,00], [R\$ 0], [R\$ 0,00],
+  [Fevereiro], [R\$ -1.500], [R\$ 5,00], [R\$ 0], [R\$ 0,00], [R\$ 0,00], [R\$ 1.500], [R\$ 5,00],
+  [Março], [R\$ 2.800], [R\$ 31,00], [R\$ 1.300], [R\$ 260,00], [R\$ 224,00], [R\$ 0], [R\$ 0,00],
+)
+
+=== O que o exemplo mostra
+
+Em fevereiro, o *prejuízo líquido* fica registrado (R\$ 1.500) e é *usado em março* para reduzir a base de cálculo. O IRRF retido nos dias de lucro funciona como *antecipação* do imposto devido, e *se for maior que o imposto do mês*, a diferença vira *crédito* para meses seguintes: o IRRF de R\$ 5,00 retido em fevereiro, sem imposto a abater, foi usado em março (DARF de R\$ 224,00, e não R\$ 229,00). O *prejuízo* de day trade só compensa lucros de day trade, não de operações comuns. O imposto *não é pago* nos meses de prejuízo, mas o *registro do prejuízo* é indispensável: sem ele, o benefício se perde. Por isso o controle mensal e a conferência com os informes de rendimentos são parte da rotina de quem opera. Os números são ilustrativos.
+
+
 == Resumo e Leituras Recomendadas
 
 #checklist[
@@ -9968,6 +9990,38 @@ Considere um imóvel avaliado em R\$ 1.000.000, com dívida de R\$ 700.000. Se o
 
 Em *CRIs* e *fundos de recebíveis* lastreados em financiamentos com alienação fiduciária, a *qualidade da garantia* (localização, liquidez, LTV e custo de execução) pesa tanto quanto a *qualidade do devedor*. Em uma crise de preços de imóveis, o LTV efetivo sobe, os descontos em leilão aumentam e a perda cresce. Os números são ilustrativos.
 
+== Debêntures e Covenants: Quando o Descumprimento Antecipa o Vencimento
+
+=== A escritura e o agente fiduciário
+
+A *escritura de emissão* de uma debênture define remuneração, prazo, garantias e as *cláusulas restritivas (covenants)*. O *agente fiduciário* representa os debenturistas, acompanha o cumprimento e pode convocar *assembleia* se houver descumprimento. Os *covenants financeiros* mais comuns limitam a alavancagem (dívida líquida sobre EBITDA) e exigem cobertura mínima de juros; o descumprimento pode levar ao *vencimento antecipado* (a dívida passa a ser exigível de imediato), à necessidade de *waiver* (perdão) ou à *renegociação*.
+
+=== Teste de covenant: alavancagem
+
+Suponha um covenant de dívida líquida/EBITDA máxima de 3,5x, medida a cada trimestre. Com EBITDA de R\$ 400 milhões, a dívida líquida de R\$ 1.200 milhões, de R\$ 1.380 milhões ou de R\$ 1.600 milhões leva a:
+
+#tabela(
+  columns: (auto, auto, auto),
+  header: ([Dívida líquida], [Dívida/EBITDA], [Situação]),
+  [R\$ 1.200], [3,00x], [Cumpre],
+  [R\$ 1.380], [3,45x], [Cumpre],
+  [R\$ 1.600], [4,00x], [Descumpre],
+)
+
+=== A queda do EBITDA também quebra o covenant
+
+Com a dívida líquida fixa em R\$ 1.400 milhões, a queda do EBITDA *pode violar* o limite:
+
+#tabela(
+  columns: (auto, auto, auto, auto),
+  header: ([EBITDA], [Dívida líquida], [Dívida/EBITDA], [Situação]),
+  [R\$ 400], [R\$ 1.400], [3,50x], [Cumpre],
+  [R\$ 360], [R\$ 1.400], [3,89x], [Descumpre],
+  [R\$ 330], [R\$ 1.400], [4,24x], [Descumpre],
+)
+
+Para o *investidor em crédito privado*, o monitoramento do covenant é um *indicador antecedente*: a empresa que se aproxima do limite tem *incentivo a negociar* e pode pagar *waiver fee* ou aceitar *spread maior*. Para a empresa, covenants apertados *reduzem o custo* inicial da dívida, mas aumentam o risco de renegociação em uma recessão. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Venda de Controle e Direito dos Minoritários
 
 *Situação.* Uma companhia tem *100 milhões de ações ON* (sem PN). O *controlador* detém 60 milhões (60%) e *minoritários*, 40 milhões. O controlador negocia a venda de seu bloco a um comprador a *R\$ 30 por ação*, enquanto a ação negocia a *R\$ 24* no mercado (prêmio de controle de 25%).
@@ -10697,6 +10751,27 @@ Bernard Madoff operou durante décadas uma *pirâmide* (esquema Ponzi), pagando 
 === FTX (2022): custódia, conflitos e cripto
 
 A corretora de criptoativos *FTX* pediu falência em novembro de 2022, depois de ficar claro que recursos de clientes haviam sido usados em operações de empresa ligada ao mesmo grupo. O caso reuniu *conflito de interesses*, *falta de segregação patrimonial*, *governança fraca* e ausência de supervisão. A lição: *quem custodia os seus ativos* e *como eles estão segregados* são perguntas centrais; o capítulo de criptoativos e o de regulação detalham a diferença entre ativos mantidos pelo cliente e ativos em custódia de terceiros.
+
+== A Âncora Cambial e a Apreciação Real: a Aritmética por Trás das Crises Cambiais
+
+=== O mecanismo
+
+Muitos planos de estabilização usaram uma *âncora cambial*: o câmbio nominal fica fixo (ou desvaliza menos que a inflação) para segurar a inflação doméstica. O custo é a *apreciação real*: se a inflação interna é maior que a externa e o câmbio nominal não se ajusta, os preços do país ficam *cada vez mais altos em dólares*. O câmbio real varia na proporção $ ((1 + pi) / (1 + pi^*))^t $. Com inflação interna de 10% ao ano, inflação externa de 3% e câmbio nominal fixo, o acumulado é:
+
+#tabela(
+  columns: (auto, auto),
+  header: ([Anos], [Apreciação real acumulada (preços internos em dólares) e alta do dólar necessária para restaurar a paridade]),
+  [1], [6,8%],
+  [2], [14,1%],
+  [3], [21,8%],
+  [4], [30,1%],
+)
+
+Em quatro anos, os preços internos ficam 30,1% mais altos em dólares, e para restaurar a competitividade original o dólar teria de subir esse mesmo percentual em relação ao câmbio fixo.
+
+=== Consequências
+
+A *apreciação real* encarece as exportações e barateia as importações: o *déficit em conta corrente* aumenta e precisa ser financiado por entrada de capital (que atrai investidores pelos juros altos, mas é *volátil*). Quando o financiamento seca (como nas crises do México em 1994, da Ásia em 1997, da Rússia em 1998 e na desvalorização brasileira de 1999), o *ajuste é abrupto*: o câmbio salta, a inflação reage e os juros sobem. Regimes de *câmbio flutuante* com *metas de inflação* e *reservas* amortecem esses choques, ao custo de maior volatilidade do câmbio. A lição histórica é de que uma âncora cambial funciona *como transição curta*, e não como regime permanente, se a inflação interna não convergir à externa. Os números são ilustrativos; os episódios históricos citados devem ser conferidos em fontes especializadas.
 
 == Estudo de Caso Resolvido: Uma Carteira 60/40 em 2008
 

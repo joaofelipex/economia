@@ -60,3 +60,25 @@ Como a renda fixa e os fundos de longo prazo têm *alíquotas regressivas* com o
 
 Nas operações em bolsa, os prejuízos são compensados *dentro da mesma modalidade* (operações comuns com operações comuns, day trade com day trade) e sem prazo para uso, desde que *registrados* nas apurações; o prejuízo não registrado se perde para fins de compensação. Por isso o *controle de notas de corretagem e apurações mensais* tem valor financeiro, e o uso de planilhas ou de plataformas que apuram o imposto reduz o risco de erro.
 
+
+
+== Day Trade em Três Meses: Apuração, Compensação de Prejuízos e DARF
+
+*Nota:* o exemplo usa regras gerais conferidas anteriormente nesta sessão (alíquota de 20% no day trade e retenção de 1% sobre o ganho, compensação separada por modalidade); o *cálculo exato* do IRRF e da apuração segue normas da Receita, e este exemplo é *simplificado* (retenção de 1% sobre cada resultado positivo). Confira sempre o cálculo na declaração e nas notas de corretagem.
+
+=== O exemplo
+
+Um investidor realiza operações de day trade com os resultados diários abaixo (R\$): janeiro 1.500, -400, 800; fevereiro -2.000, 500; março 1.200, 900, -300, 1.000. A cada mês, apura-se o resultado líquido, compensa-se o prejuízo acumulado de meses anteriores, aplica-se 20% e abate-se o IRRF retido.
+
+#tabela(
+  columns: (auto, auto, auto, auto, auto, auto, auto, auto),
+  header: ([Mês], [Resultado], [IRRF retido], [Base após compensação], [Imposto (20%)], [DARF a pagar], [Prejuízo a compensar], [Crédito de IRRF a usar]),
+  [Janeiro], [R\$ 1.900], [R\$ 23,00], [R\$ 1.900], [R\$ 380,00], [R\$ 357,00], [R\$ 0], [R\$ 0,00],
+  [Fevereiro], [R\$ -1.500], [R\$ 5,00], [R\$ 0], [R\$ 0,00], [R\$ 0,00], [R\$ 1.500], [R\$ 5,00],
+  [Março], [R\$ 2.800], [R\$ 31,00], [R\$ 1.300], [R\$ 260,00], [R\$ 224,00], [R\$ 0], [R\$ 0,00],
+)
+
+=== O que o exemplo mostra
+
+Em fevereiro, o *prejuízo líquido* fica registrado (R\$ 1.500) e é *usado em março* para reduzir a base de cálculo. O IRRF retido nos dias de lucro funciona como *antecipação* do imposto devido, e *se for maior que o imposto do mês*, a diferença vira *crédito* para meses seguintes: o IRRF de R\$ 5,00 retido em fevereiro, sem imposto a abater, foi usado em março (DARF de R\$ 224,00, e não R\$ 229,00). O *prejuízo* de day trade só compensa lucros de day trade, não de operações comuns. O imposto *não é pago* nos meses de prejuízo, mas o *registro do prejuízo* é indispensável: sem ele, o benefício se perde. Por isso o controle mensal e a conferência com os informes de rendimentos são parte da rotina de quem opera. Os números são ilustrativos.
+

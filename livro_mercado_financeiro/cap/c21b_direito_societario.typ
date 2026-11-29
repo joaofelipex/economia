@@ -330,6 +330,38 @@ Considere um imóvel avaliado em R\$ 1.000.000, com dívida de R\$ 700.000. Se o
 
 Em *CRIs* e *fundos de recebíveis* lastreados em financiamentos com alienação fiduciária, a *qualidade da garantia* (localização, liquidez, LTV e custo de execução) pesa tanto quanto a *qualidade do devedor*. Em uma crise de preços de imóveis, o LTV efetivo sobe, os descontos em leilão aumentam e a perda cresce. Os números são ilustrativos.
 
+== Debêntures e Covenants: Quando o Descumprimento Antecipa o Vencimento
+
+=== A escritura e o agente fiduciário
+
+A *escritura de emissão* de uma debênture define remuneração, prazo, garantias e as *cláusulas restritivas (covenants)*. O *agente fiduciário* representa os debenturistas, acompanha o cumprimento e pode convocar *assembleia* se houver descumprimento. Os *covenants financeiros* mais comuns limitam a alavancagem (dívida líquida sobre EBITDA) e exigem cobertura mínima de juros; o descumprimento pode levar ao *vencimento antecipado* (a dívida passa a ser exigível de imediato), à necessidade de *waiver* (perdão) ou à *renegociação*.
+
+=== Teste de covenant: alavancagem
+
+Suponha um covenant de dívida líquida/EBITDA máxima de 3,5x, medida a cada trimestre. Com EBITDA de R\$ 400 milhões, a dívida líquida de R\$ 1.200 milhões, de R\$ 1.380 milhões ou de R\$ 1.600 milhões leva a:
+
+#tabela(
+  columns: (auto, auto, auto),
+  header: ([Dívida líquida], [Dívida/EBITDA], [Situação]),
+  [R\$ 1.200], [3,00x], [Cumpre],
+  [R\$ 1.380], [3,45x], [Cumpre],
+  [R\$ 1.600], [4,00x], [Descumpre],
+)
+
+=== A queda do EBITDA também quebra o covenant
+
+Com a dívida líquida fixa em R\$ 1.400 milhões, a queda do EBITDA *pode violar* o limite:
+
+#tabela(
+  columns: (auto, auto, auto, auto),
+  header: ([EBITDA], [Dívida líquida], [Dívida/EBITDA], [Situação]),
+  [R\$ 400], [R\$ 1.400], [3,50x], [Cumpre],
+  [R\$ 360], [R\$ 1.400], [3,89x], [Descumpre],
+  [R\$ 330], [R\$ 1.400], [4,24x], [Descumpre],
+)
+
+Para o *investidor em crédito privado*, o monitoramento do covenant é um *indicador antecedente*: a empresa que se aproxima do limite tem *incentivo a negociar* e pode pagar *waiver fee* ou aceitar *spread maior*. Para a empresa, covenants apertados *reduzem o custo* inicial da dívida, mas aumentam o risco de renegociação em uma recessão. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Venda de Controle e Direito dos Minoritários
 
 *Situação.* Uma companhia tem *100 milhões de ações ON* (sem PN). O *controlador* detém 60 milhões (60%) e *minoritários*, 40 milhões. O controlador negocia a venda de seu bloco a um comprador a *R\$ 30 por ação*, enquanto a ação negocia a *R\$ 24* no mercado (prêmio de controle de 25%).
