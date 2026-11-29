@@ -2216,7 +2216,7 @@ As agências (S&P, Moody's, Fitch) usam escalas de AAA a D. A análise do crédi
 
 === Default e recuperação
 
-Quando o emissor não paga, o credor passa por *negociações* (reestruturação, repactuação) ou por *recuperação judicial* ou *falência* (Lei 11.101/2005). Na falência, a ordem legal prioriza créditos trabalhistas (até um limite), créditos com garantia real, tributários e, em seguida, quirografários e subordinados. A *taxa de recuperação* observada em títulos corporativos varia muito por setor e garantias.
+Quando o emissor não paga, o credor passa por *negociações* (reestruturação, repactuação) ou por *recuperação judicial* ou *falência* (Lei 11.101/2005). Na falência, a ordem legal prioriza créditos trabalhistas (até um limite), créditos com garantia real, tributários e, em seguida, quirografários e subordinados. *Conferência (texto consolidado da Lei 11.101/2005 publicado pela Câmara dos Deputados, nesta sessão):* o art. 83, com a redação da Lei 14.112/2020, ordena (I) créditos trabalhistas limitados a *150 salários mínimos* por credor e os de acidentes de trabalho; (II) créditos com *garantia real*, até o valor do bem gravado; (III) créditos *tributários*, exceto multas e créditos extraconcursais; (VI) *quirografários*; seguidos de multas e de créditos subordinados. Os antigos incisos de privilégio especial e geral foram revogados. Na recuperação judicial, a suspensão das ações e execuções dura *180 dias* contados do deferimento do processamento, prorrogável uma única vez, em caráter excepcional (art. 6º, § 4º). A *taxa de recuperação* observada em títulos corporativos varia muito por setor e garantias.
 
 === Normas e infraestrutura
 
