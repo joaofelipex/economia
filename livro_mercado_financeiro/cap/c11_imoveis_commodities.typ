@@ -339,6 +339,20 @@ O *art. 39 da Lei 11.196/2005*, conferido no texto consolidado da Câmara dos De
 
 O prazo de 180 dias conta da *assinatura do contrato*, e não do recebimento; o imóvel adquirido deve ser *residencial* e *no País*; *financiamentos* e *consórcios* exigem atenção ao que se considera aplicação; e a documentação (contratos, escrituras, pagamentos) deve ser guardada. Como a norma pode ter sido alterada e há projetos em tramitação para mudar prazos, *confira a versão vigente* e, nos casos de valor alto, consulte um contador.
 
+== Títulos Verdes e Vinculados à Sustentabilidade: o Custo do Rótulo
+
+=== O prêmio verde (greenium)
+
+Títulos *verdes* destinam os recursos a projetos com benefício ambiental; os *vinculados à sustentabilidade* (*sustainability-linked*) não restringem o uso dos recursos, mas *mudam o custo* se metas pré-definidas não forem cumpridas. Uma emissão verde costuma ter *demanda adicional*, o que pode reduzir o custo de captação em relação a um título equivalente sem rótulo: o *greenium*. Exemplo ilustrativo: um título de 7 anos, cupom anual igual à taxa de 12,50% do título convencional, é emitido ao par. Se o título verde equivalente é emitido a 12,15%, a diferença é de 35 pontos-base, e em uma emissão de R\$ 2.000 milhões a economia de juros é de $2.000 times 0,35% =$ R\$ 7,0 milhões por ano. O mesmo cupom de 12,50% com a taxa de mercado verde de 12,15% implicaria um preço de R\$ 1.015,90 por R\$ 1.000 de valor de face (ágio de 1,59%): é o valor que o investidor aceita pagar pelo rótulo.
+
+=== Metas e penalidades
+
+Em um título *vinculado à sustentabilidade*, o descumprimento de uma meta (por exemplo, redução de emissões) eleva o cupom (*step-up*). Com um acréscimo de 25 pontos-base sobre R\$ 2.000 milhões, o custo extra é de R\$ 5,0 milhões por ano, ou R\$ 20,0 milhões nos 4 anos restantes. A *qualidade* dos indicadores (relevância, ambição e verificação independente) decide se o mecanismo *muda o comportamento* do emissor ou se é só um rótulo: metas fáceis, ou penalidades pequenas demais, geram *greenwashing*.
+
+=== O que o investidor deve verificar
+
+*Uso dos recursos* e relatórios de impacto; *segunda opinião* ou verificação por terceiros; *taxonomia* e padrões de divulgação aplicáveis; *consequências do descumprimento*. Rótulo não substitui *análise de crédito*: o risco do emissor é o mesmo. Os números são ilustrativos e as regras variam por jurisdição; confira a regulamentação aplicável.
+
 == Estudo de Caso Resolvido: FII de Papel ou de Tijolo?
 
 *Situação.* Um investidor compara dois FIIs. *FII A (papel):* cota de R\$ 100, rendimento de R\$ 1,10 por mês, *P/VP de 0,98*, carteira de CRIs atrelados ao CDI. *FII B (tijolo):* cota de R\$ 100, rendimento de R\$ 0,70 por mês, *P/VP de 0,85*, vacância de 12% em lajes corporativas.
