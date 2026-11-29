@@ -311,6 +311,20 @@ Falhas de *liquidação* ou de *registro* geram risco operacional e de crédito 
 
 A *tokenização* representa direitos sobre ativos (recebíveis, imóveis, títulos) como registros digitais em redes compartilhadas, com a promessa de liquidação mais rápida, menor custo de conciliação e fracionamento. Os ganhos dependem de *regulação, interoperabilidade e segurança jurídica do registro*; o risco é confundir a *tecnologia* com a *qualidade do ativo*: um token é tão bom quanto o direito e o devedor que ele representa. Os projetos e regras brasileiros evoluem rapidamente; confira os normativos vigentes do Banco Central e da CVM.
 
+== Por que Existe o Spread: Seleção Adversa e Spread Efetivo
+
+=== O modelo de Glosten e Milgrom
+
+Por que o formador de mercado cobra um spread, mesmo sem custos? Porque parte de quem negocia é *informada* (sabe mais que ele) e o formador perde ao negociar com ela. No modelo de Glosten e Milgrom, o valor do ativo é $V_H = 102$ ou $V_L = 98$, com igual probabilidade, e uma fração $mu$ dos negociadores é informada (compra se $V_H$ e vende se $V_L$); o restante compra ou vende ao acaso. Para o formador, o *ask* é o valor esperado condicionado a uma compra, e o *bid*, a uma venda. Com $mu = 20%$, a probabilidade de compra é de 0,6 se $V = V_H$ e 0,4 se $V = V_L$; logo, depois de uma compra, a probabilidade de $V_H$ é 0,6 e o *ask* é $0,6 times 102 + 0,4 times 98 = 100,4$; simetricamente, o *bid* é *99,6* e o spread é de *0,8*, igual a $mu (V_H - V_L) = 0,2 times 4$. Com $mu = 0$, o spread é zero; com 10%, *0,4*; com 40%, *1,6*. O spread cresce com a *fração de informados* e com a *incerteza sobre o valor*, e é por isso que *spreads se alargam em notícias, antes de resultados e em crises*.
+
+=== Spread efetivo e spread realizado
+
+O *spread efetivo* mede o custo pago por quem executa: $2 times |"preço" - "ponto médio"|$. O *spread realizado* desconta o movimento do preço depois do negócio: $2 times (P - M_(t+Delta))$ para uma compra. Se o ponto médio era 100, a compra ocorreu a 100,4 e, cinco minutos depois, o ponto médio é 100,1, o spread efetivo é de $2 times 0,4 = 0,8$ e o realizado é de $2 times 0,3 = 0,6$; a diferença de *0,2* é o *impacto no preço* (a informação que o negociador trouxe). Para o formador, o que sobra é o spread realizado, que remunera a atividade de oferecer liquidez; para o investidor, o spread efetivo é o custo real e deve ser somado a corretagem e impacto.
+
+=== Implicações
+
+Ordens grandes e informadas pagam mais; ordens pequenas e *desinformadas* são mais lucrativas para os formadores, e por isso corretoras de varejo às vezes direcionam ordens a locais que pagam por elas (prática regulada em vários países). Aprender a *quando negociar* (evitar o leilão de abertura em dias de notícias), *como negociar* (ordens limitadas) e *quanto negociar* (fatiar ordens) reduz o custo. Os números aqui são ilustrativos.
+
 == Estudo de Caso Resolvido: Executando uma Ordem Grande
 
 *Situação.* Um gestor precisa comprar *R\$ 5 milhões* de uma ação cujo volume diário médio (ADV) é de *R\$ 25 milhões* (20% do volume diário) e com volatilidade diária de 2%.
