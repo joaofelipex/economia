@@ -298,6 +298,24 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 22. Entenda que a responsabilidade pode ser total e solidária; verifique renúncia ao benefício de ordem; limite do valor; vencimento antecipado; informações sobre o devedor; efeitos em patrimônio e família.
 
 
+== Rodadas de Investimento: Cap Table, Diluição, Preferência de Liquidação e Vesting
+
+=== Pre-money, post-money e participação
+
+Em empresas em crescimento, rodadas sucessivas de capital definem quanto cada sócio detém. O *valor pre-money* é o valor da empresa antes do aporte, e o *post-money* é o valor após: $"post" = "pre" + "aporte"$. A participação do investidor é $"aporte" / "post"$. Em uma rodada *seed* de R\$ 2 milhões com pre-money de R\$ 8 milhões, o post-money é de R\$ 10 milhões e o investidor fica com *20%*. Se o contrato exige um *pool de opções* de 10% do post-money (reserva de ações para futuros colaboradores, criada antes do aporte e, portanto, diluindo apenas os fundadores), a tabela de capitalização (*cap table*) fica em *70% fundadores, 20% investidor e 10% pool*. O pre-money efetivo para os fundadores é de R\$ 7 milhões ($8 - 0,1 times 10$): quem negocia o contrato compara o pre-money *nominal* com o *efetivo*.
+
+=== Diluição nas rodadas seguintes
+
+Em uma rodada *Série A* de R\$ 10 milhões com pre-money de R\$ 30 milhões, o post-money é de R\$ 40 milhões e o novo investidor fica com *25%*, diluindo todos os demais em 25%: fundadores caem de 70% para *52,5%*, o seed de 20% para *15%* e o pool de 10% para *7,5%*. A diluição é o preço de captar; ela só faz sentido se o valor da empresa crescer mais do que a fração cedida.
+
+=== Preferência de liquidação
+
+Investidores costumam negociar *preferência de liquidação* (por exemplo, 1x sem participação): na venda ou liquidação, recebem *o maior* entre seu aporte e sua participação convertida. Com saída de R\$ 20 milhões, a Série A recebe $max(10, 0,25 times 20) = "R\$" 10$ milhões (a preferência); os R\$ 10 milhões restantes são divididos entre os demais na proporção de suas participações: fundadores *R\$ 7,0 milhões*, seed *R\$ 2,0 milhões* e pool *R\$ 1,0 milhão*, bem menos do que suas participações nominais (52,5% de R\$ 20 milhões seriam R\$ 10,5 milhões). Com saída de R\$ 100 milhões, a Série A converte e recebe $0,25 times 100 = "R\$" 25$ milhões; os fundadores recebem R\$ 52,5 milhões. A preferência protege o investidor em saídas modestas e *transfere valor dos fundadores* quando o negócio vai mal.
+
+=== Vesting, cliff e opções
+
+Para alinhar incentivos, as ações ou opções de fundadores e colaboradores são adquiridas gradualmente (*vesting*), em geral em 4 anos, com *cliff* de 1 ano (nada é adquirido antes do primeiro aniversário). Quem sai no mês 18 em um plano de 48 meses com cliff de 12 tem direito a $18 / 48 = 37,5%$ do total. *Drag along* e *tag along* ordenam a venda conjunta, e o *term sheet* resume as condições (avaliação, preferência, governança, vesting) antes dos contratos definitivos. As regras tributárias de opções de colaboradores e da participação societária devem ser conferidas em norma vigente, e os contratos exigem assessoria jurídica; os números aqui são ilustrativos.
+
 == Estudo de Caso Resolvido: Venda de Controle e Direito dos Minoritários
 
 *Situação.* Uma companhia tem *100 milhões de ações ON* (sem PN). O *controlador* detém 60 milhões (60%) e *minoritários*, 40 milhões. O controlador negocia a venda de seu bloco a um comprador a *R\$ 30 por ação*, enquanto a ação negocia a *R\$ 24* no mercado (prêmio de controle de 25%).
