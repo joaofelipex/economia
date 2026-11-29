@@ -352,6 +352,24 @@ Se as vendas totais de um varejista subiram 6% em termos nominais e a inflação
 1. Uma empresa tem EBIT de R\$ 300, alíquota de 34%, capital investido de R\$ 2.000 e WACC de 9%. Calcule o NOPAT, o ROIC e o lucro econômico. *Resposta:* NOPAT $= 300 times 0,66 = 198$; ROIC $= 9,9%$; lucro econômico $= 198 - 0,09 times 2.000 = 18$ (cria valor, pois o ROIC supera o WACC).
 2. Um banco tem ROE de 10%, custo de capital próprio de 14% e crescimento de 4%. Qual o P/VP justificado? *Resposta:* $(10 - 4) / (14 - 4) = 0,6$.
 
+== Valuation de Fundos Imobiliários: NOI, Cap Rate, P/VP e Rendimento
+
+=== Do imóvel à cota
+
+O valor de um FII de tijolo vem do que seus imóveis geram. O *resultado operacional líquido (NOI)* é a receita de aluguéis menos as despesas operacionais do imóvel. O *cap rate* é $ "NOI" / "Valor do imóvel" $, a taxa de retorno de mercado exigida para aquele tipo de imóvel. Se o mercado exige um cap rate de 8,5%, uma carteira com NOI de R\$ 120 milhões por ano vale $120 / 0,085 =$ R\$ 1.411,8 milhões (*valor dos imóveis*). Subtraindo a dívida de R\$ 200 milhões e somando o caixa de R\$ 30 milhões, o *valor patrimonial ajustado* é de R\$ 1.241,8 milhões, ou R\$ 124,18 por cota, com 10 milhões de cotas.
+
+=== P/VP e rendimento
+
+Se a cota é negociada a R\$ 118,00, o *P/VP* é de 118/124,18 = 0,95: a cota custa 5,0% menos do que o valor ajustado dos imóveis. O rendimento mensal de R\$ 0,85 por cota equivale a um *dividend yield* de 8,6% ao ano (0,85 × 12 ÷ 118). O *cap rate implícito no preço* de mercado (NOI dividido pelo valor da firma, isto é, preço das cotas mais dívida líquida) é de 8,89%, acima do cap rate de referência de 8,5%: o mercado desconta a carteira.
+
+=== Sensibilidades
+
+*Vacância e inadimplência* reduzem o NOI: com queda de 10% (NOI de R\$ 108 milhões), o valor ajustado cai para R\$ 1.100,6 milhões (R\$ 110,06 por cota, -11,4%). *Juros mais altos* elevam o cap rate: com mais 1 ponto percentual, o valor dos imóveis cai a R\$ 1.263,2 milhões e o valor ajustado a R\$ 1.093,2 milhões (R\$ 109,32 por cota, -12,0%). A *alavancagem* amplifica o efeito: a dívida é fixa, então variações do valor dos imóveis afetam proporcionalmente mais o patrimônio. Fundos de *papel* (que investem em títulos de crédito imobiliário) são avaliados pelo *rendimento*, pelo *risco de crédito* e pelo *indexador*, e não pelo cap rate.
+
+=== Cuidados
+
+Compare *P/VP* com a *qualidade e a liquidez dos imóveis* (um desconto pode refletir imóveis ruins), a *duração e o vencimento dos contratos*, a *concentração de inquilinos*, a *dívida* e as *taxas*. *Rendimentos distribuídos acima do resultado recorrente* (por exemplo, com ganhos de venda de imóveis) não são sustentáveis. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Cenários e Valor Esperado
 
 *Situação.* Para a Alfa (dívida líquida de R\$ 300 milhões, 100 milhões de ações), três cenários de FCD: *pessimista* (fluxos de 90, 95 e 100; WACC de 13%; $g = 2\%$), *base* (100, 110 e 120; 12%; 3%) e *otimista* (110, 125 e 140; 11%; 4%).
