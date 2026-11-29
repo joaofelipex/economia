@@ -339,7 +339,7 @@ No *swap cambial tradicional*, o Banco Central assume a posição de quem *paga 
 
 === Resultado para o Banco Central
 
-O Banco Central recebe $5.000 times (1 + "CDI") =$ R\$ 5.166 milhões e paga $5.000 times (1 + "variação cambial") =$ R\$ 5.400 milhões. O *resultado* é de R\$ -234 milhões contra o Banco Central: quando o dólar *sobe mais* que o CDI do período, o BC *paga a diferença* em reais; quando sobe menos (ou cai), *recebe*. O investidor que comprou o swap (posição inversa) fica *protegido* contra a alta do dólar. O efeito prático é o de uma *venda de dólar a termo* sem reduzir as reservas internacionais; a liquidação é *em reais*, e o BC assume *risco* se o dólar subir muito.
+O Banco Central recebe $5.000 times (1 + "CDI") =$ R\$ 5.166 milhões e paga $5.000 times (1 + "variação cambial") =$ R\$ 5.400 milhões. O *resultado* é uma *perda de R\$ 234 milhões* para o Banco Central: quando o dólar *sobe mais* que o CDI do período, o BC *paga a diferença* em reais; quando sobe menos (ou cai), *recebe*. O investidor que comprou o swap (posição inversa) fica *protegido* contra a alta do dólar. O efeito prático é o de uma *venda de dólar a termo* sem reduzir as reservas internacionais; a liquidação é *em reais*, e o BC assume *risco* se o dólar subir muito.
 
 === Por que importa
 
