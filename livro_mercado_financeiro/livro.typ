@@ -978,6 +978,32 @@ Quando o juro de curto prazo chega perto de zero, os bancos centrais usam instru
 
 1. Com dívida de 60% do PIB, juro real de 5% e crescimento de 2%, qual o superávit primário que estabiliza a dívida? E qual a dívida em 5 anos sem superávit? *Resposta:* $"pb"^* = 60 times "0,03" / "1,02" approx "1,76"%$ do PIB; sem superávit, a dívida chega a cerca de *69,4%* do PIB em 5 anos.
 
+== Painel de Indicadores Brasileiros: o que Cada Um Mede
+
+Para acompanhar a economia, é útil saber *quem produz* e *o que mede* cada indicador. A tabela resume os principais; as séries e a metodologia vigente estão nos sites das instituições.
+
+#tabela(
+  columns: (auto, auto, 1.6fr),
+  header: ([Indicador], [Fonte], [O que mede]),
+  [IPCA], [IBGE], [Inflação oficial ao consumidor; base da meta de inflação e de títulos como o Tesouro IPCA+],
+  [INPC], [IBGE], [Inflação para famílias de menor renda; usada em reajustes],
+  [IGP-M], [FGV], [Índice geral de preços (atacado, consumidor e construção); usado em contratos como aluguéis],
+  [INCC], [FGV], [Custo da construção civil],
+  [PIM, PMC, PMS], [IBGE], [Produção industrial, vendas do comércio e volume de serviços (atividade mensal)],
+  [IBC-Br], [Banco Central], [Prévia mensal de atividade (referência para o PIB)],
+  [PNAD Contínua], [IBGE], [Desemprego, renda e informalidade],
+  [Caged], [Ministério do Trabalho], [Empregos formais criados e perdidos],
+  [Focus], [Banco Central], [Expectativas de mercado para inflação, Selic, PIB e câmbio],
+)
+
+=== Preços livres e administrados
+
+O IPCA separa *preços livres* (formados no mercado) e *preços administrados* (energia, combustíveis, planos de saúde, transporte público, definidos ou influenciados por contratos e reguladores). A separação importa para a política monetária: os administrados respondem menos ao juro. Com peso de 75% para livres (alta de 4,0%) e 25% para administrados (alta de 6,0%), o IPCA do período é $"0,75" times "4,0" + "0,25" times "6,0" = "4,5"%$. Os *núcleos de inflação* excluem itens voláteis para captar a tendência.
+
+=== Como se compõe o IGP-M
+
+O IGP-M é uma média ponderada de três índices: preços ao produtor (*IPA*, peso de cerca de 60%), ao consumidor (*IPC*, cerca de 30%) e da construção (*INCC*, cerca de 10%); confira a metodologia vigente da FGV. Com IPA de 2%, IPC de 4% e INCC de 5%, o IGP-M é $"0,6" times 2 + "0,3" times 4 + "0,1" times 5 = "2,9"%$. Como o IPA responde a commodities e câmbio, o IGP-M é mais volátil que o IPCA e pode divergir bastante dele, razão pela qual muitos contratos de aluguel passaram a usar o IPCA como indexador.
+
 == Estudo de Caso Resolvido: Lendo uma Decisão do Copom
 
 *Situação.* O IPCA acumulado em 12 meses é de 5,5%, a meta é de 3% (teto da banda de 4,5%), as expectativas do Focus para os próximos 12 meses estão em 4,8% e a Selic está em 15%. O hiato do produto é próximo de zero.
