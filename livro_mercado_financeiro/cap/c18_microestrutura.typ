@@ -355,7 +355,7 @@ O *giro (turnover)* mede quanto da carteira é negociado por ano. Cada negociaç
   [800%], [3,20%], [-0,20%],
 )
 
-Com giro de 400% ao ano, o custo é de 1,6% e o alfa líquido é de 1,4%: *negativo*. O *ponto de equilíbrio* é um giro de $750%$ ao ano; acima disso, a estratégia destrói valor para o investidor.
+Com giro de 400% ao ano, o custo é de 1,6% e o alfa líquido ainda é de 1,4%, *positivo*, mas quase metade do alfa bruto já foi consumida. Com giro de 800% ao ano, o custo de 3,2% leva o alfa líquido a −0,2%, *negativo*. O *ponto de equilíbrio* é um giro de $750%$ ao ano; acima disso, a estratégia destrói valor para o investidor.
 
 === Implicações
 
