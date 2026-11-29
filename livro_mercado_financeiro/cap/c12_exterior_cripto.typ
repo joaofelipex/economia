@@ -310,6 +310,26 @@ Quando o preço do ativo A muda em relação a B, o pool *rebalanceia* automatic
 
 *Contratos inteligentes* podem conter *erros* explorados por invasores; *protocolos* podem ser alvo de ataques de manipulação de preço; *custódia própria* exige guardar chaves privadas com segurança (a perda da chave é a perda do ativo); e a *regulação* e a *tributação* dessas operações são incertas e mudam com rapidez. Rendimentos muito altos costumam refletir risco alto. Os números do exemplo são ilustrativos e não constituem recomendação.
 
+== Domicílio do Fundo, Retenção na Fonte e Custos de Quem Investe Lá Fora
+
+*Nota:* as regras desta seção vêm do meu conhecimento e *não foram conferidas em fonte oficial nesta sessão*; elas mudam e dependem de tratados e da situação do investidor.
+
+=== Onde o ativo está domiciliado importa
+
+Um mesmo índice pode ser acessado por *ETFs domiciliados em países diferentes*. Para um não residente nos Estados Unidos, dividendos de ações americanas pagos por ETFs americanos costumam sofrer *retenção na fonte* de *30%* quando não há tratado que a reduza; fundos domiciliados em outras jurisdições (como a Irlanda, com tratado com os Estados Unidos) podem ter retenção menor, de cerca de 15% sobre os dividendos recebidos pelo fundo, mas têm características e custos próprios. Há também o risco de *imposto sobre herança* nos Estados Unidos para ativos americanos de não residentes acima de um valor baixo de isenção. Esses fatores mudam o *retorno líquido* e a *segurança jurídica* da escolha.
+
+=== Exemplo: dividendos de um ETF americano
+
+Um investidor com US\$ 100.000 em um ETF americano com *dividend yield* de 2% recebe US\$ 2.000 por ano, com *retenção de 30%* (US\$ 600) na fonte, ficando com *US\$ 1.400*. No Brasil, a apuração anual de aplicações no exterior (Lei 14.754/2023) tributa os rendimentos a 15%, ou US\$ 300, com *compensação do imposto pago no exterior* até esse limite; como o imposto retido (US\$ 600) supera o devido (US\$ 300), não há imposto adicional, mas *o excesso de US\$ 300 não é recuperado*, de modo que o *custo total efetivo sobre o dividendo é de 30%*, em vez de 15%. Em um fundo com retenção de 15%, os mesmos dividendos renderiam *US\$ 1.700* líquidos. As regras de compensação, os limites e a forma de declarar devem ser conferidos na legislação e nas orientações da Receita.
+
+=== Custos de manutenção em 20 anos
+
+A *taxa de administração* de ETFs globais varia bastante. Com retorno bruto de 7% ao ano em dólares por 20 anos, US\$ 100.000 viram cerca de *US\$ 384.804* em um ETF de taxa de 0,03% e cerca de *US\$ 336.185* em um produto de taxa de 0,75%: uma diferença de *US\$ 48.619*, cerca de 12,6% a menos. Some ainda *spread de câmbio*, *IOF* nas remessas, *custos de corretora e de custódia* e o *risco cambial*, que, em reais, pode ser maior que qualquer diferença de taxas.
+
+=== Cuidados
+
+*Declare* os ativos no exterior conforme as regras vigentes; evite produtos *complexos* (alavancados, sintéticos) sem entender os riscos; verifique a *solidez da corretora* e a *segregação dos ativos*; e consulte um profissional sobre *tributação e sucessão*.
+
 == Estudo de Caso Resolvido: Alocando 20% no Exterior
 
 *Situação.* Uma carteira de *R\$ 500.000* destina *20% (R\$ 100.000)* a um ETF do S&P 500 (via B3 ou conta internacional). O restante fica no Brasil. Avalia-se o resultado em três cenários de um ano.
