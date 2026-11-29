@@ -6854,6 +6854,24 @@ A *necessidade de capital de giro (NCG)* é $"Contas a receber" + "Estoques" - "
 
 Alongar demais o prazo de pagamento prejudica fornecedores e pode elevar o custo ou limitar o crédito futuro; estoques mínimos aumentam o risco de ruptura; e financiar necessidade permanente de capital de giro com dívida de curto prazo gera *risco de refinanciamento*. A análise deve acompanhar a *qualidade* das contas a receber (inadimplência) e a *sazonalidade*. Um crescimento rápido de vendas *consome* caixa, porque o giro cresce junto: empresas lucrativas podem quebrar por falta de caixa (*overtrading*).
 
+== Fusões e Aquisições em Números: Diluição do LPA, Caixa versus Ações
+
+=== A pergunta da conta
+
+Quando uma empresa compra outra, a primeira pergunta de muitos analistas é se a operação *aumenta ou diminui o lucro por ação (LPA)* da compradora. A resposta depende de *como* a compra é paga. Considere uma compradora com lucro líquido de R\$ 500 milhões, 200 milhões de ações (LPA de R\$ 2,50) e preço de R\$ 40,00 por ação (*P/L de 16,0*). Ela compra uma empresa com lucro de R\$ 120 milhões por R\$ 1.800 milhões (*P/L de 15,0*), sem sinergias.
+
+=== Pagando com ações
+
+Para pagar com ações, a compradora emite 45 milhões de ações novas (R\$ 1.800 milhões ÷ R\$ 40,00). O lucro combinado é de R\$ 620 milhões, dividido por 245 milhões de ações: *LPA de R\$ 2,5306*, uma variação de *1,2%*. A operação é *acretiva* porque a compradora usa ações com P/L maior (16,0) para comprar lucros com P/L menor (15,0): ela "compra lucro mais barato do que o que vende".
+
+=== Pagando com dívida
+
+Se pagar à vista com dívida a 12% ao ano e alíquota de 34%, o custo líquido de juros é de R\$ 1.800 × 12% × (1 − 34%) = R\$ 142,56 milhões. O lucro combinado, após juros, é de R\$ 477,44 milhões em 200 milhões de ações: *LPA de R\$ 2,3872*, variação de *-4,5%* (diluição). O motivo é que a *taxa de lucro* do alvo (6,7% do preço pago) é menor que o *custo da dívida após impostos* (7,92%). Para a operação financiada por dívida ficar neutra, seriam necessárias *sinergias após impostos de cerca de R\$ 22,56 milhões por ano*.
+
+=== O que o LPA não diz
+
+A acretividade do LPA *não* mede criação de valor: pagar um *prêmio alto* por um alvo pode aumentar o LPA e ainda assim destruir valor se o retorno sobre o capital investido ficar abaixo do custo de capital; e financiar com dívida mais cara que o lucro do alvo dilui o LPA mesmo em uma boa operação. O teste correto compara o *valor presente das sinergias* com o *prêmio pago* e o *risco de integração*. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Dívida ou Ações para Financiar um Projeto?
 
 *Situação.* Uma empresa com lucro líquido de R\$ 100 milhões e 50 milhões de ações (LPA de R\$ 2,00; preço de R\$ 30, P/L de 15) investirá *R\$ 600 milhões* em um projeto que gerará *EBIT adicional de R\$ 120 milhões* (NOPAT de $120 times "0,66" = "79,2"$). Opções: *emitir dívida* a 14% ao ano (custo após impostos de 9,24%) ou *emitir ações* a R\$ 30 (20 milhões de novas ações).
