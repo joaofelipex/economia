@@ -323,6 +323,20 @@ O *factoring* (fomento mercantil) é a compra de recebíveis de empresas (duplic
 
 O *Banco Nacional de Desenvolvimento Econômico e Social (BNDES)* financia investimento de longo prazo, com linhas diretas e indiretas (por meio de bancos repassadores). O custo costuma vincular-se a uma taxa de longo prazo (*TLP*) mais spreads de risco e do agente financeiro; as condições variam por linha e por época. Para o investidor, a exposição mais comum é indireta: *debêntures de infraestrutura* e *fundos de investimento em infraestrutura*, que buscam financiar projetos de longo prazo, com benefícios tributários previstos em lei. Confira a legislação vigente antes de decidir.
 
+== Economia dos Meios de Pagamento: Cartão, MDR e Interchange
+
+=== O modelo de quatro partes
+
+Em uma compra com cartão atuam o *portador*, o *emissor* (banco que concede o crédito ao portador), o *lojista* e o *credenciador* (adquirente), com a *bandeira* operando o arranjo. O lojista paga ao credenciador a *taxa de desconto (MDR)*, que se divide em *tarifa de intercâmbio* (paga ao emissor), *tarifa da bandeira* e *margem do credenciador*. Exemplo ilustrativo: venda de R\$ 100 com MDR de 2,0% (por exemplo, 1,3% de intercâmbio, 0,1% da bandeira e 0,6% de margem): o lojista recebe *R\$ 98,00*. A lógica econômica é de *mercado de dois lados*: o emissor remunera o portador (milhas, *cashback*) com o intercâmbio, e o lojista paga pela aceitação e pela garantia de pagamento.
+
+=== O custo do prazo e da antecipação
+
+No cartão de crédito, o lojista recebe só depois de cerca de 30 dias. Para antecipar, paga um desconto adicional. Com taxa de antecipação de 1,8% ao mês, os R\$ 98,00 viram $98 / 1,018 = "R\$" 96,27$ hoje, e o *custo total* da venda sobe a *R\$ 3,73* por R\$ 100 (3,73%): 2,0% de MDR mais 1,73% de antecipação. A taxa de 1,8% ao mês equivale a cerca de *23,9% ao ano*. Para um lojista que fatura R\$ 50.000 por mês em cartão, o MDR de 2% representa *R\$ 1.000 por mês*. Já com o Pix, o custo para o recebedor pessoa jurídica costuma ser uma fração do cartão (valor ilustrativo de 0,3%, ou R\$ 150 por mês nesse faturamento) e o dinheiro cai na hora, o que reduz a necessidade de capital de giro; por isso o Pix ganhou espaço no comércio.
+
+=== Regulação e proteção
+
+O Banco Central regula os arranjos de pagamento e a *transparência* de tarifas, e há *tetos regulatórios* de intercâmbio para cartões de débito e pré-pagos; confira a norma vigente. O *Pix* é infraestrutura pública do Banco Central, com regras de segurança (limites noturnos, *Mecanismo Especial de Devolução*), e o *Open Finance* permite compartilhar dados e iniciar pagamentos com consentimento do cliente. Para o consumidor, o essencial é comparar o *custo efetivo*, evitar o *rotativo* e conferir os prazos de contestação de compras não reconhecidas.
+
 == Estudo de Caso Resolvido: Precificando um Empréstimo a uma Empresa
 
 *Situação.* Um banco avalia um empréstimo de *R\$ 500.000 por 24 meses* a uma pequena empresa, com garantia de recebíveis. *Custo de captação:* CDI de 13,65% ao ano. *Perda esperada anual:* PD de 3% e LGD de 45% (garantia de recebíveis), logo $"EL" = 1,35\%$. *Custos operacionais:* 1,5%. *Margem desejada:* 2,0%.
