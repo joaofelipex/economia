@@ -343,6 +343,20 @@ Taxas à vista de 10% (1 ano), 11% (2 anos) e 12% (3 anos). Um título zero cupo
 
 O rolldown é um *prêmio por assumir risco de taxa*, não um ganho garantido: ele só aparece se a curva *ficar quieta*. Gestores comparam *carrego mais rolldown* entre vencimentos e escolhem o ponto da curva de maior retorno por unidade de risco (duration). A comparação deve incluir *custos de transação*, *marcação a mercado* e o *risco de a curva se mover*. Os números são ilustrativos.
 
+== Hedge de uma Carteira de Renda Fixa com Futuros de Juros: o Cálculo do DV01
+
+=== A razão de hedge
+
+Para proteger uma carteira de renda fixa contra a alta dos juros, o gestor *vende* contratos futuros de juros (como o DI futuro) em quantidade que iguale o *DV01* (a variação do valor por 1 ponto-base) da carteira ao dos contratos. Considere uma carteira de R\$ 50 milhões com duration modificada de 3,2. O DV01 é $ "DV01" = D_"mod" times "Valor" times 0,0001 = 3,2 times 50.000.000 times 0,0001 =$ R\$ 16.000 por ponto-base. Se um contrato tem DV01 de R\$ 38 (valor ilustrativo; o DV01 do contrato depende do vértice e do nível das taxas), a quantidade necessária é $ 16.000 / 38 approx 421 $ contratos vendidos.
+
+=== Resultado de um choque
+
+Se as taxas sobem 100 pontos-base, a carteira perde, aproximadamente, $ 3,2 times 1% times 50 =$ R\$ 1,60 milhões, e a posição vendida em futuros ganha $ 421 times 38 times 100 =$ R\$ 1,60 milhões: o hedge *neutraliza o risco de nível* de taxas. Se, porém, as taxas *caírem*, a carteira ganha e o hedge perde o mesmo valor: o hedge *tira o ganho* junto com o risco.
+
+=== Limites do hedge
+
+O hedge protege contra *movimentos paralelos* da curva; *mudanças de inclinação* (a curva fecha no curto e abre no longo) exigem contratos em *vértices diferentes*. Há também *risco de base* (diferença entre o ativo hedgeado, como um título corporativo, e o futuro, que reflete a taxa de referência), *custo de margem e ajustes diários*, e *convexidade* (o hedge linear erra para choques grandes). Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Escada de Títulos IPCA+
 
 *Situação.* Um investidor de 40 anos tem *R\$ 300.000* e três objetivos de longo prazo: uma meta em 4 anos (entrada de imóvel), outra em 9 anos (educação dos filhos) e outra em 14 anos (aposentadoria antecipada). Ele monta uma *escada* de três zeros cupons IPCA+ (valores em *poder de compra de hoje*, isto é, descontando só a inflação), comprando *R\$ 100.000 de valor presente* em cada vencimento: 4 anos a IPCA + 7,2%; 9 anos a IPCA + 7,4%; 14 anos a IPCA + 7,5%.

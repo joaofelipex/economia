@@ -315,6 +315,27 @@ Padrões típicos de alerta incluem *fracionamento* (dividir valores para ficar 
 
 Perguntas de cadastro, pedidos de comprovação de renda e origem de recursos e eventuais bloqueios de movimentações atípicas decorrem desses controles. Colaborar com informações *verdadeiras e atualizadas* é obrigação do cliente; omitir ou falsear informações pode levar à recusa ou ao encerramento da relação. Os limites de comunicação e as regras vigentes devem ser conferidos nas normas do Banco Central, da CVM e do COAF.
 
+== Matriz de Riscos de Conformidade: Probabilidade vezes Impacto
+
+=== Como priorizar
+
+A área de conformidade não consegue tratar todos os riscos ao mesmo tempo, e usa uma *matriz de riscos* que pontua cada risco por *probabilidade* e *impacto* (escalas de 1 a 5) e multiplica: *escore = probabilidade × impacto*. Faixas hipotéticas: *alto* a partir de 12, *médio* de 6 a 11, *baixo* abaixo de 6. Exemplo de uma instituição:
+
+#tabela(
+  columns: (1.8fr, auto, auto, auto, auto),
+  header: ([Risco], [Probabilidade], [Impacto], [Escore], [Faixa]),
+  [Falha no cadastro (KYC)], [3], [4], [12], [alto],
+  [Venda inadequada (suitability)], [4], [3], [12], [alto],
+  [Uso de informação privilegiada], [2], [5], [10], [médio],
+  [Conflito de interesses não declarado], [3], [3], [9], [médio],
+  [Vazamento de dados], [2], [4], [8], [médio],
+  [Operação com sancionado], [1], [5], [5], [baixo],
+)
+
+=== Leitura
+
+O topo da lista, empatados com escore 12, são a *falha no cadastro (KYC)* e a *venda inadequada*, e recebem mais *controles e monitoramento*. Riscos de *baixa probabilidade e impacto extremo* (como a operação com sancionado, impacto 5, probabilidade 1, escore 5) merecem *controles preventivos fortes* mesmo com escore baixo, porque uma única falha pode ser *catastrófica*: a multiplicação simples subestima as caudas. A matriz deve ser *revisada* periodicamente, usar *dados* (incidentes, auditorias, denúncias) e considerar o *risco residual* depois dos controles. Cada instituição define suas escalas e faixas; os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Identificando Indícios de Informação Privilegiada
 
 *Situação.* Uma companhia anuncia, em $t = 0$, uma oferta de aquisição por prêmio de 40%. A fiscalização estuda os *dois dias anteriores* ($t = -2$ e $t = -1$), em que não havia notícia pública. A volatilidade diária da ação (estimada em uma janela anterior) é de 1,5%. O *retorno anormal acumulado (CAR)* nos dois dias é de *+6%*.

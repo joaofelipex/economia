@@ -2697,6 +2697,20 @@ Taxas à vista de 10% (1 ano), 11% (2 anos) e 12% (3 anos). Um título zero cupo
 
 O rolldown é um *prêmio por assumir risco de taxa*, não um ganho garantido: ele só aparece se a curva *ficar quieta*. Gestores comparam *carrego mais rolldown* entre vencimentos e escolhem o ponto da curva de maior retorno por unidade de risco (duration). A comparação deve incluir *custos de transação*, *marcação a mercado* e o *risco de a curva se mover*. Os números são ilustrativos.
 
+== Hedge de uma Carteira de Renda Fixa com Futuros de Juros: o Cálculo do DV01
+
+=== A razão de hedge
+
+Para proteger uma carteira de renda fixa contra a alta dos juros, o gestor *vende* contratos futuros de juros (como o DI futuro) em quantidade que iguale o *DV01* (a variação do valor por 1 ponto-base) da carteira ao dos contratos. Considere uma carteira de R\$ 50 milhões com duration modificada de 3,2. O DV01 é $ "DV01" = D_"mod" times "Valor" times "0,0001" = "3,2" times 50.000.000 times "0,0001" =$ R\$ 16.000 por ponto-base. Se um contrato tem DV01 de R\$ 38 (valor ilustrativo; o DV01 do contrato depende do vértice e do nível das taxas), a quantidade necessária é $ 16.000 / 38 approx 421 $ contratos vendidos.
+
+=== Resultado de um choque
+
+Se as taxas sobem 100 pontos-base, a carteira perde, aproximadamente, $ "3,2" times 1% times 50 =$ R\$ 1,60 milhões, e a posição vendida em futuros ganha $ 421 times 38 times 100 =$ R\$ 1,60 milhões: o hedge *neutraliza o risco de nível* de taxas. Se, porém, as taxas *caírem*, a carteira ganha e o hedge perde o mesmo valor: o hedge *tira o ganho* junto com o risco.
+
+=== Limites do hedge
+
+O hedge protege contra *movimentos paralelos* da curva; *mudanças de inclinação* (a curva fecha no curto e abre no longo) exigem contratos em *vértices diferentes*. Há também *risco de base* (diferença entre o ativo hedgeado, como um título corporativo, e o futuro, que reflete a taxa de referência), *custo de margem e ajustes diários*, e *convexidade* (o hedge linear erra para choques grandes). Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Escada de Títulos IPCA+
 
 *Situação.* Um investidor de 40 anos tem *R\$ 300.000* e três objetivos de longo prazo: uma meta em 4 anos (entrada de imóvel), outra em 9 anos (educação dos filhos) e outra em 14 anos (aposentadoria antecipada). Ele monta uma *escada* de três zeros cupons IPCA+ (valores em *poder de compra de hoje*, isto é, descontando só a inflação), comprando *R\$ 100.000 de valor presente* em cada vencimento: 4 anos a IPCA + 7,2%; 9 anos a IPCA + 7,4%; 14 anos a IPCA + 7,5%.
@@ -8429,6 +8443,27 @@ Com giro de 400% ao ano, o custo é de 1,6% e o alfa líquido ainda é de 1,4%, 
 
 Estratégias de *alta rotatividade* precisam de *alfa bruto muito alto* ou de *custos muito baixos* (por isso, só instituições com acesso direto, grandes volumes e tecnologia as executam com lucro). Investidores *individuais* tendem a ter giro alto e custo alto, o que ajuda a explicar por que *negociar muito reduz o retorno*. Fundos *passivos* (giro baixo) e estratégias de *fatores* de giro moderado (valor, qualidade) mantêm custos baixos. Antes de aderir a uma estratégia, estime *giro* e *custo por ciclo* e confira se o alfa esperado cobre ambos. Os números são ilustrativos.
 
+== Risco de Horizonte: Perder Dinheiro em Ações Depende do Prazo
+
+=== A conta
+
+Suponha que as ações tenham retorno esperado de 10% ao ano e volatilidade de 20% (retornos log-normais, hipótese simplificadora). A tabela mostra, para vários horizontes, a *probabilidade de o retorno acumulado ser negativo*, o *5º percentil* (um mau resultado) e a *mediana*:
+
+#tabela(
+  columns: (auto, auto, auto, auto),
+  header: ([Anos], [Probabilidade de perda], [Retorno acumulado no 5º percentil], [Retorno acumulado mediano]),
+  [1], [34,5%], [-22%], [8%],
+  [3], [24,4%], [-28%], [27%],
+  [5], [18,6%], [-29%], [49%],
+  [10], [10,3%], [-21%], [123%],
+  [20], [3,7%], [14%], [395%],
+  [30], [1,4%], [82%], [1.002%],
+)
+
+=== O que mostram os números
+
+A *probabilidade de perda* cai com o prazo (de 34,5% em 1 ano para 1,4% em 30 anos), mas o *intervalo de resultados se alarga*: em termos absolutos, o *pior caso* em valor (5º percentil) continua negativo por bastante tempo, e a dispersão entre o melhor e o pior desfecho em reais *cresce* com o horizonte. O retorno *anualizado* converge, mas a *riqueza final* não. Por isso, "ações são seguras no longo prazo" é uma afirmação sobre a *probabilidade* de perda e não sobre a *magnitude* do risco; um investidor que precisa do dinheiro em uma data específica ainda enfrenta *risco de sequência* e de *timing*. A alocação deve acompanhar o *prazo da meta*: dinheiro necessário em até 3 a 5 anos fica em ativos de baixo risco. Os números são ilustrativos e dependem de hipóteses.
+
 == Estudo de Caso Resolvido: Executando uma Ordem Grande
 
 *Situação.* Um gestor precisa comprar *R\$ 5 milhões* de uma ação cujo volume diário médio (ADV) é de *R\$ 25 milhões* (20% do volume diário) e com volatilidade diária de 2%.
@@ -10410,6 +10445,27 @@ Padrões típicos de alerta incluem *fracionamento* (dividir valores para ficar 
 === O que o investidor deve esperar
 
 Perguntas de cadastro, pedidos de comprovação de renda e origem de recursos e eventuais bloqueios de movimentações atípicas decorrem desses controles. Colaborar com informações *verdadeiras e atualizadas* é obrigação do cliente; omitir ou falsear informações pode levar à recusa ou ao encerramento da relação. Os limites de comunicação e as regras vigentes devem ser conferidos nas normas do Banco Central, da CVM e do COAF.
+
+== Matriz de Riscos de Conformidade: Probabilidade vezes Impacto
+
+=== Como priorizar
+
+A área de conformidade não consegue tratar todos os riscos ao mesmo tempo, e usa uma *matriz de riscos* que pontua cada risco por *probabilidade* e *impacto* (escalas de 1 a 5) e multiplica: *escore = probabilidade × impacto*. Faixas hipotéticas: *alto* a partir de 12, *médio* de 6 a 11, *baixo* abaixo de 6. Exemplo de uma instituição:
+
+#tabela(
+  columns: (1.8fr, auto, auto, auto, auto),
+  header: ([Risco], [Probabilidade], [Impacto], [Escore], [Faixa]),
+  [Falha no cadastro (KYC)], [3], [4], [12], [alto],
+  [Venda inadequada (suitability)], [4], [3], [12], [alto],
+  [Uso de informação privilegiada], [2], [5], [10], [médio],
+  [Conflito de interesses não declarado], [3], [3], [9], [médio],
+  [Vazamento de dados], [2], [4], [8], [médio],
+  [Operação com sancionado], [1], [5], [5], [baixo],
+)
+
+=== Leitura
+
+O topo da lista, empatados com escore 12, são a *falha no cadastro (KYC)* e a *venda inadequada*, e recebem mais *controles e monitoramento*. Riscos de *baixa probabilidade e impacto extremo* (como a operação com sancionado, impacto 5, probabilidade 1, escore 5) merecem *controles preventivos fortes* mesmo com escore baixo, porque uma única falha pode ser *catastrófica*: a multiplicação simples subestima as caudas. A matriz deve ser *revisada* periodicamente, usar *dados* (incidentes, auditorias, denúncias) e considerar o *risco residual* depois dos controles. Cada instituição define suas escalas e faixas; os números são ilustrativos.
 
 == Estudo de Caso Resolvido: Identificando Indícios de Informação Privilegiada
 

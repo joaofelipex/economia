@@ -361,6 +361,27 @@ Com giro de 400% ao ano, o custo é de 1,6% e o alfa líquido ainda é de 1,4%, 
 
 Estratégias de *alta rotatividade* precisam de *alfa bruto muito alto* ou de *custos muito baixos* (por isso, só instituições com acesso direto, grandes volumes e tecnologia as executam com lucro). Investidores *individuais* tendem a ter giro alto e custo alto, o que ajuda a explicar por que *negociar muito reduz o retorno*. Fundos *passivos* (giro baixo) e estratégias de *fatores* de giro moderado (valor, qualidade) mantêm custos baixos. Antes de aderir a uma estratégia, estime *giro* e *custo por ciclo* e confira se o alfa esperado cobre ambos. Os números são ilustrativos.
 
+== Risco de Horizonte: Perder Dinheiro em Ações Depende do Prazo
+
+=== A conta
+
+Suponha que as ações tenham retorno esperado de 10% ao ano e volatilidade de 20% (retornos log-normais, hipótese simplificadora). A tabela mostra, para vários horizontes, a *probabilidade de o retorno acumulado ser negativo*, o *5º percentil* (um mau resultado) e a *mediana*:
+
+#tabela(
+  columns: (auto, auto, auto, auto),
+  header: ([Anos], [Probabilidade de perda], [Retorno acumulado no 5º percentil], [Retorno acumulado mediano]),
+  [1], [34,5%], [-22%], [8%],
+  [3], [24,4%], [-28%], [27%],
+  [5], [18,6%], [-29%], [49%],
+  [10], [10,3%], [-21%], [123%],
+  [20], [3,7%], [14%], [395%],
+  [30], [1,4%], [82%], [1.002%],
+)
+
+=== O que mostram os números
+
+A *probabilidade de perda* cai com o prazo (de 34,5% em 1 ano para 1,4% em 30 anos), mas o *intervalo de resultados se alarga*: em termos absolutos, o *pior caso* em valor (5º percentil) continua negativo por bastante tempo, e a dispersão entre o melhor e o pior desfecho em reais *cresce* com o horizonte. O retorno *anualizado* converge, mas a *riqueza final* não. Por isso, "ações são seguras no longo prazo" é uma afirmação sobre a *probabilidade* de perda e não sobre a *magnitude* do risco; um investidor que precisa do dinheiro em uma data específica ainda enfrenta *risco de sequência* e de *timing*. A alocação deve acompanhar o *prazo da meta*: dinheiro necessário em até 3 a 5 anos fica em ativos de baixo risco. Os números são ilustrativos e dependem de hipóteses.
+
 == Estudo de Caso Resolvido: Executando uma Ordem Grande
 
 *Situação.* Um gestor precisa comprar *R\$ 5 milhões* de uma ação cujo volume diário médio (ADV) é de *R\$ 25 milhões* (20% do volume diário) e com volatilidade diária de 2%.
