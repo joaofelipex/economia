@@ -7105,6 +7105,20 @@ Igualar a contribuição ao risco exige, com correlação zero, pesos inversamen
 
 As contribuições ao risco dependem das volatilidades e correlações *estimadas*, instáveis exatamente nas crises, quando as correlações sobem e a diversificação some. Um portfólio balanceado por risco com correlação zero pode deixar de ser balanceado quando a correlação entre ações e títulos sobe, como em períodos de alta de juros e inflação. Por isso a prática complementa o método com testes de estresse e limites de concentração por fator (juros, inflação, crescimento, câmbio), não só por classe de ativo.
 
+== Black-Litterman: Combinando o Mercado com Opiniões
+
+=== O problema da otimização ingênua
+
+O otimizador de média-variância é muito sensível aos retornos esperados: pequenas mudanças produzem carteiras extremas e instáveis. O modelo de *Black-Litterman* parte dos *retornos de equilíbrio implícitos nos pesos de mercado* e os ajusta por *opiniões* do gestor, cada uma com um grau de confiança. Os retornos de equilíbrio (excessos sobre a taxa livre de risco) são $ Pi = delta Sigma w $, em que $delta$ é a aversão ao risco do mercado, $Sigma$ a matriz de covariância e $w$ os pesos de mercado. Com opiniões expressas por $P$ (quais ativos) e $Q$ (retornos relativos esperados) e uma matriz de incerteza $Omega$, o retorno ajustado é $ mu = Pi + tau Sigma P^T (tau P Sigma P^T + Omega)^(-1) (Q - P Pi) $, em que $tau$ é um parâmetro de escala da incerteza do equilíbrio.
+
+=== Exemplo com duas classes
+
+Ações com volatilidade de 20% e renda fixa de 8%, correlação de 0,30, pesos de mercado de 60% e 40% e $delta = "2,5"$. Os retornos de equilíbrio são de *6,48%* para ações e *1,36%* para renda fixa (excessos): as ações rendem 5,12 pontos percentuais a mais que a renda fixa. Considere a opinião "as ações superam a renda fixa em apenas 2 pontos percentuais" (visão cautelosa) com $tau = "0,05"$ e $Omega = tau P Sigma P^T$ (confiança moderada). Os retornos ajustados são de *4,99%* para ações e *1,43%* para renda fixa, e a carteira ótima sem restrições passa a *43% em ações e 57% em renda fixa*, em vez de 60/40. Com a opinião oposta, "as ações superam a renda fixa em 8 pontos percentuais", os retornos ajustados ficam em *7,86%* e *1,30%*, e a carteira vai a *75,7% em ações e 24,3% em renda fixa*. A carteira só se afasta do mercado na direção e na intensidade das opiniões, em proporção à confiança nelas, e volta aos pesos de mercado sem opinião.
+
+=== Limites
+
+O resultado depende de $delta$, $tau$, $Omega$ e da qualidade das estimativas de $Sigma$; o modelo organiza as opiniões, mas *não* as torna corretas. Na prática, usa-se com restrições (sem vendas a descoberto, limites por classe) e com testes de estresse. Os parâmetros e os números do exemplo são ilustrativos.
+
 == Estudo de Caso Resolvido: O Valor do Rebalanceamento
 
 *Situação.* Um investidor monta, em 1º de janeiro, uma carteira de *R\$ 100* com *60% em ações* e *40% em renda fixa*. Nos três anos seguintes, as ações rendem *+30%*, *−20%* e *+10%* e a renda fixa rende *5%*, *8%* e *10%* (valores hipotéticos). Ele compara duas políticas: *não rebalancear* e *rebalancear no fim de cada ano para 60/40*.
