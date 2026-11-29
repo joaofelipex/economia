@@ -357,6 +357,27 @@ Se as taxas sobem 100 pontos-base, a carteira perde, aproximadamente, $ 3,2 time
 
 O hedge protege contra *movimentos paralelos* da curva; *mudanças de inclinação* (a curva fecha no curto e abre no longo) exigem contratos em *vértices diferentes*. Há também *risco de base* (diferença entre o ativo hedgeado, como um título corporativo, e o futuro, que reflete a taxa de referência), *custo de margem e ajustes diários*, e *convexidade* (o hedge linear erra para choques grandes). Os números são ilustrativos.
 
+== Duration e Convexidade em Ação: Quão Boa é a Aproximação
+
+=== O exemplo
+
+Título de 5 anos, cupom anual de 10% sobre R\$ 1.000, negociado a 12% ao ano: o preço é R\$ 927,90, a duration de Macaulay é de 4,135 anos, a duration modificada é de 3,692 e a convexidade é de 18,48. A variação aproximada do preço para uma mudança $Delta y$ da taxa é $ Delta P / P approx -D_"mod" Delta y + 1/2 C (Delta y)^2 $. A tabela compara a variação *exata* com a aproximação só por duration e com a aproximação com convexidade:
+
+#tabela(
+  columns: (auto, auto, auto, auto),
+  header: ([Mudança da taxa], [Variação exata], [Só duration], [Duration e convexidade]),
+  [-300 pb], [11,96%], [11,08%], [11,91%],
+  [-200 pb], [7,77%], [7,38%], [7,75%],
+  [-100 pb], [3,79%], [3,69%], [3,78%],
+  [100 pb], [-3,60%], [-3,69%], [-3,60%],
+  [200 pb], [-7,03%], [-7,38%], [-7,02%],
+  [300 pb], [-10,29%], [-11,08%], [-10,25%],
+)
+
+=== O que a tabela mostra
+
+Para variações *pequenas* (100 pb), a aproximação por duration erra pouco; para variações *grandes* (300 pb), a duration *subestima o ganho* quando as taxas caem e *superestima a perda* quando sobem, porque a relação preço-taxa é *convexa*. A correção pela convexidade reduz muito o erro: com 300 pb de queda, a variação exata é de 11,96%, a aproximação por duration dá 11,08% e a com convexidade dá 11,91%. A *convexidade positiva* é desejável: o título ganha mais do que perde para choques iguais, e por isso o mercado paga por ela (rendimento menor). Carteiras comparadas devem considerar *duration e convexidade* juntas. Os números são resultado de fórmulas e ilustrativos.
+
 == Estudo de Caso Resolvido: Escada de Títulos IPCA+
 
 *Situação.* Um investidor de 40 anos tem *R\$ 300.000* e três objetivos de longo prazo: uma meta em 4 anos (entrada de imóvel), outra em 9 anos (educação dos filhos) e outra em 14 anos (aposentadoria antecipada). Ele monta uma *escada* de três zeros cupons IPCA+ (valores em *poder de compra de hoje*, isto é, descontando só a inflação), comprando *R\$ 100.000 de valor presente* em cada vencimento: 4 anos a IPCA + 7,2%; 9 anos a IPCA + 7,4%; 14 anos a IPCA + 7,5%.

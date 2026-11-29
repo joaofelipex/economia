@@ -345,6 +345,25 @@ O Banco Central recebe $5.000 times (1 + "CDI") =$ R\$ 5.166 milhões e paga $5.
 
 O swap e a *linha de reservas* são ferramentas distintas: o primeiro oferece *hedge* e acalma o mercado sem consumir reservas, mas gera *custo fiscal potencial*; a segunda usa as reservas, que são limitadas. O BCB divulga o *estoque* dessas operações; confira dados vigentes. Os números são ilustrativos.
 
+== Paridade do Poder de Compra Relativa: o Câmbio de Equilíbrio de Longo Prazo
+
+=== A fórmula
+
+A *PPC relativa* afirma que, no longo prazo, a taxa de câmbio nominal varia pela diferença entre as inflações: $ e_t = e_0 ((1 + pi) / (1 + pi^*))^t $, em que $e_0$ é o câmbio de um ano-base considerado de equilíbrio. Com câmbio-base de R\$ 5,00 por dólar, inflação brasileira de 4,5% e americana de 2,5%, o câmbio de equilíbrio evolui assim:
+
+#tabela(
+  columns: (auto, auto, auto),
+  header: ([Anos], [Câmbio de equilíbrio pela PPC], [Desvalorização acumulada]),
+  [1], [R\$ 5,10], [2,0%],
+  [3], [R\$ 5,30], [6,0%],
+  [5], [R\$ 5,51], [10,1%],
+  [10], [R\$ 6,07], [21,3%],
+)
+
+=== Desvios e uso
+
+Se, em 3 anos, o câmbio de mercado estiver em R\$ 6,20, ele estará 17,0% *acima* do câmbio de equilíbrio pela PPC (R\$ 5,30): o real está *desvalorizado* (subvalorizado) em termos reais, e seus bens são relativamente baratos. A PPC *funciona razoavelmente em horizontes muito longos*, mas os *desvios são grandes e persistentes* em horizontes curtos: o câmbio é afetado por *fluxos de capital*, *juros*, *termos de troca* e *humor de risco*. Por isso a PPC serve como *âncora de longo prazo* e *medida de competitividade* (câmbio real), e não para prever o câmbio do próximo trimestre. O resultado depende da *escolha do ano-base*, difícil de definir. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Hedge de um Exportador de Café
 
 *Situação.* Um exportador receberá *US\$ 2 milhões em 6 meses*. O dólar está a *R\$ 5,00*; juros de 13,7% (reais) e 4,5% (dólares) ao ano.

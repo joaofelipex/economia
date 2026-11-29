@@ -369,6 +369,28 @@ Em quatro anos, os preços internos ficam 30,1% mais altos em dólares, e para r
 
 A *apreciação real* encarece as exportações e barateia as importações: o *déficit em conta corrente* aumenta e precisa ser financiado por entrada de capital (que atrai investidores pelos juros altos, mas é *volátil*). Quando o financiamento seca (como nas crises do México em 1994, da Ásia em 1997, da Rússia em 1998 e na desvalorização brasileira de 1999), o *ajuste é abrupto*: o câmbio salta, a inflação reage e os juros sobem. Regimes de *câmbio flutuante* com *metas de inflação* e *reservas* amortecem esses choques, ao custo de maior volatilidade do câmbio. A lição histórica é de que uma âncora cambial funciona *como transição curta*, e não como regime permanente, se a inflação interna não convergir à externa. Os números são ilustrativos; os episódios históricos citados devem ser conferidos em fontes especializadas.
 
+== A Aritmética de uma Bolha: Quando o Preço Cresce Apenas Porque os Outros Pagam Mais
+
+=== O modelo da bolha racional
+
+Se um ativo vale pelos seus fluxos de caixa, o preço de mercado é o valor presente desses fluxos. Uma *bolha* surge quando o preço inclui um componente que *cresce à taxa de desconto*, apenas porque se espera vendê-lo a alguém por mais no futuro. Seja um ativo com valor fundamental de R\$ 100 (o valor presente dos seus fluxos, que rendem 12% ao ano em dividendos sobre esse valor) e taxa exigida de 12% ao ano. Se o preço inclui um componente de bolha que começa em R\$ 10 e cresce a 12% ao ano, o *retorno para o comprador* continua igual à taxa exigida (por isso o preço é "racional" para quem entra), mas o preço *se descola do fundamento*:
+
+#tabela(
+  columns: (auto, auto, auto, auto),
+  header: ([Ano], [Componente de bolha], [Preço de mercado], [Parcela do preço que é bolha]),
+  [0], [R\$ 10,0], [R\$ 110,0], [9%],
+  [1], [R\$ 11,2], [R\$ 111,2], [10%],
+  [2], [R\$ 12,5], [R\$ 112,5], [11%],
+  [3], [R\$ 14,0], [R\$ 114,0], [12%],
+  [5], [R\$ 17,6], [R\$ 117,6], [15%],
+  [8], [R\$ 24,8], [R\$ 124,8], [20%],
+  [10], [R\$ 31,1], [R\$ 131,1], [24%],
+)
+
+=== Por que bolhas terminam
+
+O componente de bolha *não distribui fluxos*: só se realiza se houver um comprador seguinte disposto a pagar mais, e exige *novos compradores em número crescente*. Em dez anos, ele seria 3,11 vezes o inicial, e a parcela do preço que é bolha passa de 9% para 24%. Quando a *oferta de novos compradores* seca, ou o crédito que financiava as compras encarece, o preço *colapsa* para o fundamento, e a perda para o último comprador é do tamanho do componente de bolha. Sinais históricos: *crédito abundante* e *alavancagem* financiando compras, *narrativas* de "nova era", *avaliações que só se justificam* com premissas de crescimento improváveis e *entrada de investidores inexperientes*. Identificar uma bolha *em tempo real* é difícil (o mercado pode estar certo sobre o crescimento), e o custo de sair cedo pode ser alto. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Uma Carteira 60/40 em 2008
 
 *Situação.* Um investidor tem *R\$ 1.000.000*: 60% em ações e 40% em títulos de renda fixa. Em um episódio de crise do porte de 2008, suponha que as ações caiam *55%* e a renda fixa de qualidade suba *10%*.

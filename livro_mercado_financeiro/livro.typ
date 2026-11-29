@@ -2711,6 +2711,27 @@ Se as taxas sobem 100 pontos-base, a carteira perde, aproximadamente, $ "3,2" ti
 
 O hedge protege contra *movimentos paralelos* da curva; *mudanças de inclinação* (a curva fecha no curto e abre no longo) exigem contratos em *vértices diferentes*. Há também *risco de base* (diferença entre o ativo hedgeado, como um título corporativo, e o futuro, que reflete a taxa de referência), *custo de margem e ajustes diários*, e *convexidade* (o hedge linear erra para choques grandes). Os números são ilustrativos.
 
+== Duration e Convexidade em Ação: Quão Boa é a Aproximação
+
+=== O exemplo
+
+Título de 5 anos, cupom anual de 10% sobre R\$ 1.000, negociado a 12% ao ano: o preço é R\$ 927,90, a duration de Macaulay é de 4,135 anos, a duration modificada é de 3,692 e a convexidade é de 18,48. A variação aproximada do preço para uma mudança $Delta y$ da taxa é $ Delta P / P approx -D_"mod" Delta y + 1/2 C (Delta y)^2 $. A tabela compara a variação *exata* com a aproximação só por duration e com a aproximação com convexidade:
+
+#tabela(
+  columns: (auto, auto, auto, auto),
+  header: ([Mudança da taxa], [Variação exata], [Só duration], [Duration e convexidade]),
+  [-300 pb], [11,96%], [11,08%], [11,91%],
+  [-200 pb], [7,77%], [7,38%], [7,75%],
+  [-100 pb], [3,79%], [3,69%], [3,78%],
+  [100 pb], [-3,60%], [-3,69%], [-3,60%],
+  [200 pb], [-7,03%], [-7,38%], [-7,02%],
+  [300 pb], [-10,29%], [-11,08%], [-10,25%],
+)
+
+=== O que a tabela mostra
+
+Para variações *pequenas* (100 pb), a aproximação por duration erra pouco; para variações *grandes* (300 pb), a duration *subestima o ganho* quando as taxas caem e *superestima a perda* quando sobem, porque a relação preço-taxa é *convexa*. A correção pela convexidade reduz muito o erro: com 300 pb de queda, a variação exata é de 11,96%, a aproximação por duration dá 11,08% e a com convexidade dá 11,91%. A *convexidade positiva* é desejável: o título ganha mais do que perde para choques iguais, e por isso o mercado paga por ela (rendimento menor). Carteiras comparadas devem considerar *duration e convexidade* juntas. Os números são resultado de fórmulas e ilustrativos.
+
 == Estudo de Caso Resolvido: Escada de Títulos IPCA+
 
 *Situação.* Um investidor de 40 anos tem *R\$ 300.000* e três objetivos de longo prazo: uma meta em 4 anos (entrada de imóvel), outra em 9 anos (educação dos filhos) e outra em 14 anos (aposentadoria antecipada). Ele monta uma *escada* de três zeros cupons IPCA+ (valores em *poder de compra de hoje*, isto é, descontando só a inflação), comprando *R\$ 100.000 de valor presente* em cada vencimento: 4 anos a IPCA + 7,2%; 9 anos a IPCA + 7,4%; 14 anos a IPCA + 7,5%.
@@ -4778,6 +4799,25 @@ O Banco Central recebe $5.000 times (1 + "CDI") =$ R\$ 5.166 milhões e paga $5.
 === Por que importa
 
 O swap e a *linha de reservas* são ferramentas distintas: o primeiro oferece *hedge* e acalma o mercado sem consumir reservas, mas gera *custo fiscal potencial*; a segunda usa as reservas, que são limitadas. O BCB divulga o *estoque* dessas operações; confira dados vigentes. Os números são ilustrativos.
+
+== Paridade do Poder de Compra Relativa: o Câmbio de Equilíbrio de Longo Prazo
+
+=== A fórmula
+
+A *PPC relativa* afirma que, no longo prazo, a taxa de câmbio nominal varia pela diferença entre as inflações: $ e_t = e_0 ((1 + pi) / (1 + pi^*))^t $, em que $e_0$ é o câmbio de um ano-base considerado de equilíbrio. Com câmbio-base de R\$ 5,00 por dólar, inflação brasileira de 4,5% e americana de 2,5%, o câmbio de equilíbrio evolui assim:
+
+#tabela(
+  columns: (auto, auto, auto),
+  header: ([Anos], [Câmbio de equilíbrio pela PPC], [Desvalorização acumulada]),
+  [1], [R\$ 5,10], [2,0%],
+  [3], [R\$ 5,30], [6,0%],
+  [5], [R\$ 5,51], [10,1%],
+  [10], [R\$ 6,07], [21,3%],
+)
+
+=== Desvios e uso
+
+Se, em 3 anos, o câmbio de mercado estiver em R\$ 6,20, ele estará 17,0% *acima* do câmbio de equilíbrio pela PPC (R\$ 5,30): o real está *desvalorizado* (subvalorizado) em termos reais, e seus bens são relativamente baratos. A PPC *funciona razoavelmente em horizontes muito longos*, mas os *desvios são grandes e persistentes* em horizontes curtos: o câmbio é afetado por *fluxos de capital*, *juros*, *termos de troca* e *humor de risco*. Por isso a PPC serve como *âncora de longo prazo* e *medida de competitividade* (câmbio real), e não para prever o câmbio do próximo trimestre. O resultado depende da *escolha do ano-base*, difícil de definir. Os números são ilustrativos.
 
 == Estudo de Caso Resolvido: Hedge de um Exportador de Café
 
@@ -10919,6 +10959,28 @@ Em quatro anos, os preços internos ficam 30,1% mais altos em dólares, e para r
 === Consequências
 
 A *apreciação real* encarece as exportações e barateia as importações: o *déficit em conta corrente* aumenta e precisa ser financiado por entrada de capital (que atrai investidores pelos juros altos, mas é *volátil*). Quando o financiamento seca (como nas crises do México em 1994, da Ásia em 1997, da Rússia em 1998 e na desvalorização brasileira de 1999), o *ajuste é abrupto*: o câmbio salta, a inflação reage e os juros sobem. Regimes de *câmbio flutuante* com *metas de inflação* e *reservas* amortecem esses choques, ao custo de maior volatilidade do câmbio. A lição histórica é de que uma âncora cambial funciona *como transição curta*, e não como regime permanente, se a inflação interna não convergir à externa. Os números são ilustrativos; os episódios históricos citados devem ser conferidos em fontes especializadas.
+
+== A Aritmética de uma Bolha: Quando o Preço Cresce Apenas Porque os Outros Pagam Mais
+
+=== O modelo da bolha racional
+
+Se um ativo vale pelos seus fluxos de caixa, o preço de mercado é o valor presente desses fluxos. Uma *bolha* surge quando o preço inclui um componente que *cresce à taxa de desconto*, apenas porque se espera vendê-lo a alguém por mais no futuro. Seja um ativo com valor fundamental de R\$ 100 (o valor presente dos seus fluxos, que rendem 12% ao ano em dividendos sobre esse valor) e taxa exigida de 12% ao ano. Se o preço inclui um componente de bolha que começa em R\$ 10 e cresce a 12% ao ano, o *retorno para o comprador* continua igual à taxa exigida (por isso o preço é "racional" para quem entra), mas o preço *se descola do fundamento*:
+
+#tabela(
+  columns: (auto, auto, auto, auto),
+  header: ([Ano], [Componente de bolha], [Preço de mercado], [Parcela do preço que é bolha]),
+  [0], [R\$ 10,0], [R\$ 110,0], [9%],
+  [1], [R\$ 11,2], [R\$ 111,2], [10%],
+  [2], [R\$ 12,5], [R\$ 112,5], [11%],
+  [3], [R\$ 14,0], [R\$ 114,0], [12%],
+  [5], [R\$ 17,6], [R\$ 117,6], [15%],
+  [8], [R\$ 24,8], [R\$ 124,8], [20%],
+  [10], [R\$ 31,1], [R\$ 131,1], [24%],
+)
+
+=== Por que bolhas terminam
+
+O componente de bolha *não distribui fluxos*: só se realiza se houver um comprador seguinte disposto a pagar mais, e exige *novos compradores em número crescente*. Em dez anos, ele seria 3,11 vezes o inicial, e a parcela do preço que é bolha passa de 9% para 24%. Quando a *oferta de novos compradores* seca, ou o crédito que financiava as compras encarece, o preço *colapsa* para o fundamento, e a perda para o último comprador é do tamanho do componente de bolha. Sinais históricos: *crédito abundante* e *alavancagem* financiando compras, *narrativas* de "nova era", *avaliações que só se justificam* com premissas de crescimento improváveis e *entrada de investidores inexperientes*. Identificar uma bolha *em tempo real* é difícil (o mercado pode estar certo sobre o crescimento), e o custo de sair cedo pode ser alto. Os números são ilustrativos.
 
 == Estudo de Caso Resolvido: Uma Carteira 60/40 em 2008
 
