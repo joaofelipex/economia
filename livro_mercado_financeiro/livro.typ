@@ -5311,6 +5311,20 @@ Os resumos acima são fatos amplamente noticiados; confira valores e datas em fo
 22. Quem é o emissor? Há autorização? De onde vem o rendimento? Qual o lastro? Quem custodia? Qual o risco de contraparte? A promessa é compatível com o mercado? O que ocorre em estresse?
 
 
+== Diversificação Internacional e Proteção Cambial em Números
+
+=== O efeito da correlação
+
+Investir no exterior reduz o risco quando os retornos não andam juntos. Suponha, como ilustração, uma carteira local com volatilidade de 20%, uma carteira global em reais com volatilidade de 18% e correlação de 0,45. A volatilidade da carteira combinada é $ sigma_p = sqrt((1 - w)^2 sigma_1^2 + w^2 sigma_2^2 + 2 w (1 - w) rho sigma_1 sigma_2) $. Com $w$ = 0% no exterior, 20,00%; com 10%, *18,88%*; com 20%, *17,91%*; com 30%, *17,12%*; com 40%, *16,54%*. O peso de mínima variância é de cerca de *59,5%*. A redução é grande nos primeiros pontos percentuais e vai diminuindo, e vale só enquanto a correlação for baixa: em crises globais, ela tende a subir.
+
+=== Dois retornos em um: ativo e câmbio
+
+O retorno em reais de um ativo no exterior é $ (1 + r_("ativo em US$")) (1 + r_("câmbio")) - 1 $. Se o ativo sobe 10% em dólares e o dólar sobe 10% contra o real, o retorno em reais é de $"1,10" times "1,10" - 1 = 21%$; se o dólar *cai* 10%, é de $"1,10" times "0,90" - 1 = -1%$ (o câmbio anula a valorização do ativo). O câmbio acrescenta uma segunda fonte de risco, que ajuda quando o real se desvaloriza em crises (e, portanto, protege o patrimônio) e atrapalha quando se valoriza.
+
+=== Custo de se proteger: o diferencial de juros
+
+O *hedge cambial* (com futuros, NDF ou fundos com proteção) tem custo aproximado igual ao *diferencial de juros* entre o Brasil e o país do ativo: com Selic de 14,75% e juros americanos de 4,50% (valores ilustrativos), $"1,1475" / "1,045" - 1 = "9,8"%$ ao ano. Esse é o custo de manter a proteção, no sentido de que o investidor abre mão do retorno extra do real e embute o juro; não é uma taxa cobrada, mas o preço do contrato futuro já a embute. Por isso o hedge só vale a pena se a incerteza cambial for a preocupação principal; para horizontes longos e objetivo de diversificação, muitos investidores aceitam o risco cambial como parte da proteção. A decisão depende do objetivo (gasto em dólar, viagens, educação), do horizonte e da tolerância ao risco.
+
 == Estudo de Caso Resolvido: Alocando 20% no Exterior
 
 *Situação.* Uma carteira de *R\$ 500.000* destina *20% (R\$ 100.000)* a um ETF do S&P 500 (via B3 ou conta internacional). O restante fica no Brasil. Avalia-se o resultado em três cenários de um ano.
