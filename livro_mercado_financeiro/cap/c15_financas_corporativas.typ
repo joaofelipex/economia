@@ -297,7 +297,7 @@ O *capital de giro* financia a diferença de tempo entre pagar fornecedores e re
 
 === Necessidade de capital de giro e seu custo
 
-A *necessidade de capital de giro (NCG)* é $"Contas a receber" + "Estoques" - "Fornecedores"$, ou seja, $400 + 300 - 200 = 500$ milhões. Se esse valor for financiado a 1,5% ao mês (cerca de 19,6% ao ano), o custo anual é de $500 times 19,6% = "R\$" 98,2$ milhões. Cada dia de ciclo financeiro tem preço: reduzir o PMR em 10 dias libera $3.600 times 10 / 360 = "R\$" 100$ milhões de caixa e economiza cerca de $100 times 19,6% = "R\$" 19,6$ milhões por ano em juros. Por isso empresas negociam prazos com fornecedores, antecipam recebíveis (desconto de duplicatas, cessão de cartões), giram estoques mais rápido e financiam o giro com linhas adequadas.
+A *necessidade de capital de giro (NCG)* é $"Contas a receber" + "Estoques" - "Fornecedores"$, ou seja, $400 + 300 - 200 = 500$ milhões. Se esse valor for financiado a 1,5% ao mês (cerca de 19,6% ao ano), o custo anual é de cerca de $500 times 19,56% approx "R\$" 97,8$ milhões. Cada dia de ciclo financeiro tem preço: reduzir o PMR em 10 dias libera $3.600 times 10 / 360 = "R\$" 100$ milhões de caixa e economiza cerca de $100 times 19,56% approx "R\$" 19,6$ milhões por ano em juros. Por isso empresas negociam prazos com fornecedores, antecipam recebíveis (desconto de duplicatas, cessão de cartões), giram estoques mais rápido e financiam o giro com linhas adequadas.
 
 === Riscos da gestão agressiva
 
