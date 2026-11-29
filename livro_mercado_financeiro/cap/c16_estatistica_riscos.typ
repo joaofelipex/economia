@@ -309,6 +309,20 @@ Entre os riscos controláveis, o custo é o único certo. Um aporte de R\$ 100.0
 1. Uma carteira de R\$ 2.000.000 tem desvio diário de 1,5%. Calcule o VaR de 95% de 1 dia e o Expected Shortfall de 95%, supondo normalidade. *Resposta:* VaR $= 1,645 times 1,5% times 2.000.000 approx "R\$" 49.346$; ES $approx "R\$" 61.881$ (o ES é maior, porque mede a perda média além do VaR).
 2. Um investidor aplica R\$ 50.000 por 15 anos com retorno bruto de 9% ao ano. Compare o valor final com taxa total de 1,0% e de 0,3% ao ano. *Resposta:* $50.000 times 1,08^15 approx "R\$" 158.608$ contra $50.000 times 1,087^15 approx "R\$" 174.748$: diferença de cerca de *R\$ 16.140* a favor da taxa menor.
 
+== Volatilidade que Muda: EWMA e Backtesting do VaR
+
+=== Volatilidade com memória curta (EWMA)
+
+A volatilidade não é constante: períodos calmos e turbulentos se agrupam. O modelo de *média móvel com decaimento exponencial (EWMA)*, popularizado pelo RiskMetrics, atualiza a variância assim: $ sigma_t^2 = lambda sigma_(t-1)^2 + (1 - lambda) r_(t-1)^2 $, com $lambda$ em geral de 0,94 para dados diários. Com volatilidade diária de 1,0% e um retorno de −3% no dia anterior, a nova variância é $0,94 times 0,01^2 + 0,06 times 0,03^2 = 0,000148$, ou volatilidade de *1,22%*: um choque eleva a estimativa. Se os dias seguintes forem calmos (retornos próximos de zero), a estimativa *decai*: 1,18%, 1,14% e 1,11% nos três dias seguintes. Isso mostra por que o VaR calculado com volatilidade recente se ajusta mais rápido a crises que o calculado com média de longo prazo, embora também reaja a ruído.
+
+=== Backtesting: o modelo de risco funciona?
+
+O *backtesting* compara as perdas efetivas com o VaR previsto: um VaR de 99% deve ser *excedido* em cerca de 1% dos dias, isto é, 2,5 vezes em 250 dias. Se a contagem de exceções for muito diferente, o modelo está errado. O *teste de Kupiec* (proporção de falhas) usa a razão de verossimilhança, que, sob a hipótese de modelo correto, segue aproximadamente uma $chi^2$ com 1 grau de liberdade (valor crítico de 3,84 a 5%). Com 250 observações e VaR de 99%: com 2 exceções, a estatística é de *0,11*; com 4, *0,77*; com 7, *5,5* (rejeita); com 10, *13,0* (rejeita fortemente). A probabilidade de 5 ou mais exceções em 250 dias, com um modelo correto, é de cerca de *10,8%*, e a de 10 ou mais, de apenas *0,025%*.
+
+=== As zonas do Comitê de Basileia
+
+O Comitê de Basileia classifica os modelos de VaR de 99% em *zonas* conforme as exceções nos últimos 250 dias: *verde* (até 4 exceções), *amarela* (5 a 9, com possível ajuste do capital) e *vermelha* (10 ou mais, o modelo é rejeitado, em geral). A zona amarela é uma advertência. A literatura aponta também que o teste de contagem tem pouco poder para detectar modelos ruins com poucas observações, de modo que o backtesting deve ser acompanhado de testes de *agrupamento* das exceções (exceções seguidas indicam falha em captar a dinâmica da volatilidade) e de *testes de estresse*.
+
 == Estudo de Caso Resolvido: VaR e Estresse de uma Carteira
 
 *Situação.* Carteira de *R\$ 2.000.000*: 60% em ações (volatilidade anual de 22%) e 40% em prefixados (volatilidade anual de 6%, duration de 4 anos), correlação de 0,1.
