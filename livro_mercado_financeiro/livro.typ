@@ -4215,6 +4215,20 @@ Uma carteira de R\$ 1.000 milhões, com LGD de 45%: R\$ 900 milhões em estágio
 
 O modelo é *pró-cíclico* (as provisões sobem quando a economia piora, reduzindo o capital justamente quando ele é mais necessário), por isso as autoridades discutem amortecedores e *testes de estresse*. A qualidade das estimativas de PD e LGD, as *projeções macroeconômicas* e os critérios para o "aumento significativo de risco" são julgamentos, e a transparência (divulgação por estágio) permite ao investidor comparar bancos. *Conferência (resultados de busca em páginas e votos do Banco Central, nesta sessão; não o texto consolidado da norma):* a Resolução CMN 4.966/2021 entrou em vigor em *1º de janeiro de 2025*, com exceção de dispositivos transitórios; as provisões seguem *três estágios* (12 meses, prazo inteiro do instrumento e ativo com problema de recuperação de crédito); e o *ativo problemático* inclui o atraso superior a 90 dias no pagamento do principal ou de encargos, ou indício de que a obrigação não será integralmente honrada. A norma foi alterada depois (houve votos do BCB e resoluções do CMN em 2025); confira a versão consolidada em normativos.bcb.gov.br.
 
+== Por que o Juro ao Tomador é Alto: Decomposição do Spread e Crédito Direcionado
+
+=== O spread bancário em componentes
+
+O *spread* é a diferença entre a taxa cobrada do tomador e o custo de captação do banco. Ele remunera quatro coisas: a *inadimplência* (as perdas esperadas), as *despesas administrativas*, os *tributos e contribuições ao FGC* e a *margem líquida* do banco. Um exemplo ilustrativo (em pontos percentuais ao ano): custo de captação de 12,0%, inadimplência de 4,0, despesas administrativas de 3,5, tributos e FGC de 2,5 e margem líquida de 3,0. O spread é de $"4,0" + "3,5" + "2,5" + "3,0" = "13,0"$ pontos, e a taxa ao tomador é de *25,0% ao ano*. Em um empréstimo de R\$ 10.000 por um ano, são R\$ 2.500 de juros: R\$ 400 cobrem a inadimplência, R\$ 350 as despesas, R\$ 250 os tributos e o FGC e R\$ 300 a margem; o restante (R\$ 1.200) cobre o custo de captar o dinheiro. A divisão varia entre bancos e modalidades, e os números oficiais de decomposição são publicados pelo Banco Central em seus relatórios de economia bancária.
+
+=== Alavancas para reduzir o juro
+
+Para baixar a taxa, é preciso reduzir algum componente: *menos inadimplência* (melhores informações e garantias, como alienação fiduciária e consignado, que reduzem a perda dado o calote), *menos custo administrativo* (digitalização), *menos tributos e compulsórios* ou *mais concorrência* (que comprime a margem). O *cadastro positivo*, o *Open Finance* e o *registro de recebíveis* atuam sobre a informação e a garantia; por isso modalidades com garantia forte (consignado, financiamento com alienação fiduciária) têm taxas muito menores que o crédito pessoal sem garantia ou o rotativo do cartão.
+
+=== Crédito livre e direcionado
+
+O crédito se divide em *livre* (taxas pactuadas entre as partes) e *direcionado* (recursos obrigatoriamente destinados a setores ou fins, como crédito rural, habitacional e microcrédito, com taxas e condições regulamentadas e, em geral, subsidiadas ou com fontes específicas, como a poupança e o FGTS). O direcionamento pode ampliar o acesso a segmentos de interesse público, mas também *distorce preços*, transfere custo para o crédito livre e depende de transparência sobre o custo fiscal. As regras de direcionamento e as fontes mudam; confira a regulamentação do CMN e do Banco Central.
+
 == Estudo de Caso Resolvido: Precificando um Empréstimo a uma Empresa
 
 *Situação.* Um banco avalia um empréstimo de *R\$ 500.000 por 24 meses* a uma pequena empresa, com garantia de recebíveis. *Custo de captação:* CDI de 13,65% ao ano. *Perda esperada anual:* PD de 3% e LGD de 45% (garantia de recebíveis), logo $"EL" = "1,35"\%$. *Custos operacionais:* 1,5%. *Margem desejada:* 2,0%.
