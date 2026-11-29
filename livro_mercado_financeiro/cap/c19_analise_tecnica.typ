@@ -332,7 +332,7 @@ O *estocástico* compara o fechamento com a faixa de preços de um período (em 
 
 === Volume: OBV e VWAP
 
-O *OBV (on-balance volume)* acumula o volume: soma-o nos dias de alta do fechamento e o subtrai nos dias de queda. Com fechamentos de 10; 10,2; 10,1; 10,4; 10,3 e volumes de 100; 150; 120; 200; 90, o OBV evolui por $0; +150; -120; +200; -90$, com acumulado de $0; 150; 30; 230; 140$. Uma *divergência* entre o preço (novas máximas) e o OBV (sem novas máximas) sinaliza fraqueza da alta, embora não seja uma regra infalível. O *VWAP* (preço médio ponderado pelo volume) é $ "VWAP" = sum p_i v_i / sum v_i $: com negócios de 1.000 a R\$ 20,00, 3.000 a R\$ 20,10 e 2.000 a R\$ 19,90, o VWAP é de *R\$ 20,0167*. Investidores institucionais usam o VWAP como *referência de execução*: comprar abaixo do VWAP do dia indica execução melhor que a média, o que se relaciona com custos de transação (capítulo 20).
+O *OBV (on-balance volume)* acumula o volume: soma-o nos dias de alta do fechamento e o subtrai nos dias de queda. Com fechamentos de 10; 10,2; 10,1; 10,4; 10,3 e volumes de 100; 150; 120; 200; 90, o OBV evolui por $0; +150; -120; +200; -90$, com acumulado de $0; 150; 30; 230; 140$. Uma *divergência* entre o preço (novas máximas) e o OBV (sem novas máximas) sinaliza fraqueza da alta, embora não seja uma regra infalível. O *VWAP* (preço médio ponderado pelo volume) é $ "VWAP" = sum p_i v_i / sum v_i $: com negócios de 1.000 a R\$ 20,00, 3.000 a R\$ 20,10 e 2.000 a R\$ 19,90, o VWAP é de *R\$ 20,0167*. Investidores institucionais usam o VWAP como *referência de execução*: comprar abaixo do VWAP do dia indica execução melhor que a média, o que se relaciona com custos de transação (veja o capítulo 20 sobre microestrutura).
 
 === Retrações de Fibonacci
 

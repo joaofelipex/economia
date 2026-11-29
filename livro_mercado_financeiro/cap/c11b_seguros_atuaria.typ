@@ -301,7 +301,7 @@ Como saber quanto pesa o histórico individual na tarifa? A *credibilidade de B�
 
 === Reservas e a promessa de longo prazo
 
-Em seguros de vida e previdência, as *provisões matemáticas* representam o valor presente das obrigações futuras menos o valor presente dos prêmios futuros; elas garantem que o dinheiro estará lá quando for devido. Seguros de curta duração têm provisões para *sinistros ocorridos e não avisados (IBNR)* e *prêmios não ganhos*. A regulação exige *capital mínimo* e testes de adequação das provisões (capítulo 25) para proteger os segurados.
+Em seguros de vida e previdência, as *provisões matemáticas* representam o valor presente das obrigações futuras menos o valor presente dos prêmios futuros; elas garantem que o dinheiro estará lá quando for devido. Seguros de curta duração têm provisões para *sinistros ocorridos e não avisados (IBNR)* e *prêmios não ganhos*. A regulação exige *capital mínimo* e testes de adequação das provisões (veja o capítulo 25 sobre regulação) para proteger os segurados.
 
 == Previdência: Benefício Definido versus Contribuição Definida
 

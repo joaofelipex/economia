@@ -343,7 +343,7 @@ A relação dívida/PIB evolui como $ d_(t+1) = d_t (1 + r) / (1 + g) - "pb" $, 
 
 === A lei de Okun
 
-A *lei de Okun* relaciona atividade e desemprego: quando o PIB cresce acima do potencial, a taxa de desemprego tende a cair. Numa versão simples, $ Delta u = -beta (g - g^*) $. Com $beta = 0,5$, crescimento de 4% e potencial de 2%, o desemprego cai $0,5 times 2 = 1$ ponto percentual. O coeficiente varia entre países e épocas; a relação serve como regra empírica, e não como lei exata, e dá o elo entre o ciclo (capítulo 2) e a *curva de Phillips* vista adiante.
+A *lei de Okun* relaciona atividade e desemprego: quando o PIB cresce acima do potencial, a taxa de desemprego tende a cair. Numa versão simples, $ Delta u = -beta (g - g^*) $. Com $beta = 0,5$, crescimento de 4% e potencial de 2%, o desemprego cai $0,5 times 2 = 1$ ponto percentual. O coeficiente varia entre países e épocas; a relação serve como regra empírica, e não como lei exata, e dá o elo entre o ciclo (visto neste capítulo) e a *curva de Phillips* vista adiante.
 
 === Política monetária não convencional
 

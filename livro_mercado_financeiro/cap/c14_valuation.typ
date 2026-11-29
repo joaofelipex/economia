@@ -321,7 +321,7 @@ Sorteando 100.000 pares de premissas, com $g$ normal de média 3% e desvio de 0,
 
 === Cuidados
 
-A simulação é tão boa quanto as distribuições escolhidas: premissas correlacionadas (crescimento alto costuma vir com WACC alto) devem ser sorteadas *em conjunto*, com correlação; a cauda importa mais que a média, e a simulação sozinha não corrige premissas enviesadas. O resultado deve ser acompanhado de *análise de sensibilidade* (tabelas de WACC por crescimento) e de *cenários* qualitativos (capítulo 16). Todos os números deste exemplo são ilustrativos.
+A simulação é tão boa quanto as distribuições escolhidas: premissas correlacionadas (crescimento alto costuma vir com WACC alto) devem ser sorteadas *em conjunto*, com correlação; a cauda importa mais que a média, e a simulação sozinha não corrige premissas enviesadas. O resultado deve ser acompanhado de *análise de sensibilidade* (tabelas de WACC por crescimento) e de *cenários* qualitativos (vistos neste capítulo). Todos os números deste exemplo são ilustrativos.
 
 == O que Olhar em Cada Setor: Indicadores Específicos
 

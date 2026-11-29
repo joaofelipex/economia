@@ -988,7 +988,7 @@ A relação dívida/PIB evolui como $ d_(t+1) = d_t (1 + r) / (1 + g) - "pb" $, 
 
 === A lei de Okun
 
-A *lei de Okun* relaciona atividade e desemprego: quando o PIB cresce acima do potencial, a taxa de desemprego tende a cair. Numa versão simples, $ Delta u = -beta (g - g^*) $. Com $beta = "0,5"$, crescimento de 4% e potencial de 2%, o desemprego cai $"0,5" times 2 = 1$ ponto percentual. O coeficiente varia entre países e épocas; a relação serve como regra empírica, e não como lei exata, e dá o elo entre o ciclo (capítulo 2) e a *curva de Phillips* vista adiante.
+A *lei de Okun* relaciona atividade e desemprego: quando o PIB cresce acima do potencial, a taxa de desemprego tende a cair. Numa versão simples, $ Delta u = -beta (g - g^*) $. Com $beta = "0,5"$, crescimento de 4% e potencial de 2%, o desemprego cai $"0,5" times 2 = 1$ ponto percentual. O coeficiente varia entre países e épocas; a relação serve como regra empírica, e não como lei exata, e dá o elo entre o ciclo (visto neste capítulo) e a *curva de Phillips* vista adiante.
 
 === Política monetária não convencional
 
@@ -1343,7 +1343,7 @@ O consumidor decide quanto consumir hoje e quanto no futuro. Com renda $y_1$ hoj
 
 === Externalidades
 
-Uma *externalidade* ocorre quando uma atividade impõe custo ou benefício a terceiros sem compensação: poluição é externalidade negativa; vacinação, positiva. Como o preço de mercado ignora o custo externo, produz-se *demais*. Exemplo: demanda $P = 100 - Q$, custo marginal privado $20 + Q$ e custo externo de 10 por unidade. O equilíbrio privado é $Q = 40$ e $P = 60$. O ótimo social, com custo marginal social de $30 + Q$, é $Q = 35$ e $P = 65$. A perda de eficiência do equilíbrio privado é de $"0,5" times 10 times (40 - 35) = 25$. Um *imposto pigouviano* de 10 por unidade internaliza o custo externo e reproduz o ótimo social. Em finanças, o exemplo clássico é o *risco sistêmico*: cada banco, ao correr riscos, ignora o efeito sobre o sistema, e por isso há capital regulatório adicional para bancos sistêmicos (capítulo 4).
+Uma *externalidade* ocorre quando uma atividade impõe custo ou benefício a terceiros sem compensação: poluição é externalidade negativa; vacinação, positiva. Como o preço de mercado ignora o custo externo, produz-se *demais*. Exemplo: demanda $P = 100 - Q$, custo marginal privado $20 + Q$ e custo externo de 10 por unidade. O equilíbrio privado é $Q = 40$ e $P = 60$. O ótimo social, com custo marginal social de $30 + Q$, é $Q = 35$ e $P = 65$. A perda de eficiência do equilíbrio privado é de $"0,5" times 10 times (40 - 35) = 25$. Um *imposto pigouviano* de 10 por unidade internaliza o custo externo e reproduz o ótimo social. Em finanças, o exemplo clássico é o *risco sistêmico*: cada banco, ao correr riscos, ignora o efeito sobre o sistema, e por isso há capital regulatório adicional para bancos sistêmicos (veja o capítulo 10).
 
 === Bens públicos e o problema do carona
 
@@ -3051,7 +3051,7 @@ Um *índice de ações* resume o desempenho de uma cesta. O resultado depende da
 
 === Retorno de preço e retorno total
 
-O número divulgado do índice pode ser de *retorno de preço* (ignora proventos) ou de *retorno total* (reinveste dividendos e JCP). Se o índice rendeu 2% em preço e as ações pagaram 5% de dividendos, o retorno total foi de cerca de *7%*. Para comparar com renda fixa, a comparação correta é com o *retorno total*. Do mesmo modo, a *rentabilidade de um ETF* depende da réplica, dos custos e do tratamento dos proventos (*tracking error*, capítulo 20).
+O número divulgado do índice pode ser de *retorno de preço* (ignora proventos) ou de *retorno total* (reinveste dividendos e JCP). Se o índice rendeu 2% em preço e as ações pagaram 5% de dividendos, o retorno total foi de cerca de *7%*. Para comparar com renda fixa, a comparação correta é com o *retorno total*. Do mesmo modo, a *rentabilidade de um ETF* depende da réplica, dos custos e do tratamento dos proventos (*tracking error*, vistos nos capítulos 8 e 19).
 
 
 == Resumo e Leituras Recomendadas
@@ -5378,7 +5378,7 @@ Como saber quanto pesa o histórico individual na tarifa? A *credibilidade de B�
 
 === Reservas e a promessa de longo prazo
 
-Em seguros de vida e previdência, as *provisões matemáticas* representam o valor presente das obrigações futuras menos o valor presente dos prêmios futuros; elas garantem que o dinheiro estará lá quando for devido. Seguros de curta duração têm provisões para *sinistros ocorridos e não avisados (IBNR)* e *prêmios não ganhos*. A regulação exige *capital mínimo* e testes de adequação das provisões (capítulo 25) para proteger os segurados.
+Em seguros de vida e previdência, as *provisões matemáticas* representam o valor presente das obrigações futuras menos o valor presente dos prêmios futuros; elas garantem que o dinheiro estará lá quando for devido. Seguros de curta duração têm provisões para *sinistros ocorridos e não avisados (IBNR)* e *prêmios não ganhos*. A regulação exige *capital mínimo* e testes de adequação das provisões (veja o capítulo 25 sobre regulação) para proteger os segurados.
 
 == Previdência: Benefício Definido versus Contribuição Definida
 
@@ -6587,7 +6587,7 @@ Sorteando 100.000 pares de premissas, com $g$ normal de média 3% e desvio de 0,
 
 === Cuidados
 
-A simulação é tão boa quanto as distribuições escolhidas: premissas correlacionadas (crescimento alto costuma vir com WACC alto) devem ser sorteadas *em conjunto*, com correlação; a cauda importa mais que a média, e a simulação sozinha não corrige premissas enviesadas. O resultado deve ser acompanhado de *análise de sensibilidade* (tabelas de WACC por crescimento) e de *cenários* qualitativos (capítulo 16). Todos os números deste exemplo são ilustrativos.
+A simulação é tão boa quanto as distribuições escolhidas: premissas correlacionadas (crescimento alto costuma vir com WACC alto) devem ser sorteadas *em conjunto*, com correlação; a cauda importa mais que a média, e a simulação sozinha não corrige premissas enviesadas. O resultado deve ser acompanhado de *análise de sensibilidade* (tabelas de WACC por crescimento) e de *cenários* qualitativos (vistos neste capítulo). Todos os números deste exemplo são ilustrativos.
 
 == O que Olhar em Cada Setor: Indicadores Específicos
 
@@ -8535,7 +8535,7 @@ O *estocástico* compara o fechamento com a faixa de preços de um período (em 
 
 === Volume: OBV e VWAP
 
-O *OBV (on-balance volume)* acumula o volume: soma-o nos dias de alta do fechamento e o subtrai nos dias de queda. Com fechamentos de 10; 10,2; 10,1; 10,4; 10,3 e volumes de 100; 150; 120; 200; 90, o OBV evolui por $0; +150; -120; +200; -90$, com acumulado de $0; 150; 30; 230; 140$. Uma *divergência* entre o preço (novas máximas) e o OBV (sem novas máximas) sinaliza fraqueza da alta, embora não seja uma regra infalível. O *VWAP* (preço médio ponderado pelo volume) é $ "VWAP" = sum p_i v_i / sum v_i $: com negócios de 1.000 a R\$ 20,00, 3.000 a R\$ 20,10 e 2.000 a R\$ 19,90, o VWAP é de *R\$ 20,0167*. Investidores institucionais usam o VWAP como *referência de execução*: comprar abaixo do VWAP do dia indica execução melhor que a média, o que se relaciona com custos de transação (capítulo 20).
+O *OBV (on-balance volume)* acumula o volume: soma-o nos dias de alta do fechamento e o subtrai nos dias de queda. Com fechamentos de 10; 10,2; 10,1; 10,4; 10,3 e volumes de 100; 150; 120; 200; 90, o OBV evolui por $0; +150; -120; +200; -90$, com acumulado de $0; 150; 30; 230; 140$. Uma *divergência* entre o preço (novas máximas) e o OBV (sem novas máximas) sinaliza fraqueza da alta, embora não seja uma regra infalível. O *VWAP* (preço médio ponderado pelo volume) é $ "VWAP" = sum p_i v_i / sum v_i $: com negócios de 1.000 a R\$ 20,00, 3.000 a R\$ 20,10 e 2.000 a R\$ 19,90, o VWAP é de *R\$ 20,0167*. Investidores institucionais usam o VWAP como *referência de execução*: comprar abaixo do VWAP do dia indica execução melhor que a média, o que se relaciona com custos de transação (veja o capítulo 20 sobre microestrutura).
 
 === Retrações de Fibonacci
 
