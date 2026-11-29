@@ -328,6 +328,26 @@ O *Plano Cruzado* (fevereiro de 1986) congelou preços e criou o cruzado, mas o 
 
 Em janeiro de 2023, a varejista Americanas revelou "inconsistências contábeis" de cerca de R\$ 20 bilhões, e logo pediu recuperação judicial, com forte impacto sobre acionistas, credores e o mercado de crédito privado. O caso reforçou a importância de *governança, auditoria independente e análise de qualidade dos lucros* (como a conversão em caixa, vista no capítulo de contabilidade) e a de *diversificar* e limitar a concentração em um único emissor. Os detalhes do caso (valores, responsabilidades, desfecho) devem ser conferidos em fontes oficiais atualizadas.
 
+== Alavancagem, Fraudes e Falhas de Governança: LTCM, Enron, Madoff e FTX
+
+*Nota:* datas e valores desta seção vêm da minha memória de fontes públicas e *não foram conferidos em fonte oficial nesta sessão*; confirme-os antes de citar.
+
+=== LTCM (1998): alavancagem sem margem para o erro
+
+O fundo *Long-Term Capital Management* (LTCM), que tinha entre seus sócios ganhadores do prêmio Nobel de economia, operava arbitragens de baixo risco aparente com *alavancagem muito alta*: na ordem de grandes dezenas de vezes o patrimônio. Com patrimônio de cerca de US\$ 4,7 bilhões e ativos próximos de US\$ 125 bilhões (valores aproximados), a alavancagem era de cerca de *27 vezes*: uma perda de apenas $4,7 / 125 = 3,8%$ nos ativos apagaria todo o patrimônio, e um movimento adverso de 1% nos ativos custava cerca de *27%* do patrimônio. Após a moratória da Rússia, em agosto de 1998, os *spreads* se afastaram em vez de convergir, e o fundo foi socorrido por um consórcio de bancos organizado sob a coordenação do Federal Reserve de Nova York. A lição: *modelos baseados em dados históricos subestimam caudas*, e alavancagem alta com liquidez baixa transforma volatilidade em insolvência.
+
+=== Enron (2001): fraude contábil e governança
+
+A Enron, gigante de energia dos Estados Unidos, usou entidades fora do balanço para esconder dívidas e inflar resultados, e entrou em falência em dezembro de 2001, junto com a dissolução de sua auditora. A resposta regulatória foi a *Lei Sarbanes-Oxley* (2002), que reforçou a *responsabilidade dos executivos* sobre as demonstrações, a *independência da auditoria* e os *controles internos*. A lição para o investidor (vista no capítulo de contabilidade): *lucro sem caixa* e estruturas complexas fora do balanço são sinais de alerta.
+
+=== Madoff (2008): a pirâmide que parecia retorno estável
+
+Bernard Madoff operou durante décadas uma *pirâmide* (esquema Ponzi), pagando retornos de investidores antigos com aportes de novos e informando extratos fictícios de cerca de US\$ 65 bilhões. A aritmética mostra por que ela *sempre* colapsa: se um esquema promete 1% ao mês, o passivo prometido cresce $1,01^60 = 1,82$ vezes em 5 anos e $1,01^120 = 3,30$ vezes em 10, enquanto os ativos reais não crescem à mesma taxa. Os pagamentos só se sustentam com *captação crescente de novos recursos*, e qualquer onda de resgates (como em 2008) derruba o esquema. Sinais de alerta: *retornos suaves demais*, *estratégia opaca*, *custódia e auditoria ligadas ao próprio gestor* e promessa de retorno sem risco.
+
+=== FTX (2022): custódia, conflitos e cripto
+
+A corretora de criptoativos *FTX* pediu falência em novembro de 2022, depois de ficar claro que recursos de clientes haviam sido usados em operações de empresa ligada ao mesmo grupo. O caso reuniu *conflito de interesses*, *falta de segregação patrimonial*, *governança fraca* e ausência de supervisão. A lição: *quem custodia os seus ativos* e *como eles estão segregados* são perguntas centrais; o capítulo de criptoativos e o de regulação detalham a diferença entre ativos mantidos pelo cliente e ativos em custódia de terceiros.
+
 == Estudo de Caso Resolvido: Uma Carteira 60/40 em 2008
 
 *Situação.* Um investidor tem *R\$ 1.000.000*: 60% em ações e 40% em títulos de renda fixa. Em um episódio de crise do porte de 2008, suponha que as ações caiam *55%* e a renda fixa de qualidade suba *10%*.
