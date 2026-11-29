@@ -369,6 +369,26 @@ Uma carteira de $n$ ativos igualmente ponderados, todos com volatilidade $sigma$
 
 Com muitos ativos, a volatilidade converge para $sigma sqrt(rho)$: 11,0% com $rho$ de 0,3, 15,5% com 0,6 e 19,0% com 0,9. O *risco específico* some com a diversificação, mas o *risco sistemático* (o que vem da correlação) *não*. Em crises, as correlações *sobem* (todos vendem tudo ao mesmo tempo): uma carteira de 30 ativos com $rho$ de 0,3 tem volatilidade de 11,4%, e se a correlação passar a 0,9 a volatilidade vai a 19,0%, *67% a mais* sem que nenhum ativo tenha mudado de volatilidade. Por isso a diversificação *por número de ativos* não protege de crises; protegem mais *classes de ativos com fontes de risco diferentes* (renda fixa de qualidade, caixa, ouro) e testes de estresse com *correlações elevadas*. Os números são ilustrativos.
 
+== Quantos Anos para Confiar em um Retorno? A Estatística do Índice de Sharpe
+
+=== A regra do $sqrt(T)$
+
+O índice de Sharpe anualizado estimado com $T$ anos de dados tem erro padrão de aproximadamente $1/sqrt(T)$, de modo que a estatística $t$ do Sharpe é $ t approx "SR" times sqrt(T) $. Para ter $t = 2$ (cerca de 95% de confiança de que o Sharpe verdadeiro é positivo), é preciso $ T = (2 / "SR")^2 $ anos. A tabela mostra o prazo necessário para distintos índices de Sharpe verdadeiros:
+
+#tabela(
+  columns: (auto, auto, auto),
+  header: ([Sharpe verdadeiro], [Anos para $t = 2$], [Meses]),
+  [0,3], [44,4], [533],
+  [0,5], [16,0], [192],
+  [0,8], [6,2], [75],
+  [1,0], [4,0], [48],
+  [1,5], [1,8], [21],
+)
+
+=== O que isso significa
+
+Um gestor com *Sharpe verdadeiro de 0,5* (um valor respeitável) precisa de *16 anos* de resultados para que sua habilidade se distinga de sorte com 95% de confiança; com *Sharpe de 0,3*, seriam 44 anos. Por isso, *rankings de fundos por 1 a 3 anos* dizem muito pouco sobre habilidade: a maior parte da diferença entre gestores em janelas curtas é *sorte*. Para o investidor, a lição é *julgar o processo* (estratégia, custos, risco) mais que o *resultado recente*, e desconfiar de *históricos curtos* com retorno muito alto. Os números são resultado da fórmula e ilustrativos.
+
 == Estudo de Caso Resolvido: VaR e Estresse de uma Carteira
 
 *Situação.* Carteira de *R\$ 2.000.000*: 60% em ações (volatilidade anual de 22%) e 40% em prefixados (volatilidade anual de 6%, duration de 4 anos), correlação de 0,1.

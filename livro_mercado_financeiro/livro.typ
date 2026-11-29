@@ -7394,6 +7394,26 @@ Uma carteira de $n$ ativos igualmente ponderados, todos com volatilidade $sigma$
 
 Com muitos ativos, a volatilidade converge para $sigma sqrt(rho)$: 11,0% com $rho$ de 0,3, 15,5% com 0,6 e 19,0% com 0,9. O *risco específico* some com a diversificação, mas o *risco sistemático* (o que vem da correlação) *não*. Em crises, as correlações *sobem* (todos vendem tudo ao mesmo tempo): uma carteira de 30 ativos com $rho$ de 0,3 tem volatilidade de 11,4%, e se a correlação passar a 0,9 a volatilidade vai a 19,0%, *67% a mais* sem que nenhum ativo tenha mudado de volatilidade. Por isso a diversificação *por número de ativos* não protege de crises; protegem mais *classes de ativos com fontes de risco diferentes* (renda fixa de qualidade, caixa, ouro) e testes de estresse com *correlações elevadas*. Os números são ilustrativos.
 
+== Quantos Anos para Confiar em um Retorno? A Estatística do Índice de Sharpe
+
+=== A regra do $sqrt(T)$
+
+O índice de Sharpe anualizado estimado com $T$ anos de dados tem erro padrão de aproximadamente $1/sqrt(T)$, de modo que a estatística $t$ do Sharpe é $ t approx "SR" times sqrt(T) $. Para ter $t = 2$ (cerca de 95% de confiança de que o Sharpe verdadeiro é positivo), é preciso $ T = (2 / "SR")^2 $ anos. A tabela mostra o prazo necessário para distintos índices de Sharpe verdadeiros:
+
+#tabela(
+  columns: (auto, auto, auto),
+  header: ([Sharpe verdadeiro], [Anos para $t = 2$], [Meses]),
+  [0,3], [44,4], [533],
+  [0,5], [16,0], [192],
+  [0,8], [6,2], [75],
+  [1,0], [4,0], [48],
+  [1,5], [1,8], [21],
+)
+
+=== O que isso significa
+
+Um gestor com *Sharpe verdadeiro de 0,5* (um valor respeitável) precisa de *16 anos* de resultados para que sua habilidade se distinga de sorte com 95% de confiança; com *Sharpe de 0,3*, seriam 44 anos. Por isso, *rankings de fundos por 1 a 3 anos* dizem muito pouco sobre habilidade: a maior parte da diferença entre gestores em janelas curtas é *sorte*. Para o investidor, a lição é *julgar o processo* (estratégia, custos, risco) mais que o *resultado recente*, e desconfiar de *históricos curtos* com retorno muito alto. Os números são resultado da fórmula e ilustrativos.
+
 == Estudo de Caso Resolvido: VaR e Estresse de uma Carteira
 
 *Situação.* Carteira de *R\$ 2.000.000*: 60% em ações (volatilidade anual de 22%) e 40% em prefixados (volatilidade anual de 6%, duration de 4 anos), correlação de 0,1.
@@ -7794,6 +7814,28 @@ A carteira de *mínima variância* (sem restrição de vendas a descoberto) tem 
 === Cuidados
 
 Os pesos são *muito sensíveis* aos retornos esperados e às correlações: uma pequena mudança no retorno esperado do ouro ou das ações altera bastante a carteira tangente, e a solução sem restrições pode sugerir *posições vendidas* ou concentradas. Na prática, usam-se *restrições* (limites por classe), *estimativas robustas* e modelos como o de Black-Litterman visto antes neste capítulo. Os números são ilustrativos.
+
+== Aportes Periódicos Versus Aporte Único: a Matemática do Preço Médio
+
+=== O preço médio de aportes iguais
+
+Quem investe um *valor fixo* a cada período compra *mais cotas quando o preço cai* e menos quando sobe. Considere cinco aportes de R\$ 1.000, com os preços abaixo:
+
+#tabela(
+  columns: (auto, auto, auto),
+  header: ([Mês], [Preço], [Cotas compradas]),
+  [1], [R\$ 10,00], [100,0],
+  [2], [R\$ 8,00], [125,0],
+  [3], [R\$ 12,00], [83,3],
+  [4], [R\$ 9,00], [111,1],
+  [5], [R\$ 11,00], [90,9],
+)
+
+Foram investidos R\$ 5.000 e compradas 510,4 cotas, a um *preço médio de R\$ 9,80*, menor que a *média aritmética dos preços* (R\$ 10,00). O preço médio de aportes iguais é a *média harmônica* dos preços, sempre menor ou igual à aritmética: $ "PM" = n / (sum 1/p_i) $. Se o preço final for R\$ 11, o aporte periódico tem retorno de *12,3%*, contra *10,0%* de quem investiu tudo no primeiro mês a R\$ 10.
+
+=== Quando o aporte único vence (e quando perde)
+
+Em uma trajetória de *queda contínua* (R\$ 10, 9, 8, 7 e 6), o preço médio dos aportes periódicos é de R\$ 7,74 e o resultado final é de *-22,5%*, melhor que os *-40,0%* do aporte único no primeiro mês; em uma *alta contínua*, o aporte único, por estar investido desde o início, tende a vencer. Como o mercado, em média, *sobe com o tempo*, a evidência empírica é de que o aporte único supera o periódico na maior parte das vezes, em uma comparação do mesmo capital. O *aporte periódico* vale como *disciplina*: ele elimina a decisão de "quando entrar", acompanha a *renda* (quem recebe todo mês aplica todo mês) e reduz o arrependimento de investir tudo antes de uma queda. Os números são ilustrativos.
 
 == Estudo de Caso Resolvido: O Valor do Rebalanceamento
 

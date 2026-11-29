@@ -367,6 +367,28 @@ A carteira de *mínima variância* (sem restrição de vendas a descoberto) tem 
 
 Os pesos são *muito sensíveis* aos retornos esperados e às correlações: uma pequena mudança no retorno esperado do ouro ou das ações altera bastante a carteira tangente, e a solução sem restrições pode sugerir *posições vendidas* ou concentradas. Na prática, usam-se *restrições* (limites por classe), *estimativas robustas* e modelos como o de Black-Litterman visto antes neste capítulo. Os números são ilustrativos.
 
+== Aportes Periódicos Versus Aporte Único: a Matemática do Preço Médio
+
+=== O preço médio de aportes iguais
+
+Quem investe um *valor fixo* a cada período compra *mais cotas quando o preço cai* e menos quando sobe. Considere cinco aportes de R\$ 1.000, com os preços abaixo:
+
+#tabela(
+  columns: (auto, auto, auto),
+  header: ([Mês], [Preço], [Cotas compradas]),
+  [1], [R\$ 10,00], [100,0],
+  [2], [R\$ 8,00], [125,0],
+  [3], [R\$ 12,00], [83,3],
+  [4], [R\$ 9,00], [111,1],
+  [5], [R\$ 11,00], [90,9],
+)
+
+Foram investidos R\$ 5.000 e compradas 510,4 cotas, a um *preço médio de R\$ 9,80*, menor que a *média aritmética dos preços* (R\$ 10,00). O preço médio de aportes iguais é a *média harmônica* dos preços, sempre menor ou igual à aritmética: $ "PM" = n / (sum 1/p_i) $. Se o preço final for R\$ 11, o aporte periódico tem retorno de *12,3%*, contra *10,0%* de quem investiu tudo no primeiro mês a R\$ 10.
+
+=== Quando o aporte único vence (e quando perde)
+
+Em uma trajetória de *queda contínua* (R\$ 10, 9, 8, 7 e 6), o preço médio dos aportes periódicos é de R\$ 7,74 e o resultado final é de *-22,5%*, melhor que os *-40,0%* do aporte único no primeiro mês; em uma *alta contínua*, o aporte único, por estar investido desde o início, tende a vencer. Como o mercado, em média, *sobe com o tempo*, a evidência empírica é de que o aporte único supera o periódico na maior parte das vezes, em uma comparação do mesmo capital. O *aporte periódico* vale como *disciplina*: ele elimina a decisão de "quando entrar", acompanha a *renda* (quem recebe todo mês aplica todo mês) e reduz o arrependimento de investir tudo antes de uma queda. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: O Valor do Rebalanceamento
 
 *Situação.* Um investidor monta, em 1º de janeiro, uma carteira de *R\$ 100* com *60% em ações* e *40% em renda fixa*. Nos três anos seguintes, as ações rendem *+30%*, *−20%* e *+10%* e a renda fixa rende *5%*, *8%* e *10%* (valores hipotéticos). Ele compara duas políticas: *não rebalancear* e *rebalancear no fim de cada ano para 60/40*.
