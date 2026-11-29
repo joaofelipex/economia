@@ -330,6 +330,20 @@ A *taxa de administração* de ETFs globais varia bastante. Com retorno bruto de
 
 *Declare* os ativos no exterior conforme as regras vigentes; evite produtos *complexos* (alavancados, sintéticos) sem entender os riscos; verifique a *solidez da corretora* e a *segregação dos ativos*; e consulte um profissional sobre *tributação e sucessão*.
 
+== ADRs e BDRs: Paridade, Conversão e Prêmio
+
+=== Paridade de um recibo
+
+Um *ADR* é um certificado negociado nos Estados Unidos que representa ações de uma empresa estrangeira; um *BDR* faz o inverso, representando no Brasil ações de empresas estrangeiras. Em ambos, o preço do recibo tende à *paridade* com a ação subjacente, convertida pela *razão* do recibo e pelo *câmbio*. Exemplo de ADR: cada ADR representa 2 ações locais, que valem R\$ 30,00 cada, com dólar a R\$ 5,00: a paridade é $2 times 30 / 5,00 =$ US\$ 12,00. Se o ADR é negociado a US\$ 12,40, há *prêmio* de 3,3% sobre a paridade. Um arbitrador compraria a ação local, converteria em ADR e venderia, até o prêmio desaparecer, *desde que o ganho supere os custos* (câmbio, corretagem, taxa de conversão e tributos): com custo total de 0,3%, o ganho líquido seria de cerca de 3,0%.
+
+=== BDR: paridade e câmbio
+
+Para um BDR com razão de 0,1 ação por recibo, sobre uma ação que vale US\$ 200, com dólar a R\$ 5,20, a paridade é de $0,1 times 200 times 5,20 =$ R\$ 104. O preço do BDR depende, então, de *duas fontes*: o preço da ação no exterior e o câmbio. Se a ação sobe 10% em dólares e o dólar cai 10%, o BDR fica praticamente parado. Como o BDR é negociado no horário da B3, e a ação, no horário do mercado de origem, o BDR pode *abrir com descolamento* em relação ao preço de fechamento da véspera, e a liquidez do recibo costuma ser menor que a da ação, com *spread* maior.
+
+=== Cuidados
+
+*Prêmios e descontos* persistentes sobre a paridade indicam barreiras (restrições de conversão, liquidez, custos); o *recibo não dá os mesmos direitos* da ação em todos os casos (voto, dividendos e tributação variam: os dividendos de ADRs e BDRs passam pela retenção do país de origem, e a tributação dos ganhos no Brasil segue regras próprias, vistas neste capítulo e no de tributação). Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Alocando 20% no Exterior
 
 *Situação.* Uma carteira de *R\$ 500.000* destina *20% (R\$ 100.000)* a um ETF do S&P 500 (via B3 ou conta internacional). O restante fica no Brasil. Avalia-se o resultado em três cenários de um ano.

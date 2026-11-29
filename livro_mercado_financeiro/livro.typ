@@ -5833,6 +5833,20 @@ A *taxa de administração* de ETFs globais varia bastante. Com retorno bruto de
 
 *Declare* os ativos no exterior conforme as regras vigentes; evite produtos *complexos* (alavancados, sintéticos) sem entender os riscos; verifique a *solidez da corretora* e a *segregação dos ativos*; e consulte um profissional sobre *tributação e sucessão*.
 
+== ADRs e BDRs: Paridade, Conversão e Prêmio
+
+=== Paridade de um recibo
+
+Um *ADR* é um certificado negociado nos Estados Unidos que representa ações de uma empresa estrangeira; um *BDR* faz o inverso, representando no Brasil ações de empresas estrangeiras. Em ambos, o preço do recibo tende à *paridade* com a ação subjacente, convertida pela *razão* do recibo e pelo *câmbio*. Exemplo de ADR: cada ADR representa 2 ações locais, que valem R\$ 30,00 cada, com dólar a R\$ 5,00: a paridade é $2 times 30 / "5,00" =$ US\$ 12,00. Se o ADR é negociado a US\$ 12,40, há *prêmio* de 3,3% sobre a paridade. Um arbitrador compraria a ação local, converteria em ADR e venderia, até o prêmio desaparecer, *desde que o ganho supere os custos* (câmbio, corretagem, taxa de conversão e tributos): com custo total de 0,3%, o ganho líquido seria de cerca de 3,0%.
+
+=== BDR: paridade e câmbio
+
+Para um BDR com razão de 0,1 ação por recibo, sobre uma ação que vale US\$ 200, com dólar a R\$ 5,20, a paridade é de $"0,1" times 200 times "5,20" =$ R\$ 104. O preço do BDR depende, então, de *duas fontes*: o preço da ação no exterior e o câmbio. Se a ação sobe 10% em dólares e o dólar cai 10%, o BDR fica praticamente parado. Como o BDR é negociado no horário da B3, e a ação, no horário do mercado de origem, o BDR pode *abrir com descolamento* em relação ao preço de fechamento da véspera, e a liquidez do recibo costuma ser menor que a da ação, com *spread* maior.
+
+=== Cuidados
+
+*Prêmios e descontos* persistentes sobre a paridade indicam barreiras (restrições de conversão, liquidez, custos); o *recibo não dá os mesmos direitos* da ação em todos os casos (voto, dividendos e tributação variam: os dividendos de ADRs e BDRs passam pela retenção do país de origem, e a tributação dos ganhos no Brasil segue regras próprias, vistas neste capítulo e no de tributação). Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Alocando 20% no Exterior
 
 *Situação.* Uma carteira de *R\$ 500.000* destina *20% (R\$ 100.000)* a um ETF do S&P 500 (via B3 ou conta internacional). O restante fica no Brasil. Avalia-se o resultado em três cenários de um ano.
@@ -9811,6 +9825,20 @@ Investidores costumam negociar *preferência de liquidação* (por exemplo, 1x s
 === Vesting, cliff e opções
 
 Para alinhar incentivos, as ações ou opções de fundadores e colaboradores são adquiridas gradualmente (*vesting*), em geral em 4 anos, com *cliff* de 1 ano (nada é adquirido antes do primeiro aniversário). Quem sai no mês 18 em um plano de 48 meses com cliff de 12 tem direito a $18 / 48 = "37,5"%$ do total. *Drag along* e *tag along* ordenam a venda conjunta, e o *term sheet* resume as condições (avaliação, preferência, governança, vesting) antes dos contratos definitivos. As regras tributárias de opções de colaboradores e da participação societária devem ser conferidas em norma vigente, e os contratos exigem assessoria jurídica; os números aqui são ilustrativos.
+
+== Alienação Fiduciária na Prática: Execução, Leilão e Perda Dado o Calote
+
+=== O mecanismo
+
+Na *alienação fiduciária*, o devedor transfere ao credor a *propriedade resolúvel* do bem (imóvel ou veículo) como garantia: se não pagar, o credor *consolida a propriedade* e *vende o bem* em leilão, ficando com o necessário para quitar a dívida e *devolvendo* o saldo ao devedor, se houver. É uma garantia mais eficiente que a hipoteca em tempo e custo de execução, e por isso *reduz o risco de crédito* e os *juros* de financiamentos imobiliários e de veículos. Os prazos, as formalidades e as regras de leilão são definidos em lei e na jurisprudência; confira a legislação vigente.
+
+=== Quanto o credor recupera
+
+Considere um imóvel avaliado em R\$ 1.000.000, com dívida de R\$ 700.000. Se o bem for vendido em leilão com *desconto de 20%* sobre a avaliação (R\$ 800.000) e os *custos de execução e venda* forem de 8%, o valor líquido é de R\$ 736.000, que cobre a dívida de R\$ 700.000 e deixa uma sobra de R\$ 36.000 a devolver ao devedor: a *perda dado o calote (LGD)* do credor é *zero*. Com uma dívida de R\$ 950.000 (*LTV alto*, de 95%), a recuperação é de R\$ 736.000 e a perda de R\$ 214.000 (22,5% da dívida). O *LTV (loan to value)* e o *desconto de liquidação* são, portanto, os parâmetros centrais do risco do financiamento com garantia, e por isso os bancos exigem *entrada* e limitam o LTV.
+
+=== Para o investidor
+
+Em *CRIs* e *fundos de recebíveis* lastreados em financiamentos com alienação fiduciária, a *qualidade da garantia* (localização, liquidez, LTV e custo de execução) pesa tanto quanto a *qualidade do devedor*. Em uma crise de preços de imóveis, o LTV efetivo sobe, os descontos em leilão aumentam e a perda cresce. Os números são ilustrativos.
 
 == Estudo de Caso Resolvido: Venda de Controle e Direito dos Minoritários
 

@@ -316,6 +316,20 @@ Investidores costumam negociar *preferência de liquidação* (por exemplo, 1x s
 
 Para alinhar incentivos, as ações ou opções de fundadores e colaboradores são adquiridas gradualmente (*vesting*), em geral em 4 anos, com *cliff* de 1 ano (nada é adquirido antes do primeiro aniversário). Quem sai no mês 18 em um plano de 48 meses com cliff de 12 tem direito a $18 / 48 = 37,5%$ do total. *Drag along* e *tag along* ordenam a venda conjunta, e o *term sheet* resume as condições (avaliação, preferência, governança, vesting) antes dos contratos definitivos. As regras tributárias de opções de colaboradores e da participação societária devem ser conferidas em norma vigente, e os contratos exigem assessoria jurídica; os números aqui são ilustrativos.
 
+== Alienação Fiduciária na Prática: Execução, Leilão e Perda Dado o Calote
+
+=== O mecanismo
+
+Na *alienação fiduciária*, o devedor transfere ao credor a *propriedade resolúvel* do bem (imóvel ou veículo) como garantia: se não pagar, o credor *consolida a propriedade* e *vende o bem* em leilão, ficando com o necessário para quitar a dívida e *devolvendo* o saldo ao devedor, se houver. É uma garantia mais eficiente que a hipoteca em tempo e custo de execução, e por isso *reduz o risco de crédito* e os *juros* de financiamentos imobiliários e de veículos. Os prazos, as formalidades e as regras de leilão são definidos em lei e na jurisprudência; confira a legislação vigente.
+
+=== Quanto o credor recupera
+
+Considere um imóvel avaliado em R\$ 1.000.000, com dívida de R\$ 700.000. Se o bem for vendido em leilão com *desconto de 20%* sobre a avaliação (R\$ 800.000) e os *custos de execução e venda* forem de 8%, o valor líquido é de R\$ 736.000, que cobre a dívida de R\$ 700.000 e deixa uma sobra de R\$ 36.000 a devolver ao devedor: a *perda dado o calote (LGD)* do credor é *zero*. Com uma dívida de R\$ 950.000 (*LTV alto*, de 95%), a recuperação é de R\$ 736.000 e a perda de R\$ 214.000 (22,5% da dívida). O *LTV (loan to value)* e o *desconto de liquidação* são, portanto, os parâmetros centrais do risco do financiamento com garantia, e por isso os bancos exigem *entrada* e limitam o LTV.
+
+=== Para o investidor
+
+Em *CRIs* e *fundos de recebíveis* lastreados em financiamentos com alienação fiduciária, a *qualidade da garantia* (localização, liquidez, LTV e custo de execução) pesa tanto quanto a *qualidade do devedor*. Em uma crise de preços de imóveis, o LTV efetivo sobe, os descontos em leilão aumentam e a perda cresce. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Venda de Controle e Direito dos Minoritários
 
 *Situação.* Uma companhia tem *100 milhões de ações ON* (sem PN). O *controlador* detém 60 milhões (60%) e *minoritários*, 40 milhões. O controlador negocia a venda de seu bloco a um comprador a *R\$ 30 por ação*, enquanto a ação negocia a *R\$ 24* no mercado (prêmio de controle de 25%).
