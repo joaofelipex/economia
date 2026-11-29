@@ -376,6 +376,16 @@ A média móvel simples (MMS) de $n$ períodos *atrasa* o preço, em média, $(n
 
 Testar o prazo ótimo em dados passados quase sempre produz uma *combinação sobreajustada*; o desempenho futuro tende a ser pior. Compare com a estratégia de *comprar e manter*, desconte *custos e impostos* e valide *fora da amostra*. Os números da tabela são resultados de fórmulas e não indicam desempenho de qualquer estratégia.
 
+== Pontos de Pivô: Suportes e Resistências Calculados
+
+=== A fórmula clássica
+
+Os *pontos de pivô* usam a máxima ($H$), a mínima ($L$) e o fechamento ($C$) do período anterior para projetar *níveis de referência* para o período seguinte: $ P = (H + L + C) / 3 $, $ R_1 = 2P - L $, $ S_1 = 2P - H $, $ R_2 = P + (H - L) $ e $ S_2 = P - (H - L) $. Com $H$ = R\$ 52,00, $L$ = R\$ 48,00 e $C$ = R\$ 50,00, o pivô é $P$ = R\$ 50,00; os suportes são $S_1$ = R\$ 48,00 e $S_2$ = R\$ 46,00, e as resistências, $R_1$ = R\$ 52,00 e $R_2$ = R\$ 54,00.
+
+=== Como são usados
+
+Operadores de curto prazo observam se o preço *fica acima ou abaixo do pivô* (viés de alta ou de baixa) e usam *suportes e resistências* como *referências de saída e de stop*, por exemplo posicionando o stop pouco abaixo de $S_1$ para uma compra no pivô, com alvo em $R_1$. A razão entre o *ganho potencial* ($R_1 - P$ = R\$ 2,00) e o *risco* ($P - S_1$ = R\$ 2,00) é de 1,0 para 1 neste exemplo, o que ilustra como esses níveis servem para *dimensionar a relação risco-retorno*. Como outros indicadores, os pivôs não têm *poder preditivo comprovado*: são *convenções* que muitos operadores observam, o que pode criar reações de curto prazo, mas não garantem resultado. Valide qualquer regra *fora da amostra* e inclua *custos* (veja as seções de múltiplos testes e do diário de operações). Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Avaliando uma Estratégia por Expectativa
 
 *Situação.* Um operador testa uma estratégia de rompimentos com *risco de 1% do capital por operação* (1R). Em 100 operações de backtest: *taxa de acerto de 40%*, ganho médio de *3R* e perda média de *1R* (já incluindo custos).

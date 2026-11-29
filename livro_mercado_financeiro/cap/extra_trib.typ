@@ -82,3 +82,24 @@ Um investidor realiza operações de day trade com os resultados diários abaixo
 
 Em fevereiro, o *prejuízo líquido* fica registrado (R\$ 1.500) e é *usado em março* para reduzir a base de cálculo. O IRRF retido nos dias de lucro funciona como *antecipação* do imposto devido, e *se for maior que o imposto do mês*, a diferença vira *crédito* para meses seguintes: o IRRF de R\$ 5,00 retido em fevereiro, sem imposto a abater, foi usado em março (DARF de R\$ 224,00, e não R\$ 229,00). O *prejuízo* de day trade só compensa lucros de day trade, não de operações comuns. O imposto *não é pago* nos meses de prejuízo, mas o *registro do prejuízo* é indispensável: sem ele, o benefício se perde. Por isso o controle mensal e a conferência com os informes de rendimentos são parte da rotina de quem opera. Os números são ilustrativos.
 
+
+
+== CDB, Fundo DI, Tesouro Selic e LCI Lado a Lado: Quem Rende Mais em Três Anos
+
+=== A comparação
+
+Aplicação de R\$ 100.000 por 3 anos com CDI de 13,65% ao ano constante. Todos os cálculos usam a *tabela regressiva* de IR da renda fixa (15% acima de 720 dias) aplicada ao ganho no final, e *ignoram o come-cotas e as particularidades de cada produto* (simplificação). O fundo DI desconta *taxa de administração de 1,0% ao ano*; o Tesouro Selic, *taxa de custódia de 0,20% ao ano*; a LCI é isenta de IR para pessoa física, mas paga 90% do CDI:
+
+#tabela(
+  columns: (1.8fr, auto, auto),
+  header: ([Produto], [Valor final líquido], [Retorno acumulado]),
+  [CDB a 100% do CDI], [R\$ 139.775], [39,8%],
+  [Fundo DI com taxa de 1,0% ao ano], [R\$ 136.510], [36,5%],
+  [Tesouro Selic (custódia de 0,20% ao ano)], [R\$ 139.117], [39,1%],
+  [LCI a 90% do CDI (isenta)], [R\$ 141.568], [41,6%],
+)
+
+=== Leitura
+
+O *custo* (taxa de administração e de custódia) e o *imposto* explicam as diferenças. O fundo DI de taxa 1,0% fica *abaixo* do CDB de 100% do CDI em R\$ 3.265 e do Tesouro Selic em R\$ 2.607 em três anos; a *LCI isenta* a 90% do CDI rende R\$ 1.793 a mais que o CDB a 100% do CDI. Em três anos a alíquota de IR do CDB é de 15%, de modo que o *equivalente bruto* da LCI a 90% do CDI é de 105,9% do CDI. Antes de escolher, compare sempre *rendimento líquido, liquidez, risco de crédito e cobertura do FGC*: o Tesouro Selic tem risco soberano e liquidez diária; o CDB e a LCI têm risco do banco e cobertura do FGC até o limite; o fundo DI tem liquidez conforme o regulamento e custos próprios. Os números são ilustrativos.
+

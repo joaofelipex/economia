@@ -370,6 +370,26 @@ Se a cota é negociada a R\$ 118,00, o *P/VP* é de 118/124,18 = 0,95: a cota cu
 
 Compare *P/VP* com a *qualidade e a liquidez dos imóveis* (um desconto pode refletir imóveis ruins), a *duração e o vencimento dos contratos*, a *concentração de inquilinos*, a *dívida* e as *taxas*. *Rendimentos distribuídos acima do resultado recorrente* (por exemplo, com ganhos de venda de imóveis) não são sustentáveis. Os números são ilustrativos.
 
+== Tabela de Sensibilidade: o Valor por Ação em Função do WACC e do Crescimento
+
+=== A construção
+
+Uma empresa com fluxo de caixa livre de R\$ 100 milhões, que cresce 8% ao ano nos próximos 5 anos e depois cresce a uma taxa $g$ na perpetuidade, com dívida líquida de R\$ 300 milhões e 100 milhões de ações, tem o seguinte valor por ação, conforme o WACC e o $g$ de longo prazo:
+
+#tabela(
+  columns: (auto, auto, auto, auto),
+  header: ([WACC], [$g$ = 2%], [$g$ = 3%], [$g$ = 4%]),
+  [10%], [R\$ 13,37], [R\$ 15,16], [R\$ 17,55],
+  [11%], [R\$ 11,49], [R\$ 12,84], [R\$ 14,56],
+  [12%], [R\$ 9,99], [R\$ 11,03], [R\$ 12,33],
+  [13%], [R\$ 8,77], [R\$ 9,59], [R\$ 10,59],
+  [14%], [R\$ 7,75], [R\$ 8,41], [R\$ 9,20],
+)
+
+=== Leitura
+
+O caso-base (WACC de 12% e $g$ de 3%) dá R\$ 11,03 por ação. A combinação *pessimista* (WACC de 14% e $g$ de 2%) leva o valor a R\$ 7,75, e a *otimista* (WACC de 10% e $g$ de 4%) a R\$ 17,55: a *amplitude* é de R\$ 9,80, ou 89% do caso-base. Duas premissas aparentemente próximas produzem valores muito diferentes, porque o *valor terminal* responde por grande parte do total e é muito sensível à diferença $("WACC" - g)$. Por isso o analista deve *apresentar uma faixa*, e não um ponto, e comparar o preço de mercado com o *intervalo*. O preço só é "barato" se estiver abaixo do valor mesmo com premissas conservadoras. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Cenários e Valor Esperado
 
 *Situação.* Para a Alfa (dívida líquida de R\$ 300 milhões, 100 milhões de ações), três cenários de FCD: *pessimista* (fluxos de 90, 95 e 100; WACC de 13%; $g = 2\%$), *base* (100, 110 e 120; 12%; 3%) e *otimista* (110, 125 e 140; 11%; 4%).

@@ -6802,6 +6802,26 @@ Se a cota é negociada a R\$ 118,00, o *P/VP* é de 118/124,18 = 0,95: a cota cu
 
 Compare *P/VP* com a *qualidade e a liquidez dos imóveis* (um desconto pode refletir imóveis ruins), a *duração e o vencimento dos contratos*, a *concentração de inquilinos*, a *dívida* e as *taxas*. *Rendimentos distribuídos acima do resultado recorrente* (por exemplo, com ganhos de venda de imóveis) não são sustentáveis. Os números são ilustrativos.
 
+== Tabela de Sensibilidade: o Valor por Ação em Função do WACC e do Crescimento
+
+=== A construção
+
+Uma empresa com fluxo de caixa livre de R\$ 100 milhões, que cresce 8% ao ano nos próximos 5 anos e depois cresce a uma taxa $g$ na perpetuidade, com dívida líquida de R\$ 300 milhões e 100 milhões de ações, tem o seguinte valor por ação, conforme o WACC e o $g$ de longo prazo:
+
+#tabela(
+  columns: (auto, auto, auto, auto),
+  header: ([WACC], [$g$ = 2%], [$g$ = 3%], [$g$ = 4%]),
+  [10%], [R\$ 13,37], [R\$ 15,16], [R\$ 17,55],
+  [11%], [R\$ 11,49], [R\$ 12,84], [R\$ 14,56],
+  [12%], [R\$ 9,99], [R\$ 11,03], [R\$ 12,33],
+  [13%], [R\$ 8,77], [R\$ 9,59], [R\$ 10,59],
+  [14%], [R\$ 7,75], [R\$ 8,41], [R\$ 9,20],
+)
+
+=== Leitura
+
+O caso-base (WACC de 12% e $g$ de 3%) dá R\$ 11,03 por ação. A combinação *pessimista* (WACC de 14% e $g$ de 2%) leva o valor a R\$ 7,75, e a *otimista* (WACC de 10% e $g$ de 4%) a R\$ 17,55: a *amplitude* é de R\$ 9,80, ou 89% do caso-base. Duas premissas aparentemente próximas produzem valores muito diferentes, porque o *valor terminal* responde por grande parte do total e é muito sensível à diferença $("WACC" - g)$. Por isso o analista deve *apresentar uma faixa*, e não um ponto, e comparar o preço de mercado com o *intervalo*. O preço só é "barato" se estiver abaixo do valor mesmo com premissas conservadoras. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Cenários e Valor Esperado
 
 *Situação.* Para a Alfa (dívida líquida de R\$ 300 milhões, 100 milhões de ações), três cenários de FCD: *pessimista* (fluxos de 90, 95 e 100; WACC de 13%; $g = 2\%$), *base* (100, 110 e 120; 12%; 3%) e *otimista* (110, 125 e 140; 11%; 4%).
@@ -8874,6 +8894,16 @@ A média móvel simples (MMS) de $n$ períodos *atrasa* o preço, em média, $(n
 
 Testar o prazo ótimo em dados passados quase sempre produz uma *combinação sobreajustada*; o desempenho futuro tende a ser pior. Compare com a estratégia de *comprar e manter*, desconte *custos e impostos* e valide *fora da amostra*. Os números da tabela são resultados de fórmulas e não indicam desempenho de qualquer estratégia.
 
+== Pontos de Pivô: Suportes e Resistências Calculados
+
+=== A fórmula clássica
+
+Os *pontos de pivô* usam a máxima ($H$), a mínima ($L$) e o fechamento ($C$) do período anterior para projetar *níveis de referência* para o período seguinte: $ P = (H + L + C) / 3 $, $ R_1 = 2P - L $, $ S_1 = 2P - H $, $ R_2 = P + (H - L) $ e $ S_2 = P - (H - L) $. Com $H$ = R\$ 52,00, $L$ = R\$ 48,00 e $C$ = R\$ 50,00, o pivô é $P$ = R\$ 50,00; os suportes são $S_1$ = R\$ 48,00 e $S_2$ = R\$ 46,00, e as resistências, $R_1$ = R\$ 52,00 e $R_2$ = R\$ 54,00.
+
+=== Como são usados
+
+Operadores de curto prazo observam se o preço *fica acima ou abaixo do pivô* (viés de alta ou de baixa) e usam *suportes e resistências* como *referências de saída e de stop*, por exemplo posicionando o stop pouco abaixo de $S_1$ para uma compra no pivô, com alvo em $R_1$. A razão entre o *ganho potencial* ($R_1 - P$ = R\$ 2,00) e o *risco* ($P - S_1$ = R\$ 2,00) é de 1,0 para 1 neste exemplo, o que ilustra como esses níveis servem para *dimensionar a relação risco-retorno*. Como outros indicadores, os pivôs não têm *poder preditivo comprovado*: são *convenções* que muitos operadores observam, o que pode criar reações de curto prazo, mas não garantem resultado. Valide qualquer regra *fora da amostra* e inclua *custos* (veja as seções de múltiplos testes e do diário de operações). Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Avaliando uma Estratégia por Expectativa
 
 *Situação.* Um operador testa uma estratégia de rompimentos com *risco de 1% do capital por operação* (1R). Em 100 operações de backtest: *taxa de acerto de 40%*, ganho médio de *3R* e perda média de *1R* (já incluindo custos).
@@ -9292,6 +9322,27 @@ Um investidor realiza operações de day trade com os resultados diários abaixo
 === O que o exemplo mostra
 
 Em fevereiro, o *prejuízo líquido* fica registrado (R\$ 1.500) e é *usado em março* para reduzir a base de cálculo. O IRRF retido nos dias de lucro funciona como *antecipação* do imposto devido, e *se for maior que o imposto do mês*, a diferença vira *crédito* para meses seguintes: o IRRF de R\$ 5,00 retido em fevereiro, sem imposto a abater, foi usado em março (DARF de R\$ 224,00, e não R\$ 229,00). O *prejuízo* de day trade só compensa lucros de day trade, não de operações comuns. O imposto *não é pago* nos meses de prejuízo, mas o *registro do prejuízo* é indispensável: sem ele, o benefício se perde. Por isso o controle mensal e a conferência com os informes de rendimentos são parte da rotina de quem opera. Os números são ilustrativos.
+
+
+
+== CDB, Fundo DI, Tesouro Selic e LCI Lado a Lado: Quem Rende Mais em Três Anos
+
+=== A comparação
+
+Aplicação de R\$ 100.000 por 3 anos com CDI de 13,65% ao ano constante. Todos os cálculos usam a *tabela regressiva* de IR da renda fixa (15% acima de 720 dias) aplicada ao ganho no final, e *ignoram o come-cotas e as particularidades de cada produto* (simplificação). O fundo DI desconta *taxa de administração de 1,0% ao ano*; o Tesouro Selic, *taxa de custódia de 0,20% ao ano*; a LCI é isenta de IR para pessoa física, mas paga 90% do CDI:
+
+#tabela(
+  columns: (1.8fr, auto, auto),
+  header: ([Produto], [Valor final líquido], [Retorno acumulado]),
+  [CDB a 100% do CDI], [R\$ 139.775], [39,8%],
+  [Fundo DI com taxa de 1,0% ao ano], [R\$ 136.510], [36,5%],
+  [Tesouro Selic (custódia de 0,20% ao ano)], [R\$ 139.117], [39,1%],
+  [LCI a 90% do CDI (isenta)], [R\$ 141.568], [41,6%],
+)
+
+=== Leitura
+
+O *custo* (taxa de administração e de custódia) e o *imposto* explicam as diferenças. O fundo DI de taxa 1,0% fica *abaixo* do CDB de 100% do CDI em R\$ 3.265 e do Tesouro Selic em R\$ 2.607 em três anos; a *LCI isenta* a 90% do CDI rende R\$ 1.793 a mais que o CDB a 100% do CDI. Em três anos a alíquota de IR do CDB é de 15%, de modo que o *equivalente bruto* da LCI a 90% do CDI é de 105,9% do CDI. Antes de escolher, compare sempre *rendimento líquido, liquidez, risco de crédito e cobertura do FGC*: o Tesouro Selic tem risco soberano e liquidez diária; o CDB e a LCI têm risco do banco e cobertura do FGC até o limite; o fundo DI tem liquidez conforme o regulamento e custos próprios. Os números são ilustrativos.
 
 
 == Resumo e Leituras Recomendadas
