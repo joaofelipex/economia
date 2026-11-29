@@ -6225,6 +6225,30 @@ Sorteando 100.000 pares de premissas, com $g$ normal de média 3% e desvio de 0,
 
 A simulação é tão boa quanto as distribuições escolhidas: premissas correlacionadas (crescimento alto costuma vir com WACC alto) devem ser sorteadas *em conjunto*, com correlação; a cauda importa mais que a média, e a simulação sozinha não corrige premissas enviesadas. O resultado deve ser acompanhado de *análise de sensibilidade* (tabelas de WACC por crescimento) e de *cenários* qualitativos (capítulo 16). Todos os números deste exemplo são ilustrativos.
 
+== O que Olhar em Cada Setor: Indicadores Específicos
+
+Os mesmos múltiplos (P/L, EV/EBITDA) dizem coisas diferentes conforme o negócio. A análise setorial acrescenta indicadores próprios e *cuidados de comparação*. A tabela resume alguns.
+
+#tabela(
+  columns: (auto, 1.4fr, 1.2fr),
+  header: ([Setor], [Indicadores típicos], [Cuidado]),
+  [Bancos], [ROE, margem financeira (NIM), índice de eficiência, inadimplência (NPL), cobertura, Basileia], [EBITDA e dívida líquida não se aplicam; olhe capital e qualidade da carteira],
+  [Seguradoras], [Sinistralidade, índice combinado, resultado financeiro, solvência], [O lucro depende do retorno das reservas e do ciclo de sinistros],
+  [Varejo], [Vendas mesmas lojas (SSS), margem bruta, giro de estoque, ciclo financeiro], [Expansão de lojas mascara perda de produtividade],
+  [Energia e saneamento (regulados)], [Base de ativos regulatória, tarifa, WACC regulatório, EBITDA ajustado], [Revisões tarifárias e o regulador definem o retorno],
+  [Commodities], [Custo caixa por unidade, preço realizado, reservas, alavancagem a ciclo], [Lucros de pico não são recorrentes; use médias de ciclo],
+  [Tecnologia/crescimento], [Receita recorrente, retenção de clientes, CAC e LTV, margem de contribuição], [Valor terminal domina o preço; sensibilidade a juros é alta],
+  [Imobiliário e construção], [VGV, VSO, margem bruta, cobertura de caixa], [Reconhecimento de receita pelo avanço da obra exige leitura cuidadosa],
+)
+
+=== Exemplo de leitura: um banco
+
+Considere um banco (R\$ milhões) com margem financeira de 80, receitas de serviços de 40, despesas operacionais de 60, provisões para perdas de 20 e alíquota de 25%. A receita total é 120 e o *índice de eficiência* é $60/120 = 50%$ (despesas para cada real de receita; quanto menor, melhor). O lucro antes do imposto é $120 - 60 - 20 = 40$, e o lucro líquido é $40 times "0,75" = 30$. Com patrimônio líquido de 300, o $"ROE" = 30/300 = 10%$. Com ativos rentáveis de 1.000, a *margem financeira líquida (NIM)* é de $80/1.000 = 8%$. Se o custo de capital próprio for de 14%, o banco *destrói valor* (ROE abaixo do custo de capital), e um P/VP justificado abaixo de 1 seria coerente: $"P/VP justificado" = ("ROE" - g)/(k_e - g)$; com $g = 4%$, $(10 - 4)/(14 - 4) = "0,6"$.
+
+=== Exemplo de leitura: varejo
+
+Se as vendas totais de um varejista subiram 6% em termos nominais e a inflação foi de 4%, o crescimento real foi de apenas $"1,06"/"1,04" - 1 = "1,9"%$. Se parte desse aumento veio de *lojas novas*, as *vendas mesmas lojas (SSS)* cresceram ainda menos em termos reais. A análise deve separar o crescimento *orgânico* (mesmas lojas) do crescimento por *expansão* e acompanhar o retorno das lojas novas sobre o capital investido.
+
 == Estudo de Caso Resolvido: Cenários e Valor Esperado
 
 *Situação.* Para a Alfa (dívida líquida de R\$ 300 milhões, 100 milhões de ações), três cenários de FCD: *pessimista* (fluxos de 90, 95 e 100; WACC de 13%; $g = 2\%$), *base* (100, 110 e 120; 12%; 3%) e *otimista* (110, 125 e 140; 11%; 4%).
