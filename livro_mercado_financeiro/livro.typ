@@ -3670,6 +3670,24 @@ Se Black-Scholes fosse exato, a volatilidade implícita seria a mesma para todos
 
 A *volatilidade implícita* tende a ser comparada à *realizada*: comprar opções quando a implícita está baixa em relação à histórica ou à esperada, e vender quando está alta, é uma lógica comum, mas tem risco (venda de volatilidade perde muito em eventos extremos). Outro cuidado é o *vega*: a posição ganha ou perde valor conforme a volatilidade muda, independentemente do preço do ativo.
 
+== Hedge Dinâmico: Delta-Hedging, Gama e Theta na Prática
+
+=== O que é delta-hedge
+
+Quem *vende* opções e quer eliminar o risco direcional compra (ou vende) o ativo-objeto na quantidade dada pelo *delta*: $Delta$ mede quanto o preço da opção varia por unidade de variação do ativo. Considere uma call de exercício R\$ 100, ativo a R\$ 100, prazo de 3 meses, juros de 10% e volatilidade de 25%. Pelo modelo de Black-Scholes, o prêmio é *R\$ 6,25*, o delta é *0,604* e o *gama* (variação do delta por real de variação do ativo) é *0,0308*. Um operador vendeu 1.000 calls e compra $"0,604" times 1.000 = 604$ ações para ficar *delta-neutro*.
+
+=== O erro do hedge: o gama
+
+O delta muda quando o preço muda, e o hedge deixa de ser perfeito. Se o ativo sobe R\$ 2 (para R\$ 102), a posição vendida em opções perde cerca de *R\$ 1.267* e as 604 ações ganham *R\$ 1.207*: saldo de *−R\$ 60*, próximo da aproximação $-1/2 times Gamma times q times (Delta S)^2 = -1/2 times "0,0308" times 1.000 times 4 = -"R$" "61,7"$. Se o ativo cai R\$ 2, o saldo é de cerca de −R\$ 63. Para movimentos de R\$ 5, o saldo vai a cerca de *−R\$ 362* (alta) e *−R\$ 401* (queda). O vendedor de opções é *vendido em gama*: perde nos movimentos grandes, em qualquer direção, e ganha se o ativo ficar parado. Para se proteger, o operador *reajusta o hedge* com frequência (o que gera custos de transação) ou compra outras opções para neutralizar o gama.
+
+=== O pagamento do tempo: theta
+
+O vendedor de opção recebe o *decaimento temporal* (theta): se o ativo não se mexe, a opção perde valor com o passar dos dias. No exemplo, um dia a menos faz as 1.000 calls vendidas valerem cerca de *R\$ 41* a menos, ganho para o vendedor. O *equilíbrio* é o coração do negócio: o ganho de theta compensa o custo do gama se a volatilidade *realizada* for igual à *implícita*; se o ativo se mexer mais que o implícito, o vendedor perde; se menos, ganha. Por isso vender opções é, em essência, *vender volatilidade*.
+
+=== Futuros e a convergência da base
+
+A *base* é a diferença entre o preço à vista e o futuro. No vencimento, a base converge a zero (futuro igual ao à vista). Para hedge com futuros, o risco residual é o *risco de base*: a base pode variar antes do vencimento, e o hedge protege contra o nível do preço, não contra a variação da base. Hedgers com ativo distinto do contrato (por exemplo, boi de uma região contra o contrato de referência) têm risco de base maior.
+
 == Estudo de Caso Resolvido: Collar para Proteger uma Posição
 
 *Situação.* Um investidor tem *10.000 ações* a *R\$ 30,00* (R\$ 300.000) e teme uma queda nos próximos 3 meses, mas não quer vender (por razões fiscais e de longo prazo). Ele monta um *collar*: *compra uma Put de strike R\$ 28,00 por R\$ 0,90* e *vende uma Call de strike R\$ 34,00 por R\$ 0,80*. O custo líquido é de $"0,90" - "0,80" = "0,10"$ por ação (R\$ 1.000 no total).
