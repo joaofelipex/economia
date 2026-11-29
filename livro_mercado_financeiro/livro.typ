@@ -10386,26 +10386,33 @@ Resumo das principais fórmulas do livro, agrupadas por área. Em todas, as taxa
 - *Aval e fiança:* garantias pessoais de pagamento por terceiro.
 - *B3:* bolsa e infraestrutura do mercado de capitais brasileiro.
 - *Backtest:* teste de uma estratégia com dados históricos.
+- *Backwardation:* curva de preços futuros abaixo do preço à vista, típica de forte rendimento de conveniência.
+- *Bail-in:* absorção de perdas de um banco por seus próprios credores, em vez de dinheiro público (bail-out).
 - *Balança comercial:* exportações menos importações de bens.
 - *Basileia:* conjunto de padrões internacionais de capital e liquidez para bancos.
+- *BDR:* recibo, negociado na B3, de ações estrangeiras.
 - *Benchmark:* referência de comparação de desempenho.
 - *Beta:* sensibilidade de um ativo ao mercado.
-- *BDR:* recibo, negociado na B3, de ações estrangeiras.
+- *Black-Litterman:* modelo que combina retornos de equilíbrio de mercado com opiniões do gestor para gerar carteiras mais estáveis.
 - *Bolha:* preço muito acima do valor fundamental, sustentado por expectativa de revenda.
 - *Bonificação:* distribuição gratuita de novas ações.
 - *Bookbuilding:* coleta de intenções de compra para precificar uma oferta.
 - *Call:* opção de compra.
+- *Cap table:* tabela de capitalização que mostra a participação de cada sócio e investidor em uma empresa.
 - *Capex:* investimento em bens de capital.
 - *Capital de giro:* recursos para sustentar a operação do dia a dia.
+- *Carry trade:* captar em moeda de juros baixos para aplicar em moeda de juros altos, lucrando com o diferencial se a moeda não se depreciar o suficiente.
 - *CDB:* certificado de depósito bancário.
 - *CDI:* taxa média dos empréstimos interbancários de um dia.
 - *CET:* custo efetivo total do crédito.
+- *Ciclo financeiro:* prazo entre o pagamento a fornecedores e o recebimento de clientes (PMR + PME − PMP).
 - *Circuit breaker:* interrupção automática de negociações após queda ou alta forte.
 - *CMN:* Conselho Monetário Nacional.
 - *COE:* certificado de operações estruturadas.
 - *Come-cotas:* antecipação semestral de IR em fundos, por redução de cotas.
 - *Commodity:* bem padronizado, negociado globalmente.
 - *Compulsório:* depósitos que os bancos mantêm no Banco Central.
+- *Contango:* curva de preços futuros acima do preço à vista, refletindo custo de carregamento.
 - *Contango e backwardation:* futuro acima do spot; futuro abaixo do spot.
 - *Convexidade:* curvatura da relação entre preço e yield.
 - *Copom:* comitê do Banco Central que define a Selic meta.
@@ -10415,67 +10422,80 @@ Resumo das principais fórmulas do livro, agrupadas por área. Em todas, as taxa
 - *CPR:* cédula de produto rural.
 - *CRA e CRI:* certificados de recebíveis do agronegócio e imobiliários.
 - *Curva de juros:* taxas de juros por prazo.
-- *CVM:* Comissão de Valores Mobiliários.
 - *Custódia:* guarda e registro de ativos.
+- *CVM:* Comissão de Valores Mobiliários.
 - *D+2:* dois dias úteis após a negociação (liquidação de ações).
 - *Data com e data ex:* última data com direito ao provento e primeira sem direito.
 - *Debênture:* título de dívida de empresas.
+- *Delta:* sensibilidade do preço de uma opção ao preço do ativo-objeto.
 - *DI futuro:* contrato futuro de taxa de juros do CDI.
 - *Dívida líquida:* dívida bruta menos caixa.
 - *Dividendo:* parcela do lucro distribuída aos acionistas.
+- *Drag along:* direito de forçar os demais sócios a vender junto em uma venda de controle.
 - *Drawdown:* queda do pico ao vale.
 - *DRE:* demonstração do resultado do exercício.
 - *Duration:* prazo médio ponderado dos fluxos; mede a sensibilidade a juros.
 - *EBIT e EBITDA:* lucro antes de juros e impostos; antes também de depreciação e amortização.
 - *ETF:* fundo de índice negociado em bolsa.
 - *EV (valor da firma):* valor de mercado mais dívida líquida.
-- *Expected Shortfall:* perda média nos casos piores que o VaR.
+- *EWMA:* média móvel com decaimento exponencial usada para estimar volatilidade.
+- *Expected Shortfall:* perda média esperada além do VaR, também chamada de CVaR.
 - *FCL:* fluxo de caixa livre.
 - *FGC:* Fundo Garantidor de Créditos.
-- *FIDC:* fundo de investimento em direitos creditórios.
+- *FIDC:* fundo que compra direitos creditórios e emite cotas de diferentes riscos (sênior, mezanino e subordinada).
 - *FII e Fiagro:* fundos imobiliários e das cadeias agroindustriais.
 - *Free float:* parcela das ações em livre circulação.
 - *Futuro:* contrato padronizado de compra ou venda a prazo, com ajuste diário.
+- *Gama:* variação do delta de uma opção por variação do preço do ativo.
 - *Gregas:* sensibilidades do prêmio de uma opção (delta, gama, teta, vega, rô).
 - *Hedge:* operação de proteção contra variações adversas.
 - *Ibovespa:* principal índice de ações da B3.
 - *IGP-M e IPCA:* índices de preços (FGV e IBGE).
 - *Inflação:* aumento generalizado de preços.
 - *Informação privilegiada:* informação relevante ainda não pública.
+- *Interchange:* tarifa de intercâmbio paga pelo credenciador ao emissor do cartão em cada compra.
 - *IOF:* imposto sobre operações financeiras.
 - *IPO:* oferta pública inicial de ações.
 - *JCP:* juros sobre capital próprio.
 - *Juros compostos:* juros sobre o capital e sobre os juros acumulados.
 - *Lastro:* ativo que garante um título.
 - *LCA, LCI e LF:* letras de crédito do agronegócio e imobiliário; letra financeira.
+- *Lei de Okun:* relação empírica entre crescimento do PIB e variação do desemprego.
 - *Liquidez:* facilidade de converter em dinheiro sem perda relevante.
 - *Marcação a mercado:* avaliação pelo preço atual de mercado.
 - *Margem de garantia:* depósito exigido em operações com derivativos.
+- *MDR:* taxa de desconto cobrada do lojista pela aceitação de cartões.
 - *Moat:* vantagem competitiva duradoura.
-- *NCG:* necessidade de capital de giro.
+- *MOIC:* múltiplo do capital investido: distribuições divididas pelo capital chamado.
+- *NCG:* necessidade de capital de giro: contas a receber mais estoques menos fornecedores.
 - *Nocional:* valor de referência de um derivativo.
 - *OPA:* oferta pública de aquisição de ações.
-- *Open Finance:* compartilhamento de dados financeiros com consentimento.
 - *Opção:* direito de comprar (call) ou vender (put) a preço fixo.
+- *Open Finance:* compartilhamento de dados financeiros com consentimento.
+- *P/L e P/VP:* preço sobre lucro e sobre valor patrimonial.
 - *Passivo:* obrigações com terceiros.
 - *Patrimônio líquido:* diferença entre ativos e passivos.
 - *Payout:* parcela do lucro distribuída.
+- *Perda impermanente:* perda do provedor de liquidez de um pool em relação a apenas manter os ativos.
 - *PGBL e VGBL:* planos de previdência privada aberta.
 - *PIB:* valor da produção final de uma economia em um período.
 - *Pix:* sistema de pagamentos instantâneos do Banco Central.
+- *Preferência de liquidação:* direito do investidor de receber primeiro, na venda ou liquidação, o valor do aporte ou a participação convertida (o maior).
 - *Prêmio:* preço de uma opção ou de um seguro.
 - *Price e SAC:* sistemas de amortização com parcelas fixas e com amortização constante.
-- *P/L e P/VP:* preço sobre lucro e sobre valor patrimonial.
+- *Produto constante:* regra x·y = k de criadores de mercado automáticos em finanças descentralizadas.
 - *PTAX:* cotação média do dólar calculada pelo Banco Central.
 - *Put:* opção de venda.
 - *Rating:* nota de risco de crédito.
 - *Rebalanceamento:* retorno aos pesos-alvo de uma carteira.
 - *Renda fixa e renda variável:* empréstimo com regra de remuneração conhecida; participação com retorno incerto.
+- *Repasse cambial (pass-through):* parcela da depreciação cambial que chega aos preços.
 - *ROE e ROIC:* retorno sobre o patrimônio e sobre o capital investido.
 - *Selic:* taxa básica de juros da economia brasileira.
 - *Sharpe:* retorno excedente por unidade de risco.
 - *Short (venda a descoberto):* venda de ativo emprestado, apostando na queda.
 - *Spread:* diferença entre duas taxas ou entre compra e venda.
+- *Spread efetivo:* custo pago por quem executa uma ordem: duas vezes a diferença entre o preço e o ponto médio.
 - *Stop:* ordem de gatilho para limitar perdas ou realizar ganhos.
 - *Suitability:* adequação do produto ao perfil do investidor.
 - *Swap:* troca de fluxos entre duas partes.
@@ -10487,9 +10507,13 @@ Resumo das principais fórmulas do livro, agrupadas por área. Em todas, as taxa
 - *Unit:* certificado que reúne ações de uma empresa.
 - *Valor presente:* valor de um fluxo futuro descontado a uma taxa.
 - *VaR:* valor em risco.
+- *Vesting:* aquisição gradual de ações ou opções ao longo do tempo, com eventual período de carência (cliff).
+- *VET:* valor efetivo total: o que se paga por unidade de moeda, com spread, tarifas e impostos.
 - *Volatilidade:* intensidade das oscilações de preço.
 - *VPL:* valor presente líquido.
+- *VWAP:* preço médio ponderado pelo volume negociado.
 - *WACC:* custo médio ponderado de capital.
+- *Winner's curse:* tendência de o vencedor de um leilão de valor comum ter superestimado o valor e pagar demais.
 - *Yield (YTM):* taxa interna de retorno de um título mantido até o vencimento.
 - *Zero cupom:* título sem pagamentos intermediários.
 
