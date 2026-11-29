@@ -4096,6 +4096,20 @@ No cartão de crédito, o lojista recebe só depois de cerca de 30 dias. Para an
 
 O Banco Central regula os arranjos de pagamento e a *transparência* de tarifas, e há *tetos regulatórios* de intercâmbio para cartões de débito e pré-pagos; confira a norma vigente. O *Pix* é infraestrutura pública do Banco Central, com regras de segurança (limites noturnos, *Mecanismo Especial de Devolução*), e o *Open Finance* permite compartilhar dados e iniciar pagamentos com consentimento do cliente. Para o consumidor, o essencial é comparar o *custo efetivo*, evitar o *rotativo* e conferir os prazos de contestação de compras não reconhecidas.
 
+== Resolução Bancária: Cascata de Perdas, Bail-in e Bail-out
+
+=== Quem absorve a perda primeiro
+
+Quando um banco perde dinheiro, a perda é absorvida em ordem: primeiro pelo *capital principal* dos acionistas, depois pelo *capital de Nível I adicional* e pelo *Nível II*, e só então por *credores não garantidos*; os *depositantes* protegidos pelo FGC ficam por último, e o fundo cobre até o limite legal. Considere um banco (R\$ milhões) com capital principal de 100, Nível I adicional de 20, Nível II de 20 e dívida sênior não garantida de 200. Com perda de *60*, só o capital principal é atingido (sobram 40). Com perda de *130*, o capital principal (100) e o Nível I adicional (20) são zerados e o Nível II perde 10. Com perda de *200*, os três níveis de capital (140) são zerados e *60 recaem sobre credores sênior*. Isso mostra por que o *capital regulatório*, visto neste capítulo, existe: ele é o colchão que protege os credores e o contribuinte.
+
+=== Bail-out e bail-in
+
+No *bail-out*, o Estado (ou o banco central) injeta recursos para salvar o banco, transferindo o custo ao contribuinte; foi a prática dominante na crise de 2008 e motivou o debate sobre *too big to fail* (grande demais para quebrar). No *bail-in*, os próprios credores do banco absorvem as perdas, por redução do valor ou conversão em capital de títulos previamente definidos, para preservar a continuidade de funções críticas sem usar dinheiro público. Os regimes de *resolução bancária* buscam essa lógica: planos de resolução, requerimentos de capacidade de absorção de perdas e instrumentos como a *intervenção*, a *liquidação extrajudicial* e o *regime de administração especial temporária (RAET)*, aplicáveis no Brasil a instituições em dificuldade. As regras de aplicação e de proteção ao depositante evoluem; confira a regulamentação vigente do Banco Central e do CMN.
+
+=== O que o investidor precisa lembrar
+
+Instrumentos de capital (como *letras financeiras subordinadas* e títulos perpétuos) pagam mais justamente porque *absorvem perdas antes* dos demais credores e *não são cobertos pelo FGC*. Quem compra esses papéis assume risco comparável ao de ações em cenários extremos. A comparação correta é entre o *retorno adicional* e a *posição na cascata*, e não apenas entre taxas.
+
 == Estudo de Caso Resolvido: Precificando um Empréstimo a uma Empresa
 
 *Situação.* Um banco avalia um empréstimo de *R\$ 500.000 por 24 meses* a uma pequena empresa, com garantia de recebíveis. *Custo de captação:* CDI de 13,65% ao ano. *Perda esperada anual:* PD de 3% e LGD de 45% (garantia de recebíveis), logo $"EL" = "1,35"\%$. *Custos operacionais:* 1,5%. *Margem desejada:* 2,0%.
