@@ -325,6 +325,20 @@ Quem investe em commodities por meio de futuros precisa *rolar* os contratos. Em
 
 Finanças sustentáveis dependem de *dados comparáveis*: padrões internacionais de divulgação (como os do *ISSB*, IFRS S1 e S2) e *taxonomias* que definem o que é "verde" estão em implantação em vários países, inclusive no Brasil, com prazos e obrigações que mudam; confira a regulamentação da CVM e do Banco Central. O risco para o investidor é o *greenwashing*: rótulo sustentável sem lastro. Perguntas úteis: qual é a *métrica*? Quem *verifica*? O que acontece se a *meta* não for cumprida (como nos títulos vinculados a metas)?
 
+== Ganho de Capital na Venda de Imóvel e a Isenção por Reinvestimento
+
+=== O ganho de capital
+
+Ao vender um imóvel por mais do que o *custo de aquisição* declarado (acrescido de benfeitorias e de custos de aquisição documentados), a pessoa física apura *ganho de capital*, sujeito ao imposto de renda. Considere um imóvel comprado por R\$ 500.000 e vendido por R\$ 800.000: o ganho é de R\$ 300.000 e, a uma alíquota de 15% (primeira faixa; confira as faixas e o tratamento vigentes), o imposto é de *R\$ 45.000*. O imposto deve ser pago por *DARF* no mês seguinte ao recebimento, e a operação é informada na declaração anual. Há regras de *redução do ganho* para imóveis adquiridos há muitos anos (fatores de redução aplicados ao ganho, conforme o art. 40 da Lei 11.196/2005) e outras isenções específicas; o art. 40 e suas fórmulas devem ser conferidos no texto vigente.
+
+=== Isenção por reinvestimento em imóvel residencial
+
+O *art. 39 da Lei 11.196/2005*, conferido no texto consolidado da Câmara dos Deputados nesta sessão, isenta o ganho de capital da pessoa física residente no País na venda de imóveis residenciais, *desde que o produto da venda seja aplicado na compra de imóveis residenciais no País em até 180 dias* contados da celebração do contrato. Em caso de venda de mais de um imóvel, o prazo conta da primeira operação (§ 1º). A *aplicação parcial* implica *tributação proporcional* à parcela não aplicada (§ 2º), e a inobservância cobra o imposto com juros e multa (§ 4º). O benefício só pode ser usado *uma vez a cada cinco anos* (§ 5º). No exemplo, se o produto de R\$ 800.000 for *integralmente* reinvestido em imóvel residencial, o imposto é *zero*; se forem reinvestidos *R\$ 600.000* (75%), tributa-se a parcela *não aplicada* (25%) do ganho, isto é, R\$ 75.000, e o imposto a 15% é de *R\$ 11.250*; se forem reinvestidos *R\$ 400.000* (50%), tributa-se R\$ 150.000 e o imposto é de *R\$ 22.500*.
+
+=== Cuidados
+
+O prazo de 180 dias conta da *assinatura do contrato*, e não do recebimento; o imóvel adquirido deve ser *residencial* e *no País*; *financiamentos* e *consórcios* exigem atenção ao que se considera aplicação; e a documentação (contratos, escrituras, pagamentos) deve ser guardada. Como a norma pode ter sido alterada e há projetos em tramitação para mudar prazos, *confira a versão vigente* e, nos casos de valor alto, consulte um contador.
+
 == Estudo de Caso Resolvido: FII de Papel ou de Tijolo?
 
 *Situação.* Um investidor compara dois FIIs. *FII A (papel):* cota de R\$ 100, rendimento de R\$ 1,10 por mês, *P/VP de 0,98*, carteira de CRIs atrelados ao CDI. *FII B (tijolo):* cota de R\$ 100, rendimento de R\$ 0,70 por mês, *P/VP de 0,85*, vacância de 12% em lajes corporativas.
