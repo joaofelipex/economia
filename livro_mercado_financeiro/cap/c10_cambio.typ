@@ -286,6 +286,11 @@ A *paridade descoberta* afirma que, sem arbitragem de risco, o diferencial de ju
 
 Depois de uma desvalorização, o saldo comercial pode piorar antes de melhorar (*curva J*): os preços sobem de imediato, mas as quantidades demoram a se ajustar. A *condição de Marshall-Lerner* diz que a desvalorização melhora o saldo comercial no longo prazo se a soma das elasticidades-preço das exportações e das importações, em módulo, for maior que 1. Por isso o câmbio sozinho nem sempre corrige déficits externos.
 
+== Exercícios Complementares: Repasse e Carry
+
+1. Com repasse cambial de 0,3 e depreciação de 15%, qual o efeito sobre a inflação? *Resposta:* cerca de $0,3 times 15% = 4,5$ pontos percentuais.
+2. Com juros de 14,75% no Brasil e 4,5% nos Estados Unidos, qual o retorno do carry em reais se a moeda se desvalorizar 3%? *Resposta:* $1,1475 / (1,045 times 1,03) - 1 approx 6,6%$.
+
 == Estudo de Caso Resolvido: Hedge de um Exportador de Café
 
 *Situação.* Um exportador receberá *US\$ 2 milhões em 6 meses*. O dólar está a *R\$ 5,00*; juros de 13,7% (reais) e 4,5% (dólares) ao ano.

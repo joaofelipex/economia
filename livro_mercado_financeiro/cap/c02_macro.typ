@@ -349,6 +349,10 @@ A *lei de Okun* relaciona atividade e desemprego: quando o PIB cresce acima do p
 
 Quando o juro de curto prazo chega perto de zero, os bancos centrais usam instrumentos adicionais: a *flexibilização quantitativa* (compra de títulos em larga escala para reduzir juros longos e injetar liquidez), a *comunicação sobre o juro futuro* (*forward guidance*) e, em casos extremos, juros negativos. Esses instrumentos foram usados após a crise de 2008 e na pandemia. Efeitos colaterais incluem *alta dos preços de ativos*, *desigualdade* e dificuldade de *normalizar* o balanço do banco central. Em economias emergentes com juros reais altos, como o Brasil, o debate é outro: a transmissão do juro ao crédito e o prêmio de risco fiscal.
 
+== Exercícios Complementares: Dívida Pública
+
+1. Com dívida de 60% do PIB, juro real de 5% e crescimento de 2%, qual o superávit primário que estabiliza a dívida? E qual a dívida em 5 anos sem superávit? *Resposta:* $"pb"^* = 60 times 0,03 / 1,02 approx 1,76%$ do PIB; sem superávit, a dívida chega a cerca de *69,4%* do PIB em 5 anos.
+
 == Estudo de Caso Resolvido: Lendo uma Decisão do Copom
 
 *Situação.* O IPCA acumulado em 12 meses é de 5,5%, a meta é de 3% (teto da banda de 4,5%), as expectativas do Focus para os próximos 12 meses estão em 4,8% e a Selic está em 15%. O hiato do produto é próximo de zero.

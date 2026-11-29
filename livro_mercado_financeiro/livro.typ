@@ -974,6 +974,10 @@ A *lei de Okun* relaciona atividade e desemprego: quando o PIB cresce acima do p
 
 Quando o juro de curto prazo chega perto de zero, os bancos centrais usam instrumentos adicionais: a *flexibilização quantitativa* (compra de títulos em larga escala para reduzir juros longos e injetar liquidez), a *comunicação sobre o juro futuro* (*forward guidance*) e, em casos extremos, juros negativos. Esses instrumentos foram usados após a crise de 2008 e na pandemia. Efeitos colaterais incluem *alta dos preços de ativos*, *desigualdade* e dificuldade de *normalizar* o balanço do banco central. Em economias emergentes com juros reais altos, como o Brasil, o debate é outro: a transmissão do juro ao crédito e o prêmio de risco fiscal.
 
+== Exercícios Complementares: Dívida Pública
+
+1. Com dívida de 60% do PIB, juro real de 5% e crescimento de 2%, qual o superávit primário que estabiliza a dívida? E qual a dívida em 5 anos sem superávit? *Resposta:* $"pb"^* = 60 times "0,03" / "1,02" approx "1,76"%$ do PIB; sem superávit, a dívida chega a cerca de *69,4%* do PIB em 5 anos.
+
 == Estudo de Caso Resolvido: Lendo uma Decisão do Copom
 
 *Situação.* O IPCA acumulado em 12 meses é de 5,5%, a meta é de 3% (teto da banda de 4,5%), as expectativas do Focus para os próximos 12 meses estão em 4,8% e a Selic está em 15%. O hiato do produto é próximo de zero.
@@ -2457,6 +2461,10 @@ A LFT ("Tesouro Selic") tem *VNA* corrigido pela taxa Selic desde 1º/7/2000 (ba
 
 Para comparar títulos, compare *taxa* (prefixada ou real), *indexador*, *fluxo de cupons* e *duration*. Quanto maior a duration, maior o impacto do juro de mercado no preço; a LFT tem duration próxima de zero, a LTN e a NTN-F têm duration até o vencimento (ou menor, no caso do cupom) e a NTN-B tem sensibilidade à taxa real. Os valores de VNA aqui são ilustrativos e *não* correspondem a nenhuma data específica; consulte as cotações e o VNA no site do Tesouro Nacional ou da ANBIMA.
 
+== Exercícios Complementares: Preço de Títulos Públicos
+
+1. Qual o PU de uma LTN de R\$ 1.000 com 378 dias úteis até o vencimento e taxa de 13% ao ano? *Resposta:* $1.000 / "1,13"^(378/252) approx "R$" "832,50"$.
+
 == Estudo de Caso Resolvido: Escada de Títulos IPCA+
 
 *Situação.* Um investidor de 40 anos tem *R\$ 300.000* e três objetivos de longo prazo: uma meta em 4 anos (entrada de imóvel), outra em 9 anos (educação dos filhos) e outra em 14 anos (aposentadoria antecipada). Ele monta uma *escada* de três zeros cupons IPCA+ (valores em *poder de compra de hoje*, isto é, descontando só a inflação), comprando *R\$ 100.000 de valor presente* em cada vencimento: 4 anos a IPCA + 7,2%; 9 anos a IPCA + 7,4%; 14 anos a IPCA + 7,5%.
@@ -3702,6 +3710,10 @@ O vendedor de opção recebe o *decaimento temporal* (theta): se o ativo não se
 
 A *base* é a diferença entre o preço à vista e o futuro. No vencimento, a base converge a zero (futuro igual ao à vista). Para hedge com futuros, o risco residual é o *risco de base*: a base pode variar antes do vencimento, e o hedge protege contra o nível do preço, não contra a variação da base. Hedgers com ativo distinto do contrato (por exemplo, boi de uma região contra o contrato de referência) têm risco de base maior.
 
+== Exercícios Complementares: Delta-Hedge
+
+1. Um operador vendeu 500 calls de delta 0,55. Quantas ações deve comprar para ficar delta-neutro? *Resposta:* $500 times "0,55" = 275$ ações. Se o gama for positivo para quem comprou a opção, o vendedor é *vendido em gama* e perde em movimentos grandes.
+
 == Estudo de Caso Resolvido: Collar para Proteger uma Posição
 
 *Situação.* Um investidor tem *10.000 ações* a *R\$ 30,00* (R\$ 300.000) e teme uma queda nos próximos 3 meses, mas não quer vender (por razões fiscais e de longo prazo). Ele monta um *collar*: *compra uma Put de strike R\$ 28,00 por R\$ 0,90* e *vende uma Call de strike R\$ 34,00 por R\$ 0,80*. O custo líquido é de $"0,90" - "0,80" = "0,10"$ por ação (R\$ 1.000 no total).
@@ -4403,6 +4415,11 @@ A *paridade descoberta* afirma que, sem arbitragem de risco, o diferencial de ju
 === Elasticidades e a curva J
 
 Depois de uma desvalorização, o saldo comercial pode piorar antes de melhorar (*curva J*): os preços sobem de imediato, mas as quantidades demoram a se ajustar. A *condição de Marshall-Lerner* diz que a desvalorização melhora o saldo comercial no longo prazo se a soma das elasticidades-preço das exportações e das importações, em módulo, for maior que 1. Por isso o câmbio sozinho nem sempre corrige déficits externos.
+
+== Exercícios Complementares: Repasse e Carry
+
+1. Com repasse cambial de 0,3 e depreciação de 15%, qual o efeito sobre a inflação? *Resposta:* cerca de $"0,3" times 15% = "4,5"$ pontos percentuais.
+2. Com juros de 14,75% no Brasil e 4,5% nos Estados Unidos, qual o retorno do carry em reais se a moeda se desvalorizar 3%? *Resposta:* $"1,1475" / ("1,045" times "1,03") - 1 approx "6,6"%$.
 
 == Estudo de Caso Resolvido: Hedge de um Exportador de Café
 
@@ -5868,6 +5885,10 @@ O *F-Score* de Piotroski (2000) soma nove critérios binários (1 ponto cada) pa
 
 A estrutura de custos fixos e variáveis determina quanto o lucro responde a mudanças na receita. O *grau de alavancagem operacional* é $ "GAO" = "Margem de contribuição" / "EBIT" $. Com receita de R\$ 1.000, custos variáveis de R\$ 600 e custos fixos de R\$ 250, a margem de contribuição é de R\$ 400 (40%), o EBIT é de R\$ 150 e $"GAO" = 400/150 = "2,67"$. Um aumento de 10% na receita eleva o EBIT em 26,7% (de R\$ 150 para R\$ 190), e uma queda de 10% o reduz na mesma proporção (para R\$ 110). O *ponto de equilíbrio contábil* é $ "Receita de equilíbrio" = "Custos fixos" / "Margem de contribuição (%)" = 250 / "0,40" = 625 $. Empresas com muitos custos fixos (aviação, siderurgia, infraestrutura) têm alavancagem operacional alta: lucram muito na alta e sofrem na queda. Somada à alavancagem *financeira* (dívida), a alavancagem total multiplica a volatilidade do lucro por ação.
 
+== Exercícios Complementares: Alavancagem Operacional
+
+1. Uma empresa tem receita de R\$ 800, custos variáveis de R\$ 480 e custos fixos de R\$ 200. Calcule a margem de contribuição, o EBIT, o GAO e a receita de equilíbrio. Qual o efeito de +10% na receita sobre o EBIT? *Resposta:* margem de contribuição $= 320$ (40%); EBIT $= 120$; GAO $= 320/120 = "2,67"$; receita de equilíbrio $= 200 / "0,4" = 500$; com +10% na receita o EBIT sobe 26,7% (de 120 para 152).
+
 == Estudo de Caso Resolvido: Sinais de Alerta na Beta S.A.
 
 *Situação.* A Beta S.A. reportou no ano 1: receita de R\$ 1.000, lucro líquido de R\$ 80, contas a receber de R\$ 150 e fluxo de caixa operacional (FCO) de R\$ 90. No ano 2: receita de R\$ 1.100 (+10%), lucro líquido de R\$ 95 (+19%), contas a receber de R\$ 210 (+40%) e FCO de R\$ 20.
@@ -6248,6 +6269,11 @@ Considere um banco (R\$ milhões) com margem financeira de 80, receitas de servi
 === Exemplo de leitura: varejo
 
 Se as vendas totais de um varejista subiram 6% em termos nominais e a inflação foi de 4%, o crescimento real foi de apenas $"1,06"/"1,04" - 1 = "1,9"%$. Se parte desse aumento veio de *lojas novas*, as *vendas mesmas lojas (SSS)* cresceram ainda menos em termos reais. A análise deve separar o crescimento *orgânico* (mesmas lojas) do crescimento por *expansão* e acompanhar o retorno das lojas novas sobre o capital investido.
+
+== Exercícios Complementares: ROIC e Setores
+
+1. Uma empresa tem EBIT de R\$ 300, alíquota de 34%, capital investido de R\$ 2.000 e WACC de 9%. Calcule o NOPAT, o ROIC e o lucro econômico. *Resposta:* NOPAT $= 300 times "0,66" = 198$; ROIC $= "9,9"%$; lucro econômico $= 198 - "0,09" times 2.000 = 18$ (cria valor, pois o ROIC supera o WACC).
+2. Um banco tem ROE de 10%, custo de capital próprio de 14% e crescimento de 4%. Qual o P/VP justificado? *Resposta:* $(10 - 4) / (14 - 4) = "0,6"$.
 
 == Estudo de Caso Resolvido: Cenários e Valor Esperado
 
@@ -6924,6 +6950,11 @@ Retornos reais têm assimetria e curtose em excesso. A expansão de Cornish-Fish
 
 Entre os riscos controláveis, o custo é o único certo. Um aporte de R\$ 100.000 com retorno bruto de 8% ao ano por 20 anos chega a R\$ 466.096. Com taxa total de 0,5% ao ano, o retorno líquido de 7,5% leva a *R\$ 424.785*; com 2% ao ano, o líquido de 6% leva a *R\$ 320.714*: a diferença de 1,5 ponto percentual de taxa consome cerca de *R\$ 104 mil* (24,5% do valor final do cenário de 0,5%), muito além do que a linearidade intuitiva sugere, pelo efeito composto. A comparação vale também em fundos de gestão ativa: o gestor precisa superar o benchmark pelo custo total (taxa de administração, performance e custos de transação) apenas para empatar.
 
+== Exercícios Complementares: Cauda e Custos
+
+1. Uma carteira de R\$ 2.000.000 tem desvio diário de 1,5%. Calcule o VaR de 95% de 1 dia e o Expected Shortfall de 95%, supondo normalidade. *Resposta:* VaR $= "1,645" times "1,5"% times 2.000.000 approx "R$" 49.346$; ES $approx "R$" 61.881$ (o ES é maior, porque mede a perda média além do VaR).
+2. Um investidor aplica R\$ 50.000 por 15 anos com retorno bruto de 9% ao ano. Compare o valor final com taxa total de 1,0% e de 0,3% ao ano. *Resposta:* $50.000 times "1,08"^15 approx "R$" 158.608$ contra $50.000 times "1,087"^15 approx "R$" 174.748$: diferença de cerca de *R\$ 16.140* a favor da taxa menor.
+
 == Estudo de Caso Resolvido: VaR e Estresse de uma Carteira
 
 *Situação.* Carteira de *R\$ 2.000.000*: 60% em ações (volatilidade anual de 22%) e 40% em prefixados (volatilidade anual de 6%, duration de 4 anos), correlação de 0,1.
@@ -7282,6 +7313,10 @@ Ações com volatilidade de 20% e renda fixa de 8%, correlação de 0,30, pesos 
 === Limites
 
 O resultado depende de $delta$, $tau$, $Omega$ e da qualidade das estimativas de $Sigma$; o modelo organiza as opiniões, mas *não* as torna corretas. Na prática, usa-se com restrições (sem vendas a descoberto, limites por classe) e com testes de estresse. Os parâmetros e os números do exemplo são ilustrativos.
+
+== Exercícios Complementares: Risk Parity
+
+1. Duas classes têm volatilidades de 15% e 5% e correlação zero. Quais os pesos de risk parity e a volatilidade da carteira? *Resposta:* pesos inversos às volatilidades: *25% e 75%*; volatilidade $= sqrt(("0,25" times "0,15")^2 + ("0,75" times "0,05")^2) = "5,3"%$, com 50% do risco em cada classe.
 
 == Estudo de Caso Resolvido: O Valor do Rebalanceamento
 
@@ -8713,6 +8748,10 @@ Muitos orçamentos falham porque ignoram despesas anuais: IPVA, IPTU, matrícula
 === 13º salário, férias e renda extra
 
 Ao receber 13º salário, abono de férias, restituição de imposto ou bônus, a decisão consciente supera o gasto por impulso: uma regra simples é *destinar uma parte a dívidas caras, uma parte à reserva e às metas e uma parte ao consumo planejado*. Dívidas de cartão rotativo e cheque especial, com juros muito acima de qualquer aplicação, têm prioridade. Como a regra de tributação do 13º salário difere da tributação mensal (exclusiva na fonte), confira a regra vigente no cálculo do líquido que entra no orçamento.
+
+== Exercícios Complementares: Aporte para uma Meta
+
+1. Quanto poupar por mês para ter R\$ 1.500.000 (valores de hoje) em 25 anos, com retorno real de 0,5% ao mês? *Resposta:* $"PMT" = 1.500.000 times "0,005" / ("1,005"^300 - 1) approx "R$" "2.164,52"$ por mês.
 
 == Estudo de Caso Resolvido: Um Casal de 35 Anos
 

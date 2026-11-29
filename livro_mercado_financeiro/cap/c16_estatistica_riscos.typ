@@ -304,6 +304,11 @@ Retornos reais têm assimetria e curtose em excesso. A expansão de Cornish-Fish
 
 Entre os riscos controláveis, o custo é o único certo. Um aporte de R\$ 100.000 com retorno bruto de 8% ao ano por 20 anos chega a R\$ 466.096. Com taxa total de 0,5% ao ano, o retorno líquido de 7,5% leva a *R\$ 424.785*; com 2% ao ano, o líquido de 6% leva a *R\$ 320.714*: a diferença de 1,5 ponto percentual de taxa consome cerca de *R\$ 104 mil* (24,5% do valor final do cenário de 0,5%), muito além do que a linearidade intuitiva sugere, pelo efeito composto. A comparação vale também em fundos de gestão ativa: o gestor precisa superar o benchmark pelo custo total (taxa de administração, performance e custos de transação) apenas para empatar.
 
+== Exercícios Complementares: Cauda e Custos
+
+1. Uma carteira de R\$ 2.000.000 tem desvio diário de 1,5%. Calcule o VaR de 95% de 1 dia e o Expected Shortfall de 95%, supondo normalidade. *Resposta:* VaR $= 1,645 times 1,5% times 2.000.000 approx "R\$" 49.346$; ES $approx "R\$" 61.881$ (o ES é maior, porque mede a perda média além do VaR).
+2. Um investidor aplica R\$ 50.000 por 15 anos com retorno bruto de 9% ao ano. Compare o valor final com taxa total de 1,0% e de 0,3% ao ano. *Resposta:* $50.000 times 1,08^15 approx "R\$" 158.608$ contra $50.000 times 1,087^15 approx "R\$" 174.748$: diferença de cerca de *R\$ 16.140* a favor da taxa menor.
+
 == Estudo de Caso Resolvido: VaR e Estresse de uma Carteira
 
 *Situação.* Carteira de *R\$ 2.000.000*: 60% em ações (volatilidade anual de 22%) e 40% em prefixados (volatilidade anual de 6%, duration de 4 anos), correlação de 0,1.

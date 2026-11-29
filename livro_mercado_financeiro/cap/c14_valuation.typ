@@ -347,6 +347,11 @@ Considere um banco (R\$ milhões) com margem financeira de 80, receitas de servi
 
 Se as vendas totais de um varejista subiram 6% em termos nominais e a inflação foi de 4%, o crescimento real foi de apenas $1,06/1,04 - 1 = 1,9%$. Se parte desse aumento veio de *lojas novas*, as *vendas mesmas lojas (SSS)* cresceram ainda menos em termos reais. A análise deve separar o crescimento *orgânico* (mesmas lojas) do crescimento por *expansão* e acompanhar o retorno das lojas novas sobre o capital investido.
 
+== Exercícios Complementares: ROIC e Setores
+
+1. Uma empresa tem EBIT de R\$ 300, alíquota de 34%, capital investido de R\$ 2.000 e WACC de 9%. Calcule o NOPAT, o ROIC e o lucro econômico. *Resposta:* NOPAT $= 300 times 0,66 = 198$; ROIC $= 9,9%$; lucro econômico $= 198 - 0,09 times 2.000 = 18$ (cria valor, pois o ROIC supera o WACC).
+2. Um banco tem ROE de 10%, custo de capital próprio de 14% e crescimento de 4%. Qual o P/VP justificado? *Resposta:* $(10 - 4) / (14 - 4) = 0,6$.
+
 == Estudo de Caso Resolvido: Cenários e Valor Esperado
 
 *Situação.* Para a Alfa (dívida líquida de R\$ 300 milhões, 100 milhões de ações), três cenários de FCD: *pessimista* (fluxos de 90, 95 e 100; WACC de 13%; $g = 2\%$), *base* (100, 110 e 120; 12%; 3%) e *otimista* (110, 125 e 140; 11%; 4%).

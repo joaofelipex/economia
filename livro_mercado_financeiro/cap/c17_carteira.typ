@@ -325,6 +325,10 @@ Ações com volatilidade de 20% e renda fixa de 8%, correlação de 0,30, pesos 
 
 O resultado depende de $delta$, $tau$, $Omega$ e da qualidade das estimativas de $Sigma$; o modelo organiza as opiniões, mas *não* as torna corretas. Na prática, usa-se com restrições (sem vendas a descoberto, limites por classe) e com testes de estresse. Os parâmetros e os números do exemplo são ilustrativos.
 
+== Exercícios Complementares: Risk Parity
+
+1. Duas classes têm volatilidades de 15% e 5% e correlação zero. Quais os pesos de risk parity e a volatilidade da carteira? *Resposta:* pesos inversos às volatilidades: *25% e 75%*; volatilidade $= sqrt((0,25 times 0,15)^2 + (0,75 times 0,05)^2) = 5,3%$, com 50% do risco em cada classe.
+
 == Estudo de Caso Resolvido: O Valor do Rebalanceamento
 
 *Situação.* Um investidor monta, em 1º de janeiro, uma carteira de *R\$ 100* com *60% em ações* e *40% em renda fixa*. Nos três anos seguintes, as ações rendem *+30%*, *−20%* e *+10%* e a renda fixa rende *5%*, *8%* e *10%* (valores hipotéticos). Ele compara duas políticas: *não rebalancear* e *rebalancear no fim de cada ano para 60/40*.

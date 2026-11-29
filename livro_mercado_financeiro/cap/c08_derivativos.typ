@@ -399,6 +399,10 @@ O vendedor de opção recebe o *decaimento temporal* (theta): se o ativo não se
 
 A *base* é a diferença entre o preço à vista e o futuro. No vencimento, a base converge a zero (futuro igual ao à vista). Para hedge com futuros, o risco residual é o *risco de base*: a base pode variar antes do vencimento, e o hedge protege contra o nível do preço, não contra a variação da base. Hedgers com ativo distinto do contrato (por exemplo, boi de uma região contra o contrato de referência) têm risco de base maior.
 
+== Exercícios Complementares: Delta-Hedge
+
+1. Um operador vendeu 500 calls de delta 0,55. Quantas ações deve comprar para ficar delta-neutro? *Resposta:* $500 times 0,55 = 275$ ações. Se o gama for positivo para quem comprou a opção, o vendedor é *vendido em gama* e perde em movimentos grandes.
+
 == Estudo de Caso Resolvido: Collar para Proteger uma Posição
 
 *Situação.* Um investidor tem *10.000 ações* a *R\$ 30,00* (R\$ 300.000) e teme uma queda nos próximos 3 meses, mas não quer vender (por razões fiscais e de longo prazo). Ele monta um *collar*: *compra uma Put de strike R\$ 28,00 por R\$ 0,90* e *vende uma Call de strike R\$ 34,00 por R\$ 0,80*. O custo líquido é de $0,90 - 0,80 = 0,10$ por ação (R\$ 1.000 no total).

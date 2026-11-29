@@ -391,6 +391,10 @@ O *F-Score* de Piotroski (2000) soma nove critérios binários (1 ponto cada) pa
 
 A estrutura de custos fixos e variáveis determina quanto o lucro responde a mudanças na receita. O *grau de alavancagem operacional* é $ "GAO" = "Margem de contribuição" / "EBIT" $. Com receita de R\$ 1.000, custos variáveis de R\$ 600 e custos fixos de R\$ 250, a margem de contribuição é de R\$ 400 (40%), o EBIT é de R\$ 150 e $"GAO" = 400/150 = 2,67$. Um aumento de 10% na receita eleva o EBIT em 26,7% (de R\$ 150 para R\$ 190), e uma queda de 10% o reduz na mesma proporção (para R\$ 110). O *ponto de equilíbrio contábil* é $ "Receita de equilíbrio" = "Custos fixos" / "Margem de contribuição (%)" = 250 / 0,40 = 625 $. Empresas com muitos custos fixos (aviação, siderurgia, infraestrutura) têm alavancagem operacional alta: lucram muito na alta e sofrem na queda. Somada à alavancagem *financeira* (dívida), a alavancagem total multiplica a volatilidade do lucro por ação.
 
+== Exercícios Complementares: Alavancagem Operacional
+
+1. Uma empresa tem receita de R\$ 800, custos variáveis de R\$ 480 e custos fixos de R\$ 200. Calcule a margem de contribuição, o EBIT, o GAO e a receita de equilíbrio. Qual o efeito de +10% na receita sobre o EBIT? *Resposta:* margem de contribuição $= 320$ (40%); EBIT $= 120$; GAO $= 320/120 = 2,67$; receita de equilíbrio $= 200 / 0,4 = 500$; com +10% na receita o EBIT sobe 26,7% (de 120 para 152).
+
 == Estudo de Caso Resolvido: Sinais de Alerta na Beta S.A.
 
 *Situação.* A Beta S.A. reportou no ano 1: receita de R\$ 1.000, lucro líquido de R\$ 80, contas a receber de R\$ 150 e fluxo de caixa operacional (FCO) de R\$ 90. No ano 2: receita de R\$ 1.100 (+10%), lucro líquido de R\$ 95 (+19%), contas a receber de R\$ 210 (+40%) e FCO de R\$ 20.

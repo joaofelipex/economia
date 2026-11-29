@@ -308,6 +308,10 @@ Muitos orçamentos falham porque ignoram despesas anuais: IPVA, IPTU, matrícula
 
 Ao receber 13º salário, abono de férias, restituição de imposto ou bônus, a decisão consciente supera o gasto por impulso: uma regra simples é *destinar uma parte a dívidas caras, uma parte à reserva e às metas e uma parte ao consumo planejado*. Dívidas de cartão rotativo e cheque especial, com juros muito acima de qualquer aplicação, têm prioridade. Como a regra de tributação do 13º salário difere da tributação mensal (exclusiva na fonte), confira a regra vigente no cálculo do líquido que entra no orçamento.
 
+== Exercícios Complementares: Aporte para uma Meta
+
+1. Quanto poupar por mês para ter R\$ 1.500.000 (valores de hoje) em 25 anos, com retorno real de 0,5% ao mês? *Resposta:* $"PMT" = 1.500.000 times 0,005 / (1,005^300 - 1) approx "R\$" 2.164,52$ por mês.
+
 == Estudo de Caso Resolvido: Um Casal de 35 Anos
 
 *Situação.* Um casal de 35 anos tem renda líquida de *R\$ 12.000*, despesas de *R\$ 7.500*, dívida de cartão de *R\$ 6.000* (14% ao mês), reserva de *R\$ 15.000* e meta de aposentar-se aos 65 anos com renda de *R\$ 6.000 por mês* em valores de hoje (retorno real de 4% ao ano).

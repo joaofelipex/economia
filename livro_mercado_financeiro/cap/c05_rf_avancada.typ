@@ -309,6 +309,10 @@ A LFT ("Tesouro Selic") tem *VNA* corrigido pela taxa Selic desde 1º/7/2000 (ba
 
 Para comparar títulos, compare *taxa* (prefixada ou real), *indexador*, *fluxo de cupons* e *duration*. Quanto maior a duration, maior o impacto do juro de mercado no preço; a LFT tem duration próxima de zero, a LTN e a NTN-F têm duration até o vencimento (ou menor, no caso do cupom) e a NTN-B tem sensibilidade à taxa real. Os valores de VNA aqui são ilustrativos e *não* correspondem a nenhuma data específica; consulte as cotações e o VNA no site do Tesouro Nacional ou da ANBIMA.
 
+== Exercícios Complementares: Preço de Títulos Públicos
+
+1. Qual o PU de uma LTN de R\$ 1.000 com 378 dias úteis até o vencimento e taxa de 13% ao ano? *Resposta:* $1.000 / 1,13^(378/252) approx "R\$" 832,50$.
+
 == Estudo de Caso Resolvido: Escada de Títulos IPCA+
 
 *Situação.* Um investidor de 40 anos tem *R\$ 300.000* e três objetivos de longo prazo: uma meta em 4 anos (entrada de imóvel), outra em 9 anos (educação dos filhos) e outra em 14 anos (aposentadoria antecipada). Ele monta uma *escada* de três zeros cupons IPCA+ (valores em *poder de compra de hoje*, isto é, descontando só a inflação), comprando *R\$ 100.000 de valor presente* em cada vencimento: 4 anos a IPCA + 7,2%; 9 anos a IPCA + 7,4%; 14 anos a IPCA + 7,5%.
