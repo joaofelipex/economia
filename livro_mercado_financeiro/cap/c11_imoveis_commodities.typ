@@ -307,6 +307,24 @@ Hipóteses (ilustrativas): imóvel de R\$ 600.000; custos de compra (ITBI, escri
 
 Comprar vence quando os *juros reais são baixos*, o *yield de aluguel é alto* em relação ao retorno financeiro, a *valorização é elevada* ou o proprietário *mora por muitos anos* (diluindo os custos de transação). Há também *fatores não financeiros*: estabilidade, personalização, proteção contra reajustes e a poupança forçada. A principal armadilha é *ignorar o custo de oportunidade* (a entrada e as parcelas poderiam render juros) e os *custos de manutenção e de transação*. Com financiamento, entram ainda os juros e o seguro (o CET), e o risco de alavancagem (queda de preço com dívida). O resultado muda muito com as hipóteses: refaça a conta com os seus números.
 
+== Custo de Carregamento, Contango e Backwardation em Números
+
+=== O preço a termo de uma commodity
+
+O preço futuro de uma commodity decorre do *custo de carregamento* (cost of carry): comprar hoje e guardar até o vencimento custa *juros* ($r$) e *armazenagem e seguro* ($u$), mas pode render um *rendimento de conveniência* ($y$) de ter o bem disponível (por exemplo, para produção). Em capitalização contínua, $ F = S e^((r + u - y) T) $. Para o *ouro*, que não tem rendimento de conveniência relevante, com preço à vista de US\$ 2.000 por onça, juros de 4,5%, armazenagem de 0,5% e prazo de 6 meses: $F = 2.000 e^(0,05 times 0,5) = "US\$" 2.050,6$, um prêmio de cerca de *2,5%* sobre o preço à vista. Esse preço é o que impede a arbitragem: se o futuro estivesse muito acima, compraria-se à vista e vendia-se o futuro até o preço convergir.
+
+=== Contango e backwardation
+
+Quando $F > S$ a curva está em *contango*: o futuro custa mais que o à vista, como no ouro acima. Quando $F < S$ está em *backwardation*, típico de bens com forte rendimento de conveniência, como petróleo em momentos de escassez. Para o petróleo com $S$ = US\$ 80, $r$ = 4,5%, $u$ = 3%, $y$ = 12% e prazo de 6 meses: $F = 80 e^((0,045 + 0,03 - 0,12) times 0,5) = "US\$" 78,2$, abaixo do à vista, em *backwardation*. O ponto de equilíbrio é $y = r + u = 7,5%$: acima disso a curva é invertida; abaixo, em contango.
+
+=== Efeito sobre o investidor (roll yield)
+
+Quem investe em commodities por meio de futuros precisa *rolar* os contratos. Em contango, comprar o contrato mais caro e vê-lo convergir ao preço à vista gera *perda de rolagem*: com à vista de US\$ 80 e futuro de US\$ 82, rolar custa cerca de $82/80 - 1 = 2,5%$ por ciclo, o que corrói o retorno mesmo se o preço à vista ficar parado. Em backwardation, a rolagem rende ganho. Por isso fundos e ETFs de commodities podem ter retorno bem diferente do preço à vista da mercadoria, e a escolha entre produto físico, futuros e ações de produtores deve considerar a estrutura a termo.
+
+=== Padrões de sustentabilidade e o risco de rótulos
+
+Finanças sustentáveis dependem de *dados comparáveis*: padrões internacionais de divulgação (como os do *ISSB*, IFRS S1 e S2) e *taxonomias* que definem o que é "verde" estão em implantação em vários países, inclusive no Brasil, com prazos e obrigações que mudam; confira a regulamentação da CVM e do Banco Central. O risco para o investidor é o *greenwashing*: rótulo sustentável sem lastro. Perguntas úteis: qual é a *métrica*? Quem *verifica*? O que acontece se a *meta* não for cumprida (como nos títulos vinculados a metas)?
+
 == Estudo de Caso Resolvido: FII de Papel ou de Tijolo?
 
 *Situação.* Um investidor compara dois FIIs. *FII A (papel):* cota de R\$ 100, rendimento de R\$ 1,10 por mês, *P/VP de 0,98*, carteira de CRIs atrelados ao CDI. *FII B (tijolo):* cota de R\$ 100, rendimento de R\$ 0,70 por mês, *P/VP de 0,85*, vacância de 12% em lajes corporativas.
