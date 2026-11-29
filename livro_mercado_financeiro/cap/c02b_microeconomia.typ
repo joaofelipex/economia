@@ -305,6 +305,32 @@ A queda de 50 unidades em $x$ decorre de dois efeitos (decomposição de *Slutsk
 
 Muitos negócios financeiros têm *custos fixos altos* (tecnologia, regulação, conformidade) e custo marginal baixo. Com custo fixo de R\$ 100 milhões e custo de R\$ 2 por operação (por exemplo, em milhões de operações), o *custo médio* é $(100 + 2Q)/Q$: R\$ 12,00 com 10 milhões, R\$ 4,00 com 50 milhões, R\$ 3,00 com 100 milhões e R\$ 2,20 com 500 milhões de operações. A *escala* reduz o custo médio e favorece a *concentração* (poucos grandes participantes), e explica a pressão competitiva de bancos digitais com custos fixos baixos. A autoridade de defesa da concorrência e o Banco Central observam os efeitos dessa concentração sobre *preços e acesso*, o que dialoga com o índice HHI visto antes neste capítulo.
 
+== Racionamento de Crédito de Stiglitz-Weiss: por que o Banco Não Sobe o Juro
+
+=== A intuição
+
+Quando o banco não conhece o risco de cada tomador, *subir o juro* pode *piorar* a carteira: os tomadores de *projetos seguros* desistem primeiro (o juro alto corrói seu lucro), enquanto os de *projetos arriscados* continuam, porque, com responsabilidade limitada, só perdem se der certo. É a *seleção adversa* aplicada ao crédito. O retorno esperado do banco pode *cair* quando a taxa sobe além de certo ponto, e o banco prefere *racionar* o crédito (recusar parte dos pedidos) a elevar o preço.
+
+=== Um exemplo numérico
+
+Dois tipos de projeto: o *seguro* tem 95% de chance de sucesso e retorno bruto de 1,30 por real investido; o *arriscado* tem 60% de chance e retorno de 1,80. O tomador paga $1 + r$ se o projeto der certo e nada se der errado. O lucro esperado do tomador é $p times max(R - (1 + r), 0)$. O banco recebe $1 + r$ com probabilidade $p$ e recupera 50% do principal (garantia parcial) em caso de fracasso: retorno esperado $p (1 + r) + (1 - p) times 0,5 - 1$. A tabela supõe carteira meio a meio enquanto o tipo seguro tem lucro positivo:
+
+#tabela(
+  columns: (auto, auto, auto, auto, auto),
+  header: ([Juro $r$], [Lucro esperado, seguro], [Lucro esperado, arriscado], [Prob. média de sucesso], [Retorno esperado do banco]),
+  [10%], [0,190], [0,420], [77,5%], [-3,5%],
+  [15%], [0,143], [0,390], [77,5%], [0,4%],
+  [20%], [0,095], [0,360], [77,5%], [4,2%],
+  [25%], [0,048], [0,330], [77,5%], [8,1%],
+  [30%], [0,000], [0,300], [60,0%], [-2,0%],
+)
+
+Até $r$ = 25%, subir o juro *aumenta* o retorno do banco. Em $r$ = 30%, o lucro esperado do tipo seguro *se anula*: ele sai do mercado, a carteira passa a ter só tomadores arriscados (probabilidade média de 60%) e o retorno esperado do banco *despenca* para -2,0%. Há, portanto, um *juro ótimo para o banco*, abaixo do que "limparia" o mercado, e o crédito é *racionado*: parte dos tomadores aparentemente iguais é recusada, sem que o juro suba.
+
+=== Implicações
+
+Garantias, histórico (cadastro positivo) e *colaterais* reduzem a seleção adversa e permitem juros menores. *Tetos de juros* pioram o racionamento, afastando os tomadores mais arriscados do crédito formal (para o informal, mais caro); *informação melhor* (Open Finance, bureaus) amplia o acesso. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Teto de Juros e Racionamento de Crédito
 
 *Situação.* Em um mercado de crédito simplificado, a demanda por empréstimos é $Q_d = 1.000 - 40 i$ e a oferta é $Q_s = -200 + 60 i$ (com $i$ em pontos percentuais ao mês e $Q$ em R\$ milhões). O governo impõe um *teto de juros de 8% ao mês*.

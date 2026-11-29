@@ -323,6 +323,31 @@ O *backtesting* compara as perdas efetivas com o VaR previsto: um VaR de 99% dev
 
 O Comitê de Basileia classifica os modelos de VaR de 99% em *zonas* conforme as exceções nos últimos 250 dias: *verde* (até 4 exceções), *amarela* (5 a 9, com possível ajuste do capital) e *vermelha* (10 ou mais, o modelo é rejeitado, em geral). A zona amarela é uma advertência. A literatura aponta também que o teste de contagem tem pouco poder para detectar modelos ruins com poucas observações, de modo que o backtesting deve ser acompanhado de testes de *agrupamento* das exceções (exceções seguidas indicam falha em captar a dinâmica da volatilidade) e de *testes de estresse*.
 
+== Risco de Liquidez: o Índice de Cobertura de Liquidez (LCR) em Números
+
+=== A ideia
+
+Um banco pode ser *solvente* (ativos maiores que passivos) e mesmo assim quebrar por *falta de liquidez* se os depositantes e credores retirarem recursos mais rápido do que ele consegue vender ativos. O *índice de cobertura de liquidez (LCR)* exige que o banco mantenha *ativos líquidos de alta qualidade (HQLA)* suficientes para cobrir as *saídas líquidas de caixa em 30 dias* de um cenário de estresse: $ "LCR" = "HQLA" / ("Saídas" - "Entradas") >= 100% $. As saídas são calculadas aplicando *taxas de fuga* a cada tipo de fonte de recursos (depósitos mais estáveis fogem menos), e as entradas têm um teto de 75% das saídas.
+
+=== Exemplo
+
+Considere um banco (R\$ milhões) com HQLA de R\$ 180 e as seguintes fontes de recursos e taxas de fuga (hipotéticas):
+
+#tabela(
+  columns: (1.6fr, auto, auto, auto),
+  header: ([Fonte], [Saldo], [Taxa de fuga], [Saída em 30 dias]),
+  [Varejo estavel], [R\$ 400], [5%], [R\$ 20,0],
+  [Varejo menos estavel], [R\$ 200], [10%], [R\$ 20,0],
+  [Atacado operacional], [R\$ 300], [25%], [R\$ 75,0],
+  [Atacado nao operacional], [R\$ 250], [40%], [R\$ 100,0],
+)
+
+As saídas totais são de R\$ 215,0 milhões. As entradas esperadas de R\$ 60 milhões respeitam o teto de 75% das saídas (R\$ 161,2 milhões). As *saídas líquidas* são de 215,0 − 60 = R\$ 155,0 milhões, e o $"LCR" = 180 / 155,0 =$ *116%*, acima do mínimo de 100%. Se os HQLA perderem 10% do valor (por exemplo, porque os títulos públicos caíram), o LCR cai a 105%, *ainda acima* do mínimo, mas com a folga reduzida de 16 para 5 pontos percentuais (e uma queda adicional de 5% nos HQLA já o levaria abaixo de 100%): o índice é sensível ao *valor de mercado* dos ativos líquidos e ao *comportamento* dos depositantes.
+
+=== Limites e complementos
+
+O LCR cobre 30 dias; o *NSFR (índice de financiamento estável líquido)* compara o *financiamento estável disponível* com o *necessário* em horizonte de um ano, para limitar o descasamento estrutural de prazos. Em crises recentes (como a de pequenos bancos regionais em 2023), a velocidade das retiradas por meios digitais superou as hipóteses dos modelos, o que levou a rever as *taxas de fuga* e o monitoramento em tempo real. A regulamentação brasileira de liquidez deve ser conferida nas normas vigentes do CMN e do Banco Central. Os números do exemplo são ilustrativos.
+
 == Estudo de Caso Resolvido: VaR e Estresse de uma Carteira
 
 *Situação.* Carteira de *R\$ 2.000.000*: 60% em ações (volatilidade anual de 22%) e 40% em prefixados (volatilidade anual de 6%, duration de 4 anos), correlação de 0,1.

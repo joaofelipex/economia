@@ -1377,6 +1377,32 @@ A queda de 50 unidades em $x$ decorre de dois efeitos (decomposição de *Slutsk
 
 Muitos negócios financeiros têm *custos fixos altos* (tecnologia, regulação, conformidade) e custo marginal baixo. Com custo fixo de R\$ 100 milhões e custo de R\$ 2 por operação (por exemplo, em milhões de operações), o *custo médio* é $(100 + 2Q)/Q$: R\$ 12,00 com 10 milhões, R\$ 4,00 com 50 milhões, R\$ 3,00 com 100 milhões e R\$ 2,20 com 500 milhões de operações. A *escala* reduz o custo médio e favorece a *concentração* (poucos grandes participantes), e explica a pressão competitiva de bancos digitais com custos fixos baixos. A autoridade de defesa da concorrência e o Banco Central observam os efeitos dessa concentração sobre *preços e acesso*, o que dialoga com o índice HHI visto antes neste capítulo.
 
+== Racionamento de Crédito de Stiglitz-Weiss: por que o Banco Não Sobe o Juro
+
+=== A intuição
+
+Quando o banco não conhece o risco de cada tomador, *subir o juro* pode *piorar* a carteira: os tomadores de *projetos seguros* desistem primeiro (o juro alto corrói seu lucro), enquanto os de *projetos arriscados* continuam, porque, com responsabilidade limitada, só perdem se der certo. É a *seleção adversa* aplicada ao crédito. O retorno esperado do banco pode *cair* quando a taxa sobe além de certo ponto, e o banco prefere *racionar* o crédito (recusar parte dos pedidos) a elevar o preço.
+
+=== Um exemplo numérico
+
+Dois tipos de projeto: o *seguro* tem 95% de chance de sucesso e retorno bruto de 1,30 por real investido; o *arriscado* tem 60% de chance e retorno de 1,80. O tomador paga $1 + r$ se o projeto der certo e nada se der errado. O lucro esperado do tomador é $p times max(R - (1 + r), 0)$. O banco recebe $1 + r$ com probabilidade $p$ e recupera 50% do principal (garantia parcial) em caso de fracasso: retorno esperado $p (1 + r) + (1 - p) times "0,5" - 1$. A tabela supõe carteira meio a meio enquanto o tipo seguro tem lucro positivo:
+
+#tabela(
+  columns: (auto, auto, auto, auto, auto),
+  header: ([Juro $r$], [Lucro esperado, seguro], [Lucro esperado, arriscado], [Prob. média de sucesso], [Retorno esperado do banco]),
+  [10%], [0,190], [0,420], [77,5%], [-3,5%],
+  [15%], [0,143], [0,390], [77,5%], [0,4%],
+  [20%], [0,095], [0,360], [77,5%], [4,2%],
+  [25%], [0,048], [0,330], [77,5%], [8,1%],
+  [30%], [0,000], [0,300], [60,0%], [-2,0%],
+)
+
+Até $r$ = 25%, subir o juro *aumenta* o retorno do banco. Em $r$ = 30%, o lucro esperado do tipo seguro *se anula*: ele sai do mercado, a carteira passa a ter só tomadores arriscados (probabilidade média de 60%) e o retorno esperado do banco *despenca* para -2,0%. Há, portanto, um *juro ótimo para o banco*, abaixo do que "limparia" o mercado, e o crédito é *racionado*: parte dos tomadores aparentemente iguais é recusada, sem que o juro suba.
+
+=== Implicações
+
+Garantias, histórico (cadastro positivo) e *colaterais* reduzem a seleção adversa e permitem juros menores. *Tetos de juros* pioram o racionamento, afastando os tomadores mais arriscados do crédito formal (para o informal, mais caro); *informação melhor* (Open Finance, bureaus) amplia o acesso. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Teto de Juros e Racionamento de Crédito
 
 *Situação.* Em um mercado de crédito simplificado, a demanda por empréstimos é $Q_d = 1.000 - 40 i$ e a oferta é $Q_s = -200 + 60 i$ (com $i$ em pontos percentuais ao mês e $Q$ em R\$ milhões). O governo impõe um *teto de juros de 8% ao mês*.
@@ -7260,6 +7286,31 @@ O *backtesting* compara as perdas efetivas com o VaR previsto: um VaR de 99% dev
 === As zonas do Comitê de Basileia
 
 O Comitê de Basileia classifica os modelos de VaR de 99% em *zonas* conforme as exceções nos últimos 250 dias: *verde* (até 4 exceções), *amarela* (5 a 9, com possível ajuste do capital) e *vermelha* (10 ou mais, o modelo é rejeitado, em geral). A zona amarela é uma advertência. A literatura aponta também que o teste de contagem tem pouco poder para detectar modelos ruins com poucas observações, de modo que o backtesting deve ser acompanhado de testes de *agrupamento* das exceções (exceções seguidas indicam falha em captar a dinâmica da volatilidade) e de *testes de estresse*.
+
+== Risco de Liquidez: o Índice de Cobertura de Liquidez (LCR) em Números
+
+=== A ideia
+
+Um banco pode ser *solvente* (ativos maiores que passivos) e mesmo assim quebrar por *falta de liquidez* se os depositantes e credores retirarem recursos mais rápido do que ele consegue vender ativos. O *índice de cobertura de liquidez (LCR)* exige que o banco mantenha *ativos líquidos de alta qualidade (HQLA)* suficientes para cobrir as *saídas líquidas de caixa em 30 dias* de um cenário de estresse: $ "LCR" = "HQLA" / ("Saídas" - "Entradas") >= 100% $. As saídas são calculadas aplicando *taxas de fuga* a cada tipo de fonte de recursos (depósitos mais estáveis fogem menos), e as entradas têm um teto de 75% das saídas.
+
+=== Exemplo
+
+Considere um banco (R\$ milhões) com HQLA de R\$ 180 e as seguintes fontes de recursos e taxas de fuga (hipotéticas):
+
+#tabela(
+  columns: (1.6fr, auto, auto, auto),
+  header: ([Fonte], [Saldo], [Taxa de fuga], [Saída em 30 dias]),
+  [Varejo estavel], [R\$ 400], [5%], [R\$ 20,0],
+  [Varejo menos estavel], [R\$ 200], [10%], [R\$ 20,0],
+  [Atacado operacional], [R\$ 300], [25%], [R\$ 75,0],
+  [Atacado nao operacional], [R\$ 250], [40%], [R\$ 100,0],
+)
+
+As saídas totais são de R\$ 215,0 milhões. As entradas esperadas de R\$ 60 milhões respeitam o teto de 75% das saídas (R\$ 161,2 milhões). As *saídas líquidas* são de 215,0 − 60 = R\$ 155,0 milhões, e o $"LCR" = 180 / "155,0" =$ *116%*, acima do mínimo de 100%. Se os HQLA perderem 10% do valor (por exemplo, porque os títulos públicos caíram), o LCR cai a 105%, *ainda acima* do mínimo, mas com a folga reduzida de 16 para 5 pontos percentuais (e uma queda adicional de 5% nos HQLA já o levaria abaixo de 100%): o índice é sensível ao *valor de mercado* dos ativos líquidos e ao *comportamento* dos depositantes.
+
+=== Limites e complementos
+
+O LCR cobre 30 dias; o *NSFR (índice de financiamento estável líquido)* compara o *financiamento estável disponível* com o *necessário* em horizonte de um ano, para limitar o descasamento estrutural de prazos. Em crises recentes (como a de pequenos bancos regionais em 2023), a velocidade das retiradas por meios digitais superou as hipóteses dos modelos, o que levou a rever as *taxas de fuga* e o monitoramento em tempo real. A regulamentação brasileira de liquidez deve ser conferida nas normas vigentes do CMN e do Banco Central. Os números do exemplo são ilustrativos.
 
 == Estudo de Caso Resolvido: VaR e Estresse de uma Carteira
 
