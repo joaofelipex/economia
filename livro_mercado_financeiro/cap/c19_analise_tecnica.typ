@@ -338,6 +338,20 @@ O *OBV (on-balance volume)* acumula o volume: soma-o nos dias de alta do fechame
 
 Os praticantes aplicam *razões de Fibonacci* para marcar possíveis níveis de suporte e resistência após um movimento. Em uma alta de R\$ 20 a R\$ 30, as retrações de 23,6%, 38,2%, 50%, 61,8% e 78,6% correspondem a *R\$ 27,64; R\$ 26,18; R\$ 25,00; R\$ 23,82* e *R\$ 22,14*. A *evidência empírica* de que esses níveis têm poder preditivo é fraca; muitos analistas os usam como referência psicológica ou de gestão de risco (onde posicionar um stop), e não como previsão. Como em todo indicador, a validação com dados fora da amostra e a atenção ao viés de seleção são essenciais (veja a seção sobre múltiplos testes).
 
+== Diário de Operações: R-Múltiplos, Fator de Lucro e a Incerteza da Amostra
+
+=== Medir cada operação em unidades de risco
+
+Cada operação tem um *risco inicial* (a distância da entrada ao stop, vezes a quantidade), chamado *1R*. O resultado em *R-múltiplos* é o lucro ou prejuízo dividido por esse risco, o que permite comparar operações de tamanhos diferentes. Considere dez operações com resultados de $+2,5R; -1R; -1R; +3R; -1R; -1R; +1,5R; -1R; +4R; -1R$. A *taxa de acerto* é de 40% (4 ganhos em 10); o ganho médio é de $11/4 = 2,75R$ e a perda média, $-1R$; a *expectativa* por operação é $5/10 = 0,5R$; e o *fator de lucro* (soma dos ganhos dividida pela soma das perdas) é $11/6 = 1,83$. Com risco de 1% do capital por operação, o capital termina em cerca de *1,049* (+4,9%) e o *maior recuo* ao longo da sequência é de cerca de *2%*.
+
+=== A amostra é pequena demais
+
+Dez operações *não dizem quase nada*. O desvio padrão dos resultados é de cerca de $1,9R$, o erro padrão da expectativa é de $1,9 / sqrt(10) approx 0,61R$, e a estatística $t$ é de cerca de $0,5 / 0,61 = 0,82$, longe do 2 que seria necessário para confiar. Uma expectativa de $+0,5R$ medida em dez operações é *indistinguível de zero*; são necessárias *dezenas a centenas de operações* para estimar a expectativa com alguma segurança, e mesmo assim o mercado muda. Por isso o diário deve registrar *todas* as operações (inclusive as ruins), com *motivo de entrada*, *saída*, *R-múltiplo* e *erros de execução*, e a avaliação deve ser periódica e honesta.
+
+=== Boas práticas do diário
+
+Separar *erros de processo* (não seguiu o plano) de *erros de resultado* (seguiu o plano e perdeu: faz parte). Revisar *por tipo de setup*, *horário*, *custo* e *emoção* (excesso de confiança depois de ganhos, vingança depois de perdas). Comparar o resultado com o de uma *estratégia passiva* e com os custos e impostos. O objetivo é *sobreviver para ter uma amostra grande*, e os números aqui são ilustrativos.
+
 == Estudo de Caso Resolvido: Avaliando uma Estratégia por Expectativa
 
 *Situação.* Um operador testa uma estratégia de rompimentos com *risco de 1% do capital por operação* (1R). Em 100 operações de backtest: *taxa de acerto de 40%*, ganho médio de *3R* e perda média de *1R* (já incluindo custos).
