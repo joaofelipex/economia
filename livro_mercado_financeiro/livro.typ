@@ -2894,6 +2894,21 @@ Na *bonificação*, a companhia distribui ações novas aos acionistas, em geral
 O *direito de subscrição* dá ao acionista a preferência de comprar ações novas em aumento de capital, proporcionalmente à sua participação, a um *preço de emissão* definido. Se o acionista não exercer, pode *vender* o direito, que tem valor de mercado quando o preço de emissão é menor que o preço da ação. A *diluição* ocorre quando ele não participa do aumento. Em todos esses eventos, guarde os comunicados e as notas de negociação para a declaração de imposto.
 
 
+== Índices de Ações: Como São Construídos e Por que Importa a Ponderação
+
+=== Três formas de ponderar
+
+Um *índice de ações* resume o desempenho de uma cesta. O resultado depende da *ponderação*. Considere três ações: A (preço de R\$ 100 para R\$ 110; valor de mercado de R\$ 100), B (R\$ 20 para R\$ 18; valor de mercado de R\$ 400) e C (R\$ 50 para R\$ 55; valor de mercado de R\$ 500). Os retornos são +10%, −10% e +10%. Com *ponderação por valor de mercado*, a mais comum, o retorno do índice é $(100 times 10% + 400 times (-10%) + 500 times 10%) / 1.000 = "2,0"%$. Com *ponderação por preço* (soma dos preços), os preços passam de 170 a 183: *+7,6%*, porque a ação de maior preço nominal pesa mais, sem relação com o tamanho da empresa. Com *ponderação igual*, o retorno é a média simples: *+3,3%*. O mesmo conjunto de ações produz três números diferentes; por isso é essencial saber a *metodologia* de qualquer índice e de qualquer ETF que o replique.
+
+=== Valor de mercado, free float e liquidez
+
+Índices ponderados por valor de mercado usam, em geral, o *free float* (parcela das ações em livre circulação, sem a do controlador), para refletir o que pode ser negociado. Índices amplos como o Ibovespa selecionam ações por *liquidez e presença em pregão* e revisam a carteira periodicamente (a B3 divulga a metodologia e o calendário de reavaliações; confira o documento vigente). Existem índices *temáticos* e *de estilo* (dividendos, small caps, governança), cada um com regras próprias. Um efeito colateral da ponderação por valor de mercado é a *concentração*: poucas empresas grandes concentram parte relevante do índice, e o investidor passivo acompanha essa concentração.
+
+=== Retorno de preço e retorno total
+
+O número divulgado do índice pode ser de *retorno de preço* (ignora proventos) ou de *retorno total* (reinveste dividendos e JCP). Se o índice rendeu 2% em preço e as ações pagaram 5% de dividendos, o retorno total foi de cerca de *7%*. Para comparar com renda fixa, a comparação correta é com o *retorno total*. Do mesmo modo, a *rentabilidade de um ETF* depende da réplica, dos custos e do tratamento dos proventos (*tracking error*, capítulo 20).
+
+
 == Resumo e Leituras Recomendadas
 
 #checklist[
