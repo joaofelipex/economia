@@ -313,6 +313,22 @@ Para comparar títulos, compare *taxa* (prefixada ou real), *indexador*, *fluxo 
 
 1. Qual o PU de uma LTN de R\$ 1.000 com 378 dias úteis até o vencimento e taxa de 13% ao ano? *Resposta:* $1.000 / 1,13^(378/252) approx "R\$" 832,50$.
 
+== Títulos Pensados para Renda Futura: Tesouro RendA+ e Tesouro Educa+
+
+*Nota:* as características destes títulos vêm do meu conhecimento e da página de tarifas da B3 lida nesta sessão (que cita custos diferenciados para ambos); *prazos, forma de pagamento e regras de resgate devem ser conferidos no regulamento do Tesouro Direto*.
+
+=== A ideia
+
+O *Tesouro RendA+* e o *Tesouro Educa+* são títulos indexados ao IPCA com taxa real que, ao final de uma *fase de acumulação*, passam a pagar uma *renda mensal* por um número fixo de meses (a ideia é complementar a aposentadoria ou financiar a educação). Em linhas gerais, o RendA+ paga 240 parcelas mensais (20 anos) e o Educa+ paga 60 parcelas mensais (5 anos), em ambos os casos corrigidas pela inflação.
+
+=== Quanto custa uma renda futura
+
+O preço hoje é o *valor presente* dos pagamentos futuros descontados à *taxa real* do título. Para uma renda de R\$ 1.000 por mês (em valores de hoje) por 240 meses, com taxa real de 6,5% ao ano, o valor presente *no início da fase de renda* é de $1.000 times (1 - (1 + i)^(-240)) / i approx "R\$" 136.116$ (com $i$ a taxa mensal equivalente). Trazendo esse valor a hoje, o custo depende de quantos anos faltam para a renda começar: com *20 anos*, cerca de *R\$ 38.629*; com *30 anos*, cerca de *R\$ 20.579*; com *40 anos*, cerca de *R\$ 10.963*. Quanto mais cedo se compra, menor o capital necessário, pelo efeito dos juros compostos. Para uma renda de 60 meses (Educa+), com os mesmos R\$ 1.000 por mês, o valor presente no início é de cerca de *R\$ 51.337* e, com 10 anos de antecedência, de cerca de *R\$ 27.349*.
+
+=== Riscos e cuidados
+
+Antes do início da renda, o preço do título *oscila* com a taxa de mercado (*risco de marcação a mercado*, com *duration* muito longa): uma alta das taxas reais reduz bastante o valor de venda antecipada. A *duration* alta torna o título sensível a qualquer variação de juros reais, e a renda só fica garantida se o investidor *mantiver o título* até a fase de pagamento. Como a renda é corrigida pela inflação, o risco de inflação sobre a renda fica protegido, mas o investimento não elimina o *risco de crédito soberano* nem o de marcação a mercado. Taxas de custódia e regras de tributação (tabela regressiva) devem ser conferidas. Os valores aqui são ilustrativos, não recomendação.
+
 == Estudo de Caso Resolvido: Escada de Títulos IPCA+
 
 *Situação.* Um investidor de 40 anos tem *R\$ 300.000* e três objetivos de longo prazo: uma meta em 4 anos (entrada de imóvel), outra em 9 anos (educação dos filhos) e outra em 14 anos (aposentadoria antecipada). Ele monta uma *escada* de três zeros cupons IPCA+ (valores em *poder de compra de hoje*, isto é, descontando só a inflação), comprando *R\$ 100.000 de valor presente* em cada vencimento: 4 anos a IPCA + 7,2%; 9 anos a IPCA + 7,4%; 14 anos a IPCA + 7,5%.
