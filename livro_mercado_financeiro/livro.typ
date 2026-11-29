@@ -1315,6 +1315,20 @@ Uma *externalidade* ocorre quando uma atividade impõe custo ou benefício a ter
 
 Um *bem público* é não rival (o uso por um não reduz o do outro) e não excludente (não se exclui quem não paga). Como cada um pode "pegar carona", o mercado fornece menos do que o eficiente. Informação confiável sobre empresas e a estabilidade do sistema de pagamentos têm traços de bem público; por isso existem exigências de divulgação (CVM), auditoria independente e supervisão pelo Banco Central. A resposta pode ser provisão pública, regulação ou mecanismos privados (agências de rating, pagas pelo emissor, o que gera outro conflito de interesses).
 
+== Leilões e Desenho de Mecanismos: Preço Uniforme, Preço Discriminatório e Maldição do Vencedor
+
+=== Dois formatos de leilão de títulos
+
+Em um leilão de títulos, os participantes enviam *lances* (quantidade e preço), que são aceitos do maior preço ao menor até esgotar a oferta. No formato de *preço discriminatório* (ou de preço múltiplo), cada vencedor paga o *seu próprio lance*; no de *preço uniforme*, todos pagam o *preço de corte* (o menor preço aceito). Exemplo: oferta de 100 títulos e lances de 30 a 99,0, 25 a 98,5, 20 a 98,0, 30 a 97,5 e 15 a 97,0. São aceitos 30 a 99,0, 25 a 98,5, 20 a 98,0 e 25 (dos 30) a 97,5, que esgotam os 100. No leilão discriminatório, a arrecadação é de $30 times 99 + 25 times "98,5" + 20 times 98 + 25 times "97,5" = 9.830$; no uniforme, todos pagam 97,5 e a arrecadação é de $100 times "97,5" = 9.750$, *R\$ 80 a menos*, se os lances fossem os mesmos. Na prática, os lances *mudam* conforme o formato: no uniforme, os participantes tendem a dar lances mais próximos do valor verdadeiro (pois não pagam o próprio lance), e a teoria não aponta um formato sempre melhor; a escolha considera concentração de participantes, risco de conluio e transparência.
+
+=== A maldição do vencedor
+
+Quando o valor do objeto é *comum* a todos (um bloco de ações, uma concessão, uma empresa em IPO), mas cada um tem uma estimativa *ruidosa*, quem ganha o leilão tende a ser quem *superestimou* o valor: é a *maldição do vencedor*. Exemplo: valor verdadeiro de 100, cada um dos 5 participantes observa um sinal $100 + e$, com $e$ uniforme em $[-10, 10]$ e lances iguais ao sinal. O vencedor é o de maior sinal, cujo erro esperado é $10 times (5 - 1)/(5 + 1) = +"6,67"$: ele paga, em média, *6,67 acima do valor* verdadeiro. Participantes racionais *reduzem seus lances* (fazem *bid shading*) para compensar, e quanto *mais* participantes e *mais* incerteza, maior o desconto necessário. O mesmo raciocínio explica o *underpricing* de IPOs (ofertas precificadas abaixo do valor para atrair investidores informados) e a dificuldade de lucrar em *fusões e aquisições* de alta disputa.
+
+=== Aplicações em finanças
+
+Mecanismos de leilão aparecem em emissões de títulos públicos, *leilões de abertura e fechamento* da bolsa, *bookbuilding* de IPOs e concessões públicas. O desenho do mecanismo (regras de preço, informação divulgada, penalidades) altera os incentivos e, portanto, o resultado. Os números do exemplo são ilustrativos.
+
 == Estudo de Caso Resolvido: Teto de Juros e Racionamento de Crédito
 
 *Situação.* Em um mercado de crédito simplificado, a demanda por empréstimos é $Q_d = 1.000 - 40 i$ e a oferta é $Q_s = -200 + 60 i$ (com $i$ em pontos percentuais ao mês e $Q$ em R\$ milhões). O governo impõe um *teto de juros de 8% ao mês*.
@@ -4505,6 +4519,20 @@ Depois de uma desvalorização, o saldo comercial pode piorar antes de melhorar 
 
 1. Com repasse cambial de 0,3 e depreciação de 15%, qual o efeito sobre a inflação? *Resposta:* cerca de $"0,3" times 15% = "4,5"$ pontos percentuais.
 2. Com juros de 14,75% no Brasil e 4,5% nos Estados Unidos, qual o retorno do carry em reais se a moeda se desvalorizar 3%? *Resposta:* $"1,1475" / ("1,045" times "1,03") - 1 approx "6,6"%$.
+
+== O Marco Legal do Câmbio e o Custo Efetivo de Comprar Moeda
+
+=== O que diz a lei
+
+A *Lei 14.286/2021* (o marco legal do câmbio) dispõe sobre o mercado de câmbio brasileiro, o capital brasileiro no exterior, o capital estrangeiro no País e a prestação de informações ao Banco Central. Conferido no texto publicado pela Câmara dos Deputados nesta sessão: as operações de câmbio podem ser realizadas *livremente, sem limitação de valor*, observados a legislação, as diretrizes do CMN e o regulamento do Banco Central (art. 2º); a taxa de câmbio é *livremente pactuada* entre as instituições autorizadas e entre elas e seus clientes; as operações só podem ser feitas por *instituições autorizadas* pelo BCB (art. 3º); a instituição é responsável pela *identificação dos clientes* e pela prevenção de *lavagem de dinheiro* e *financiamento do terrorismo* (art. 4º), e o cliente é responsável pela *classificação da finalidade* da operação; e cabe ao Banco Central regulamentar o mercado, incluindo *swaps*, e supervisionar as instituições (art. 5º). Li apenas os artigos iniciais; as regras operacionais estão em regulamentos do CMN e do BCB, que mudam.
+
+=== O custo efetivo total (VET)
+
+O *valor efetivo total (VET)* é o que o cliente realmente paga por unidade de moeda: *cotação, spread, tarifas e impostos*. Exemplo ilustrativo: compra de US\$ 1.000 com cotação comercial de R\$ 5,00, spread da instituição de 1,2%, tarifa fixa de R\$ 30 e IOF de 3,5% (alíquota *ilustrativa*; confira a vigente). O valor-base é $1.000 times "5,00" times "1,012" = 5.060$; com IOF, $5.060 times "1,035" = "5.237,10"$; somando a tarifa, o total é *R\$ 5.267,10*, e o VET é de *R\$ 5,267 por dólar*, *5,3%* acima da cotação comercial. Comprar *dinheiro em espécie* ("dólar turismo") costuma ter spread maior: com spread de 5% e o mesmo IOF, o VET sobe a *R\$ 5,434* (8,7% acima da cotação). Por isso a comparação de custo deve ser feita pelo *VET*, e não pela cotação anunciada, e vale comparar cartões, contas internacionais e corretoras de câmbio.
+
+=== Boas práticas
+
+*Comparar o VET* em mais de uma instituição; *evitar* a conversão feita pela maquininha no exterior: ao pagar com cartão, prefira a cobrança na moeda do país onde está, e não em reais, para que a conversão seja feita pelo banco emissor pela taxa dele (compare as duas opções, pois o custo varia); *conferir* a finalidade e a documentação (o cliente classifica a finalidade da operação); e *declarar* bens e recursos no exterior quando exigido pela legislação tributária e cambial (capítulo 14).
 
 == Estudo de Caso Resolvido: Hedge de um Exportador de Café
 

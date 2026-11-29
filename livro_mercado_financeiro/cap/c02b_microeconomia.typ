@@ -277,6 +277,20 @@ Uma *externalidade* ocorre quando uma atividade impõe custo ou benefício a ter
 
 Um *bem público* é não rival (o uso por um não reduz o do outro) e não excludente (não se exclui quem não paga). Como cada um pode "pegar carona", o mercado fornece menos do que o eficiente. Informação confiável sobre empresas e a estabilidade do sistema de pagamentos têm traços de bem público; por isso existem exigências de divulgação (CVM), auditoria independente e supervisão pelo Banco Central. A resposta pode ser provisão pública, regulação ou mecanismos privados (agências de rating, pagas pelo emissor, o que gera outro conflito de interesses).
 
+== Leilões e Desenho de Mecanismos: Preço Uniforme, Preço Discriminatório e Maldição do Vencedor
+
+=== Dois formatos de leilão de títulos
+
+Em um leilão de títulos, os participantes enviam *lances* (quantidade e preço), que são aceitos do maior preço ao menor até esgotar a oferta. No formato de *preço discriminatório* (ou de preço múltiplo), cada vencedor paga o *seu próprio lance*; no de *preço uniforme*, todos pagam o *preço de corte* (o menor preço aceito). Exemplo: oferta de 100 títulos e lances de 30 a 99,0, 25 a 98,5, 20 a 98,0, 30 a 97,5 e 15 a 97,0. São aceitos 30 a 99,0, 25 a 98,5, 20 a 98,0 e 25 (dos 30) a 97,5, que esgotam os 100. No leilão discriminatório, a arrecadação é de $30 times 99 + 25 times 98,5 + 20 times 98 + 25 times 97,5 = 9.830$; no uniforme, todos pagam 97,5 e a arrecadação é de $100 times 97,5 = 9.750$, *R\$ 80 a menos*, se os lances fossem os mesmos. Na prática, os lances *mudam* conforme o formato: no uniforme, os participantes tendem a dar lances mais próximos do valor verdadeiro (pois não pagam o próprio lance), e a teoria não aponta um formato sempre melhor; a escolha considera concentração de participantes, risco de conluio e transparência.
+
+=== A maldição do vencedor
+
+Quando o valor do objeto é *comum* a todos (um bloco de ações, uma concessão, uma empresa em IPO), mas cada um tem uma estimativa *ruidosa*, quem ganha o leilão tende a ser quem *superestimou* o valor: é a *maldição do vencedor*. Exemplo: valor verdadeiro de 100, cada um dos 5 participantes observa um sinal $100 + e$, com $e$ uniforme em $[-10, 10]$ e lances iguais ao sinal. O vencedor é o de maior sinal, cujo erro esperado é $10 times (5 - 1)/(5 + 1) = +6,67$: ele paga, em média, *6,67 acima do valor* verdadeiro. Participantes racionais *reduzem seus lances* (fazem *bid shading*) para compensar, e quanto *mais* participantes e *mais* incerteza, maior o desconto necessário. O mesmo raciocínio explica o *underpricing* de IPOs (ofertas precificadas abaixo do valor para atrair investidores informados) e a dificuldade de lucrar em *fusões e aquisições* de alta disputa.
+
+=== Aplicações em finanças
+
+Mecanismos de leilão aparecem em emissões de títulos públicos, *leilões de abertura e fechamento* da bolsa, *bookbuilding* de IPOs e concessões públicas. O desenho do mecanismo (regras de preço, informação divulgada, penalidades) altera os incentivos e, portanto, o resultado. Os números do exemplo são ilustrativos.
+
 == Estudo de Caso Resolvido: Teto de Juros e Racionamento de Crédito
 
 *Situação.* Em um mercado de crédito simplificado, a demanda por empréstimos é $Q_d = 1.000 - 40 i$ e a oferta é $Q_s = -200 + 60 i$ (com $i$ em pontos percentuais ao mês e $Q$ em R\$ milhões). O governo impõe um *teto de juros de 8% ao mês*.
