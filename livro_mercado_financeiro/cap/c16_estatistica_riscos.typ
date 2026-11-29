@@ -348,6 +348,27 @@ As saídas totais são de R\$ 215,0 milhões. As entradas esperadas de R\$ 60 mi
 
 O LCR cobre 30 dias; o *NSFR (índice de financiamento estável líquido)* compara o *financiamento estável disponível* com o *necessário* em horizonte de um ano, para limitar o descasamento estrutural de prazos. Em crises recentes (como a de pequenos bancos regionais em 2023), a velocidade das retiradas por meios digitais superou as hipóteses dos modelos, o que levou a rever as *taxas de fuga* e o monitoramento em tempo real. A regulamentação brasileira de liquidez deve ser conferida nas normas vigentes do CMN e do Banco Central. Os números do exemplo são ilustrativos.
 
+== Diversificação e seus Limites: Quando a Correlação Sobe na Crise
+
+=== A conta da diversificação
+
+Uma carteira de $n$ ativos igualmente ponderados, todos com volatilidade $sigma$ e correlação média $rho$ entre si, tem volatilidade $ sigma_p = sigma sqrt(1/n + (1 - 1/n) rho) $. Com $sigma$ = 20%, a tabela mostra como a volatilidade cai com o número de ativos, para correlações de 0,3, 0,6 e 0,9:
+
+#tabela(
+  columns: (auto, auto, auto, auto),
+  header: ([Ativos], [$rho$ = 0,3], [$rho$ = 0,6], [$rho$ = 0,9]),
+  [1], [20,0%], [20,0%], [20,0%],
+  [2], [16,1%], [17,9%], [19,5%],
+  [5], [13,3%], [16,5%], [19,2%],
+  [10], [12,2%], [16,0%], [19,1%],
+  [30], [11,4%], [15,7%], [19,0%],
+  [100], [11,1%], [15,5%], [19,0%],
+)
+
+=== O limite: o risco sistemático
+
+Com muitos ativos, a volatilidade converge para $sigma sqrt(rho)$: 11,0% com $rho$ de 0,3, 15,5% com 0,6 e 19,0% com 0,9. O *risco específico* some com a diversificação, mas o *risco sistemático* (o que vem da correlação) *não*. Em crises, as correlações *sobem* (todos vendem tudo ao mesmo tempo): uma carteira de 30 ativos com $rho$ de 0,3 tem volatilidade de 11,4%, e se a correlação passar a 0,9 a volatilidade vai a 19,0%, *67% a mais* sem que nenhum ativo tenha mudado de volatilidade. Por isso a diversificação *por número de ativos* não protege de crises; protegem mais *classes de ativos com fontes de risco diferentes* (renda fixa de qualidade, caixa, ouro) e testes de estresse com *correlações elevadas*. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: VaR e Estresse de uma Carteira
 
 *Situação.* Carteira de *R\$ 2.000.000*: 60% em ações (volatilidade anual de 22%) e 40% em prefixados (volatilidade anual de 6%, duration de 4 anos), correlação de 0,1.

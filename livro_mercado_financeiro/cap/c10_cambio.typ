@@ -305,6 +305,32 @@ O *valor efetivo total (VET)* é o que o cliente realmente paga por unidade de m
 
 *Comparar o VET* em mais de uma instituição; *evitar* a conversão feita pela maquininha no exterior: ao pagar com cartão, prefira a cobrança na moeda do país onde está, e não em reais, para que a conversão seja feita pelo banco emissor pela taxa dele (compare as duas opções, pois o custo varia); *conferir* a finalidade e a documentação (o cliente classifica a finalidade da operação); e *declarar* bens e recursos no exterior quando exigido pela legislação tributária e cambial (capítulo 14).
 
+== Hedge Cambial com Opções: o Collar do Exportador
+
+=== A estrutura
+
+Um exportador que vai receber US\$ 1.000.000 em alguns meses teme a queda do dólar. Vender dólar a termo (ou futuro) *trava* o preço, mas elimina também o ganho se o dólar subir. Um *collar* limita o risco com custo baixo: o exportador *compra uma opção de venda (put)* com preço de exercício de R\$ 4,90 (piso) e *vende uma opção de compra (call)* com preço de exercício de R\$ 5,50 (teto). Com prêmio pago de R\$ 0,12 pela put e recebido de R\$ 0,10 pela call (valores ilustrativos), o custo líquido é de R\$ 0,02 por dólar, e o dólar de referência é de R\$ 5,00.
+
+=== Resultado em cada cenário
+
+O valor efetivo recebido por dólar é $S + max(K_"put" - S, 0) - max(S - K_"call", 0) - "custo líquido"$:
+
+#tabela(
+  columns: (auto, auto, auto),
+  header: ([Dólar no vencimento], [Valor efetivo por US\$], [Receita total]),
+  [R\$ 4,20], [R\$ 4,880], [R\$ 4.880.000],
+  [R\$ 4,90], [R\$ 4,880], [R\$ 4.880.000],
+  [R\$ 5,20], [R\$ 5,180], [R\$ 5.180.000],
+  [R\$ 5,50], [R\$ 5,480], [R\$ 5.480.000],
+  [R\$ 6,00], [R\$ 5,480], [R\$ 5.480.000],
+)
+
+O exportador fica *protegido abaixo do piso* (recebe R\$ 4,88 por dólar, mesmo que a moeda caia a R\$ 4,20) e *abre mão dos ganhos acima do teto* (limitado a R\$ 5,48 por dólar). Entre os dois, participa do movimento do dólar. O collar sem custo (prêmios iguais) é comum; aqui o custo é pequeno.
+
+=== Cuidados
+
+A call vendida cria *risco de perda de oportunidade* (se o dólar disparar, o exportador não se beneficia acima do teto) e, se o exportador *não tiver* a receita em dólares prevista, a posição vira especulação. Há também *risco de contraparte e de margem*, o *efeito contábil e fiscal* do hedge e a *coerência entre prazo da opção e prazo da receita*. A decisão de hedge deve seguir a *política de risco* da empresa; os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Hedge de um Exportador de Café
 
 *Situação.* Um exportador receberá *US\$ 2 milhões em 6 meses*. O dólar está a *R\$ 5,00*; juros de 13,7% (reais) e 4,5% (dólares) ao ano.

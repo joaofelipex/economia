@@ -2595,6 +2595,20 @@ O preço hoje é o *valor presente* dos pagamentos futuros descontados à *taxa 
 
 Antes do início da renda, o preço do título *oscila* com a taxa de mercado (*risco de marcação a mercado*, com *duration* muito longa): uma alta das taxas reais reduz bastante o valor de venda antecipada. A *duration* alta torna o título sensível a qualquer variação de juros reais, e a renda só fica garantida se o investidor *mantiver o título* até a fase de pagamento. Como a renda é corrigida pela inflação, o risco de inflação sobre a renda fica protegido, mas o investimento não elimina o *risco de crédito soberano* nem o de marcação a mercado. Taxas de custódia e regras de tributação (tabela regressiva) devem ser conferidas. Os valores aqui são ilustrativos, não recomendação.
 
+== Carrego e Rolldown: de Onde Vem o Retorno em uma Curva Inclinada
+
+=== O conceito
+
+Em renda fixa, o retorno de manter um título por um período vem de duas fontes além da variação da curva: o *carrego* (a taxa que o título rende no período) e o *rolldown*, o ganho (ou perda) de marcação a mercado que ocorre porque, com o passar do tempo, o título fica *mais curto* e passa a ser avaliado em outro ponto da curva. Em uma *curva ascendente*, o rolldown é positivo, desde que a curva fique parada.
+
+=== Exemplo
+
+Taxas à vista de 10% (1 ano), 11% (2 anos) e 12% (3 anos). Um título zero cupom de 3 anos custa hoje $1.000 / "1,12"^3 =$ R\$ 711,78. Após 1 ano, se a curva *não mudar*, o título tem 2 anos e vale $1.000 / "1,11"^2 =$ R\$ 811,62. O retorno do ano é de 14,03%, contra 10% do título de 1 ano: um *excesso de 4,03 pontos percentuais*, que vem do *rolldown* (a taxa cai de 12% para 11% ao longo do tempo, valorizando o preço). Se a curva *subir 1 ponto percentual* no período (o título de 2 anos passaria a render 12%), o preço seria R\$ 797,19 e o retorno, de 12,00%: o excesso de retorno sobre o título de 1 ano *cai de 4,03 para 2,00 pontos percentuais*: a abertura da curva consome parte do ganho de rolldown.
+
+=== Como usar
+
+O rolldown é um *prêmio por assumir risco de taxa*, não um ganho garantido: ele só aparece se a curva *ficar quieta*. Gestores comparam *carrego mais rolldown* entre vencimentos e escolhem o ponto da curva de maior retorno por unidade de risco (duration). A comparação deve incluir *custos de transação*, *marcação a mercado* e o *risco de a curva se mover*. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Escada de Títulos IPCA+
 
 *Situação.* Um investidor de 40 anos tem *R\$ 300.000* e três objetivos de longo prazo: uma meta em 4 anos (entrada de imóvel), outra em 9 anos (educação dos filhos) e outra em 14 anos (aposentadoria antecipada). Ele monta uma *escada* de três zeros cupons IPCA+ (valores em *poder de compra de hoje*, isto é, descontando só a inflação), comprando *R\$ 100.000 de valor presente* em cada vencimento: 4 anos a IPCA + 7,2%; 9 anos a IPCA + 7,4%; 14 anos a IPCA + 7,5%.
@@ -4622,6 +4636,32 @@ O *valor efetivo total (VET)* é o que o cliente realmente paga por unidade de m
 === Boas práticas
 
 *Comparar o VET* em mais de uma instituição; *evitar* a conversão feita pela maquininha no exterior: ao pagar com cartão, prefira a cobrança na moeda do país onde está, e não em reais, para que a conversão seja feita pelo banco emissor pela taxa dele (compare as duas opções, pois o custo varia); *conferir* a finalidade e a documentação (o cliente classifica a finalidade da operação); e *declarar* bens e recursos no exterior quando exigido pela legislação tributária e cambial (capítulo 14).
+
+== Hedge Cambial com Opções: o Collar do Exportador
+
+=== A estrutura
+
+Um exportador que vai receber US\$ 1.000.000 em alguns meses teme a queda do dólar. Vender dólar a termo (ou futuro) *trava* o preço, mas elimina também o ganho se o dólar subir. Um *collar* limita o risco com custo baixo: o exportador *compra uma opção de venda (put)* com preço de exercício de R\$ 4,90 (piso) e *vende uma opção de compra (call)* com preço de exercício de R\$ 5,50 (teto). Com prêmio pago de R\$ 0,12 pela put e recebido de R\$ 0,10 pela call (valores ilustrativos), o custo líquido é de R\$ 0,02 por dólar, e o dólar de referência é de R\$ 5,00.
+
+=== Resultado em cada cenário
+
+O valor efetivo recebido por dólar é $S + max(K_"put" - S, 0) - max(S - K_"call", 0) - "custo líquido"$:
+
+#tabela(
+  columns: (auto, auto, auto),
+  header: ([Dólar no vencimento], [Valor efetivo por US\$], [Receita total]),
+  [R\$ 4,20], [R\$ 4,880], [R\$ 4.880.000],
+  [R\$ 4,90], [R\$ 4,880], [R\$ 4.880.000],
+  [R\$ 5,20], [R\$ 5,180], [R\$ 5.180.000],
+  [R\$ 5,50], [R\$ 5,480], [R\$ 5.480.000],
+  [R\$ 6,00], [R\$ 5,480], [R\$ 5.480.000],
+)
+
+O exportador fica *protegido abaixo do piso* (recebe R\$ 4,88 por dólar, mesmo que a moeda caia a R\$ 4,20) e *abre mão dos ganhos acima do teto* (limitado a R\$ 5,48 por dólar). Entre os dois, participa do movimento do dólar. O collar sem custo (prêmios iguais) é comum; aqui o custo é pequeno.
+
+=== Cuidados
+
+A call vendida cria *risco de perda de oportunidade* (se o dólar disparar, o exportador não se beneficia acima do teto) e, se o exportador *não tiver* a receita em dólares prevista, a posição vira especulação. Há também *risco de contraparte e de margem*, o *efeito contábil e fiscal* do hedge e a *coerência entre prazo da opção e prazo da receita*. A decisão de hedge deve seguir a *política de risco* da empresa; os números são ilustrativos.
 
 == Estudo de Caso Resolvido: Hedge de um Exportador de Café
 
@@ -7311,6 +7351,27 @@ As saídas totais são de R\$ 215,0 milhões. As entradas esperadas de R\$ 60 mi
 === Limites e complementos
 
 O LCR cobre 30 dias; o *NSFR (índice de financiamento estável líquido)* compara o *financiamento estável disponível* com o *necessário* em horizonte de um ano, para limitar o descasamento estrutural de prazos. Em crises recentes (como a de pequenos bancos regionais em 2023), a velocidade das retiradas por meios digitais superou as hipóteses dos modelos, o que levou a rever as *taxas de fuga* e o monitoramento em tempo real. A regulamentação brasileira de liquidez deve ser conferida nas normas vigentes do CMN e do Banco Central. Os números do exemplo são ilustrativos.
+
+== Diversificação e seus Limites: Quando a Correlação Sobe na Crise
+
+=== A conta da diversificação
+
+Uma carteira de $n$ ativos igualmente ponderados, todos com volatilidade $sigma$ e correlação média $rho$ entre si, tem volatilidade $ sigma_p = sigma sqrt(1/n + (1 - 1/n) rho) $. Com $sigma$ = 20%, a tabela mostra como a volatilidade cai com o número de ativos, para correlações de 0,3, 0,6 e 0,9:
+
+#tabela(
+  columns: (auto, auto, auto, auto),
+  header: ([Ativos], [$rho$ = 0,3], [$rho$ = 0,6], [$rho$ = 0,9]),
+  [1], [20,0%], [20,0%], [20,0%],
+  [2], [16,1%], [17,9%], [19,5%],
+  [5], [13,3%], [16,5%], [19,2%],
+  [10], [12,2%], [16,0%], [19,1%],
+  [30], [11,4%], [15,7%], [19,0%],
+  [100], [11,1%], [15,5%], [19,0%],
+)
+
+=== O limite: o risco sistemático
+
+Com muitos ativos, a volatilidade converge para $sigma sqrt(rho)$: 11,0% com $rho$ de 0,3, 15,5% com 0,6 e 19,0% com 0,9. O *risco específico* some com a diversificação, mas o *risco sistemático* (o que vem da correlação) *não*. Em crises, as correlações *sobem* (todos vendem tudo ao mesmo tempo): uma carteira de 30 ativos com $rho$ de 0,3 tem volatilidade de 11,4%, e se a correlação passar a 0,9 a volatilidade vai a 19,0%, *67% a mais* sem que nenhum ativo tenha mudado de volatilidade. Por isso a diversificação *por número de ativos* não protege de crises; protegem mais *classes de ativos com fontes de risco diferentes* (renda fixa de qualidade, caixa, ouro) e testes de estresse com *correlações elevadas*. Os números são ilustrativos.
 
 == Estudo de Caso Resolvido: VaR e Estresse de uma Carteira
 

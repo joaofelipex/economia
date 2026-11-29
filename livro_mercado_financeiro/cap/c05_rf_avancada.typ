@@ -329,6 +329,20 @@ O preço hoje é o *valor presente* dos pagamentos futuros descontados à *taxa 
 
 Antes do início da renda, o preço do título *oscila* com a taxa de mercado (*risco de marcação a mercado*, com *duration* muito longa): uma alta das taxas reais reduz bastante o valor de venda antecipada. A *duration* alta torna o título sensível a qualquer variação de juros reais, e a renda só fica garantida se o investidor *mantiver o título* até a fase de pagamento. Como a renda é corrigida pela inflação, o risco de inflação sobre a renda fica protegido, mas o investimento não elimina o *risco de crédito soberano* nem o de marcação a mercado. Taxas de custódia e regras de tributação (tabela regressiva) devem ser conferidas. Os valores aqui são ilustrativos, não recomendação.
 
+== Carrego e Rolldown: de Onde Vem o Retorno em uma Curva Inclinada
+
+=== O conceito
+
+Em renda fixa, o retorno de manter um título por um período vem de duas fontes além da variação da curva: o *carrego* (a taxa que o título rende no período) e o *rolldown*, o ganho (ou perda) de marcação a mercado que ocorre porque, com o passar do tempo, o título fica *mais curto* e passa a ser avaliado em outro ponto da curva. Em uma *curva ascendente*, o rolldown é positivo, desde que a curva fique parada.
+
+=== Exemplo
+
+Taxas à vista de 10% (1 ano), 11% (2 anos) e 12% (3 anos). Um título zero cupom de 3 anos custa hoje $1.000 / 1,12^3 =$ R\$ 711,78. Após 1 ano, se a curva *não mudar*, o título tem 2 anos e vale $1.000 / 1,11^2 =$ R\$ 811,62. O retorno do ano é de 14,03%, contra 10% do título de 1 ano: um *excesso de 4,03 pontos percentuais*, que vem do *rolldown* (a taxa cai de 12% para 11% ao longo do tempo, valorizando o preço). Se a curva *subir 1 ponto percentual* no período (o título de 2 anos passaria a render 12%), o preço seria R\$ 797,19 e o retorno, de 12,00%: o excesso de retorno sobre o título de 1 ano *cai de 4,03 para 2,00 pontos percentuais*: a abertura da curva consome parte do ganho de rolldown.
+
+=== Como usar
+
+O rolldown é um *prêmio por assumir risco de taxa*, não um ganho garantido: ele só aparece se a curva *ficar quieta*. Gestores comparam *carrego mais rolldown* entre vencimentos e escolhem o ponto da curva de maior retorno por unidade de risco (duration). A comparação deve incluir *custos de transação*, *marcação a mercado* e o *risco de a curva se mover*. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Escada de Títulos IPCA+
 
 *Situação.* Um investidor de 40 anos tem *R\$ 300.000* e três objetivos de longo prazo: uma meta em 4 anos (entrada de imóvel), outra em 9 anos (educação dos filhos) e outra em 14 anos (aposentadoria antecipada). Ele monta uma *escada* de três zeros cupons IPCA+ (valores em *poder de compra de hoje*, isto é, descontando só a inflação), comprando *R\$ 100.000 de valor presente* em cada vencimento: 4 anos a IPCA + 7,2%; 9 anos a IPCA + 7,4%; 14 anos a IPCA + 7,5%.
