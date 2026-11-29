@@ -2998,6 +2998,7 @@ A *cotização* define qual valor de cota será usado; a *liquidação* é o dia
 - *Varejo:* Qualquer pessoa, em fundos destinados ao público em geral.
 - *Qualificado:* Em regra, investimentos financeiros acima de R\$ 1 milhão.
 - *Profissional:* Em regra, investimentos financeiros acima de R\$ 10 milhões (ou certificações).
+- *Conferência (texto consolidado da Resolução CVM 30/2021, publicado pela CVM, nesta sessão):* os arts. 11 e 12 confirmam os limites: *profissional* com investimentos financeiros acima de R\$ 10.000.000 e *qualificado* acima de R\$ 1.000.000, em ambos os casos *com atestado por escrito* (termo próprio), além das categorias por natureza (instituições financeiras, seguradoras, fundos, entre outras) e das pessoas naturais com certificações aprovadas pela CVM, em relação a seus recursos próprios; todo investidor profissional também é qualificado. A resolução trata ainda do dever de verificar a adequação do produto ao perfil do cliente (suitability) e revoga a Instrução CVM 539.
 Fundos mais complexos podem ser restritos a essas categorias.
 
 === Custos
