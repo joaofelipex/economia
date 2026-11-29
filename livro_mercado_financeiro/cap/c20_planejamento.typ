@@ -294,6 +294,20 @@ Na fase de retirada, o patrimônio necessário para sustentar uma renda mensal $
 
 Usar taxa nominal sem descontar a inflação; supor retorno constante em vez de variável; ignorar impostos e taxas na fase de retirada; não prever a longevidade (a probabilidade de um dos membros de um casal viver mais de 90 anos não é desprezível); esquecer gastos com saúde, que crescem com a idade; e confundir *renda de aposentadoria do INSS* com planejamento completo. O plano deve ser revisado ao menos uma vez por ano, ajustando aportes, alocação e premissas.
 
+== Dimensionando a Reserva e o Fluxo de Caixa Anual
+
+=== Quanto manter na reserva de emergência
+
+A reserva se mede em *meses de despesas essenciais*, não em reais soltos. Com despesas essenciais de R\$ 6.000 por mês, 3 meses equivalem a R\$ 18.000, 6 meses a *R\$ 36.000* e 12 meses a *R\$ 72.000*. Como regra prática, usam-se prazos maiores para quem tem renda *instável* (autônomos, comissionados, empresários) ou dependentes, e menores para quem tem renda estável e rede de proteção; a escolha depende de cada situação. Uma reserva de R\$ 36.000 aplicada a um retorno líquido de 0,8% ao mês rende cerca de *R\$ 288 por mês*, o que cobre parte da inflação sem aumentar o risco. O critério do local para guardá-la é a *liquidez diária e o baixo risco* (por exemplo, Tesouro Selic ou CDB com liquidez diária), e não a rentabilidade máxima.
+
+=== As despesas que "aparecem" uma vez por ano
+
+Muitos orçamentos falham porque ignoram despesas anuais: IPVA, IPTU, matrícula escolar, seguros, revisão do carro e presentes. Com IPVA de R\$ 2.400, IPTU de R\$ 1.800, matrícula de R\$ 3.000, seguros de R\$ 1.800 e revisões de R\$ 600, o total anual é de *R\$ 9.600*, ou *R\$ 800 por mês*. A solução é um *fundo de despesas anuais*: depositar uma parcela mensal e aplicá-la com liquidez. Com rendimento líquido de 0,8% ao mês, basta depositar cerca de *R\$ 765 por mês* para chegar a R\$ 9.600 em 12 meses, porque os rendimentos cobrem a diferença.
+
+=== 13º salário, férias e renda extra
+
+Ao receber 13º salário, abono de férias, restituição de imposto ou bônus, a decisão consciente supera o gasto por impulso: uma regra simples é *destinar uma parte a dívidas caras, uma parte à reserva e às metas e uma parte ao consumo planejado*. Dívidas de cartão rotativo e cheque especial, com juros muito acima de qualquer aplicação, têm prioridade. Como a regra de tributação do 13º salário difere da tributação mensal (exclusiva na fonte), confira a regra vigente no cálculo do líquido que entra no orçamento.
+
 == Estudo de Caso Resolvido: Um Casal de 35 Anos
 
 *Situação.* Um casal de 35 anos tem renda líquida de *R\$ 12.000*, despesas de *R\$ 7.500*, dívida de cartão de *R\$ 6.000* (14% ao mês), reserva de *R\$ 15.000* e meta de aposentar-se aos 65 anos com renda de *R\$ 6.000 por mês* em valores de hoje (retorno real de 4% ao ano).
