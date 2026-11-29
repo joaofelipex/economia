@@ -65,3 +65,24 @@ Um *índice de ações* resume o desempenho de uma cesta. O resultado depende da
 
 O número divulgado do índice pode ser de *retorno de preço* (ignora proventos) ou de *retorno total* (reinveste dividendos e JCP). Se o índice rendeu 2% em preço e as ações pagaram 5% de dividendos, o retorno total foi de cerca de *7%*. Para comparar com renda fixa, a comparação correta é com o *retorno total*. Do mesmo modo, a *rentabilidade de um ETF* depende da réplica, dos custos e do tratamento dos proventos (*tracking error*, vistos nos capítulos 8 e 19).
 
+
+
+== Dividendos Sustentáveis: Payout, Cobertura e a Armadilha do Dividend Yield Alto
+
+=== Duas razões
+
+O *payout* é a fração do lucro distribuída: $ "payout" = "dividendos" / "lucro líquido" $. A *cobertura pelo fluxo de caixa* compara o dividendo com o *fluxo de caixa livre*: $"dividendos" / "FCL"$. Um dividendo é *sustentável* se for coberto, a longo prazo, pelo *fluxo de caixa livre* (e não só pelo lucro contábil). Exemplo de uma empresa que paga R\$ 6 milhões todos os anos (R\$ milhões):
+
+#tabela(
+  columns: (auto, auto, auto, auto, auto, auto),
+  header: ([Ano], [Lucro líquido], [Dividendos], [Payout], [Fluxo de caixa livre], [Dividendos / FCL]),
+  [1], [R\$ 10], [R\$ 6], [60%], [R\$ 8], [75%],
+  [2], [R\$ 12], [R\$ 6], [50%], [R\$ 9], [67%],
+  [3], [R\$ 9], [R\$ 6], [67%], [R\$ 3], [200%],
+  [4], [R\$ 14], [R\$ 6], [43%], [R\$ 11], [55%],
+)
+
+=== Leitura
+
+No ano 3, o lucro de R\$ 9 milhões já mal cobre os dividendos (payout de 67%), e o fluxo de caixa livre de R\$ 3 milhões *não cobre* o dividendo de R\$ 6 milhões (200% do FCL): a empresa precisa de *caixa acumulado ou dívida* para pagar. Se isso persistir, o dividendo será *cortado*, e o preço da ação tende a cair *antes* do corte, porque o mercado antecipa. Por isso o *dividend yield* muito alto pode ser *sinal de alerta* (a ação caiu porque o mercado espera corte) e não de oportunidade: é a *armadilha do yield*. Compare dividendos com *lucro recorrente, fluxo de caixa, dívida e investimentos necessários* em *vários anos*, e verifique a *política de dividendos* declarada. A regra legal do *dividendo obrigatório* (vista no capítulo de direito societário) define um piso, que não substitui a análise de sustentabilidade. Os números são ilustrativos.
+

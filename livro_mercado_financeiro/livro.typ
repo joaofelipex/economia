@@ -3208,6 +3208,27 @@ Um *índice de ações* resume o desempenho de uma cesta. O resultado depende da
 O número divulgado do índice pode ser de *retorno de preço* (ignora proventos) ou de *retorno total* (reinveste dividendos e JCP). Se o índice rendeu 2% em preço e as ações pagaram 5% de dividendos, o retorno total foi de cerca de *7%*. Para comparar com renda fixa, a comparação correta é com o *retorno total*. Do mesmo modo, a *rentabilidade de um ETF* depende da réplica, dos custos e do tratamento dos proventos (*tracking error*, vistos nos capítulos 8 e 19).
 
 
+
+== Dividendos Sustentáveis: Payout, Cobertura e a Armadilha do Dividend Yield Alto
+
+=== Duas razões
+
+O *payout* é a fração do lucro distribuída: $ "payout" = "dividendos" / "lucro líquido" $. A *cobertura pelo fluxo de caixa* compara o dividendo com o *fluxo de caixa livre*: $"dividendos" / "FCL"$. Um dividendo é *sustentável* se for coberto, a longo prazo, pelo *fluxo de caixa livre* (e não só pelo lucro contábil). Exemplo de uma empresa que paga R\$ 6 milhões todos os anos (R\$ milhões):
+
+#tabela(
+  columns: (auto, auto, auto, auto, auto, auto),
+  header: ([Ano], [Lucro líquido], [Dividendos], [Payout], [Fluxo de caixa livre], [Dividendos / FCL]),
+  [1], [R\$ 10], [R\$ 6], [60%], [R\$ 8], [75%],
+  [2], [R\$ 12], [R\$ 6], [50%], [R\$ 9], [67%],
+  [3], [R\$ 9], [R\$ 6], [67%], [R\$ 3], [200%],
+  [4], [R\$ 14], [R\$ 6], [43%], [R\$ 11], [55%],
+)
+
+=== Leitura
+
+No ano 3, o lucro de R\$ 9 milhões já mal cobre os dividendos (payout de 67%), e o fluxo de caixa livre de R\$ 3 milhões *não cobre* o dividendo de R\$ 6 milhões (200% do FCL): a empresa precisa de *caixa acumulado ou dívida* para pagar. Se isso persistir, o dividendo será *cortado*, e o preço da ação tende a cair *antes* do corte, porque o mercado antecipa. Por isso o *dividend yield* muito alto pode ser *sinal de alerta* (a ação caiu porque o mercado espera corte) e não de oportunidade: é a *armadilha do yield*. Compare dividendos com *lucro recorrente, fluxo de caixa, dívida e investimentos necessários* em *vários anos*, e verifique a *política de dividendos* declarada. A regra legal do *dividendo obrigatório* (vista no capítulo de direito societário) define um piso, que não substitui a análise de sustentabilidade. Os números são ilustrativos.
+
+
 == Resumo e Leituras Recomendadas
 
 #checklist[
@@ -3597,6 +3618,29 @@ Como os fluxos são irregulares, usa-se a *TIR* (taxa interna de retorno) e o *M
 === FIDC: fundos de direitos creditórios
 
 O *FIDC* compra *recebíveis* (duplicatas, cartões, financiamentos) e financia essa compra com cotas de diferentes riscos: *sênior* (prioridade de pagamento), *mezanino* e *subordinada* (absorve as perdas primeiro, funcionando como colchão). Com uma carteira de R\$ 100 milhões financiada por R\$ 70 milhões de cotas sênior, R\$ 10 milhões de mezanino e R\$ 20 milhões de subordinadas, uma perda de R\$ 8 milhões atinge só a subordinada (que passa a R\$ 12 milhões); uma perda de R\$ 25 milhões zera a subordinada e leva R\$ 5 milhões do mezanino; uma perda de R\$ 35 milhões zera subordinada e mezanino e atinge R\$ 5 milhões da sênior. O índice de subordinação (cotas subordinadas ÷ patrimônio: aqui 20% só com a subordinada e 30% contando o mezanino) indica quanta perda protege os níveis acima. O risco está na *qualidade e na concentração* dos recebíveis, na *inadimplência* e na *fraude*; o investidor deve ler regulamento, política de crédito, lastro e relatórios de gestão, e verificar quem pode adquirir as cotas pela regulamentação vigente.
+
+
+
+== Taxa de Performance com Linha d'Água: quando o Gestor Pode Cobrar
+
+=== O mecanismo
+
+Muitos fundos cobram *taxa de performance* (aqui, 20%) sobre o ganho, com *linha d'água* (high-water mark): o gestor só cobra *depois de recuperar perdas anteriores*, isto é, só sobre o que exceder o *maior valor de cota já atingido* (após a taxa). Exemplo simplificado, sem benchmark, com retornos por período antes da taxa de 10%, -5%, 4%, 6%, -3%, 8% e cota inicial de 100:
+
+#tabela(
+  columns: (auto, auto, auto, auto, auto, auto),
+  header: ([Período], [Retorno bruto], [Cota antes da taxa], [Maior cota anterior (linha d'água)], [Taxa cobrada], [Cota depois da taxa]),
+  [1], [10%], [110,00], [100,00], [2,00], [108,00],
+  [2], [-5%], [102,60], [108,00], [0,00], [102,60],
+  [3], [4%], [106,70], [108,00], [0,00], [106,70],
+  [4], [6%], [113,11], [108,00], [1,02], [112,08],
+  [5], [-3%], [108,72], [112,08], [0,00], [108,72],
+  [6], [8%], [117,42], [112,08], [1,07], [116,35],
+)
+
+=== Leitura
+
+A taxa foi cobrada apenas nos períodos em que a cota antes da taxa *superou* a linha d'água: períodos 1, 4, 6. No período 2, a cota *caiu*, e a *recuperação* nos períodos 3 e seguintes não gerou taxa até a cota ultrapassar de novo o patamar anterior. O total cobrado nos seis períodos foi de 4,09, e a cota final do cotista é 116,35. *Sem linha d'água*, cobrando 20% de *cada* ganho de período, o total cobrado seria de 5,81 e a cota final, 114,53: o cotista pagaria *mais do que o ganho líquido* acumulado justificaria. A *periodicidade* da cobrança (a *cristalização*, em geral semestral) e o *benchmark* escolhido alteram muito o resultado; leia o *regulamento* (base de cálculo, benchmark, periodicidade) e compare o *custo total* com o retorno líquido. Os números são ilustrativos; o exemplo é simplificado.
 
 
 == Resumo e Leituras Recomendadas

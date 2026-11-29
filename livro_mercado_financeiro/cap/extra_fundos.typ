@@ -27,3 +27,26 @@ Como os fluxos são irregulares, usa-se a *TIR* (taxa interna de retorno) e o *M
 
 O *FIDC* compra *recebíveis* (duplicatas, cartões, financiamentos) e financia essa compra com cotas de diferentes riscos: *sênior* (prioridade de pagamento), *mezanino* e *subordinada* (absorve as perdas primeiro, funcionando como colchão). Com uma carteira de R\$ 100 milhões financiada por R\$ 70 milhões de cotas sênior, R\$ 10 milhões de mezanino e R\$ 20 milhões de subordinadas, uma perda de R\$ 8 milhões atinge só a subordinada (que passa a R\$ 12 milhões); uma perda de R\$ 25 milhões zera a subordinada e leva R\$ 5 milhões do mezanino; uma perda de R\$ 35 milhões zera subordinada e mezanino e atinge R\$ 5 milhões da sênior. O índice de subordinação (cotas subordinadas ÷ patrimônio: aqui 20% só com a subordinada e 30% contando o mezanino) indica quanta perda protege os níveis acima. O risco está na *qualidade e na concentração* dos recebíveis, na *inadimplência* e na *fraude*; o investidor deve ler regulamento, política de crédito, lastro e relatórios de gestão, e verificar quem pode adquirir as cotas pela regulamentação vigente.
 
+
+
+== Taxa de Performance com Linha d'Água: quando o Gestor Pode Cobrar
+
+=== O mecanismo
+
+Muitos fundos cobram *taxa de performance* (aqui, 20%) sobre o ganho, com *linha d'água* (high-water mark): o gestor só cobra *depois de recuperar perdas anteriores*, isto é, só sobre o que exceder o *maior valor de cota já atingido* (após a taxa). Exemplo simplificado, sem benchmark, com retornos por período antes da taxa de 10%, -5%, 4%, 6%, -3%, 8% e cota inicial de 100:
+
+#tabela(
+  columns: (auto, auto, auto, auto, auto, auto),
+  header: ([Período], [Retorno bruto], [Cota antes da taxa], [Maior cota anterior (linha d'água)], [Taxa cobrada], [Cota depois da taxa]),
+  [1], [10%], [110,00], [100,00], [2,00], [108,00],
+  [2], [-5%], [102,60], [108,00], [0,00], [102,60],
+  [3], [4%], [106,70], [108,00], [0,00], [106,70],
+  [4], [6%], [113,11], [108,00], [1,02], [112,08],
+  [5], [-3%], [108,72], [112,08], [0,00], [108,72],
+  [6], [8%], [117,42], [112,08], [1,07], [116,35],
+)
+
+=== Leitura
+
+A taxa foi cobrada apenas nos períodos em que a cota antes da taxa *superou* a linha d'água: períodos 1, 4, 6. No período 2, a cota *caiu*, e a *recuperação* nos períodos 3 e seguintes não gerou taxa até a cota ultrapassar de novo o patamar anterior. O total cobrado nos seis períodos foi de 4,09, e a cota final do cotista é 116,35. *Sem linha d'água*, cobrando 20% de *cada* ganho de período, o total cobrado seria de 5,81 e a cota final, 114,53: o cotista pagaria *mais do que o ganho líquido* acumulado justificaria. A *periodicidade* da cobrança (a *cristalização*, em geral semestral) e o *benchmark* escolhido alteram muito o resultado; leia o *regulamento* (base de cálculo, benchmark, periodicidade) e compare o *custo total* com o retorno líquido. Os números são ilustrativos; o exemplo é simplificado.
+
