@@ -7525,6 +7525,20 @@ O resultado depende de $delta$, $tau$, $Omega$ e da qualidade das estimativas de
 
 1. Duas classes têm volatilidades de 15% e 5% e correlação zero. Quais os pesos de risk parity e a volatilidade da carteira? *Resposta:* pesos inversos às volatilidades: *25% e 75%*; volatilidade $= sqrt(("0,25" times "0,15")^2 + ("0,75" times "0,05")^2) = "5,3"%$, com 50% do risco em cada classe.
 
+== Alocação ao Longo da Vida, Núcleo-Satélite e Rebalanceamento por Bandas
+
+=== Glide path: reduzir risco com a idade
+
+O *capital humano* (o valor presente da renda futura do trabalho) é grande no início da vida e diminui com o tempo; por isso, em geral, o investidor mais jovem pode assumir mais risco financeiro e o mais velho, menos. A *trajetória de alocação* (*glide path*) reduz gradualmente a renda variável: a *regra prática* "100 menos a idade" sugeriria 75% em ações aos 25 anos, 65% aos 35, 55% aos 45, 45% aos 55 e 35% aos 65. É um *ponto de partida didático*, não uma recomendação: a decisão correta depende de *tolerância ao risco*, *estabilidade da renda*, *patrimônio*, *metas e prazos* e de seguros, e fundos de *data-alvo* aplicam trajetórias desse tipo.
+
+=== Núcleo-satélite
+
+A estratégia *núcleo-satélite* mantém a maior parte da carteira (*núcleo*) em investimentos baratos e diversificados (ETFs, fundos de índice, títulos públicos) e uma parte pequena (*satélites*, por exemplo 10% a 20%) em apostas ativas, temas ou ativos específicos. Ela limita o risco de erro da gestão ativa e os custos, e cada satélite precisa ter uma *tese* e um *limite de perda*.
+
+=== Rebalanceamento por bandas e seu custo
+
+Rebalancear com *calendário* (anual, por exemplo) é simples; o rebalanceamento por *bandas* só age quando uma classe se afasta do alvo mais do que uma tolerância (por exemplo, ±5 pontos percentuais), o que reduz o número de operações. Considere uma carteira de R\$ 1.000.000 em 60% ações e 40% renda fixa. Se as ações sobem 30% e a renda fixa fica parada, a carteira vale R\$ 1.200.000, com *65%* em ações: a volatilidade (com volatilidades de 20% e 5% e correlação de 0,2) sobe de *12,6%* para *13,5%*. Rebalancear para 60% exige vender R\$ 60.000 de ações. Se metade desse valor for ganho, o imposto a 15% é de $60.000 times 50% times 15% = "R$" 4.500$, isto é, *0,375% da carteira* (R\$ 4.500 sobre R\$ 1.200.000). O custo do rebalanceamento (impostos e taxas) deve ser comparado com o benefício de manter o *risco alvo*; usar *novos aportes* e *resgates* para rebalancear (comprando a classe abaixo do alvo) reduz ou elimina o custo tributário. As regras de tributação dependem do produto e da legislação vigente.
+
 == Estudo de Caso Resolvido: O Valor do Rebalanceamento
 
 *Situação.* Um investidor monta, em 1º de janeiro, uma carteira de *R\$ 100* com *60% em ações* e *40% em renda fixa*. Nos três anos seguintes, as ações rendem *+30%*, *−20%* e *+10%* e a renda fixa rende *5%*, *8%* e *10%* (valores hipotéticos). Ele compara duas políticas: *não rebalancear* e *rebalancear no fim de cada ano para 60/40*.
