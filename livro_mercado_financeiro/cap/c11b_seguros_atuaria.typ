@@ -303,6 +303,24 @@ Como saber quanto pesa o histórico individual na tarifa? A *credibilidade de B�
 
 Em seguros de vida e previdência, as *provisões matemáticas* representam o valor presente das obrigações futuras menos o valor presente dos prêmios futuros; elas garantem que o dinheiro estará lá quando for devido. Seguros de curta duração têm provisões para *sinistros ocorridos e não avisados (IBNR)* e *prêmios não ganhos*. A regulação exige *capital mínimo* e testes de adequação das provisões (capítulo 25) para proteger os segurados.
 
+== Previdência: Benefício Definido versus Contribuição Definida
+
+=== Duas promessas diferentes
+
+Em um plano de *benefício definido (BD)*, a entidade promete uma renda futura (por exemplo, 70% do último salário) e carrega o risco de investimento e de longevidade; em um plano de *contribuição definida (CD)*, promete-se apenas o aporte e a renda depende do saldo acumulado, de modo que o participante carrega esses riscos. A transição dos fundos de pensão de BD para CD ao longo das últimas décadas reflete a dificuldade de sustentar promessas fixas diante de juros menores e vida mais longa. O sistema público (RGPS) funciona, em essência, em *repartição*: contribuições de quem trabalha pagam os benefícios de quem se aposentou, o que torna o equilíbrio dependente da *demografia* e do *mercado de trabalho*.
+
+=== Exemplo de benefício definido
+
+Um plano promete renda de R\$ 7.000 por mês (70% de um salário de R\$ 10.000), por 20 anos de aposentadoria. Com retorno real de 4% ao ano, a *reserva necessária* na aposentadoria é de $7.000 times (1 - (1 + i)^(-240)) / i approx "R\$" 1.162.368$ (em que $i$ é a taxa mensal equivalente). Para formá-la em 25 anos, a contribuição mensal necessária é de cerca de *R\$ 2.284* (22,8% do salário). Se os investimentos renderem *3%* reais (e não os 4% supostos), o saldo acumulado chega a R\$ 1.013.081, apenas *87%* do necessário, e o passivo do plano a 3% sobe a *R\$ 1.266.800* (cerca de 9% mais): surge um *déficit atuarial*, que o plano precisa equacionar com aportes adicionais, redução de benefícios ou ambos. Por isso a *taxa de juros atuarial (meta atuarial)* é uma premissa decisiva e regulada.
+
+=== Exemplo de contribuição definida
+
+No plano CD, o participante contribui com R\$ 1.000 por mês por 25 anos. Com retorno real de 4%, o saldo é de cerca de *R\$ 508.848* e a renda de 20 anos é de cerca de *R\$ 3.064 por mês*; com 3%, *R\$ 443.495* e *R\$ 2.451*; com 2%, *R\$ 387.874* e *R\$ 1.959*. A renda cai cerca de 36% entre o retorno de 4% e o de 2%: um ponto percentual de retorno real tem efeito grande ao longo de décadas, e o participante assume esse risco. A educação financeira, a escolha do perfil de investimento e os custos (taxa de administração e de carregamento) são decisivos.
+
+=== Pontos de atenção
+
+Para o participante, as perguntas são: *quem assume o risco*? *Qual a taxa de juros atuarial*? *Qual o custo total*? *Há portabilidade*? Para o sistema, a pressão é demográfica (mais idosos por trabalhador) e de juros. As regras do RGPS e da previdência complementar foram alteradas por reformas recentes; confira as regras vigentes junto aos órgãos competentes (INSS e PREVIC).
+
 == Estudo de Caso Resolvido: Catástrofe e Resseguro
 
 *Situação.* Uma seguradora de patrimonial tem *10.000 apólices* com prêmio comercial de *R\$ 1.333,33* (prêmios de R\$ 13,33 milhões; sinistros esperados de R\$ 10 milhões; despesas próprias de 25% dos prêmios). Um evento climático extremo causa *R\$ 18 milhões de sinistros*. Ela tem *quota share de 30%* (com comissão de resseguro de 25% sobre o prêmio cedido) e *stop loss* que cobre a parcela dos sinistros retidos acima de R\$ 12 milhões.
