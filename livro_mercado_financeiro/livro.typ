@@ -6211,7 +6211,7 @@ A empresa pode *distribuir* (dividendos, JCP), *recomprar ações* ou *reter* os
   [3. Registro], [Pedido de registro de emissor e de oferta à CVM; listagem na B3],
   [4. Roadshow e bookbuilding], [Apresentações a investidores; coleta de intenções para definir o preço],
   [5. Precificação e alocação], [Fixação do preço e distribuição das ações],
-  [6. Liquidação e estabilização], [Liquidação financeira; lote suplementar (em geral até 15%) para estabilizar o preço],
+  [6. Liquidação e estabilização], [Liquidação financeira; lote suplementar (até 15% da quantidade inicialmente ofertada, conforme a Resolução CVM 160, lida no texto consolidado da CVM) para estabilizar o preço],
   [7. Pós-oferta], [Período de silêncio, divulgação de resultados e fim do lock-up],
 )
 
