@@ -7921,7 +7921,7 @@ A tributação dos investimentos brasileiros passou por reformas: a *Lei 8.981/1
   [FIIs], [Rendimentos isentos, se cumpridos os requisitos; 20% sobre ganho de capital], [Sem a isenção de R\$ 20 mil],
   [JCP], [17,5% retido na fonte (desde 2026; 15% até 2025)], [Tributação exclusiva],
   [Dividendos], [Lei 15.270/2025: retenção de 10% na fonte sobre dividendos pagos por uma mesma empresa a uma mesma pessoa física acima de R\$ 50 mil por mês, desde jan/2026; regime anual de altas rendas acima de R\$ 600 mil por ano], [Conferido nas perguntas e respostas da Receita (dez/2025)],
-  [Previdência (PGBL e VGBL)], [Tabela progressiva ou regressiva], [PGBL deduz aportes até 12% da renda],
+  [Previdência (PGBL e VGBL)], [Tabela progressiva ou regressiva], [PGBL deduz aportes até 12% do rendimento tributável, só no modelo completo; VGBL não deduz (Receita, FAQ atualizada em 2024; confira a regra vigente)],
   [Criptoativos], [Ganhos com vendas mensais acima de R\$ 35 mil sujeitos a alíquotas de 15% em diante], [Declaração mensal e anual; confira as regras],
   [Investimentos no exterior], [15% sobre rendimentos e ganhos, com regras anuais], [Lei 14.754/2023; declaração específica],
 )
