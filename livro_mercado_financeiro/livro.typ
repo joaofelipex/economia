@@ -650,6 +650,27 @@ Um produto de R\$ 1.000 é vendido em *n parcelas sem juros* ou *à vista com de
 
 Compare a *taxa embutida* com o que o dinheiro *renderia* (aplicando o valor à vista e pagando as parcelas) e com o custo do seu crédito: se o desconto à vista é maior que o retorno que você obteria aplicando o dinheiro, *pagar à vista compensa*; se não, o parcelamento é vantajoso. Com a *inflação* e o rendimento de uma aplicação de baixo risco, parcelar sem juros pode ser vantajoso, desde que o lojista ofereça *preço igual* à vista e a prazo (o desconto de 0% implica taxa embutida zero). Os números são ilustrativos.
 
+== Anuidades e Perpetuidades Crescentes: Quanto Custa uma Renda que Acompanha a Inflação
+
+=== A fórmula
+
+Uma renda que *cresce* à taxa $g$ ao ano (por exemplo, reajustada pela inflação) tem valor presente $ "VP" = C / (r - g) [1 - ((1 + g) / (1 + r))^n] $, em que $C$ é o primeiro pagamento, $r$ a taxa de desconto e $n$ o número de pagamentos. Na *perpetuidade crescente* ($n arrow infinity$), $"VP" = C / (r - g)$, desde que $r > g$.
+
+=== Exemplo: renda de R\$ 36.000 por ano durante 25 anos
+
+Com taxa de desconto de 10% ao ano, a renda de R\$ 36.000 por ano, *sem reajuste*, vale R\$ 326.773 no início. Reajustada em 4% ao ano, vale R\$ 452.372: 38% a mais, o *custo de manter o poder de compra*. A tabela mostra o valor para diferentes taxas de reajuste:
+
+#tabela(
+  columns: (auto, auto),
+  header: ([Reajuste anual $g$], [Valor presente da renda]),
+  [0%], [R\$ 326.773],
+  [2%], [R\$ 381.860],
+  [4%], [R\$ 452.372],
+  [6%], [R\$ 543.490],
+)
+
+Em perpetuidade, a renda crescente a 4% vale R\$ 600.000 (contra R\$ 360.000 sem reajuste). Isso mostra por que o *indexador* importa em previdência e aposentadoria: uma renda nominal fixa perde poder de compra, e o capital necessário para *protegê-la* é maior. Quando $g$ se aproxima de $r$, o valor *dispara* (3.600.000 com $g$ de 9%), e quando $g >= r$, a fórmula da perpetuidade *deixa de valer*. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Financiar ou Juntar Dinheiro?
 
 *Situação.* Uma pessoa quer comprar um carro de *R\$ 60.000*. Opção A: dar *R\$ 12.000 de entrada* e financiar *R\$ 48.000 em 48 parcelas* a *1,3% ao mês*. Opção B: não financiar e *poupar* a mesma parcela mensal em um CDB com retorno líquido de *0,85% ao mês*, comprando à vista quando o saldo chegar a R\$ 60.000.
@@ -1461,6 +1482,16 @@ Para cada gestora, *baixar a taxa é a melhor resposta*, qualquer que seja a esc
 === Jogos repetidos e diferenciação
 
 Em *jogos repetidos*, a ameaça de retaliação pode sustentar preços altos *sem acordo explícito* quando há poucos concorrentes e preços visíveis; por isso as autoridades de concorrência observam *paralelismo de preços* e *trocas de informação*. A *diferenciação* (marca, desempenho, serviço) reduz a guerra de preços, e a *transparência de custos* (lâminas, comparadores) a intensifica, em benefício do investidor. Os números são ilustrativos.
+
+== Custo Afundado e Decisão Marginal: o que Realmente Importa em um Investimento
+
+=== O princípio
+
+Um *custo afundado* é um gasto já realizado e *irrecuperável*; ele não deve influenciar decisões futuras. A decisão racional compara *custos e benefícios marginais* daqui para a frente. Um projeto já consumiu R\$ 5 milhões; para concluí-lo, faltam R\$ 3 milhões, e o valor esperado do projeto concluído é de R\$ 2,5 milhões. O gasto passado é irrelevante: a comparação é entre o *benefício de concluir* (R\$ 2,5 milhões) e o *custo de concluir* (R\$ 3 milhões), cujo saldo é de *R\$ -0,5 milhão*, *negativo*: o projeto deve ser *abandonado*, mesmo que isso "desperdice" os R\$ 5 milhões já gastos. Se o valor esperado fosse de R\$ 4,0 milhões, o saldo seria de R\$ 1,0 milhão, *positivo*, e concluir seria a decisão correta, ainda que o projeto *como um todo* resulte em perda de R\$ 4,0 milhão (R\$ 8 milhões gastos para um valor de R\$ 4,0 milhões).
+
+=== O viés em investimentos
+
+O *efeito do custo afundado* leva investidores a *manter perdedoras* "para não realizar a perda" ou a *aportar mais* para "recuperar" o gasto. A pergunta correta é: *se eu não tivesse esse ativo, compraria hoje, pelo preço atual?* Se a resposta for não, o ativo deve ser vendido, sem relação com o preço de compra. Nas empresas, o mesmo viés mantém *projetos fracassados* vivos por razões políticas. Considerações *tributárias* (a perda realizada pode compensar ganhos futuros, como no capítulo de tributação) são *relevantes* para a decisão, porque afetam o fluxo de caixa futuro; o preço de compra, em si, não. Os números são ilustrativos.
 
 == Estudo de Caso Resolvido: Teto de Juros e Racionamento de Crédito
 
@@ -6002,6 +6033,20 @@ Para um BDR com razão de 0,1 ação por recibo, sobre uma ação que vale US\$ 
 === Cuidados
 
 *Prêmios e descontos* persistentes sobre a paridade indicam barreiras (restrições de conversão, liquidez, custos); o *recibo não dá os mesmos direitos* da ação em todos os casos (voto, dividendos e tributação variam: os dividendos de ADRs e BDRs passam pela retenção do país de origem, e a tributação dos ganhos no Brasil segue regras próprias, vistas neste capítulo e no de tributação). Os números são ilustrativos.
+
+== O Custo Total de Investir no Exterior: da Remessa à Venda
+
+=== A etapa de entrada
+
+Para investir US\$ 10.000 no exterior, com dólar de R\$ 5,00, são necessários R\$ 50.000 *mais* os custos de entrada. Com *spread cambial* de 1,2% (R\$ 600), *IOF* de 3,5% sobre a operação (R\$ 1.750; alíquota *ilustrativa*, confira a vigente) e tarifa de transferência de R\$ 30, o custo de entrada é de R\$ 2.380 (4,76%). O *dólar efetivo* pago é de R\$ 5,238 (VET), 4,76% acima da cotação.
+
+=== A etapa de manutenção e a de saída
+
+Durante o investimento, há a *taxa de administração* do ETF (0,07% ao ano no exemplo), *custos de custódia* e, se for o caso, *retenção de imposto* sobre dividendos. Na *saída*, o spread cambial se repete (suponha 0,8%), mais o *imposto sobre o ganho* apurado em reais, incluindo a *variação cambial*. Um retorno bruto de 7% ao ano em dólares por 10 anos, descontada apenas a taxa do ETF, leva US\$ 10.000 a US\$ 19.543; descontado o spread de saída, a quantia convertida é cerca de US\$ 19.387. O custo *de entrada e de saída* é *fixo* em relação ao prazo: *diluído em 10 anos* pesa pouco por ano, mas em *1 ano* seria o principal custo, o que torna investimentos de curto prazo no exterior pouco atraentes.
+
+=== Como reduzir o custo
+
+Comparar o *VET* entre corretoras e bancos, *evitar remessas pequenas e frequentes* quando houver tarifa fixa, usar *contas globais* ou *corretoras internacionais* com custos transparentes (verificando segurança e regulação), preferir *ETFs de custo baixo* e planejar *prazos longos*. A tributação sobre o ganho e as obrigações de declaração devem ser conferidas na legislação vigente. Os números são ilustrativos.
 
 == Estudo de Caso Resolvido: Alocando 20% no Exterior
 

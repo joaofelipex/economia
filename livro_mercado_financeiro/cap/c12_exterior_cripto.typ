@@ -344,6 +344,20 @@ Para um BDR com razão de 0,1 ação por recibo, sobre uma ação que vale US\$ 
 
 *Prêmios e descontos* persistentes sobre a paridade indicam barreiras (restrições de conversão, liquidez, custos); o *recibo não dá os mesmos direitos* da ação em todos os casos (voto, dividendos e tributação variam: os dividendos de ADRs e BDRs passam pela retenção do país de origem, e a tributação dos ganhos no Brasil segue regras próprias, vistas neste capítulo e no de tributação). Os números são ilustrativos.
 
+== O Custo Total de Investir no Exterior: da Remessa à Venda
+
+=== A etapa de entrada
+
+Para investir US\$ 10.000 no exterior, com dólar de R\$ 5,00, são necessários R\$ 50.000 *mais* os custos de entrada. Com *spread cambial* de 1,2% (R\$ 600), *IOF* de 3,5% sobre a operação (R\$ 1.750; alíquota *ilustrativa*, confira a vigente) e tarifa de transferência de R\$ 30, o custo de entrada é de R\$ 2.380 (4,76%). O *dólar efetivo* pago é de R\$ 5,238 (VET), 4,76% acima da cotação.
+
+=== A etapa de manutenção e a de saída
+
+Durante o investimento, há a *taxa de administração* do ETF (0,07% ao ano no exemplo), *custos de custódia* e, se for o caso, *retenção de imposto* sobre dividendos. Na *saída*, o spread cambial se repete (suponha 0,8%), mais o *imposto sobre o ganho* apurado em reais, incluindo a *variação cambial*. Um retorno bruto de 7% ao ano em dólares por 10 anos, descontada apenas a taxa do ETF, leva US\$ 10.000 a US\$ 19.543; descontado o spread de saída, a quantia convertida é cerca de US\$ 19.387. O custo *de entrada e de saída* é *fixo* em relação ao prazo: *diluído em 10 anos* pesa pouco por ano, mas em *1 ano* seria o principal custo, o que torna investimentos de curto prazo no exterior pouco atraentes.
+
+=== Como reduzir o custo
+
+Comparar o *VET* entre corretoras e bancos, *evitar remessas pequenas e frequentes* quando houver tarifa fixa, usar *contas globais* ou *corretoras internacionais* com custos transparentes (verificando segurança e regulação), preferir *ETFs de custo baixo* e planejar *prazos longos*. A tributação sobre o ganho e as obrigações de declaração devem ser conferidas na legislação vigente. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Alocando 20% no Exterior
 
 *Situação.* Uma carteira de *R\$ 500.000* destina *20% (R\$ 100.000)* a um ETF do S&P 500 (via B3 ou conta internacional). O restante fica no Brasil. Avalia-se o resultado em três cenários de um ano.

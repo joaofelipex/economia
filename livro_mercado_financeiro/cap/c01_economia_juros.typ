@@ -397,6 +397,27 @@ Um produto de R\$ 1.000 é vendido em *n parcelas sem juros* ou *à vista com de
 
 Compare a *taxa embutida* com o que o dinheiro *renderia* (aplicando o valor à vista e pagando as parcelas) e com o custo do seu crédito: se o desconto à vista é maior que o retorno que você obteria aplicando o dinheiro, *pagar à vista compensa*; se não, o parcelamento é vantajoso. Com a *inflação* e o rendimento de uma aplicação de baixo risco, parcelar sem juros pode ser vantajoso, desde que o lojista ofereça *preço igual* à vista e a prazo (o desconto de 0% implica taxa embutida zero). Os números são ilustrativos.
 
+== Anuidades e Perpetuidades Crescentes: Quanto Custa uma Renda que Acompanha a Inflação
+
+=== A fórmula
+
+Uma renda que *cresce* à taxa $g$ ao ano (por exemplo, reajustada pela inflação) tem valor presente $ "VP" = C / (r - g) [1 - ((1 + g) / (1 + r))^n] $, em que $C$ é o primeiro pagamento, $r$ a taxa de desconto e $n$ o número de pagamentos. Na *perpetuidade crescente* ($n arrow infinity$), $"VP" = C / (r - g)$, desde que $r > g$.
+
+=== Exemplo: renda de R\$ 36.000 por ano durante 25 anos
+
+Com taxa de desconto de 10% ao ano, a renda de R\$ 36.000 por ano, *sem reajuste*, vale R\$ 326.773 no início. Reajustada em 4% ao ano, vale R\$ 452.372: 38% a mais, o *custo de manter o poder de compra*. A tabela mostra o valor para diferentes taxas de reajuste:
+
+#tabela(
+  columns: (auto, auto),
+  header: ([Reajuste anual $g$], [Valor presente da renda]),
+  [0%], [R\$ 326.773],
+  [2%], [R\$ 381.860],
+  [4%], [R\$ 452.372],
+  [6%], [R\$ 543.490],
+)
+
+Em perpetuidade, a renda crescente a 4% vale R\$ 600.000 (contra R\$ 360.000 sem reajuste). Isso mostra por que o *indexador* importa em previdência e aposentadoria: uma renda nominal fixa perde poder de compra, e o capital necessário para *protegê-la* é maior. Quando $g$ se aproxima de $r$, o valor *dispara* (3.600.000 com $g$ de 9%), e quando $g >= r$, a fórmula da perpetuidade *deixa de valer*. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Financiar ou Juntar Dinheiro?
 
 *Situação.* Uma pessoa quer comprar um carro de *R\$ 60.000*. Opção A: dar *R\$ 12.000 de entrada* e financiar *R\$ 48.000 em 48 parcelas* a *1,3% ao mês*. Opção B: não financiar e *poupar* a mesma parcela mensal em um CDB com retorno líquido de *0,85% ao mês*, comprando à vista quando o saldo chegar a R\$ 60.000.

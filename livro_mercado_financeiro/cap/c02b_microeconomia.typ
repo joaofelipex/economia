@@ -352,6 +352,16 @@ Para cada gestora, *baixar a taxa é a melhor resposta*, qualquer que seja a esc
 
 Em *jogos repetidos*, a ameaça de retaliação pode sustentar preços altos *sem acordo explícito* quando há poucos concorrentes e preços visíveis; por isso as autoridades de concorrência observam *paralelismo de preços* e *trocas de informação*. A *diferenciação* (marca, desempenho, serviço) reduz a guerra de preços, e a *transparência de custos* (lâminas, comparadores) a intensifica, em benefício do investidor. Os números são ilustrativos.
 
+== Custo Afundado e Decisão Marginal: o que Realmente Importa em um Investimento
+
+=== O princípio
+
+Um *custo afundado* é um gasto já realizado e *irrecuperável*; ele não deve influenciar decisões futuras. A decisão racional compara *custos e benefícios marginais* daqui para a frente. Um projeto já consumiu R\$ 5 milhões; para concluí-lo, faltam R\$ 3 milhões, e o valor esperado do projeto concluído é de R\$ 2,5 milhões. O gasto passado é irrelevante: a comparação é entre o *benefício de concluir* (R\$ 2,5 milhões) e o *custo de concluir* (R\$ 3 milhões), cujo saldo é de *R\$ -0,5 milhão*, *negativo*: o projeto deve ser *abandonado*, mesmo que isso "desperdice" os R\$ 5 milhões já gastos. Se o valor esperado fosse de R\$ 4,0 milhões, o saldo seria de R\$ 1,0 milhão, *positivo*, e concluir seria a decisão correta, ainda que o projeto *como um todo* resulte em perda de R\$ 4,0 milhão (R\$ 8 milhões gastos para um valor de R\$ 4,0 milhões).
+
+=== O viés em investimentos
+
+O *efeito do custo afundado* leva investidores a *manter perdedoras* "para não realizar a perda" ou a *aportar mais* para "recuperar" o gasto. A pergunta correta é: *se eu não tivesse esse ativo, compraria hoje, pelo preço atual?* Se a resposta for não, o ativo deve ser vendido, sem relação com o preço de compra. Nas empresas, o mesmo viés mantém *projetos fracassados* vivos por razões políticas. Considerações *tributárias* (a perda realizada pode compensar ganhos futuros, como no capítulo de tributação) são *relevantes* para a decisão, porque afetam o fluxo de caixa futuro; o preço de compra, em si, não. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Teto de Juros e Racionamento de Crédito
 
 *Situação.* Em um mercado de crédito simplificado, a demanda por empréstimos é $Q_d = 1.000 - 40 i$ e a oferta é $Q_s = -200 + 60 i$ (com $i$ em pontos percentuais ao mês e $Q$ em R\$ milhões). O governo impõe um *teto de juros de 8% ao mês*.
