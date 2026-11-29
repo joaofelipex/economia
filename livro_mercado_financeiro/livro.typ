@@ -612,6 +612,44 @@ Quando os fluxos não são mensais (aportes e resgates em datas variadas, como e
 
 A função *PGTO* calcula a prestação: um financiamento de R\$ 200.000 em 240 meses a 0,9% ao mês tem prestação de cerca de *R\$ 2.037* (sistema Price). Variar a taxa ou o prazo e observar a prestação e o *total pago* é a melhor maneira de entender o custo do crédito; as funções valem para o sistema Price, e SAC e outros sistemas exigem montar a tabela de amortização.
 
+== Retorno Real Líquido: Inflação e Imposto Corroem o Resultado
+
+=== A conta em duas etapas
+
+O retorno que importa é o *real líquido*: depois do imposto e da inflação. O imposto incide sobre o ganho *nominal* e a inflação corrói o poder de compra do total. Para um investimento que rende 12% ao ano com imposto de 15% sobre o ganho, o retorno nominal líquido é $12% times (1 - 15%) = "10,2"%$. O retorno real líquido é $ r_"real" = (1 + r_"líq") / (1 + pi) - 1 $. A tabela mostra o efeito de diferentes taxas de inflação:
+
+#tabela(
+  columns: (auto, auto, auto),
+  header: ([Inflação], [Retorno nominal líquido], [Retorno real líquido]),
+  [3,0%], [10,20%], [6,99%],
+  [4,5%], [10,20%], [5,45%],
+  [6,0%], [10,20%], [3,96%],
+  [8,0%], [10,20%], [2,04%],
+)
+
+=== O que a tabela ensina
+
+*O imposto incide sobre o ganho nominal, que inclui a inflação*: com inflação de 8%, o investidor paga imposto sobre 12% de ganho quando parte dele só repõe a inflação, e o retorno real líquido cai para 2,04%. Por isso aplicações *isentas* (LCI, LCA, poupança em certos casos) ou com *imposto deferido* (previdência PGBL) têm vantagem maior quando a inflação sobe, e *alíquotas regressivas* com prazo premiam quem fica. Para decisões de longo prazo, converta sempre as taxas para *real líquido* antes de comparar. Os números são ilustrativos.
+
+== "Sem Juros" não é de Graça: a Taxa Embutida no Parcelamento
+
+=== O desconto à vista revela a taxa
+
+Um produto de R\$ 1.000 é vendido em *n parcelas sem juros* ou *à vista com desconto*. Se o desconto à vista é de, por exemplo, 4% no caso de 3 parcelas, o consumidor que parcela está pagando uma *taxa implícita*: compra "financiada" de R\$ 960 (o preço à vista) em 3 prestações de R\$ 333,33. A taxa mensal $i$ que iguala o valor presente das parcelas (a primeira em 30 dias) ao preço à vista é a *taxa embutida*:
+
+#tabela(
+  columns: (auto, auto, auto, auto, auto),
+  header: ([Parcelamento], [Desconto à vista], [Preço à vista], [Taxa mensal embutida], [Taxa anual equivalente]),
+  [3x de R\$ 333,33], [4%], [R\$ 960], [2,07%], [27,9%],
+  [6x de R\$ 166,67], [7%], [R\$ 930], [2,11%], [28,5%],
+  [10x de R\$ 100,00], [10%], [R\$ 900], [1,96%], [26,3%],
+  [12x de R\$ 83,33], [12%], [R\$ 880], [2,02%], [27,2%],
+)
+
+=== Como usar
+
+Compare a *taxa embutida* com o que o dinheiro *renderia* (aplicando o valor à vista e pagando as parcelas) e com o custo do seu crédito: se o desconto à vista é maior que o retorno que você obteria aplicando o dinheiro, *pagar à vista compensa*; se não, o parcelamento é vantajoso. Com a *inflação* e o rendimento de uma aplicação de baixo risco, parcelar sem juros pode ser vantajoso, desde que o lojista ofereça *preço igual* à vista e a prazo (o desconto de 0% implica taxa embutida zero). Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Financiar ou Juntar Dinheiro?
 
 *Situação.* Uma pessoa quer comprar um carro de *R\$ 60.000*. Opção A: dar *R\$ 12.000 de entrada* e financiar *R\$ 48.000 em 48 parcelas* a *1,3% ao mês*. Opção B: não financiar e *poupar* a mesma parcela mensal em um CDB com retorno líquido de *0,85% ao mês*, comprando à vista quando o saldo chegar a R\$ 60.000.
@@ -1402,6 +1440,27 @@ Até $r$ = 25%, subir o juro *aumenta* o retorno do banco. Em $r$ = 30%, o lucro
 === Implicações
 
 Garantias, histórico (cadastro positivo) e *colaterais* reduzem a seleção adversa e permitem juros menores. *Tetos de juros* pioram o racionamento, afastando os tomadores mais arriscados do crédito formal (para o informal, mais caro); *informação melhor* (Open Finance, bureaus) amplia o acesso. Os números são ilustrativos.
+
+== Teoria dos Jogos Aplicada: a Guerra das Taxas e o Dilema do Prisioneiro
+
+=== O jogo
+
+Duas gestoras de fundos decidem entre cobrar *taxa alta* ou *taxa baixa*. Os lucros anuais (R\$ milhões) dependem da escolha das duas:
+
+#tabela(
+  columns: (1.4fr, 1.4fr, 1.4fr),
+  header: ([], [B: taxa alta], [B: taxa baixa]),
+  [*A: taxa alta*], [A 10, B 10], [A 2, B 14],
+  [*A: taxa baixa*], [A 14, B 2], [A 6, B 6],
+)
+
+=== O equilíbrio de Nash
+
+Para cada gestora, *baixar a taxa é a melhor resposta*, qualquer que seja a escolha da outra: se a rival mantém a taxa alta, baixar rende 14 contra 10; se a rival baixa, baixar rende 6 contra 2. O único *equilíbrio de Nash* é (B, B) com (taxa baixa, taxa baixa), em que cada uma lucra 6, *menos* que os 10 que teriam se ambas mantivessem a taxa alta: é o *dilema do prisioneiro*. Para o *investidor*, o equilíbrio é *favorável* (taxas menores). Para as gestoras, a tentação de cooperar (conluio de preços) existe, mas é *ilegal* e instável, porque cada uma ganha ao desviar.
+
+=== Jogos repetidos e diferenciação
+
+Em *jogos repetidos*, a ameaça de retaliação pode sustentar preços altos *sem acordo explícito* quando há poucos concorrentes e preços visíveis; por isso as autoridades de concorrência observam *paralelismo de preços* e *trocas de informação*. A *diferenciação* (marca, desempenho, serviço) reduz a guerra de preços, e a *transparência de custos* (lâminas, comparadores) a intensifica, em benefício do investidor. Os números são ilustrativos.
 
 == Estudo de Caso Resolvido: Teto de Juros e Racionamento de Crédito
 
@@ -4662,6 +4721,20 @@ O exportador fica *protegido abaixo do piso* (recebe R\$ 4,88 por dólar, mesmo 
 === Cuidados
 
 A call vendida cria *risco de perda de oportunidade* (se o dólar disparar, o exportador não se beneficia acima do teto) e, se o exportador *não tiver* a receita em dólares prevista, a posição vira especulação. Há também *risco de contraparte e de margem*, o *efeito contábil e fiscal* do hedge e a *coerência entre prazo da opção e prazo da receita*. A decisão de hedge deve seguir a *política de risco* da empresa; os números são ilustrativos.
+
+== Swap Cambial: Como o Banco Central Atua sem Vender Reservas
+
+=== Mecânica
+
+No *swap cambial tradicional*, o Banco Central assume a posição de quem *paga a variação do dólar* e *recebe a taxa de juros (CDI)*, sobre um valor de referência em reais. É, economicamente, uma *venda de dólar a termo* sem uso das reservas: oferece aos investidores proteção contra a alta do dólar. Considere um valor de referência de US\$ 1.000 milhões, dólar inicial de R\$ 5,00, CDI de 14% ao ano e prazo de 63 dias úteis. O valor em reais é de R\$ 5.000 milhões, e o CDI do período é de 3,33%. Se o dólar no vencimento for R\$ 5,40, a variação cambial é de 8,0%.
+
+=== Resultado para o Banco Central
+
+O Banco Central recebe $5.000 times (1 + "CDI") =$ R\$ 5.166 milhões e paga $5.000 times (1 + "variação cambial") =$ R\$ 5.400 milhões. O *resultado* é de R\$ -234 milhões contra o Banco Central: quando o dólar *sobe mais* que o CDI do período, o BC *paga a diferença* em reais; quando sobe menos (ou cai), *recebe*. O investidor que comprou o swap (posição inversa) fica *protegido* contra a alta do dólar. O efeito prático é o de uma *venda de dólar a termo* sem reduzir as reservas internacionais; a liquidação é *em reais*, e o BC assume *risco* se o dólar subir muito.
+
+=== Por que importa
+
+O swap e a *linha de reservas* são ferramentas distintas: o primeiro oferece *hedge* e acalma o mercado sem consumir reservas, mas gera *custo fiscal potencial*; a segunda usa as reservas, que são limitadas. O BCB divulga o *estoque* dessas operações; confira dados vigentes. Os números são ilustrativos.
 
 == Estudo de Caso Resolvido: Hedge de um Exportador de Café
 

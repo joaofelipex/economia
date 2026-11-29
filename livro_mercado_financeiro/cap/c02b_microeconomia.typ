@@ -331,6 +331,27 @@ Até $r$ = 25%, subir o juro *aumenta* o retorno do banco. Em $r$ = 30%, o lucro
 
 Garantias, histórico (cadastro positivo) e *colaterais* reduzem a seleção adversa e permitem juros menores. *Tetos de juros* pioram o racionamento, afastando os tomadores mais arriscados do crédito formal (para o informal, mais caro); *informação melhor* (Open Finance, bureaus) amplia o acesso. Os números são ilustrativos.
 
+== Teoria dos Jogos Aplicada: a Guerra das Taxas e o Dilema do Prisioneiro
+
+=== O jogo
+
+Duas gestoras de fundos decidem entre cobrar *taxa alta* ou *taxa baixa*. Os lucros anuais (R\$ milhões) dependem da escolha das duas:
+
+#tabela(
+  columns: (1.4fr, 1.4fr, 1.4fr),
+  header: ([], [B: taxa alta], [B: taxa baixa]),
+  [*A: taxa alta*], [A 10, B 10], [A 2, B 14],
+  [*A: taxa baixa*], [A 14, B 2], [A 6, B 6],
+)
+
+=== O equilíbrio de Nash
+
+Para cada gestora, *baixar a taxa é a melhor resposta*, qualquer que seja a escolha da outra: se a rival mantém a taxa alta, baixar rende 14 contra 10; se a rival baixa, baixar rende 6 contra 2. O único *equilíbrio de Nash* é (B, B) com (taxa baixa, taxa baixa), em que cada uma lucra 6, *menos* que os 10 que teriam se ambas mantivessem a taxa alta: é o *dilema do prisioneiro*. Para o *investidor*, o equilíbrio é *favorável* (taxas menores). Para as gestoras, a tentação de cooperar (conluio de preços) existe, mas é *ilegal* e instável, porque cada uma ganha ao desviar.
+
+=== Jogos repetidos e diferenciação
+
+Em *jogos repetidos*, a ameaça de retaliação pode sustentar preços altos *sem acordo explícito* quando há poucos concorrentes e preços visíveis; por isso as autoridades de concorrência observam *paralelismo de preços* e *trocas de informação*. A *diferenciação* (marca, desempenho, serviço) reduz a guerra de preços, e a *transparência de custos* (lâminas, comparadores) a intensifica, em benefício do investidor. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Teto de Juros e Racionamento de Crédito
 
 *Situação.* Em um mercado de crédito simplificado, a demanda por empréstimos é $Q_d = 1.000 - 40 i$ e a oferta é $Q_s = -200 + 60 i$ (com $i$ em pontos percentuais ao mês e $Q$ em R\$ milhões). O governo impõe um *teto de juros de 8% ao mês*.

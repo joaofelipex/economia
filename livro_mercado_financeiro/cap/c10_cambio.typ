@@ -331,6 +331,20 @@ O exportador fica *protegido abaixo do piso* (recebe R\$ 4,88 por dólar, mesmo 
 
 A call vendida cria *risco de perda de oportunidade* (se o dólar disparar, o exportador não se beneficia acima do teto) e, se o exportador *não tiver* a receita em dólares prevista, a posição vira especulação. Há também *risco de contraparte e de margem*, o *efeito contábil e fiscal* do hedge e a *coerência entre prazo da opção e prazo da receita*. A decisão de hedge deve seguir a *política de risco* da empresa; os números são ilustrativos.
 
+== Swap Cambial: Como o Banco Central Atua sem Vender Reservas
+
+=== Mecânica
+
+No *swap cambial tradicional*, o Banco Central assume a posição de quem *paga a variação do dólar* e *recebe a taxa de juros (CDI)*, sobre um valor de referência em reais. É, economicamente, uma *venda de dólar a termo* sem uso das reservas: oferece aos investidores proteção contra a alta do dólar. Considere um valor de referência de US\$ 1.000 milhões, dólar inicial de R\$ 5,00, CDI de 14% ao ano e prazo de 63 dias úteis. O valor em reais é de R\$ 5.000 milhões, e o CDI do período é de 3,33%. Se o dólar no vencimento for R\$ 5,40, a variação cambial é de 8,0%.
+
+=== Resultado para o Banco Central
+
+O Banco Central recebe $5.000 times (1 + "CDI") =$ R\$ 5.166 milhões e paga $5.000 times (1 + "variação cambial") =$ R\$ 5.400 milhões. O *resultado* é de R\$ -234 milhões contra o Banco Central: quando o dólar *sobe mais* que o CDI do período, o BC *paga a diferença* em reais; quando sobe menos (ou cai), *recebe*. O investidor que comprou o swap (posição inversa) fica *protegido* contra a alta do dólar. O efeito prático é o de uma *venda de dólar a termo* sem reduzir as reservas internacionais; a liquidação é *em reais*, e o BC assume *risco* se o dólar subir muito.
+
+=== Por que importa
+
+O swap e a *linha de reservas* são ferramentas distintas: o primeiro oferece *hedge* e acalma o mercado sem consumir reservas, mas gera *custo fiscal potencial*; a segunda usa as reservas, que são limitadas. O BCB divulga o *estoque* dessas operações; confira dados vigentes. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Hedge de um Exportador de Café
 
 *Situação.* Um exportador receberá *US\$ 2 milhões em 6 meses*. O dólar está a *R\$ 5,00*; juros de 13,7% (reais) e 4,5% (dólares) ao ano.
