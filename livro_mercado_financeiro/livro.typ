@@ -8555,6 +8555,30 @@ Dez operações *não dizem quase nada*. O desvio padrão dos resultados é de c
 
 Separar *erros de processo* (não seguiu o plano) de *erros de resultado* (seguiu o plano e perdeu: faz parte). Revisar *por tipo de setup*, *horário*, *custo* e *emoção* (excesso de confiança depois de ganhos, vingança depois de perdas). Comparar o resultado com o de uma *estratégia passiva* e com os custos e impostos. O objetivo é *sobreviver para ter uma amostra grande*, e os números aqui são ilustrativos.
 
+== Médias Móveis em Detalhe: Defasagem, Suavização e Sinais Falsos
+
+=== Defasagem de uma média móvel simples
+
+A média móvel simples (MMS) de $n$ períodos *atrasa* o preço, em média, $(n - 1)/2$ períodos: ela só "enxerga" a mudança de tendência depois que ela já ocorreu. A média móvel exponencial (MME) dá mais peso ao presente, com fator $alpha = 2 / (n + 1)$, e o peso do dado de $k$ períodos atrás é $alpha (1 - alpha)^k$. A tabela resume, para vários prazos:
+
+#tabela(
+  columns: (auto, auto, auto, auto),
+  header: ([Períodos $n$], [Defasagem da MMS (períodos)], [$alpha$ da MME], [Peso das 5 últimas observações na MME]),
+  [5], [2,0], [0,333], [87%],
+  [10], [4,5], [0,182], [63%],
+  [20], [9,5], [0,095], [39%],
+  [50], [24,5], [0,039], [18%],
+  [200], [99,5], [0,010], [5%],
+)
+
+=== O dilema da escolha do prazo
+
+*Médias curtas* reagem rápido, mas geram *muitos sinais falsos* (cruzamentos em mercado lateral, o *whipsaw*), com custos de transação; *médias longas* filtram o ruído, mas *chegam tarde*, e uma parte do movimento já foi perdida na hora do sinal. Em um mercado que *tende* (sobe ou desce de forma persistente), cruzamentos de médias podem capturar parte do movimento; em um mercado *lateral*, geram perdas sucessivas pequenas. Por isso as regras com médias móveis têm *baixa taxa de acerto* e dependem de *poucos ganhos grandes* para compensar (veja o diário de operações e o teste de múltiplas hipóteses neste capítulo).
+
+=== Cuidados
+
+Testar o prazo ótimo em dados passados quase sempre produz uma *combinação sobreajustada*; o desempenho futuro tende a ser pior. Compare com a estratégia de *comprar e manter*, desconte *custos e impostos* e valide *fora da amostra*. Os números da tabela são resultados de fórmulas e não indicam desempenho de qualquer estratégia.
+
 == Estudo de Caso Resolvido: Avaliando uma Estratégia por Expectativa
 
 *Situação.* Um operador testa uma estratégia de rompimentos com *risco de 1% do capital por operação* (1R). Em 100 operações de backtest: *taxa de acerto de 40%*, ganho médio de *3R* e perda média de *1R* (já incluindo custos).
@@ -9330,6 +9354,33 @@ Na estratégia *avalanche*, o reforço vai primeiro para a dívida de *maior jur
 === Além das duas estratégias
 
 *Trocar dívida cara por barata* (portabilidade, consignado ou refinanciamento a juros menores) pode reduzir o custo mais do que qualquer ordem de pagamento; *negociar* descontos à vista em dívidas atrasadas; *parar de criar nova dívida* (cortar o uso do rotativo); e *manter uma reserva mínima* para não voltar ao cartão diante de um imprevisto. Os números são ilustrativos.
+
+== Teoria da Perspectiva em Números: Por que Perdas Doem Mais que Ganhos Alegram
+
+=== A função valor
+
+Na *teoria da perspectiva* (Kahneman e Tversky), as pessoas avaliam *ganhos e perdas em relação a um ponto de referência*, e não a riqueza final, e sentem a perda de forma *mais intensa* que um ganho do mesmo tamanho (*aversão à perda*). Uma forma funcional usual é $v(x) = x^alpha$ para ganhos e $v(x) = -lambda (-x)^alpha$ para perdas, com estimativas clássicas de $alpha approx "0,88"$ e $lambda approx "2,25"$ (os valores variam entre estudos e indivíduos; aqui são usados como ilustração):
+
+#tabela(
+  columns: (auto, auto),
+  header: ([Ganho ou perda], [Valor percebido]),
+  [R\$ 50], [31,3],
+  [R\$ 100], [57,5],
+  [R\$ 200], [105,9],
+  [R\$ -50], [-70,4],
+  [R\$ -100], [-129,5],
+  [R\$ -200], [-238,3],
+)
+
+Um ganho de R\$ 100 vale 57,5 em "utilidade percebida", e uma perda de R\$ 100 vale -129,5: a perda pesa cerca de 2,25 vezes mais. A função é *côncava nos ganhos* (sensibilidade decrescente) e *convexa nas perdas*.
+
+=== Recusar uma boa aposta
+
+Considere uma aposta com chance de 50% de ganhar R\$ 150 e de 50% de perder R\$ 100. O valor esperado é de R\$ 25, positivo; mas o *valor percebido* é $"0,5" times "82,2" + "0,5" times (-"129,5") = -"23,6"$, *negativo*: a pessoa recusa. Para aceitar, o ganho teria de ser de cerca de *R\$ 251* para 50% de chance de perder R\$ 100. Em investimentos, a aversão à perda ajuda a explicar por que investidores *vendem ganhadores cedo* (para "realizar" o ganho) e *seguram perdedoras* (para não realizar a perda), o *efeito disposição*, e por que preferem *não olhar* a carteira em momentos de queda.
+
+=== Como lidar na prática
+
+Definir *regras de decisão* antes (alocação-alvo, limites de perda, rebalanceamento por bandas), *olhar a carteira com menos frequência* (a frequência de consulta aumenta a chance de ver perdas e reagir), *comparar com o objetivo de longo prazo* (e não com o preço de compra) e usar *automação* (aportes mensais) reduzem o efeito. Os parâmetros são médias de experimentos e variam entre pessoas; os números são ilustrativos.
 
 == Estudo de Caso Resolvido: Um Casal de 35 Anos
 

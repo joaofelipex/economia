@@ -353,6 +353,33 @@ Na estratégia *avalanche*, o reforço vai primeiro para a dívida de *maior jur
 
 *Trocar dívida cara por barata* (portabilidade, consignado ou refinanciamento a juros menores) pode reduzir o custo mais do que qualquer ordem de pagamento; *negociar* descontos à vista em dívidas atrasadas; *parar de criar nova dívida* (cortar o uso do rotativo); e *manter uma reserva mínima* para não voltar ao cartão diante de um imprevisto. Os números são ilustrativos.
 
+== Teoria da Perspectiva em Números: Por que Perdas Doem Mais que Ganhos Alegram
+
+=== A função valor
+
+Na *teoria da perspectiva* (Kahneman e Tversky), as pessoas avaliam *ganhos e perdas em relação a um ponto de referência*, e não a riqueza final, e sentem a perda de forma *mais intensa* que um ganho do mesmo tamanho (*aversão à perda*). Uma forma funcional usual é $v(x) = x^alpha$ para ganhos e $v(x) = -lambda (-x)^alpha$ para perdas, com estimativas clássicas de $alpha approx 0,88$ e $lambda approx 2,25$ (os valores variam entre estudos e indivíduos; aqui são usados como ilustração):
+
+#tabela(
+  columns: (auto, auto),
+  header: ([Ganho ou perda], [Valor percebido]),
+  [R\$ 50], [31,3],
+  [R\$ 100], [57,5],
+  [R\$ 200], [105,9],
+  [R\$ -50], [-70,4],
+  [R\$ -100], [-129,5],
+  [R\$ -200], [-238,3],
+)
+
+Um ganho de R\$ 100 vale 57,5 em "utilidade percebida", e uma perda de R\$ 100 vale -129,5: a perda pesa cerca de 2,25 vezes mais. A função é *côncava nos ganhos* (sensibilidade decrescente) e *convexa nas perdas*.
+
+=== Recusar uma boa aposta
+
+Considere uma aposta com chance de 50% de ganhar R\$ 150 e de 50% de perder R\$ 100. O valor esperado é de R\$ 25, positivo; mas o *valor percebido* é $0,5 times 82,2 + 0,5 times (-129,5) = -23,6$, *negativo*: a pessoa recusa. Para aceitar, o ganho teria de ser de cerca de *R\$ 251* para 50% de chance de perder R\$ 100. Em investimentos, a aversão à perda ajuda a explicar por que investidores *vendem ganhadores cedo* (para "realizar" o ganho) e *seguram perdedoras* (para não realizar a perda), o *efeito disposição*, e por que preferem *não olhar* a carteira em momentos de queda.
+
+=== Como lidar na prática
+
+Definir *regras de decisão* antes (alocação-alvo, limites de perda, rebalanceamento por bandas), *olhar a carteira com menos frequência* (a frequência de consulta aumenta a chance de ver perdas e reagir), *comparar com o objetivo de longo prazo* (e não com o preço de compra) e usar *automação* (aportes mensais) reduzem o efeito. Os parâmetros são médias de experimentos e variam entre pessoas; os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Um Casal de 35 Anos
 
 *Situação.* Um casal de 35 anos tem renda líquida de *R\$ 12.000*, despesas de *R\$ 7.500*, dívida de cartão de *R\$ 6.000* (14% ao mês), reserva de *R\$ 15.000* e meta de aposentar-se aos 65 anos com renda de *R\$ 6.000 por mês* em valores de hoje (retorno real de 4% ao ano).
