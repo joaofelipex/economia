@@ -321,6 +321,29 @@ Se pagar à vista com dívida a 12% ao ano e alíquota de 34%, o custo líquido 
 
 A acretividade do LPA *não* mede criação de valor: pagar um *prêmio alto* por um alvo pode aumentar o LPA e ainda assim destruir valor se o retorno sobre o capital investido ficar abaixo do custo de capital; e financiar com dívida mais cara que o lucro do alvo dilui o LPA mesmo em uma boa operação. O teste correto compara o *valor presente das sinergias* com o *prêmio pago* e o *risco de integração*. Os números são ilustrativos.
 
+== Bookbuilding em Números: Como se Forma o Preço de um IPO
+
+=== O livro de ofertas do IPO
+
+No *bookbuilding*, os coordenadores coletam *intenções de investimento* com *preços máximos* dos investidores e constroem uma *curva de demanda*. Em uma oferta de 800 milhões de ações, as intenções de investimento (milhões de ações, com preço máximo) e a demanda *acumulada* foram:
+
+#tabela(
+  columns: (auto, auto, auto),
+  header: ([Preço máximo], [Demanda no preço], [Demanda acumulada]),
+  [R\$ 22,00], [100], [100],
+  [R\$ 21,00], [150], [250],
+  [R\$ 20,00], [250], [500],
+  [R\$ 19,00], [300], [800],
+  [R\$ 18,00], [200], [1.000],
+  [R\$ 17,00], [150], [1.150],
+)
+
+O *preço de corte* é o *maior preço* para o qual a demanda acumulada cobre a oferta: R\$ 19,00, com demanda acumulada de 800 milhões, ou *1,00 vez* a oferta. Todos os investidores que aceitam pagar R\$ 19,00 ou mais são atendidos ao preço único de R\$ 19,00, e a *alocação* entre eles é decisão dos coordenadores (que podem privilegiar investidores de longo prazo).
+
+=== Desconto de estreia
+
+Se a ação abrir a R\$ 21,28 no primeiro dia, uma alta de 12% sobre o preço da oferta, a emissora e os vendedores *deixaram de captar* $1.824$ milhões em relação ao preço de fechamento do primeiro dia: o *underpricing*. Ele é interpretado como *compensação* aos investidores por assumirem o risco de uma empresa nova e informação limitada, e como *incentivo* a revelar sua demanda verdadeira, mas é um *custo real* para quem vende. Um preço de corte muito alto, em contraste, arrisca um *início de negociação abaixo do preço* e a necessidade de *estabilização* (lote suplementar). Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Dívida ou Ações para Financiar um Projeto?
 
 *Situação.* Uma empresa com lucro líquido de R\$ 100 milhões e 50 milhões de ações (LPA de R\$ 2,00; preço de R\$ 30, P/L de 15) investirá *R\$ 600 milhões* em um projeto que gerará *EBIT adicional de R\$ 120 milhões* (NOPAT de $120 times 0,66 = 79,2$). Opções: *emitir dívida* a 14% ao ano (custo após impostos de 9,24%) ou *emitir ações* a R\$ 30 (20 milhões de novas ações).

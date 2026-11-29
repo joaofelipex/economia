@@ -339,6 +339,28 @@ Mesmo quando existe uma distorção de preço, explorá-la é arriscado e caro: 
 
 A evidência favorece uma versão *moderada* da eficiência: preços incorporam informação rapidamente, e anomalias exploráveis são *difíceis*, *arriscadas* e *custosas* de capturar, o que explica por que a gestão ativa média, líquida de custos, tende a ficar abaixo do índice (como visto neste capítulo). A *disciplina de custos*, a *diversificação* e a *paciência* superam, para a maioria dos investidores, a tentativa de explorar distorções temporárias. Os números aqui são ilustrativos.
 
+== Giro da Carteira e Custos: Quando o Alfa Bruto Não Sobrevive
+
+=== A conta do giro
+
+O *giro (turnover)* mede quanto da carteira é negociado por ano. Cada negociação ida e volta custa *spread*, *corretagem*, *impacto de mercado* e, se for o caso, *imposto*. Se uma estratégia gera *alfa bruto de 3,0% ao ano* e cada ciclo de compra e venda custa 0,4% do valor negociado, o alfa *líquido* é $"alfa bruto" - "giro" times "custo por ciclo"$:
+
+#tabela(
+  columns: (auto, auto, auto),
+  header: ([Giro anual], [Custo anual], [Alfa líquido]),
+  [50%], [0,20%], [2,80%],
+  [100%], [0,40%], [2,60%],
+  [200%], [0,80%], [2,20%],
+  [400%], [1,60%], [1,40%],
+  [800%], [3,20%], [-0,20%],
+)
+
+Com giro de 400% ao ano, o custo é de 1,6% e o alfa líquido é de 1,4%: *negativo*. O *ponto de equilíbrio* é um giro de $750%$ ao ano; acima disso, a estratégia destrói valor para o investidor.
+
+=== Implicações
+
+Estratégias de *alta rotatividade* precisam de *alfa bruto muito alto* ou de *custos muito baixos* (por isso, só instituições com acesso direto, grandes volumes e tecnologia as executam com lucro). Investidores *individuais* tendem a ter giro alto e custo alto, o que ajuda a explicar por que *negociar muito reduz o retorno*. Fundos *passivos* (giro baixo) e estratégias de *fatores* de giro moderado (valor, qualidade) mantêm custos baixos. Antes de aderir a uma estratégia, estime *giro* e *custo por ciclo* e confira se o alfa esperado cobre ambos. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Executando uma Ordem Grande
 
 *Situação.* Um gestor precisa comprar *R\$ 5 milhões* de uma ação cujo volume diário médio (ADV) é de *R\$ 25 milhões* (20% do volume diário) e com volatilidade diária de 2%.

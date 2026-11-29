@@ -1843,6 +1843,16 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes e datas em f
 22. No banco, os depósitos são passivos do banco e, nos produtos elegíveis, protegidos pelo FGC até o limite. Na instituição de pagamento, os saldos devem ser mantidos em contas segregadas (por exemplo, em títulos públicos ou no Banco Central), mas *não há FGC*; o risco recai sobre a segregação correta dos recursos.
 
 
+== Concentração Bancária e Fusões: Calculando o HHI
+
+=== O índice
+
+O *índice de Herfindahl-Hirschman (HHI)* soma o quadrado das participações de mercado (em %): $ "HHI" = sum s_i^2 $, de 0 (concorrência perfeita) a 10.000 (monopólio). Considere um mercado regional de crédito com cinco bancos de participações 30%, 25%, 20%, 15%, 10%. O HHI é de $30^2 + 25^2 + 20^2 + 15^2 + 10^2 = 2.250$. Se os dois menores bancos (15% e 10%) se *fundem*, a nova participação é de 25%, e o HHI passa a $2.550$: um aumento de *300 pontos*, igual a $2 times 15 times 10 = 300$ (o dobro do produto das participações dos que se fundem).
+
+=== Como as autoridades usam
+
+As autoridades de defesa da concorrência (no Brasil, o CADE, com participação do Banco Central na análise de fusões bancárias) usam o *nível* do HHI e o *aumento* causado pela fusão como *triagem*: fusões que elevam muito um índice já alto *merecem análise detalhada*, com atenção a barreiras à entrada, *poder de preço* (spreads, tarifas), *eficiências* e *potencial de entrada* de fintechs e cooperativas. O mercado relevante (produto e geografia) é decisivo: um banco pequeno no país pode ser dominante em uma cidade ou em um produto (crédito consignado, por exemplo). Os limites de referência usados pelas autoridades e os critérios de notificação devem ser conferidos na regulamentação vigente. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Organizando Aplicações em Torno do FGC
 
 *Situação.* Uma investidora tem R\$ 500.000 em produtos bancários: R\$ 180.000 em CDB e R\$ 120.000 em LCI no *Banco A* (conglomerado X), e R\$ 200.000 em CDB no *Banco B* (conglomerado Y).
@@ -7114,6 +7124,29 @@ Se pagar à vista com dívida a 12% ao ano e alíquota de 34%, o custo líquido 
 
 A acretividade do LPA *não* mede criação de valor: pagar um *prêmio alto* por um alvo pode aumentar o LPA e ainda assim destruir valor se o retorno sobre o capital investido ficar abaixo do custo de capital; e financiar com dívida mais cara que o lucro do alvo dilui o LPA mesmo em uma boa operação. O teste correto compara o *valor presente das sinergias* com o *prêmio pago* e o *risco de integração*. Os números são ilustrativos.
 
+== Bookbuilding em Números: Como se Forma o Preço de um IPO
+
+=== O livro de ofertas do IPO
+
+No *bookbuilding*, os coordenadores coletam *intenções de investimento* com *preços máximos* dos investidores e constroem uma *curva de demanda*. Em uma oferta de 800 milhões de ações, as intenções de investimento (milhões de ações, com preço máximo) e a demanda *acumulada* foram:
+
+#tabela(
+  columns: (auto, auto, auto),
+  header: ([Preço máximo], [Demanda no preço], [Demanda acumulada]),
+  [R\$ 22,00], [100], [100],
+  [R\$ 21,00], [150], [250],
+  [R\$ 20,00], [250], [500],
+  [R\$ 19,00], [300], [800],
+  [R\$ 18,00], [200], [1.000],
+  [R\$ 17,00], [150], [1.150],
+)
+
+O *preço de corte* é o *maior preço* para o qual a demanda acumulada cobre a oferta: R\$ 19,00, com demanda acumulada de 800 milhões, ou *1,00 vez* a oferta. Todos os investidores que aceitam pagar R\$ 19,00 ou mais são atendidos ao preço único de R\$ 19,00, e a *alocação* entre eles é decisão dos coordenadores (que podem privilegiar investidores de longo prazo).
+
+=== Desconto de estreia
+
+Se a ação abrir a R\$ 21,28 no primeiro dia, uma alta de 12% sobre o preço da oferta, a emissora e os vendedores *deixaram de captar* $1.824$ milhões em relação ao preço de fechamento do primeiro dia: o *underpricing*. Ele é interpretado como *compensação* aos investidores por assumirem o risco de uma empresa nova e informação limitada, e como *incentivo* a revelar sua demanda verdadeira, mas é um *custo real* para quem vende. Um preço de corte muito alto, em contraste, arrisca um *início de negociação abaixo do preço* e a necessidade de *estabilização* (lote suplementar). Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Dívida ou Ações para Financiar um Projeto?
 
 *Situação.* Uma empresa com lucro líquido de R\$ 100 milhões e 50 milhões de ações (LPA de R\$ 2,00; preço de R\$ 30, P/L de 15) investirá *R\$ 600 milhões* em um projeto que gerará *EBIT adicional de R\$ 120 milhões* (NOPAT de $120 times "0,66" = "79,2"$). Opções: *emitir dívida* a 14% ao ano (custo após impostos de 9,24%) ou *emitir ações* a R\$ 30 (20 milhões de novas ações).
@@ -8333,6 +8366,28 @@ Mesmo quando existe uma distorção de preço, explorá-la é arriscado e caro: 
 === Consequências para o investidor
 
 A evidência favorece uma versão *moderada* da eficiência: preços incorporam informação rapidamente, e anomalias exploráveis são *difíceis*, *arriscadas* e *custosas* de capturar, o que explica por que a gestão ativa média, líquida de custos, tende a ficar abaixo do índice (como visto neste capítulo). A *disciplina de custos*, a *diversificação* e a *paciência* superam, para a maioria dos investidores, a tentativa de explorar distorções temporárias. Os números aqui são ilustrativos.
+
+== Giro da Carteira e Custos: Quando o Alfa Bruto Não Sobrevive
+
+=== A conta do giro
+
+O *giro (turnover)* mede quanto da carteira é negociado por ano. Cada negociação ida e volta custa *spread*, *corretagem*, *impacto de mercado* e, se for o caso, *imposto*. Se uma estratégia gera *alfa bruto de 3,0% ao ano* e cada ciclo de compra e venda custa 0,4% do valor negociado, o alfa *líquido* é $"alfa bruto" - "giro" times "custo por ciclo"$:
+
+#tabela(
+  columns: (auto, auto, auto),
+  header: ([Giro anual], [Custo anual], [Alfa líquido]),
+  [50%], [0,20%], [2,80%],
+  [100%], [0,40%], [2,60%],
+  [200%], [0,80%], [2,20%],
+  [400%], [1,60%], [1,40%],
+  [800%], [3,20%], [-0,20%],
+)
+
+Com giro de 400% ao ano, o custo é de 1,6% e o alfa líquido é de 1,4%: *negativo*. O *ponto de equilíbrio* é um giro de $750%$ ao ano; acima disso, a estratégia destrói valor para o investidor.
+
+=== Implicações
+
+Estratégias de *alta rotatividade* precisam de *alfa bruto muito alto* ou de *custos muito baixos* (por isso, só instituições com acesso direto, grandes volumes e tecnologia as executam com lucro). Investidores *individuais* tendem a ter giro alto e custo alto, o que ajuda a explicar por que *negociar muito reduz o retorno*. Fundos *passivos* (giro baixo) e estratégias de *fatores* de giro moderado (valor, qualidade) mantêm custos baixos. Antes de aderir a uma estratégia, estime *giro* e *custo por ciclo* e confira se o alfa esperado cobre ambos. Os números são ilustrativos.
 
 == Estudo de Caso Resolvido: Executando uma Ordem Grande
 

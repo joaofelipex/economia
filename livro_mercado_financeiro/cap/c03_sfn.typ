@@ -348,6 +348,16 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes e datas em f
 22. No banco, os depósitos são passivos do banco e, nos produtos elegíveis, protegidos pelo FGC até o limite. Na instituição de pagamento, os saldos devem ser mantidos em contas segregadas (por exemplo, em títulos públicos ou no Banco Central), mas *não há FGC*; o risco recai sobre a segregação correta dos recursos.
 
 
+== Concentração Bancária e Fusões: Calculando o HHI
+
+=== O índice
+
+O *índice de Herfindahl-Hirschman (HHI)* soma o quadrado das participações de mercado (em %): $ "HHI" = sum s_i^2 $, de 0 (concorrência perfeita) a 10.000 (monopólio). Considere um mercado regional de crédito com cinco bancos de participações 30%, 25%, 20%, 15%, 10%. O HHI é de $30^2 + 25^2 + 20^2 + 15^2 + 10^2 = 2.250$. Se os dois menores bancos (15% e 10%) se *fundem*, a nova participação é de 25%, e o HHI passa a $2.550$: um aumento de *300 pontos*, igual a $2 times 15 times 10 = 300$ (o dobro do produto das participações dos que se fundem).
+
+=== Como as autoridades usam
+
+As autoridades de defesa da concorrência (no Brasil, o CADE, com participação do Banco Central na análise de fusões bancárias) usam o *nível* do HHI e o *aumento* causado pela fusão como *triagem*: fusões que elevam muito um índice já alto *merecem análise detalhada*, com atenção a barreiras à entrada, *poder de preço* (spreads, tarifas), *eficiências* e *potencial de entrada* de fintechs e cooperativas. O mercado relevante (produto e geografia) é decisivo: um banco pequeno no país pode ser dominante em uma cidade ou em um produto (crédito consignado, por exemplo). Os limites de referência usados pelas autoridades e os critérios de notificação devem ser conferidos na regulamentação vigente. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Organizando Aplicações em Torno do FGC
 
 *Situação.* Uma investidora tem R\$ 500.000 em produtos bancários: R\$ 180.000 em CDB e R\$ 120.000 em LCI no *Banco A* (conglomerado X), e R\$ 200.000 em CDB no *Banco B* (conglomerado Y).
