@@ -592,6 +592,26 @@ Os fatos acima são resumos de episódios amplamente noticiados; confira dados e
 22. $i = "1,04"^(1 / 12) - 1 = "0,3274"\%$; $P = 1.800.000 times i / ((1 + i)^(360) - 1) approx "R$" "2.626,70"$.
 
 
+== Resolvendo na Planilha: PGTO, TAXA, NPER e XTIR
+
+Quase todo problema de matemática financeira se resolve com as funções de planilha, que correspondem às fórmulas do capítulo: *VP* (valor presente), *VF* (valor futuro), *PGTO* (prestação), *TAXA* (taxa de juros que fecha a conta), *NPER* (número de períodos) e *TIR* ou *XTIR* (taxa interna de retorno para fluxos regulares ou com datas irregulares). A lógica é sempre a mesma: quatro das cinco grandezas (valor presente, valor futuro, prestação, taxa e prazo) determinam a quinta, e o *sinal* distingue entrada e saída de caixa (o que você paga é negativo, o que recebe é positivo).
+
+=== Descobrindo a taxa de um financiamento
+
+Um financiamento de R\$ 80.000 em 36 prestações de R\$ 3.000: qual a taxa? A equação $80.000 = 3.000 times (1 - (1 + i)^(-36)) / i$ não tem solução algébrica simples, mas a função *TAXA* (ou uma busca numérica) dá $i approx "1,72"%$ ao mês, ou $("1,0172")^(12) - 1 approx "22,7"%$ ao ano (e não 20,7% ao ano, que seria a taxa nominal $12 times "1,72"%$). *A taxa efetiva anual é maior que a nominal*, e o contrato deve informar o CET.
+
+=== Quanto tempo para atingir uma meta
+
+Poupando R\$ 1.500 por mês a 0,7% ao mês, em quanto tempo se chega a R\$ 300.000? $ n = ln(1 + "VF" dot i / "PMT") / ln(1 + i) $. Aqui $n approx "125,5"$ meses, ou *10,5 anos*. A função *NPER* dá o mesmo resultado, e uma planilha permite testar o efeito de aumentar o aporte ou de obter um retorno maior.
+
+=== Fluxos com datas irregulares: XTIR
+
+Quando os fluxos não são mensais (aportes e resgates em datas variadas, como em um fundo ou em um investimento imobiliário), a *TIR* simples não serve, pois assume períodos iguais; usa-se a *XTIR*, que desconta cada fluxo pelo número de *dias* ($ "VPL" = sum C_t / (1 + r)^(d_t / 365) $). Exemplo: aportes de R\$ 10.000 em 10/01/2024 e R\$ 5.000 em 05/07/2024, e resgates de R\$ 4.000 em 20/03/2025 e R\$ 14.000 em 15/01/2026: a taxa efetiva que zera o valor presente é de cerca de *11,6% ao ano*. A XTIR é a medida correta do *retorno do investidor* quando ele escolhe quando entrar e sair.
+
+=== Prestação e sensibilidade
+
+A função *PGTO* calcula a prestação: um financiamento de R\$ 200.000 em 240 meses a 0,9% ao mês tem prestação de cerca de *R\$ 2.037* (sistema Price). Variar a taxa ou o prazo e observar a prestação e o *total pago* é a melhor maneira de entender o custo do crédito; as funções valem para o sistema Price, e SAC e outros sistemas exigem montar a tabela de amortização.
+
 == Estudo de Caso Resolvido: Financiar ou Juntar Dinheiro?
 
 *Situação.* Uma pessoa quer comprar um carro de *R\$ 60.000*. Opção A: dar *R\$ 12.000 de entrada* e financiar *R\$ 48.000 em 48 parcelas* a *1,3% ao mês*. Opção B: não financiar e *poupar* a mesma parcela mensal em um CDB com retorno líquido de *0,85% ao mês*, comprando à vista quando o saldo chegar a R\$ 60.000.
