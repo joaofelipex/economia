@@ -358,6 +358,25 @@ O *índice de Herfindahl-Hirschman (HHI)* soma o quadrado das participações de
 
 As autoridades de defesa da concorrência (no Brasil, o CADE, com participação do Banco Central na análise de fusões bancárias) usam o *nível* do HHI e o *aumento* causado pela fusão como *triagem*: fusões que elevam muito um índice já alto *merecem análise detalhada*, com atenção a barreiras à entrada, *poder de preço* (spreads, tarifas), *eficiências* e *potencial de entrada* de fintechs e cooperativas. O mercado relevante (produto e geografia) é decisivo: um banco pequeno no país pode ser dominante em uma cidade ou em um produto (crédito consignado, por exemplo). Os limites de referência usados pelas autoridades e os critérios de notificação devem ser conferidos na regulamentação vigente. Os números são ilustrativos.
 
+== Compulsório e Spread: o Efeito de Segurar Parte do Depósito
+
+=== A conta de um depósito de R\$ 1.000
+
+Um banco capta R\$ 1.000 em depósitos a um custo de 10% ao ano e empresta a 22% ao ano. Se parte do depósito precisa ser mantida como *compulsório* (reserva obrigatória no Banco Central, aqui sem remuneração para simplificar), apenas o restante pode ser emprestado. O resultado financeiro por R\$ 1.000 de depósito é:
+
+#tabela(
+  columns: (auto, auto, auto, auto),
+  header: ([Compulsório], [Valor emprestado], [Resultado financeiro anual], [Margem sobre o depósito]),
+  [0%], [R\$ 1.000], [R\$ 120], [12,0%],
+  [10%], [R\$ 900], [R\$ 98], [9,8%],
+  [20%], [R\$ 800], [R\$ 76], [7,6%],
+  [30%], [R\$ 700], [R\$ 54], [5,4%],
+)
+
+=== O que a tabela mostra
+
+Quanto *maior* o compulsório, *menor* a parcela do depósito que rende juros, e a margem cai: com compulsório de 20%, o resultado é de R\$ 76, contra R\$ 120 sem compulsório. Para manter o resultado do caso sem compulsório, o banco teria de cobrar 27,50% nos empréstimos (em vez de 22%) com compulsório de 20%, ou 31,43% com 30%. Esse *efeito cunha* é uma das razões pelas quais o compulsório *encarece o crédito*, e por isso a sua *remuneração* (parcial ou total) e as *alíquotas* variam como instrumento de política monetária e prudencial. Os números são ilustrativos; as regras de compulsório devem ser conferidas na regulamentação do Banco Central.
+
 == Estudo de Caso Resolvido: Organizando Aplicações em Torno do FGC
 
 *Situação.* Uma investidora tem R\$ 500.000 em produtos bancários: R\$ 180.000 em CDB e R\$ 120.000 em LCI no *Banco A* (conglomerado X), e R\$ 200.000 em CDB no *Banco B* (conglomerado Y).

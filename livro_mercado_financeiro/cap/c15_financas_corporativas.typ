@@ -344,6 +344,27 @@ O *preço de corte* é o *maior preço* para o qual a demanda acumulada cobre a 
 
 Se a ação abrir a R\$ 21,28 no primeiro dia, uma alta de 12% sobre o preço da oferta, a emissora e os vendedores *deixaram de captar* cerca de R\$ 1.824 milhões em relação ao preço de fechamento do primeiro dia: o *underpricing*. Ele é interpretado como *compensação* aos investidores por assumirem o risco de uma empresa nova e informação limitada, e como *incentivo* a revelar sua demanda verdadeira, mas é um *custo real* para quem vende. Um preço de corte muito alto, em contraste, arrisca um *início de negociação abaixo do preço* e a necessidade de *estabilização* (lote suplementar). Os números são ilustrativos.
 
+== Estrutura Ótima de Capital: o WACC Mínimo em uma Tabela
+
+=== O trade-off
+
+Mais dívida *reduz o WACC* no início (juros são dedutíveis e a dívida é mais barata que o capital próprio), mas *aumenta o risco* do acionista (beta alavancado) e o *custo da dívida* (o credor exige spread maior). O nível de dívida que *minimiza o WACC* é a *estrutura ótima de capital*. Parâmetros hipotéticos: taxa livre de risco de 10,5%, prêmio de risco de 6,5%, beta desalavancado de 0,9 e alíquota de 34%. O beta alavancado é $beta_u (1 + (1 - t) D/E)$ e o custo da dívida sobe com a alavancagem (12% mais um spread crescente):
+
+#tabela(
+  columns: (auto, auto, auto, auto, auto),
+  header: ([D/E], [Beta alavancado], [Custo do capital próprio], [Custo da dívida], [WACC]),
+  [0,00], [0,90], [16,35%], [12,00%], [16,35%],
+  [0,25], [1,05], [17,32%], [12,25%], [15,47%],
+  [0,50], [1,20], [18,28%], [13,00%], [15,05%],
+  [0,75], [1,35], [19,25%], [14,25%], [15,03%],
+  [1,00], [1,49], [20,21%], [16,00%], [15,39%],
+  [1,50], [1,79], [22,14%], [21,00%], [17,17%],
+)
+
+=== Leitura
+
+O WACC é mínimo com $D/E$ de *0,75* (15,03%), e volta a subir com mais dívida: o *benefício fiscal* é compensado pelo aumento do risco de dificuldades financeiras. Na prática, a estrutura ótima é uma *faixa*, e não um ponto, e as empresas usam *alvos* de alavancagem (dívida líquida/EBITDA) conforme o setor, a *estabilidade do fluxo de caixa* e a *flexibilidade* desejada. A teoria da *hierarquia de financiamento* (usar primeiro recursos internos, depois dívida e por último ações) oferece outra visão. Os números são ilustrativos e dependem de premissas.
+
 == Estudo de Caso Resolvido: Dívida ou Ações para Financiar um Projeto?
 
 *Situação.* Uma empresa com lucro líquido de R\$ 100 milhões e 50 milhões de ações (LPA de R\$ 2,00; preço de R\$ 30, P/L de 15) investirá *R\$ 600 milhões* em um projeto que gerará *EBIT adicional de R\$ 120 milhões* (NOPAT de $120 times 0,66 = 79,2$). Opções: *emitir dívida* a 14% ao ano (custo após impostos de 9,24%) ou *emitir ações* a R\$ 30 (20 milhões de novas ações).

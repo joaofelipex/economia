@@ -1853,6 +1853,25 @@ O *índice de Herfindahl-Hirschman (HHI)* soma o quadrado das participações de
 
 As autoridades de defesa da concorrência (no Brasil, o CADE, com participação do Banco Central na análise de fusões bancárias) usam o *nível* do HHI e o *aumento* causado pela fusão como *triagem*: fusões que elevam muito um índice já alto *merecem análise detalhada*, com atenção a barreiras à entrada, *poder de preço* (spreads, tarifas), *eficiências* e *potencial de entrada* de fintechs e cooperativas. O mercado relevante (produto e geografia) é decisivo: um banco pequeno no país pode ser dominante em uma cidade ou em um produto (crédito consignado, por exemplo). Os limites de referência usados pelas autoridades e os critérios de notificação devem ser conferidos na regulamentação vigente. Os números são ilustrativos.
 
+== Compulsório e Spread: o Efeito de Segurar Parte do Depósito
+
+=== A conta de um depósito de R\$ 1.000
+
+Um banco capta R\$ 1.000 em depósitos a um custo de 10% ao ano e empresta a 22% ao ano. Se parte do depósito precisa ser mantida como *compulsório* (reserva obrigatória no Banco Central, aqui sem remuneração para simplificar), apenas o restante pode ser emprestado. O resultado financeiro por R\$ 1.000 de depósito é:
+
+#tabela(
+  columns: (auto, auto, auto, auto),
+  header: ([Compulsório], [Valor emprestado], [Resultado financeiro anual], [Margem sobre o depósito]),
+  [0%], [R\$ 1.000], [R\$ 120], [12,0%],
+  [10%], [R\$ 900], [R\$ 98], [9,8%],
+  [20%], [R\$ 800], [R\$ 76], [7,6%],
+  [30%], [R\$ 700], [R\$ 54], [5,4%],
+)
+
+=== O que a tabela mostra
+
+Quanto *maior* o compulsório, *menor* a parcela do depósito que rende juros, e a margem cai: com compulsório de 20%, o resultado é de R\$ 76, contra R\$ 120 sem compulsório. Para manter o resultado do caso sem compulsório, o banco teria de cobrar 27,50% nos empréstimos (em vez de 22%) com compulsório de 20%, ou 31,43% com 30%. Esse *efeito cunha* é uma das razões pelas quais o compulsório *encarece o crédito*, e por isso a sua *remuneração* (parcial ou total) e as *alíquotas* variam como instrumento de política monetária e prudencial. Os números são ilustrativos; as regras de compulsório devem ser conferidas na regulamentação do Banco Central.
+
 == Estudo de Caso Resolvido: Organizando Aplicações em Torno do FGC
 
 *Situação.* Uma investidora tem R\$ 500.000 em produtos bancários: R\$ 180.000 em CDB e R\$ 120.000 em LCI no *Banco A* (conglomerado X), e R\$ 200.000 em CDB no *Banco B* (conglomerado Y).
@@ -7146,6 +7165,27 @@ O *preço de corte* é o *maior preço* para o qual a demanda acumulada cobre a 
 === Desconto de estreia
 
 Se a ação abrir a R\$ 21,28 no primeiro dia, uma alta de 12% sobre o preço da oferta, a emissora e os vendedores *deixaram de captar* cerca de R\$ 1.824 milhões em relação ao preço de fechamento do primeiro dia: o *underpricing*. Ele é interpretado como *compensação* aos investidores por assumirem o risco de uma empresa nova e informação limitada, e como *incentivo* a revelar sua demanda verdadeira, mas é um *custo real* para quem vende. Um preço de corte muito alto, em contraste, arrisca um *início de negociação abaixo do preço* e a necessidade de *estabilização* (lote suplementar). Os números são ilustrativos.
+
+== Estrutura Ótima de Capital: o WACC Mínimo em uma Tabela
+
+=== O trade-off
+
+Mais dívida *reduz o WACC* no início (juros são dedutíveis e a dívida é mais barata que o capital próprio), mas *aumenta o risco* do acionista (beta alavancado) e o *custo da dívida* (o credor exige spread maior). O nível de dívida que *minimiza o WACC* é a *estrutura ótima de capital*. Parâmetros hipotéticos: taxa livre de risco de 10,5%, prêmio de risco de 6,5%, beta desalavancado de 0,9 e alíquota de 34%. O beta alavancado é $beta_u (1 + (1 - t) D/E)$ e o custo da dívida sobe com a alavancagem (12% mais um spread crescente):
+
+#tabela(
+  columns: (auto, auto, auto, auto, auto),
+  header: ([D/E], [Beta alavancado], [Custo do capital próprio], [Custo da dívida], [WACC]),
+  [0,00], [0,90], [16,35%], [12,00%], [16,35%],
+  [0,25], [1,05], [17,32%], [12,25%], [15,47%],
+  [0,50], [1,20], [18,28%], [13,00%], [15,05%],
+  [0,75], [1,35], [19,25%], [14,25%], [15,03%],
+  [1,00], [1,49], [20,21%], [16,00%], [15,39%],
+  [1,50], [1,79], [22,14%], [21,00%], [17,17%],
+)
+
+=== Leitura
+
+O WACC é mínimo com $D/E$ de *0,75* (15,03%), e volta a subir com mais dívida: o *benefício fiscal* é compensado pelo aumento do risco de dificuldades financeiras. Na prática, a estrutura ótima é uma *faixa*, e não um ponto, e as empresas usam *alvos* de alavancagem (dívida líquida/EBITDA) conforme o setor, a *estabilidade do fluxo de caixa* e a *flexibilidade* desejada. A teoria da *hierarquia de financiamento* (usar primeiro recursos internos, depois dívida e por último ações) oferece outra visão. Os números são ilustrativos e dependem de premissas.
 
 == Estudo de Caso Resolvido: Dívida ou Ações para Financiar um Projeto?
 
