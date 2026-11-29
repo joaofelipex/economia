@@ -291,6 +291,20 @@ Quando o valor do objeto é *comum* a todos (um bloco de ações, uma concessão
 
 Mecanismos de leilão aparecem em emissões de títulos públicos, *leilões de abertura e fechamento* da bolsa, *bookbuilding* de IPOs e concessões públicas. O desenho do mecanismo (regras de preço, informação divulgada, penalidades) altera os incentivos e, portanto, o resultado. Os números do exemplo são ilustrativos.
 
+== Teoria do Consumidor e Economias de Escala
+
+=== Restrição orçamentária e utilidade
+
+O consumidor escolhe quantidades de dois bens, $x$ e $y$, para maximizar a utilidade sujeito à *restrição orçamentária* $p_x x + p_y y = I$. Com utilidade Cobb-Douglas $U = x^a y^(1 - a)$, a demanda é *proporcional à renda*: $x = a I / p_x$ e $y = (1 - a) I / p_y$. Com renda de R\$ 4.000, preços $p_x = 20$ e $p_y = 40$ e $a = 0,5$, o consumidor compra $x = 100$ e $y = 50$, com utilidade de 70,7. Se o preço de $x$ *dobra* para 40, a demanda cai para $x = 50$ (e $y$ continua em 50), e a utilidade a 50. Para voltar à utilidade original com os preços novos, seria preciso uma renda de cerca de *R\$ 5.657*, isto é, *R\$ 1.657 a mais*: é a *variação compensatória* do aumento de preço.
+
+=== Efeito substituição e efeito renda
+
+A queda de 50 unidades em $x$ decorre de dois efeitos (decomposição de *Slutsky*). O *efeito substituição* é a queda de consumo se a renda fosse compensada para manter a utilidade: de 100 para cerca de *70,7* (queda de 29,3). O *efeito renda* é a queda adicional de 70,7 para *50* (20,7), causada pela perda do poder de compra. Em *bens normais*, os dois efeitos reduzem o consumo quando o preço sobe. Em finanças, a mesma ideia aparece na reação de investidores e tomadores a mudanças de *juros*: um juro maior encarece o consumo presente (substituição) e muda a riqueza (renda), com sinais que dependem de ser *devedor* ou *credor* líquido.
+
+=== Economias de escala em bancos e corretoras
+
+Muitos negócios financeiros têm *custos fixos altos* (tecnologia, regulação, conformidade) e custo marginal baixo. Com custo fixo de R\$ 100 milhões e custo de R\$ 2 por operação (por exemplo, em milhões de operações), o *custo médio* é $(100 + 2Q)/Q$: R\$ 12,00 com 10 milhões, R\$ 4,00 com 50 milhões, R\$ 3,00 com 100 milhões e R\$ 2,20 com 500 milhões de operações. A *escala* reduz o custo médio e favorece a *concentração* (poucos grandes participantes), e explica a pressão competitiva de bancos digitais com custos fixos baixos. A autoridade de defesa da concorrência e o Banco Central observam os efeitos dessa concentração sobre *preços e acesso*, o que dialoga com o índice HHI visto antes neste capítulo.
+
 == Estudo de Caso Resolvido: Teto de Juros e Racionamento de Crédito
 
 *Situação.* Em um mercado de crédito simplificado, a demanda por empréstimos é $Q_d = 1.000 - 40 i$ e a oferta é $Q_s = -200 + 60 i$ (com $i$ em pontos percentuais ao mês e $Q$ em R\$ milhões). O governo impõe um *teto de juros de 8% ao mês*.

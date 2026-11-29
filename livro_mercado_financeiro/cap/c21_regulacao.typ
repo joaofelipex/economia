@@ -301,6 +301,20 @@ Um investidor aplica R\$ 100.000 por 10 anos, com retorno bruto de 9% ao ano. O 
 
 *Como você é remunerado?* *Há alternativas mais baratas e equivalentes, e por que não foram recomendadas?* *Qual o custo total em 10 anos, em reais?* *Existe vínculo entre o distribuidor e o gestor do fundo?* As respostas devem constar de materiais obrigatórios (lâmina, regulamento, termo de ciência). Os números do exemplo são ilustrativos e não representam nenhum produto real.
 
+== Classificação de Risco de Clientes: Um Exemplo de Escore
+
+=== A abordagem baseada em risco na prática
+
+A prevenção à lavagem de dinheiro não trata todos os clientes igual: o *esforço de diligência* é proporcional ao risco. Uma instituição classifica o cliente combinando *fatores de risco* com pesos, por exemplo: *cliente* (atividade, pessoa exposta politicamente), *produto ou serviço*, *canal* de contratação, *geografia* e *comportamento transacional*. Exemplo ilustrativo (pesos de 30%, 20%, 15%, 20% e 15%, notas de 1 a 5): um cliente com nota 4 em cliente, 2 em produto, 3 em canal, 5 em geografia e 4 em comportamento tem escore $0,30 times 4 + 0,20 times 2 + 0,15 times 3 + 0,20 times 5 + 0,15 times 4 = 3,65$. Com faixas hipotéticas (até 2,5 baixo, de 2,5 a 3,5 médio, acima de 3,5 alto), o cliente é de *risco alto* e recebe *diligência reforçada*: documentos adicionais, identificação do beneficiário final, aprovação de alçada superior e monitoramento mais frequente. Os pesos e as faixas são decisões da instituição, documentadas e revisadas, e devem seguir a regulamentação do supervisor.
+
+=== Sinais de alerta e o fracionamento
+
+Padrões típicos de alerta incluem *fracionamento* (dividir valores para ficar abaixo de limites de comunicação: nove depósitos de R\$ 9.500, que somam R\$ 85.500, em vez de um depósito acima do limite), *movimentação incompatível com a renda ou o patrimônio*, *uso de contas de terceiros*, *operações sem justificativa econômica* e *transferências com países de alto risco*. Cada sinal, isolado, pode ter explicação; o conjunto e o contexto determinam se a operação deve ser *comunicada* ao COAF. A comunicação é obrigação da instituição e *não deve ser informada ao cliente*.
+
+=== O que o investidor deve esperar
+
+Perguntas de cadastro, pedidos de comprovação de renda e origem de recursos e eventuais bloqueios de movimentações atípicas decorrem desses controles. Colaborar com informações *verdadeiras e atualizadas* é obrigação do cliente; omitir ou falsear informações pode levar à recusa ou ao encerramento da relação. Os limites de comunicação e as regras vigentes devem ser conferidos nas normas do Banco Central, da CVM e do COAF.
+
 == Estudo de Caso Resolvido: Identificando Indícios de Informação Privilegiada
 
 *Situação.* Uma companhia anuncia, em $t = 0$, uma oferta de aquisição por prêmio de 40%. A fiscalização estuda os *dois dias anteriores* ($t = -2$ e $t = -1$), em que não havia notícia pública. A volatilidade diária da ação (estimada em uma janela anterior) é de 1,5%. O *retorno anormal acumulado (CAR)* nos dois dias é de *+6%*.

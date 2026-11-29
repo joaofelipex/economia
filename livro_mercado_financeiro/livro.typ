@@ -1349,6 +1349,20 @@ Quando o valor do objeto é *comum* a todos (um bloco de ações, uma concessão
 
 Mecanismos de leilão aparecem em emissões de títulos públicos, *leilões de abertura e fechamento* da bolsa, *bookbuilding* de IPOs e concessões públicas. O desenho do mecanismo (regras de preço, informação divulgada, penalidades) altera os incentivos e, portanto, o resultado. Os números do exemplo são ilustrativos.
 
+== Teoria do Consumidor e Economias de Escala
+
+=== Restrição orçamentária e utilidade
+
+O consumidor escolhe quantidades de dois bens, $x$ e $y$, para maximizar a utilidade sujeito à *restrição orçamentária* $p_x x + p_y y = I$. Com utilidade Cobb-Douglas $U = x^a y^(1 - a)$, a demanda é *proporcional à renda*: $x = a I / p_x$ e $y = (1 - a) I / p_y$. Com renda de R\$ 4.000, preços $p_x = 20$ e $p_y = 40$ e $a = "0,5"$, o consumidor compra $x = 100$ e $y = 50$, com utilidade de 70,7. Se o preço de $x$ *dobra* para 40, a demanda cai para $x = 50$ (e $y$ continua em 50), e a utilidade a 50. Para voltar à utilidade original com os preços novos, seria preciso uma renda de cerca de *R\$ 5.657*, isto é, *R\$ 1.657 a mais*: é a *variação compensatória* do aumento de preço.
+
+=== Efeito substituição e efeito renda
+
+A queda de 50 unidades em $x$ decorre de dois efeitos (decomposição de *Slutsky*). O *efeito substituição* é a queda de consumo se a renda fosse compensada para manter a utilidade: de 100 para cerca de *70,7* (queda de 29,3). O *efeito renda* é a queda adicional de 70,7 para *50* (20,7), causada pela perda do poder de compra. Em *bens normais*, os dois efeitos reduzem o consumo quando o preço sobe. Em finanças, a mesma ideia aparece na reação de investidores e tomadores a mudanças de *juros*: um juro maior encarece o consumo presente (substituição) e muda a riqueza (renda), com sinais que dependem de ser *devedor* ou *credor* líquido.
+
+=== Economias de escala em bancos e corretoras
+
+Muitos negócios financeiros têm *custos fixos altos* (tecnologia, regulação, conformidade) e custo marginal baixo. Com custo fixo de R\$ 100 milhões e custo de R\$ 2 por operação (por exemplo, em milhões de operações), o *custo médio* é $(100 + 2Q)/Q$: R\$ 12,00 com 10 milhões, R\$ 4,00 com 50 milhões, R\$ 3,00 com 100 milhões e R\$ 2,20 com 500 milhões de operações. A *escala* reduz o custo médio e favorece a *concentração* (poucos grandes participantes), e explica a pressão competitiva de bancos digitais com custos fixos baixos. A autoridade de defesa da concorrência e o Banco Central observam os efeitos dessa concentração sobre *preços e acesso*, o que dialoga com o índice HHI visto antes neste capítulo.
+
 == Estudo de Caso Resolvido: Teto de Juros e Racionamento de Crédito
 
 *Situação.* Em um mercado de crédito simplificado, a demanda por empréstimos é $Q_d = 1.000 - 40 i$ e a oferta é $Q_s = -200 + 60 i$ (com $i$ em pontos percentuais ao mês e $Q$ em R\$ milhões). O governo impõe um *teto de juros de 8% ao mês*.
@@ -9755,6 +9769,20 @@ Um investidor aplica R\$ 100.000 por 10 anos, com retorno bruto de 9% ao ano. O 
 === Perguntas para o cliente
 
 *Como você é remunerado?* *Há alternativas mais baratas e equivalentes, e por que não foram recomendadas?* *Qual o custo total em 10 anos, em reais?* *Existe vínculo entre o distribuidor e o gestor do fundo?* As respostas devem constar de materiais obrigatórios (lâmina, regulamento, termo de ciência). Os números do exemplo são ilustrativos e não representam nenhum produto real.
+
+== Classificação de Risco de Clientes: Um Exemplo de Escore
+
+=== A abordagem baseada em risco na prática
+
+A prevenção à lavagem de dinheiro não trata todos os clientes igual: o *esforço de diligência* é proporcional ao risco. Uma instituição classifica o cliente combinando *fatores de risco* com pesos, por exemplo: *cliente* (atividade, pessoa exposta politicamente), *produto ou serviço*, *canal* de contratação, *geografia* e *comportamento transacional*. Exemplo ilustrativo (pesos de 30%, 20%, 15%, 20% e 15%, notas de 1 a 5): um cliente com nota 4 em cliente, 2 em produto, 3 em canal, 5 em geografia e 4 em comportamento tem escore $"0,30" times 4 + "0,20" times 2 + "0,15" times 3 + "0,20" times 5 + "0,15" times 4 = "3,65"$. Com faixas hipotéticas (até 2,5 baixo, de 2,5 a 3,5 médio, acima de 3,5 alto), o cliente é de *risco alto* e recebe *diligência reforçada*: documentos adicionais, identificação do beneficiário final, aprovação de alçada superior e monitoramento mais frequente. Os pesos e as faixas são decisões da instituição, documentadas e revisadas, e devem seguir a regulamentação do supervisor.
+
+=== Sinais de alerta e o fracionamento
+
+Padrões típicos de alerta incluem *fracionamento* (dividir valores para ficar abaixo de limites de comunicação: nove depósitos de R\$ 9.500, que somam R\$ 85.500, em vez de um depósito acima do limite), *movimentação incompatível com a renda ou o patrimônio*, *uso de contas de terceiros*, *operações sem justificativa econômica* e *transferências com países de alto risco*. Cada sinal, isolado, pode ter explicação; o conjunto e o contexto determinam se a operação deve ser *comunicada* ao COAF. A comunicação é obrigação da instituição e *não deve ser informada ao cliente*.
+
+=== O que o investidor deve esperar
+
+Perguntas de cadastro, pedidos de comprovação de renda e origem de recursos e eventuais bloqueios de movimentações atípicas decorrem desses controles. Colaborar com informações *verdadeiras e atualizadas* é obrigação do cliente; omitir ou falsear informações pode levar à recusa ou ao encerramento da relação. Os limites de comunicação e as regras vigentes devem ser conferidos nas normas do Banco Central, da CVM e do COAF.
 
 == Estudo de Caso Resolvido: Identificando Indícios de Informação Privilegiada
 
