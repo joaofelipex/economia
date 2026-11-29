@@ -6268,7 +6268,7 @@ Combinando os elementos, o EV/NOPAT justificado de uma empresa em crescimento es
 
 === Por que simular
 
-Um valuation de ponto único (um número) esconde a incerteza das premissas, em especial o *custo de capital* e o *crescimento na perpetuidade*, que movem o valor terminal de forma desproporcional. A *simulação de Monte Carlo* sorteia as premissas de distribuições plausíveis, calcula o valor em cada sorteio e descreve o *conjunto* de resultados. Considere uma empresa com fluxo de caixa livre de R\$ 100 milhões e valor $V = "FCF"_0 (1 + g) / ("WACC" - g)$ (perpetuidade). No caso-base, com $g = 3%$ e WACC de 12%, $V = 100 times "1,03" / "0,09" = "R$" 1.144$ milhões.
+Um valuation de ponto único (um número) esconde a incerteza das premissas, em especial o *custo de capital* e o *crescimento na perpetuidade*, que movem o valor terminal de forma desproporcional. A *simulação de Monte Carlo* sorteia as premissas de distribuições plausíveis, calcula o valor em cada sorteio e descreve o *conjunto* de resultados. Considere uma empresa com fluxo de caixa livre de R\$ 100 milhões e valor, em perpetuidade, $ V = "FCF"_0 (1 + g) / ("WACC" - g) $ No caso-base, com $g = 3%$ e WACC de 12%, $V = 100 times "1,03" / "0,09" = "R$" 1.144$ milhões.
 
 === Um experimento
 
