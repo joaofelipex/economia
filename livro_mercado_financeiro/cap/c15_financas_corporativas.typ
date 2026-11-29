@@ -289,6 +289,20 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 22. As empresas preferem financiar-se com lucros retidos (sem custo de emissão e de sinalização), depois dívida, e só por último com ações novas, porque a emissão de ações sinaliza que o preço pode estar elevado.
 
 
+== Capital de Giro: Ciclos Operacional e Financeiro
+
+=== Prazos médios e ciclo de caixa
+
+O *capital de giro* financia a diferença de tempo entre pagar fornecedores e receber dos clientes. Três prazos medem a gestão: o *prazo médio de recebimento* $ "PMR" = "Contas a receber" / "Receita" times 360 $, o *prazo médio de estocagem* $ "PME" = "Estoques" / "CMV" times 360 $ e o *prazo médio de pagamento* $ "PMP" = "Fornecedores" / "CMV" times 360 $. O *ciclo operacional* é $"PMR" + "PME"$ e o *ciclo financeiro* (ou de caixa) é $"PMR" + "PME" - "PMP"$. Exemplo: receita de R\$ 3.600, CMV de R\$ 2.400, contas a receber de R\$ 400, estoques de R\$ 300 e fornecedores de R\$ 200 (todos em milhões). Então $"PMR" = 400/3.600 times 360 = 40$ dias, $"PME" = 300/2.400 times 360 = 45$ dias e $"PMP" = 200/2.400 times 360 = 30$ dias: ciclo operacional de *85 dias* e ciclo financeiro de *55 dias*.
+
+=== Necessidade de capital de giro e seu custo
+
+A *necessidade de capital de giro (NCG)* é $"Contas a receber" + "Estoques" - "Fornecedores"$, ou seja, $400 + 300 - 200 = 500$ milhões. Se esse valor for financiado a 1,5% ao mês (cerca de 19,6% ao ano), o custo anual é de $500 times 19,6% = "R\$" 98,2$ milhões. Cada dia de ciclo financeiro tem preço: reduzir o PMR em 10 dias libera $3.600 times 10 / 360 = "R\$" 100$ milhões de caixa e economiza cerca de $100 times 19,6% = "R\$" 19,6$ milhões por ano em juros. Por isso empresas negociam prazos com fornecedores, antecipam recebíveis (desconto de duplicatas, cessão de cartões), giram estoques mais rápido e financiam o giro com linhas adequadas.
+
+=== Riscos da gestão agressiva
+
+Alongar demais o prazo de pagamento prejudica fornecedores e pode elevar o custo ou limitar o crédito futuro; estoques mínimos aumentam o risco de ruptura; e financiar necessidade permanente de capital de giro com dívida de curto prazo gera *risco de refinanciamento*. A análise deve acompanhar a *qualidade* das contas a receber (inadimplência) e a *sazonalidade*. Um crescimento rápido de vendas *consome* caixa, porque o giro cresce junto: empresas lucrativas podem quebrar por falta de caixa (*overtrading*).
+
 == Estudo de Caso Resolvido: Dívida ou Ações para Financiar um Projeto?
 
 *Situação.* Uma empresa com lucro líquido de R\$ 100 milhões e 50 milhões de ações (LPA de R\$ 2,00; preço de R\$ 30, P/L de 15) investirá *R\$ 600 milhões* em um projeto que gerará *EBIT adicional de R\$ 120 milhões* (NOPAT de $120 times 0,66 = 79,2$). Opções: *emitir dívida* a 14% ao ano (custo após impostos de 9,24%) ou *emitir ações* a R\$ 30 (20 milhões de novas ações).

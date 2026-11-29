@@ -6484,6 +6484,20 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 22. As empresas preferem financiar-se com lucros retidos (sem custo de emissão e de sinalização), depois dívida, e só por último com ações novas, porque a emissão de ações sinaliza que o preço pode estar elevado.
 
 
+== Capital de Giro: Ciclos Operacional e Financeiro
+
+=== Prazos médios e ciclo de caixa
+
+O *capital de giro* financia a diferença de tempo entre pagar fornecedores e receber dos clientes. Três prazos medem a gestão: o *prazo médio de recebimento* $ "PMR" = "Contas a receber" / "Receita" times 360 $, o *prazo médio de estocagem* $ "PME" = "Estoques" / "CMV" times 360 $ e o *prazo médio de pagamento* $ "PMP" = "Fornecedores" / "CMV" times 360 $. O *ciclo operacional* é $"PMR" + "PME"$ e o *ciclo financeiro* (ou de caixa) é $"PMR" + "PME" - "PMP"$. Exemplo: receita de R\$ 3.600, CMV de R\$ 2.400, contas a receber de R\$ 400, estoques de R\$ 300 e fornecedores de R\$ 200 (todos em milhões). Então $"PMR" = 400/3.600 times 360 = 40$ dias, $"PME" = 300/2.400 times 360 = 45$ dias e $"PMP" = 200/2.400 times 360 = 30$ dias: ciclo operacional de *85 dias* e ciclo financeiro de *55 dias*.
+
+=== Necessidade de capital de giro e seu custo
+
+A *necessidade de capital de giro (NCG)* é $"Contas a receber" + "Estoques" - "Fornecedores"$, ou seja, $400 + 300 - 200 = 500$ milhões. Se esse valor for financiado a 1,5% ao mês (cerca de 19,6% ao ano), o custo anual é de $500 times "19,6"% = "R$" "98,2"$ milhões. Cada dia de ciclo financeiro tem preço: reduzir o PMR em 10 dias libera $3.600 times 10 / 360 = "R$" 100$ milhões de caixa e economiza cerca de $100 times "19,6"% = "R$" "19,6"$ milhões por ano em juros. Por isso empresas negociam prazos com fornecedores, antecipam recebíveis (desconto de duplicatas, cessão de cartões), giram estoques mais rápido e financiam o giro com linhas adequadas.
+
+=== Riscos da gestão agressiva
+
+Alongar demais o prazo de pagamento prejudica fornecedores e pode elevar o custo ou limitar o crédito futuro; estoques mínimos aumentam o risco de ruptura; e financiar necessidade permanente de capital de giro com dívida de curto prazo gera *risco de refinanciamento*. A análise deve acompanhar a *qualidade* das contas a receber (inadimplência) e a *sazonalidade*. Um crescimento rápido de vendas *consome* caixa, porque o giro cresce junto: empresas lucrativas podem quebrar por falta de caixa (*overtrading*).
+
 == Estudo de Caso Resolvido: Dívida ou Ações para Financiar um Projeto?
 
 *Situação.* Uma empresa com lucro líquido de R\$ 100 milhões e 50 milhões de ações (LPA de R\$ 2,00; preço de R\$ 30, P/L de 15) investirá *R\$ 600 milhões* em um projeto que gerará *EBIT adicional de R\$ 120 milhões* (NOPAT de $120 times "0,66" = "79,2"$). Opções: *emitir dívida* a 14% ao ano (custo após impostos de 9,24%) ou *emitir ações* a R\$ 30 (20 milhões de novas ações).
@@ -7884,6 +7898,20 @@ Se $N$ estratégias sem vantagem são testadas em $T$ anos, o índice de Sharpe 
 === Boas práticas de validação
 
 Registrar *todas* as hipóteses testadas; separar dados de *desenvolvimento* e de *validação fora da amostra* e usar este último uma única vez; exigir *lógica econômica* prévia para a regra; incluir *custos, impostos, slippage e liquidez*; testar em *outros ativos e períodos* (robustez); e desconfiar de curvas de capital suaves demais. Uma estratégia que só funciona com um conjunto estreito de parâmetros provavelmente está ajustada ao passado, não capturando um efeito persistente.
+
+== Indicadores Complementares: Estocástico, OBV, VWAP e Retrações de Fibonacci
+
+=== Oscilador estocástico
+
+O *estocástico* compara o fechamento com a faixa de preços de um período (em geral 14 sessões): $ %K = (C - L_n) / (H_n - L_n) times 100 $, em que $C$ é o último fechamento, $L_n$ a mínima e $H_n$ a máxima do período. Com fechamento de R\$ 48, mínima de R\$ 40 e máxima de R\$ 60, $%K = (48 - 40)/(60 - 40) times 100 = 40$. A linha $%D$ é a média móvel de $%K$ (em geral 3 períodos); com $%K$ de 40, 55 e 70, $%D = 55$. Leituras acima de 80 sugerem *sobrecompra* e abaixo de 20, *sobrevenda*, mas, em tendência forte, o indicador pode permanecer nesses extremos por muito tempo; por isso é usado com outros sinais e com cuidado.
+
+=== Volume: OBV e VWAP
+
+O *OBV (on-balance volume)* acumula o volume: soma-o nos dias de alta do fechamento e o subtrai nos dias de queda. Com fechamentos de 10; 10,2; 10,1; 10,4; 10,3 e volumes de 100; 150; 120; 200; 90, o OBV evolui por $0; +150; -120; +200; -90$, com acumulado de $0; 150; 30; 230; 140$. Uma *divergência* entre o preço (novas máximas) e o OBV (sem novas máximas) sinaliza fraqueza da alta, embora não seja uma regra infalível. O *VWAP* (preço médio ponderado pelo volume) é $ "VWAP" = sum p_i v_i / sum v_i $: com negócios de 1.000 a R\$ 20,00, 3.000 a R\$ 20,10 e 2.000 a R\$ 19,90, o VWAP é de *R\$ 20,0167*. Investidores institucionais usam o VWAP como *referência de execução*: comprar abaixo do VWAP do dia indica execução melhor que a média, o que se relaciona com custos de transação (capítulo 20).
+
+=== Retrações de Fibonacci
+
+Os praticantes aplicam *razões de Fibonacci* para marcar possíveis níveis de suporte e resistência após um movimento. Em uma alta de R\$ 20 a R\$ 30, as retrações de 23,6%, 38,2%, 50%, 61,8% e 78,6% correspondem a *R\$ 27,64; R\$ 26,18; R\$ 25,00; R\$ 23,82* e *R\$ 22,14*. A *evidência empírica* de que esses níveis têm poder preditivo é fraca; muitos analistas os usam como referência psicológica ou de gestão de risco (onde posicionar um stop), e não como previsão. Como em todo indicador, a validação com dados fora da amostra e a atenção ao viés de seleção são essenciais (veja a seção sobre múltiplos testes).
 
 == Estudo de Caso Resolvido: Avaliando uma Estratégia por Expectativa
 
