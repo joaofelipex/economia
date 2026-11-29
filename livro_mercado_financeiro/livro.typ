@@ -5412,6 +5412,27 @@ Sem considerar prêmios de sorteios, o investidor paga R\$ 100 por mês durante 
 
 Pode servir como *poupança forçada* para quem não tem disciplina, ou em *modalidades com finalidades específicas* (garantia de aluguel, por exemplo), mas comparado com aplicações de baixo risco o custo é alto. Antes de contratar: leia *prazo de carência de resgate*, *percentual de resgate*, *índice de atualização*, *quantidade de sorteios* e *taxas*; verifique o *registro na SUSEP*; e compare o *valor total pago* com o *valor de resgate garantido*. Os números do exemplo são ilustrativos e não representam um produto real.
 
+== Resseguro de Excesso de Danos: Retenção, Limite e Custo
+
+=== A estrutura
+
+No *resseguro de excesso de danos (excess of loss)*, a seguradora *retém* os sinistros até um valor (a *retenção*) e o ressegurador paga o que excede, até um *limite*. Considere uma cobertura de R\$ 4 milhões *em excesso de* R\$ 1 milhão (diz-se "R\$ 4 milhões xs R\$ 1 milhão"), com prêmio de R\$ 0,35 milhão por ano (valor ilustrativo). Para cada sinistro individual:
+
+#tabela(
+  columns: (auto, auto, auto),
+  header: ([Sinistro], [Pago pelo ressegurador], [Retido pela seguradora]),
+  [R\$ 0,6], [R\$ 0,0], [R\$ 0,6],
+  [R\$ 1,8], [R\$ 0,8], [R\$ 1,0],
+  [R\$ 3,2], [R\$ 2,2], [R\$ 1,0],
+  [R\$ 7,5], [R\$ 4,0], [R\$ 3,5],
+)
+
+O sinistro de R\$ 7,5 milhões ultrapassa a cobertura total (R\$ 5 milhões): a seguradora fica com R\$ 3,5 milhões, isto é, a retenção de R\$ 1 milhão mais o excedente de R\$ 2,5 milhões acima do limite. A cobertura *limita a variância* dos resultados, mas não elimina o risco acima do limite.
+
+=== Custo e benefício
+
+O prêmio de R\$ 0,35 milhão é o *custo da estabilidade*: a seguradora abre mão de parte do lucro esperado para proteger o capital contra um sinistro raro e grande. Se a perda esperada coberta pelo ressegurador for menor que o prêmio (como é de esperar, já que o ressegurador cobra margem), a seguradora *paga para reduzir risco*. A escolha de retenção e limite equilibra *custo*, *capital exigido* (menos risco, menos capital) e *capacidade de absorver perdas*. Em catástrofes (furacões, enchentes), usam-se estruturas adicionais; o *risco de crédito do ressegurador* e a *concentração em poucos resseguradores* também devem ser monitorados. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Catástrofe e Resseguro
 
 *Situação.* Uma seguradora de patrimonial tem *10.000 apólices* com prêmio comercial de *R\$ 1.333,33* (prêmios de R\$ 13,33 milhões; sinistros esperados de R\$ 10 milhões; despesas próprias de 25% dos prêmios). Um evento climático extremo causa *R\$ 18 milhões de sinistros*. Ela tem *quota share de 30%* (com comissão de resseguro de 25% sobre o prêmio cedido) e *stop loss* que cobre a parcela dos sinistros retidos acima de R\$ 12 milhões.
@@ -7749,6 +7770,30 @@ A estratégia *núcleo-satélite* mantém a maior parte da carteira (*núcleo*) 
 === Rebalanceamento por bandas e seu custo
 
 Rebalancear com *calendário* (anual, por exemplo) é simples; o rebalanceamento por *bandas* só age quando uma classe se afasta do alvo mais do que uma tolerância (por exemplo, ±5 pontos percentuais), o que reduz o número de operações. Considere uma carteira de R\$ 1.000.000 em 60% ações e 40% renda fixa. Se as ações sobem 30% e a renda fixa fica parada, a carteira vale R\$ 1.200.000, com *65%* em ações: a volatilidade (com volatilidades de 20% e 5% e correlação de 0,2) sobe de *12,6%* para *13,5%*. Rebalancear para 60% exige vender R\$ 60.000 de ações. Se metade desse valor for ganho, o imposto a 15% é de $60.000 times 50% times 15% = "R$" 4.500$, isto é, *0,375% da carteira* (R\$ 4.500 sobre R\$ 1.200.000). O custo do rebalanceamento (impostos e taxas) deve ser comparado com o benefício de manter o *risco alvo*; usar *novos aportes* e *resgates* para rebalancear (comprando a classe abaixo do alvo) reduz ou elimina o custo tributário. As regras de tributação dependem do produto e da legislação vigente.
+
+== Fronteira Eficiente com Três Ativos: Mínima Variância e Carteira Tangente
+
+=== Os dados
+
+Três classes de ativos, com retornos esperados, volatilidades e correlações hipotéticas, e taxa livre de risco de 10,5%:
+
+#tabela(
+  columns: (1.6fr, auto, auto, auto),
+  header: ([Ativo], [Retorno esperado], [Volatilidade], [Índice de Sharpe]),
+  [Ações], [14,0%], [25%], [0,14],
+  [Renda fixa prefixada], [11,5%], [8%], [0,13],
+  [Ouro], [12,0%], [18%], [0,08],
+)
+
+Correlações: ações e renda fixa 0,15, ações e ouro 0,05, renda fixa e ouro 0,10.
+
+=== Mínima variância e carteira tangente
+
+A carteira de *mínima variância* (sem restrição de vendas a descoberto) tem pesos $w = Sigma^(-1) 1 / (1^T Sigma^(-1) 1)$: *Ações 4,5%, Renda fixa prefixada 82,2%, Ouro 13,3%*, com retorno esperado de 11,68% e volatilidade de 7,48%. A *carteira tangente* (máximo índice de Sharpe) tem pesos proporcionais a $Sigma^(-1) (mu - r_f)$, normalizados: *Ações 23,1%, Renda fixa prefixada 59,2%, Ouro 17,7%*, com retorno de 12,16%, volatilidade de 8,88% e *Sharpe de 0,19*, acima do melhor ativo isolado (0,14). A diversificação, portanto, aumenta o retorno por unidade de risco.
+
+=== Cuidados
+
+Os pesos são *muito sensíveis* aos retornos esperados e às correlações: uma pequena mudança no retorno esperado do ouro ou das ações altera bastante a carteira tangente, e a solução sem restrições pode sugerir *posições vendidas* ou concentradas. Na prática, usam-se *restrições* (limites por classe), *estimativas robustas* e modelos como o de Black-Litterman visto antes neste capítulo. Os números são ilustrativos.
 
 == Estudo de Caso Resolvido: O Valor do Rebalanceamento
 

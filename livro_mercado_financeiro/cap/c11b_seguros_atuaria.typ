@@ -335,6 +335,27 @@ Sem considerar prêmios de sorteios, o investidor paga R\$ 100 por mês durante 
 
 Pode servir como *poupança forçada* para quem não tem disciplina, ou em *modalidades com finalidades específicas* (garantia de aluguel, por exemplo), mas comparado com aplicações de baixo risco o custo é alto. Antes de contratar: leia *prazo de carência de resgate*, *percentual de resgate*, *índice de atualização*, *quantidade de sorteios* e *taxas*; verifique o *registro na SUSEP*; e compare o *valor total pago* com o *valor de resgate garantido*. Os números do exemplo são ilustrativos e não representam um produto real.
 
+== Resseguro de Excesso de Danos: Retenção, Limite e Custo
+
+=== A estrutura
+
+No *resseguro de excesso de danos (excess of loss)*, a seguradora *retém* os sinistros até um valor (a *retenção*) e o ressegurador paga o que excede, até um *limite*. Considere uma cobertura de R\$ 4 milhões *em excesso de* R\$ 1 milhão (diz-se "R\$ 4 milhões xs R\$ 1 milhão"), com prêmio de R\$ 0,35 milhão por ano (valor ilustrativo). Para cada sinistro individual:
+
+#tabela(
+  columns: (auto, auto, auto),
+  header: ([Sinistro], [Pago pelo ressegurador], [Retido pela seguradora]),
+  [R\$ 0,6], [R\$ 0,0], [R\$ 0,6],
+  [R\$ 1,8], [R\$ 0,8], [R\$ 1,0],
+  [R\$ 3,2], [R\$ 2,2], [R\$ 1,0],
+  [R\$ 7,5], [R\$ 4,0], [R\$ 3,5],
+)
+
+O sinistro de R\$ 7,5 milhões ultrapassa a cobertura total (R\$ 5 milhões): a seguradora fica com R\$ 3,5 milhões, isto é, a retenção de R\$ 1 milhão mais o excedente de R\$ 2,5 milhões acima do limite. A cobertura *limita a variância* dos resultados, mas não elimina o risco acima do limite.
+
+=== Custo e benefício
+
+O prêmio de R\$ 0,35 milhão é o *custo da estabilidade*: a seguradora abre mão de parte do lucro esperado para proteger o capital contra um sinistro raro e grande. Se a perda esperada coberta pelo ressegurador for menor que o prêmio (como é de esperar, já que o ressegurador cobra margem), a seguradora *paga para reduzir risco*. A escolha de retenção e limite equilibra *custo*, *capital exigido* (menos risco, menos capital) e *capacidade de absorver perdas*. Em catástrofes (furacões, enchentes), usam-se estruturas adicionais; o *risco de crédito do ressegurador* e a *concentração em poucos resseguradores* também devem ser monitorados. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: Catástrofe e Resseguro
 
 *Situação.* Uma seguradora de patrimonial tem *10.000 apólices* com prêmio comercial de *R\$ 1.333,33* (prêmios de R\$ 13,33 milhões; sinistros esperados de R\$ 10 milhões; despesas próprias de 25% dos prêmios). Um evento climático extremo causa *R\$ 18 milhões de sinistros*. Ela tem *quota share de 30%* (com comissão de resseguro de 25% sobre o prêmio cedido) e *stop loss* que cobre a parcela dos sinistros retidos acima de R\$ 12 milhões.

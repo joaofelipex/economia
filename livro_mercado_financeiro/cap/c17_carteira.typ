@@ -343,6 +343,30 @@ A estratégia *núcleo-satélite* mantém a maior parte da carteira (*núcleo*) 
 
 Rebalancear com *calendário* (anual, por exemplo) é simples; o rebalanceamento por *bandas* só age quando uma classe se afasta do alvo mais do que uma tolerância (por exemplo, ±5 pontos percentuais), o que reduz o número de operações. Considere uma carteira de R\$ 1.000.000 em 60% ações e 40% renda fixa. Se as ações sobem 30% e a renda fixa fica parada, a carteira vale R\$ 1.200.000, com *65%* em ações: a volatilidade (com volatilidades de 20% e 5% e correlação de 0,2) sobe de *12,6%* para *13,5%*. Rebalancear para 60% exige vender R\$ 60.000 de ações. Se metade desse valor for ganho, o imposto a 15% é de $60.000 times 50% times 15% = "R\$" 4.500$, isto é, *0,375% da carteira* (R\$ 4.500 sobre R\$ 1.200.000). O custo do rebalanceamento (impostos e taxas) deve ser comparado com o benefício de manter o *risco alvo*; usar *novos aportes* e *resgates* para rebalancear (comprando a classe abaixo do alvo) reduz ou elimina o custo tributário. As regras de tributação dependem do produto e da legislação vigente.
 
+== Fronteira Eficiente com Três Ativos: Mínima Variância e Carteira Tangente
+
+=== Os dados
+
+Três classes de ativos, com retornos esperados, volatilidades e correlações hipotéticas, e taxa livre de risco de 10,5%:
+
+#tabela(
+  columns: (1.6fr, auto, auto, auto),
+  header: ([Ativo], [Retorno esperado], [Volatilidade], [Índice de Sharpe]),
+  [Ações], [14,0%], [25%], [0,14],
+  [Renda fixa prefixada], [11,5%], [8%], [0,13],
+  [Ouro], [12,0%], [18%], [0,08],
+)
+
+Correlações: ações e renda fixa 0,15, ações e ouro 0,05, renda fixa e ouro 0,10.
+
+=== Mínima variância e carteira tangente
+
+A carteira de *mínima variância* (sem restrição de vendas a descoberto) tem pesos $w = Sigma^(-1) 1 / (1^T Sigma^(-1) 1)$: *Ações 4,5%, Renda fixa prefixada 82,2%, Ouro 13,3%*, com retorno esperado de 11,68% e volatilidade de 7,48%. A *carteira tangente* (máximo índice de Sharpe) tem pesos proporcionais a $Sigma^(-1) (mu - r_f)$, normalizados: *Ações 23,1%, Renda fixa prefixada 59,2%, Ouro 17,7%*, com retorno de 12,16%, volatilidade de 8,88% e *Sharpe de 0,19*, acima do melhor ativo isolado (0,14). A diversificação, portanto, aumenta o retorno por unidade de risco.
+
+=== Cuidados
+
+Os pesos são *muito sensíveis* aos retornos esperados e às correlações: uma pequena mudança no retorno esperado do ouro ou das ações altera bastante a carteira tangente, e a solução sem restrições pode sugerir *posições vendidas* ou concentradas. Na prática, usam-se *restrições* (limites por classe), *estimativas robustas* e modelos como o de Black-Litterman visto antes neste capítulo. Os números são ilustrativos.
+
 == Estudo de Caso Resolvido: O Valor do Rebalanceamento
 
 *Situação.* Um investidor monta, em 1º de janeiro, uma carteira de *R\$ 100* com *60% em ações* e *40% em renda fixa*. Nos três anos seguintes, as ações rendem *+30%*, *−20%* e *+10%* e a renda fixa rende *5%*, *8%* e *10%* (valores hipotéticos). Ele compara duas políticas: *não rebalancear* e *rebalancear no fim de cada ano para 60/40*.
