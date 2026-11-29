@@ -293,6 +293,20 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 22. Com LTV de 70% (entrada de 30%), uma valorização de 10% do imóvel gera retorno de $10 / 30 = 33\%$ sobre a entrada; uma queda de 10% gera perda de 33%, e, a partir de 30% de queda, o patrimônio líquido zera.
 
 
+== Alugar ou Comprar: o Custo de Oportunidade da Casa Própria
+
+=== Yield de aluguel e custo de uso
+
+A pergunta "alugar ou comprar?" compara o *aluguel* com o *custo de ser dono*. O *yield de aluguel* é $ "aluguel anual" / "valor do imóvel" $: um imóvel de R\$ 600.000 alugado por R\$ 2.400 por mês tem yield de $2.400 times 12 / 600.000 = 4,8%$ ao ano. O *custo de uso* de quem compra é o *custo de oportunidade do capital* (o que o dinheiro renderia aplicado) mais os *custos de posse* (IPTU, condomínio, manutenção) menos a *valorização esperada*: com retorno líquido alternativo de 10,5% ao ano, custos de posse de 1,5% do valor e valorização de 5% ao ano, o custo de uso é de $10,5% + 1,5% - 5% = 7,0%$ ao ano, *maior* que o yield de aluguel de 4,8%. Nesse cenário, alugar custa menos que ser dono.
+
+=== Uma simulação de 10 anos
+
+Hipóteses (ilustrativas): imóvel de R\$ 600.000; custos de compra (ITBI, escritura, registro) de 4% e de venda de 6%; custos de posse de 1,5% do valor ao ano; valorização de 5% ao ano; aluguel inicial de 4,8% do valor ao ano, reajustado em 4,5% ao ano; retorno líquido da alternativa de 10,5% ao ano. O comprador gasta R\$ 624.000 no início e, ao fim de 10 anos, vende por $600.000 times 1,05^10 times (1 - 6%)$, o que dá *R\$ 918.697*. O inquilino aplica os mesmos R\$ 624.000, paga o aluguel e usa o mesmo fluxo de caixa que o dono teria (aplicando a diferença, ou retirando do capital quando o aluguel excede os custos de posse): chega a *R\$ 1.293.892*. A diferença a favor de alugar, de cerca de R\$ 375 mil, vem do custo de oportunidade e dos custos de transação. O ponto de equilíbrio da valorização, nessas hipóteses, é de cerca de *8,9% ao ano*: só com valorização acima disso comprar vence.
+
+=== Quando comprar faz sentido
+
+Comprar vence quando os *juros reais são baixos*, o *yield de aluguel é alto* em relação ao retorno financeiro, a *valorização é elevada* ou o proprietário *mora por muitos anos* (diluindo os custos de transação). Há também *fatores não financeiros*: estabilidade, personalização, proteção contra reajustes e a poupança forçada. A principal armadilha é *ignorar o custo de oportunidade* (a entrada e as parcelas poderiam render juros) e os *custos de manutenção e de transação*. Com financiamento, entram ainda os juros e o seguro (o CET), e o risco de alavancagem (queda de preço com dívida). O resultado muda muito com as hipóteses: refaça a conta com os seus números.
+
 == Estudo de Caso Resolvido: FII de Papel ou de Tijolo?
 
 *Situação.* Um investidor compara dois FIIs. *FII A (papel):* cota de R\$ 100, rendimento de R\$ 1,10 por mês, *P/VP de 0,98*, carteira de CRIs atrelados ao CDI. *FII B (tijolo):* cota de R\$ 100, rendimento de R\$ 0,70 por mês, *P/VP de 0,85*, vacância de 12% em lajes corporativas.

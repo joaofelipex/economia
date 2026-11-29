@@ -956,6 +956,10 @@ O *juro real neutro* ($r^*$) é o que não estimula nem desacelera a economia. E
 
 O *risco-país* mede o prêmio exigido para financiar um país em moeda forte, em geral como o *spread* (em pontos-base) entre o rendimento de títulos soberanos em dólar e o do Tesouro americano de prazo equivalente, ou pelo *CDS* soberano. Com um título soberano brasileiro em dólar a 6,9% e o Treasury a 4,4%, o spread é de *250 pontos-base*. Esse prêmio alimenta o *custo de capital* das empresas locais: no CAPM adaptado a países emergentes, soma-se o risco-país ao custo do capital próprio. Subidas do risco-país costumam coincidir com depreciação cambial e juros mais altos. Os valores do exemplo são ilustrativos.
 
+== Formatos da Curva de Juros: Normal, Plana e Invertida
+
+A *curva de juros* mostra a taxa por prazo. Em geral é *ascendente* (taxas longas maiores que as curtas, pelo prêmio de prazo e por expectativas de juros mais altos). Ela fica *plana* quando taxas curtas e longas se igualam e *invertida* quando as curtas superam as longas, o que sinaliza expectativa de queda dos juros (por exemplo, o Banco Central mantém a Selic alta para combater a inflação, mas o mercado espera cortes). A inversão costuma anteceder desacelerações e por isso é acompanhada como indicador, sem ser um prognóstico infalível. Exemplo ilustrativo: com taxa de 2 anos de 14,2% e de 10 anos de 13,1%, o *spread* 10 anos menos 2 anos é de *−110 pontos-base* (curva invertida) e a taxa a termo implícita entre os anos 2 e 10 é de $(("1,131"^(10)) / ("1,142"^2))^(1/8) - 1 = "12,83"%$ ao ano, abaixo das taxas atuais. Numa curva normal (2 anos a 10,5% e 10 anos a 12,8%), o spread é de *+230 pontos-base* e a taxa a termo para os anos 2 a 10 é de *13,38%*. A taxa a termo é a taxa futura implícita nas taxas de hoje; ela não é uma previsão, mas a taxa que torna indiferente investir no prazo longo ou no curto e reinvestir. Em renda fixa, uma curva invertida favorece prefixados longos se os juros efetivamente caírem; quem prevê juros altos por mais tempo prefere pós-fixados.
+
 == Estudo de Caso Resolvido: Lendo uma Decisão do Copom
 
 *Situação.* O IPCA acumulado em 12 meses é de 5,5%, a meta é de 3% (teto da banda de 4,5%), as expectativas do Focus para os próximos 12 meses estão em 4,8% e a Selic está em 15%. O hiato do produto é próximo de zero.
@@ -4653,6 +4657,20 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 21. $40.000 / "0,08" = "R$" 500.000$.
 22. Com LTV de 70% (entrada de 30%), uma valorização de 10% do imóvel gera retorno de $10 / 30 = 33\%$ sobre a entrada; uma queda de 10% gera perda de 33%, e, a partir de 30% de queda, o patrimônio líquido zera.
 
+
+== Alugar ou Comprar: o Custo de Oportunidade da Casa Própria
+
+=== Yield de aluguel e custo de uso
+
+A pergunta "alugar ou comprar?" compara o *aluguel* com o *custo de ser dono*. O *yield de aluguel* é $ "aluguel anual" / "valor do imóvel" $: um imóvel de R\$ 600.000 alugado por R\$ 2.400 por mês tem yield de $2.400 times 12 / 600.000 = "4,8"%$ ao ano. O *custo de uso* de quem compra é o *custo de oportunidade do capital* (o que o dinheiro renderia aplicado) mais os *custos de posse* (IPTU, condomínio, manutenção) menos a *valorização esperada*: com retorno líquido alternativo de 10,5% ao ano, custos de posse de 1,5% do valor e valorização de 5% ao ano, o custo de uso é de $"10,5"% + "1,5"% - 5% = "7,0"%$ ao ano, *maior* que o yield de aluguel de 4,8%. Nesse cenário, alugar custa menos que ser dono.
+
+=== Uma simulação de 10 anos
+
+Hipóteses (ilustrativas): imóvel de R\$ 600.000; custos de compra (ITBI, escritura, registro) de 4% e de venda de 6%; custos de posse de 1,5% do valor ao ano; valorização de 5% ao ano; aluguel inicial de 4,8% do valor ao ano, reajustado em 4,5% ao ano; retorno líquido da alternativa de 10,5% ao ano. O comprador gasta R\$ 624.000 no início e, ao fim de 10 anos, vende por $600.000 times "1,05"^10 times (1 - 6%)$, o que dá *R\$ 918.697*. O inquilino aplica os mesmos R\$ 624.000, paga o aluguel e usa o mesmo fluxo de caixa que o dono teria (aplicando a diferença, ou retirando do capital quando o aluguel excede os custos de posse): chega a *R\$ 1.293.892*. A diferença a favor de alugar, de cerca de R\$ 375 mil, vem do custo de oportunidade e dos custos de transação. O ponto de equilíbrio da valorização, nessas hipóteses, é de cerca de *8,9% ao ano*: só com valorização acima disso comprar vence.
+
+=== Quando comprar faz sentido
+
+Comprar vence quando os *juros reais são baixos*, o *yield de aluguel é alto* em relação ao retorno financeiro, a *valorização é elevada* ou o proprietário *mora por muitos anos* (diluindo os custos de transação). Há também *fatores não financeiros*: estabilidade, personalização, proteção contra reajustes e a poupança forçada. A principal armadilha é *ignorar o custo de oportunidade* (a entrada e as parcelas poderiam render juros) e os *custos de manutenção e de transação*. Com financiamento, entram ainda os juros e o seguro (o CET), e o risco de alavancagem (queda de preço com dívida). O resultado muda muito com as hipóteses: refaça a conta com os seus números.
 
 == Estudo de Caso Resolvido: FII de Papel ou de Tijolo?
 
