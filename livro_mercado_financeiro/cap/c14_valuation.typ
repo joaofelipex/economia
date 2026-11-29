@@ -309,6 +309,20 @@ Lucro contábil não é caixa. Sinais de qualidade: *fluxo de caixa operacional 
 
 Combinando os elementos, o EV/NOPAT justificado de uma empresa em crescimento estável é $ ( 1 - g / "ROIC" ) / ("WACC" - g) $. Com ROIC de 13,2%, WACC de 10,5% e g de 4%, o múltiplo é $ (1 - 0,04/0,132) / (0,105 - 0,04) = 0,697/0,065 = 10,7 $ vezes o NOPAT. Se g subir para 6% sem mudar o ROIC, o múltiplo vai a $(1 - 0,4545)/0,045 = 12,1$; se o ROIC cair para 10,5% (igual ao WACC), o crescimento deixa de agregar valor e o múltiplo é $1/"WACC" = 9,5$ para qualquer g.
 
+== Valuation Probabilístico: Simulação de Monte Carlo
+
+=== Por que simular
+
+Um valuation de ponto único (um número) esconde a incerteza das premissas, em especial o *custo de capital* e o *crescimento na perpetuidade*, que movem o valor terminal de forma desproporcional. A *simulação de Monte Carlo* sorteia as premissas de distribuições plausíveis, calcula o valor em cada sorteio e descreve o *conjunto* de resultados. Considere uma empresa com fluxo de caixa livre de R\$ 100 milhões e valor $V = "FCF"_0 (1 + g) / ("WACC" - g)$ (perpetuidade). No caso-base, com $g = 3%$ e WACC de 12%, $V = 100 times 1,03 / 0,09 = "R\$" 1.144$ milhões.
+
+=== Um experimento
+
+Sorteando 100.000 pares de premissas, com $g$ normal de média 3% e desvio de 0,5 ponto percentual, e WACC normal de média 12% e desvio de 1 ponto percentual (sementes fixas, resultados ilustrativos e reproduzíveis com um gerador de números pseudoaleatórios), o valor médio é de cerca de *R\$ 1.163 milhões* (acima do caso-base, porque a função é *convexa* no WACC), a mediana de *R\$ 1.144 milhões*, e os percentis de 5% e 95% são de cerca de *R\$ 946 milhões* e *R\$ 1.443 milhões*. Se a empresa vale hoje R\$ 1.100 milhões, a probabilidade de o valor intrínseco simulado ser *menor* que o preço é de cerca de *38%*, e a de ser maior que R\$ 1.500 milhões, de cerca de *3%*. Isso mostra que a *margem de segurança* pode ser lida como probabilidade, e não só como desconto sobre um ponto.
+
+=== Cuidados
+
+A simulação é tão boa quanto as distribuições escolhidas: premissas correlacionadas (crescimento alto costuma vir com WACC alto) devem ser sorteadas *em conjunto*, com correlação; a cauda importa mais que a média, e a simulação sozinha não corrige premissas enviesadas. O resultado deve ser acompanhado de *análise de sensibilidade* (tabelas de WACC por crescimento) e de *cenários* qualitativos (capítulo 16). Todos os números deste exemplo são ilustrativos.
+
 == Estudo de Caso Resolvido: Cenários e Valor Esperado
 
 *Situação.* Para a Alfa (dívida líquida de R\$ 300 milhões, 100 milhões de ações), três cenários de FCD: *pessimista* (fluxos de 90, 95 e 100; WACC de 13%; $g = 2\%$), *base* (100, 110 e 120; 12%; 3%) e *otimista* (110, 125 e 140; 11%; 4%).

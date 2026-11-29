@@ -289,6 +289,20 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 22. Equivalente de certeza de R\$ 888.040; prêmio máximo de R\$ 11.960 (maior que o puro de R\$ 8.000): o agente aceitaria o seguro com carregamento.
 
 
+== Franquia, Coparticipação e Credibilidade: Preço Justo e Incentivos
+
+=== O efeito da franquia sobre o prêmio puro
+
+A *franquia* (ou dedutível) é o valor do sinistro que fica por conta do segurado; a seguradora paga só o que excede a franquia. Isso reduz o prêmio e atenua o *risco moral* (menos descuido e menos pequenas reclamações). Se a severidade $X$ tem distribuição exponencial de média $m$, o valor esperado pago acima da franquia $d$ é $ E[(X - d)^+] = m dot e^(-d / m) $. Com $m$ = R\$ 10.000, frequência de 0,1 sinistro por ano e franquia de R\$ 2.000, o pagamento esperado por sinistro é $10.000 times e^(-0,2) = "R\$" 8.187$, e o prêmio puro é de $0,1 times 8.187 = "R\$" 818,7$, contra R\$ 1.000 sem franquia: *queda de 18,1%*. Se, além da franquia, houver *coparticipação* de 20% (o segurado paga 20% do que excede a franquia), o prêmio puro cai para $0,8 times 818,7 = "R\$" 654,9$. A escolha ideal para o segurado compara a economia no prêmio com o risco que assume.
+
+=== Credibilidade e bônus por não sinistralidade
+
+Como saber quanto pesa o histórico individual na tarifa? A *credibilidade de Bühlmann* combina a experiência do segurado com a média do grupo: $ P = Z bar(x) + (1 - Z) mu $, com $Z = n / (n + k)$, em que $n$ é o número de anos de observação, $bar(x)$ a média do segurado, $mu$ a média do grupo e $k$ a razão entre a variabilidade dentro e entre os segurados. Com prêmio médio do grupo de R\$ 1.000, sinistros médios do segurado de R\$ 600 por ano, $n = 3$ e $k = 4$, $Z = 0,429$ e o prêmio individual é de $0,429 times 600 + 0,571 times 1.000 = "R\$" 828,6$. Com $n = 6$ anos, $Z = 0,6$ e o prêmio cai para R\$ 760. O mecanismo de *bônus por ausência de sinistros* (e de *malus* após sinistros) aplica a mesma lógica: premia o bom histórico, reduz a seleção adversa e incentiva o cuidado. Os esquemas reais de bônus são definidos pelas regras de cada mercado e seguradora.
+
+=== Reservas e a promessa de longo prazo
+
+Em seguros de vida e previdência, as *provisões matemáticas* representam o valor presente das obrigações futuras menos o valor presente dos prêmios futuros; elas garantem que o dinheiro estará lá quando for devido. Seguros de curta duração têm provisões para *sinistros ocorridos e não avisados (IBNR)* e *prêmios não ganhos*. A regulação exige *capital mínimo* e testes de adequação das provisões (capítulo 25) para proteger os segurados.
+
 == Estudo de Caso Resolvido: Catástrofe e Resseguro
 
 *Situação.* Uma seguradora de patrimonial tem *10.000 apólices* com prêmio comercial de *R\$ 1.333,33* (prêmios de R\$ 13,33 milhões; sinistros esperados de R\$ 10 milhões; despesas próprias de 25% dos prêmios). Um evento climático extremo causa *R\$ 18 milhões de sinistros*. Ela tem *quota share de 30%* (com comissão de resseguro de 25% sobre o prêmio cedido) e *stop loss* que cobre a parcela dos sinistros retidos acima de R\$ 12 milhões.

@@ -1257,6 +1257,20 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 22. A carga do IOF recai mais sobre o lado menos elástico, ou seja, os tomadores com poucas alternativas, que suportam a maior parte do imposto.
 
 
+== Escolha Intertemporal, Externalidades e Bens Públicos
+
+=== Poupar ou consumir: o modelo de dois períodos
+
+O consumidor decide quanto consumir hoje e quanto no futuro. Com renda $y_1$ hoje, $y_2$ amanhã e juro $r$, a *restrição orçamentária intertemporal* é $ c_1 + c_2 / (1 + r) = y_1 + y_2 / (1 + r) = W $, em que $W$ é a riqueza presente. Com utilidade logarítmica e paciência $beta$, o ótimo é $c_1 = W / (1 + beta)$ e $c_2 = beta (1 + r) c_1$ (a *equação de Euler*, $c_2 / c_1 = beta (1 + r)$: consumo cresce se o juro compensa a impaciência). Exemplo: $y_1 = 100$, $y_2 = 110$ e $beta = "0,95"$. Com $r = 10%$, a riqueza é $W = 200$, o consumo ótimo hoje é *102,56* (maior que a renda: o consumidor *toma emprestado* 2,56) e amanhã *107,18*. Com $r = 20%$, $W = "191,67"$, $c_1 = "98,29"$ e *poupa 1,71*; com $r = 5%$, $c_1 = "105,01"$ e toma emprestado 5,01. *Juros mais altos estimulam poupar e desestimulam consumir hoje* (efeito substituição), embora o efeito renda possa atuar em sentido contrário para quem é poupador líquido; no modelo de utilidade logarítmica os dois efeitos se compensam no consumo, e o resultado vem da riqueza. Essa lógica fundamenta a transmissão da política monetária (capítulo 2) e a decisão de financiar ou poupar para uma compra.
+
+=== Externalidades
+
+Uma *externalidade* ocorre quando uma atividade impõe custo ou benefício a terceiros sem compensação: poluição é externalidade negativa; vacinação, positiva. Como o preço de mercado ignora o custo externo, produz-se *demais*. Exemplo: demanda $P = 100 - Q$, custo marginal privado $20 + Q$ e custo externo de 10 por unidade. O equilíbrio privado é $Q = 40$ e $P = 60$. O ótimo social, com custo marginal social de $30 + Q$, é $Q = 35$ e $P = 65$. A perda de eficiência do equilíbrio privado é de $"0,5" times 10 times (40 - 35) = 25$. Um *imposto pigouviano* de 10 por unidade internaliza o custo externo e reproduz o ótimo social. Em finanças, o exemplo clássico é o *risco sistêmico*: cada banco, ao correr riscos, ignora o efeito sobre o sistema, e por isso há capital regulatório adicional para bancos sistêmicos (capítulo 4).
+
+=== Bens públicos e o problema do carona
+
+Um *bem público* é não rival (o uso por um não reduz o do outro) e não excludente (não se exclui quem não paga). Como cada um pode "pegar carona", o mercado fornece menos do que o eficiente. Informação confiável sobre empresas e a estabilidade do sistema de pagamentos têm traços de bem público; por isso existem exigências de divulgação (CVM), auditoria independente e supervisão pelo Banco Central. A resposta pode ser provisão pública, regulação ou mecanismos privados (agências de rating, pagas pelo emissor, o que gera outro conflito de interesses).
+
 == Estudo de Caso Resolvido: Teto de Juros e Racionamento de Crédito
 
 *Situação.* Em um mercado de crédito simplificado, a demanda por empréstimos é $Q_d = 1.000 - 40 i$ e a oferta é $Q_s = -200 + 60 i$ (com $i$ em pontos percentuais ao mês e $Q$ em R\$ milhões). O governo impõe um *teto de juros de 8% ao mês*.
@@ -4326,6 +4340,24 @@ Os resumos acima são fatos amplamente noticiados; confira valores e datas em fo
 22. Juros maiores nos EUA reduzem o diferencial a favor do Brasil, diminuindo o apelo do carry; o capital tende a sair e o dólar a subir, tudo mais constante.
 
 
+== Balanço de Pagamentos, Repasse Cambial e Paridade Descoberta
+
+=== Balanço de pagamentos
+
+O *balanço de pagamentos* registra as transações do país com o resto do mundo. Em linhas gerais: *conta corrente* (balança comercial de bens, serviços, rendas primárias como juros e lucros remetidos, e rendas secundárias como transferências) e *conta financeira* (investimento direto, investimento em carteira, outros investimentos e variação de reservas internacionais), com erros e omissões. A identidade contábil é que o *saldo em conta corrente é financiado* por entradas líquidas de capital ou por queda de reservas. Exemplo ilustrativo (em unidades monetárias): exportações de bens de 300, importações de 250, serviços de −40, rendas primárias de −60 e secundárias de +5 resultam em conta corrente de $300 - 250 - 40 - 60 + 5 = -45$, ou *−2,25% do PIB* se este for de 2.000. Esse déficit precisa ser financiado: por exemplo, com investimento direto líquido de 55 e carteira de −10 (saída), total de 45. Déficits financiados por *investimento direto* (capital de longo prazo) são mais sólidos que os financiados por capital de carteira volátil, que pode reverter rapidamente em crises.
+
+=== Repasse cambial (pass-through)
+
+A desvalorização da moeda encarece importados e commodities cotadas em dólar e pressiona a inflação. O *coeficiente de repasse* mede quanto da depreciação chega aos preços. Com repasse de 0,2 (hipótese ilustrativa), uma depreciação de 20% eleva a inflação em cerca de $"0,2" times 20% = 4$ pontos percentuais ao longo do tempo. O repasse varia com o regime, a credibilidade do Banco Central, o grau de abertura e o estágio do ciclo; é por isso que o câmbio entra nas decisões do Copom (capítulo 2).
+
+=== Paridade descoberta de juros e o carry trade
+
+A *paridade descoberta* afirma que, sem arbitragem de risco, o diferencial de juros iguala a depreciação esperada: $ (1 + i) / (1 + i^*) = E[S_(t+1)] / S_t $. Com $i = "14,75"%$ e $i^* = "4,50"%$, a depreciação esperada seria de *9,8%*. Na prática, a paridade descoberta falha com frequência: moedas de juros altos tendem a não se depreciar tanto quanto o diferencial, o que sustenta o *carry trade* (captar em moeda barata e aplicar em moeda de juros altos). Se a moeda se deprecia apenas 5%, a operação rende $"1,1475" / ("1,045" times "1,05") - 1 = "4,6"%$ em reais sobre o custo de captação; se a depreciação for de 20%, o resultado é de $"1,1475" / ("1,045" times "1,20") - 1 = -"8,5"%$. O carry rende prêmios modestos na maior parte do tempo e *perdas bruscas* em crises, quando o capital volta para moedas seguras.
+
+=== Elasticidades e a curva J
+
+Depois de uma desvalorização, o saldo comercial pode piorar antes de melhorar (*curva J*): os preços sobem de imediato, mas as quantidades demoram a se ajustar. A *condição de Marshall-Lerner* diz que a desvalorização melhora o saldo comercial no longo prazo se a soma das elasticidades-preço das exportações e das importações, em módulo, for maior que 1. Por isso o câmbio sozinho nem sempre corrige déficits externos.
+
 == Estudo de Caso Resolvido: Hedge de um Exportador de Café
 
 *Situação.* Um exportador receberá *US\$ 2 milhões em 6 meses*. O dólar está a *R\$ 5,00*; juros de 13,7% (reais) e 4,5% (dólares) ao ano.
@@ -4996,6 +5028,20 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 21. O temporário cobre um período, com prêmio menor e sem valor de resgate; o de vida inteira cobre toda a vida, com prêmio maior e componente de poupança, usado em sucessão.
 22. Equivalente de certeza de R\$ 888.040; prêmio máximo de R\$ 11.960 (maior que o puro de R\$ 8.000): o agente aceitaria o seguro com carregamento.
 
+
+== Franquia, Coparticipação e Credibilidade: Preço Justo e Incentivos
+
+=== O efeito da franquia sobre o prêmio puro
+
+A *franquia* (ou dedutível) é o valor do sinistro que fica por conta do segurado; a seguradora paga só o que excede a franquia. Isso reduz o prêmio e atenua o *risco moral* (menos descuido e menos pequenas reclamações). Se a severidade $X$ tem distribuição exponencial de média $m$, o valor esperado pago acima da franquia $d$ é $ E[(X - d)^+] = m dot e^(-d / m) $. Com $m$ = R\$ 10.000, frequência de 0,1 sinistro por ano e franquia de R\$ 2.000, o pagamento esperado por sinistro é $10.000 times e^(-"0,2") = "R$" 8.187$, e o prêmio puro é de $"0,1" times 8.187 = "R$" "818,7"$, contra R\$ 1.000 sem franquia: *queda de 18,1%*. Se, além da franquia, houver *coparticipação* de 20% (o segurado paga 20% do que excede a franquia), o prêmio puro cai para $"0,8" times "818,7" = "R$" "654,9"$. A escolha ideal para o segurado compara a economia no prêmio com o risco que assume.
+
+=== Credibilidade e bônus por não sinistralidade
+
+Como saber quanto pesa o histórico individual na tarifa? A *credibilidade de Bühlmann* combina a experiência do segurado com a média do grupo: $ P = Z bar(x) + (1 - Z) mu $, com $Z = n / (n + k)$, em que $n$ é o número de anos de observação, $bar(x)$ a média do segurado, $mu$ a média do grupo e $k$ a razão entre a variabilidade dentro e entre os segurados. Com prêmio médio do grupo de R\$ 1.000, sinistros médios do segurado de R\$ 600 por ano, $n = 3$ e $k = 4$, $Z = "0,429"$ e o prêmio individual é de $"0,429" times 600 + "0,571" times 1.000 = "R$" "828,6"$. Com $n = 6$ anos, $Z = "0,6"$ e o prêmio cai para R\$ 760. O mecanismo de *bônus por ausência de sinistros* (e de *malus* após sinistros) aplica a mesma lógica: premia o bom histórico, reduz a seleção adversa e incentiva o cuidado. Os esquemas reais de bônus são definidos pelas regras de cada mercado e seguradora.
+
+=== Reservas e a promessa de longo prazo
+
+Em seguros de vida e previdência, as *provisões matemáticas* representam o valor presente das obrigações futuras menos o valor presente dos prêmios futuros; elas garantem que o dinheiro estará lá quando for devido. Seguros de curta duração têm provisões para *sinistros ocorridos e não avisados (IBNR)* e *prêmios não ganhos*. A regulação exige *capital mínimo* e testes de adequação das provisões (capítulo 25) para proteger os segurados.
 
 == Estudo de Caso Resolvido: Catástrofe e Resseguro
 
@@ -6100,6 +6146,20 @@ Lucro contábil não é caixa. Sinais de qualidade: *fluxo de caixa operacional 
 === Do ROIC ao múltiplo
 
 Combinando os elementos, o EV/NOPAT justificado de uma empresa em crescimento estável é $ ( 1 - g / "ROIC" ) / ("WACC" - g) $. Com ROIC de 13,2%, WACC de 10,5% e g de 4%, o múltiplo é $ (1 - "0,04"/"0,132") / ("0,105" - "0,04") = "0,697"/"0,065" = "10,7" $ vezes o NOPAT. Se g subir para 6% sem mudar o ROIC, o múltiplo vai a $(1 - "0,4545")/"0,045" = "12,1"$; se o ROIC cair para 10,5% (igual ao WACC), o crescimento deixa de agregar valor e o múltiplo é $1/"WACC" = "9,5"$ para qualquer g.
+
+== Valuation Probabilístico: Simulação de Monte Carlo
+
+=== Por que simular
+
+Um valuation de ponto único (um número) esconde a incerteza das premissas, em especial o *custo de capital* e o *crescimento na perpetuidade*, que movem o valor terminal de forma desproporcional. A *simulação de Monte Carlo* sorteia as premissas de distribuições plausíveis, calcula o valor em cada sorteio e descreve o *conjunto* de resultados. Considere uma empresa com fluxo de caixa livre de R\$ 100 milhões e valor $V = "FCF"_0 (1 + g) / ("WACC" - g)$ (perpetuidade). No caso-base, com $g = 3%$ e WACC de 12%, $V = 100 times "1,03" / "0,09" = "R$" 1.144$ milhões.
+
+=== Um experimento
+
+Sorteando 100.000 pares de premissas, com $g$ normal de média 3% e desvio de 0,5 ponto percentual, e WACC normal de média 12% e desvio de 1 ponto percentual (sementes fixas, resultados ilustrativos e reproduzíveis com um gerador de números pseudoaleatórios), o valor médio é de cerca de *R\$ 1.163 milhões* (acima do caso-base, porque a função é *convexa* no WACC), a mediana de *R\$ 1.144 milhões*, e os percentis de 5% e 95% são de cerca de *R\$ 946 milhões* e *R\$ 1.443 milhões*. Se a empresa vale hoje R\$ 1.100 milhões, a probabilidade de o valor intrínseco simulado ser *menor* que o preço é de cerca de *38%*, e a de ser maior que R\$ 1.500 milhões, de cerca de *3%*. Isso mostra que a *margem de segurança* pode ser lida como probabilidade, e não só como desconto sobre um ponto.
+
+=== Cuidados
+
+A simulação é tão boa quanto as distribuições escolhidas: premissas correlacionadas (crescimento alto costuma vir com WACC alto) devem ser sorteadas *em conjunto*, com correlação; a cauda importa mais que a média, e a simulação sozinha não corrige premissas enviesadas. O resultado deve ser acompanhado de *análise de sensibilidade* (tabelas de WACC por crescimento) e de *cenários* qualitativos (capítulo 16). Todos os números deste exemplo são ilustrativos.
 
 == Estudo de Caso Resolvido: Cenários e Valor Esperado
 

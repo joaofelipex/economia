@@ -268,6 +268,24 @@ Os resumos acima são fatos amplamente noticiados; confira valores e datas em fo
 22. Juros maiores nos EUA reduzem o diferencial a favor do Brasil, diminuindo o apelo do carry; o capital tende a sair e o dólar a subir, tudo mais constante.
 
 
+== Balanço de Pagamentos, Repasse Cambial e Paridade Descoberta
+
+=== Balanço de pagamentos
+
+O *balanço de pagamentos* registra as transações do país com o resto do mundo. Em linhas gerais: *conta corrente* (balança comercial de bens, serviços, rendas primárias como juros e lucros remetidos, e rendas secundárias como transferências) e *conta financeira* (investimento direto, investimento em carteira, outros investimentos e variação de reservas internacionais), com erros e omissões. A identidade contábil é que o *saldo em conta corrente é financiado* por entradas líquidas de capital ou por queda de reservas. Exemplo ilustrativo (em unidades monetárias): exportações de bens de 300, importações de 250, serviços de −40, rendas primárias de −60 e secundárias de +5 resultam em conta corrente de $300 - 250 - 40 - 60 + 5 = -45$, ou *−2,25% do PIB* se este for de 2.000. Esse déficit precisa ser financiado: por exemplo, com investimento direto líquido de 55 e carteira de −10 (saída), total de 45. Déficits financiados por *investimento direto* (capital de longo prazo) são mais sólidos que os financiados por capital de carteira volátil, que pode reverter rapidamente em crises.
+
+=== Repasse cambial (pass-through)
+
+A desvalorização da moeda encarece importados e commodities cotadas em dólar e pressiona a inflação. O *coeficiente de repasse* mede quanto da depreciação chega aos preços. Com repasse de 0,2 (hipótese ilustrativa), uma depreciação de 20% eleva a inflação em cerca de $0,2 times 20% = 4$ pontos percentuais ao longo do tempo. O repasse varia com o regime, a credibilidade do Banco Central, o grau de abertura e o estágio do ciclo; é por isso que o câmbio entra nas decisões do Copom (capítulo 2).
+
+=== Paridade descoberta de juros e o carry trade
+
+A *paridade descoberta* afirma que, sem arbitragem de risco, o diferencial de juros iguala a depreciação esperada: $ (1 + i) / (1 + i^*) = E[S_(t+1)] / S_t $. Com $i = 14,75%$ e $i^* = 4,50%$, a depreciação esperada seria de *9,8%*. Na prática, a paridade descoberta falha com frequência: moedas de juros altos tendem a não se depreciar tanto quanto o diferencial, o que sustenta o *carry trade* (captar em moeda barata e aplicar em moeda de juros altos). Se a moeda se deprecia apenas 5%, a operação rende $1,1475 / (1,045 times 1,05) - 1 = 4,6%$ em reais sobre o custo de captação; se a depreciação for de 20%, o resultado é de $1,1475 / (1,045 times 1,20) - 1 = -8,5%$. O carry rende prêmios modestos na maior parte do tempo e *perdas bruscas* em crises, quando o capital volta para moedas seguras.
+
+=== Elasticidades e a curva J
+
+Depois de uma desvalorização, o saldo comercial pode piorar antes de melhorar (*curva J*): os preços sobem de imediato, mas as quantidades demoram a se ajustar. A *condição de Marshall-Lerner* diz que a desvalorização melhora o saldo comercial no longo prazo se a soma das elasticidades-preço das exportações e das importações, em módulo, for maior que 1. Por isso o câmbio sozinho nem sempre corrige déficits externos.
+
 == Estudo de Caso Resolvido: Hedge de um Exportador de Café
 
 *Situação.* Um exportador receberá *US\$ 2 milhões em 6 meses*. O dólar está a *R\$ 5,00*; juros de 13,7% (reais) e 4,5% (dólares) ao ano.

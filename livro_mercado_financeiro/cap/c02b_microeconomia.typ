@@ -263,6 +263,20 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 22. A carga do IOF recai mais sobre o lado menos elástico, ou seja, os tomadores com poucas alternativas, que suportam a maior parte do imposto.
 
 
+== Escolha Intertemporal, Externalidades e Bens Públicos
+
+=== Poupar ou consumir: o modelo de dois períodos
+
+O consumidor decide quanto consumir hoje e quanto no futuro. Com renda $y_1$ hoje, $y_2$ amanhã e juro $r$, a *restrição orçamentária intertemporal* é $ c_1 + c_2 / (1 + r) = y_1 + y_2 / (1 + r) = W $, em que $W$ é a riqueza presente. Com utilidade logarítmica e paciência $beta$, o ótimo é $c_1 = W / (1 + beta)$ e $c_2 = beta (1 + r) c_1$ (a *equação de Euler*, $c_2 / c_1 = beta (1 + r)$: consumo cresce se o juro compensa a impaciência). Exemplo: $y_1 = 100$, $y_2 = 110$ e $beta = 0,95$. Com $r = 10%$, a riqueza é $W = 200$, o consumo ótimo hoje é *102,56* (maior que a renda: o consumidor *toma emprestado* 2,56) e amanhã *107,18*. Com $r = 20%$, $W = 191,67$, $c_1 = 98,29$ e *poupa 1,71*; com $r = 5%$, $c_1 = 105,01$ e toma emprestado 5,01. *Juros mais altos estimulam poupar e desestimulam consumir hoje* (efeito substituição), embora o efeito renda possa atuar em sentido contrário para quem é poupador líquido; no modelo de utilidade logarítmica os dois efeitos se compensam no consumo, e o resultado vem da riqueza. Essa lógica fundamenta a transmissão da política monetária (capítulo 2) e a decisão de financiar ou poupar para uma compra.
+
+=== Externalidades
+
+Uma *externalidade* ocorre quando uma atividade impõe custo ou benefício a terceiros sem compensação: poluição é externalidade negativa; vacinação, positiva. Como o preço de mercado ignora o custo externo, produz-se *demais*. Exemplo: demanda $P = 100 - Q$, custo marginal privado $20 + Q$ e custo externo de 10 por unidade. O equilíbrio privado é $Q = 40$ e $P = 60$. O ótimo social, com custo marginal social de $30 + Q$, é $Q = 35$ e $P = 65$. A perda de eficiência do equilíbrio privado é de $0,5 times 10 times (40 - 35) = 25$. Um *imposto pigouviano* de 10 por unidade internaliza o custo externo e reproduz o ótimo social. Em finanças, o exemplo clássico é o *risco sistêmico*: cada banco, ao correr riscos, ignora o efeito sobre o sistema, e por isso há capital regulatório adicional para bancos sistêmicos (capítulo 4).
+
+=== Bens públicos e o problema do carona
+
+Um *bem público* é não rival (o uso por um não reduz o do outro) e não excludente (não se exclui quem não paga). Como cada um pode "pegar carona", o mercado fornece menos do que o eficiente. Informação confiável sobre empresas e a estabilidade do sistema de pagamentos têm traços de bem público; por isso existem exigências de divulgação (CVM), auditoria independente e supervisão pelo Banco Central. A resposta pode ser provisão pública, regulação ou mecanismos privados (agências de rating, pagas pelo emissor, o que gera outro conflito de interesses).
+
 == Estudo de Caso Resolvido: Teto de Juros e Racionamento de Crédito
 
 *Situação.* Em um mercado de crédito simplificado, a demanda por empréstimos é $Q_d = 1.000 - 40 i$ e a oferta é $Q_s = -200 + 60 i$ (com $i$ em pontos percentuais ao mês e $Q$ em R\$ milhões). O governo impõe um *teto de juros de 8% ao mês*.
