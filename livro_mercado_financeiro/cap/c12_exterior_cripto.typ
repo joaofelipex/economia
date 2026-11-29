@@ -296,6 +296,20 @@ O retorno em reais de um ativo no exterior é $ (1 + r_("ativo em US\$")) (1 + r
 
 O *hedge cambial* (com futuros, NDF ou fundos com proteção) tem custo aproximado igual ao *diferencial de juros* entre o Brasil e o país do ativo: com Selic de 14,75% e juros americanos de 4,50% (valores ilustrativos), $1,1475 / 1,045 - 1 = 9,8%$ ao ano. Esse é o custo de manter a proteção, no sentido de que o investidor abre mão do retorno extra do real e embute o juro; não é uma taxa cobrada, mas o preço do contrato futuro já a embute. Por isso o hedge só vale a pena se a incerteza cambial for a preocupação principal; para horizontes longos e objetivo de diversificação, muitos investidores aceitam o risco cambial como parte da proteção. A decisão depende do objetivo (gasto em dólar, viagens, educação), do horizonte e da tolerância ao risco.
 
+== Criadores de Mercado Automáticos: Pools de Liquidez e Perda Impermanente
+
+=== A regra do produto constante
+
+Em finanças descentralizadas (DeFi), muitas trocas ocorrem em *pools de liquidez* regidos por um algoritmo, em vez de um livro de ofertas. O modelo mais simples é o do *produto constante*: $ x times y = k $, em que $x$ e $y$ são as quantidades dos dois ativos no pool. Um pool com 10 unidades do ativo A e 20.000 do ativo B (por exemplo, uma moeda estável) tem $k = 200.000$ e preço implícito de 2.000 de B por A. Quem compra 1 unidade de A deixa o pool com 9 e, para manter o produto, o pool precisa ficar com $200.000/9 = 22.222$ de B: o comprador paga *2.222* (mais que 2.000, porque a compra *move o preço*; esse é o *impacto de preço*). Os provedores de liquidez recebem uma parcela das taxas de cada troca.
+
+=== Perda impermanente
+
+Quando o preço do ativo A muda em relação a B, o pool *rebalanceia* automaticamente (os arbitradores compram o ativo barato e vendem o caro até igualar o preço). O provedor de liquidez acaba com *menos valor* do que teria se tivesse apenas mantido os dois ativos fora do pool: é a *perda impermanente* (só se realiza se ele retirar). Para uma variação de preço relativa $r$ (razão entre o preço novo e o inicial), a perda é $ "PI" = (2 sqrt(r))/(1 + r) - 1 $. Com $r = 1,25$, a perda é de cerca de *0,6%*; com $r = 2$, *5,7%*; com $r = 4$, *20%*; com $r = 10$, *42,5%*. Pelo exemplo, com A indo de 2.000 a 4.000, o pool passa a ter cerca de 7,07 unidades de A e 28.284 de B, valendo *56.569*, contra *60.000* de quem apenas manteve os ativos (10 unidades de A a 4.000 mais 20.000 de B): perda de *5,7%*, que as taxas recebidas podem ou não compensar.
+
+=== Outros riscos de DeFi
+
+*Contratos inteligentes* podem conter *erros* explorados por invasores; *protocolos* podem ser alvo de ataques de manipulação de preço; *custódia própria* exige guardar chaves privadas com segurança (a perda da chave é a perda do ativo); e a *regulação* e a *tributação* dessas operações são incertas e mudam com rapidez. Rendimentos muito altos costumam refletir risco alto. Os números do exemplo são ilustrativos e não constituem recomendação.
+
 == Estudo de Caso Resolvido: Alocando 20% no Exterior
 
 *Situação.* Uma carteira de *R\$ 500.000* destina *20% (R\$ 100.000)* a um ETF do S&P 500 (via B3 ou conta internacional). O restante fica no Brasil. Avalia-se o resultado em três cenários de um ano.
