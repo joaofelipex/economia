@@ -960,6 +960,20 @@ O *risco-país* mede o prêmio exigido para financiar um país em moeda forte, e
 
 A *curva de juros* mostra a taxa por prazo. Em geral é *ascendente* (taxas longas maiores que as curtas, pelo prêmio de prazo e por expectativas de juros mais altos). Ela fica *plana* quando taxas curtas e longas se igualam e *invertida* quando as curtas superam as longas, o que sinaliza expectativa de queda dos juros (por exemplo, o Banco Central mantém a Selic alta para combater a inflação, mas o mercado espera cortes). A inversão costuma anteceder desacelerações e por isso é acompanhada como indicador, sem ser um prognóstico infalível. Exemplo ilustrativo: com taxa de 2 anos de 14,2% e de 10 anos de 13,1%, o *spread* 10 anos menos 2 anos é de *−110 pontos-base* (curva invertida) e a taxa a termo implícita entre os anos 2 e 10 é de $(("1,131"^(10)) / ("1,142"^2))^(1/8) - 1 = "12,83"%$ ao ano, abaixo das taxas atuais. Numa curva normal (2 anos a 10,5% e 10 anos a 12,8%), o spread é de *+230 pontos-base* e a taxa a termo para os anos 2 a 10 é de *13,38%*. A taxa a termo é a taxa futura implícita nas taxas de hoje; ela não é uma previsão, mas a taxa que torna indiferente investir no prazo longo ou no curto e reinvestir. Em renda fixa, uma curva invertida favorece prefixados longos se os juros efetivamente caírem; quem prevê juros altos por mais tempo prefere pós-fixados.
 
+== Dinâmica da Dívida Pública, Lei de Okun e Política Monetária Não Convencional
+
+=== A equação da dívida: r menos g
+
+A relação dívida/PIB evolui como $ d_(t+1) = d_t (1 + r) / (1 + g) - "pb" $, em que $r$ é o juro *real* médio da dívida, $g$ o crescimento real do PIB e $"pb"$ o resultado primário (receitas menos despesas, sem juros) em % do PIB (positivo = superávit). Quando $r > g$, a dívida cresce por conta própria, e o governo precisa de superávit primário para estabilizá-la: o superávit que mantém $d$ constante é $"pb"^* = d (r - g) / (1 + g)$. Com $d$ = 75% do PIB, $r$ = 6% e $g$ = 2%, $"pb"^* = 75 times "0,04" / "1,02" = "2,94"%$ do PIB. Em 10 anos: sem superávit primário, a dívida sobe a cerca de *110%* do PIB; com superávit de 1%, a *98%*; com 3%, a *74%*. Se o crescimento fosse de 4% (com juro real de 6% e superávit de 1%), a dívida cairia a cerca de *80%*. Esse é o motivo de a *taxa de juros*, o *crescimento* e o *esforço fiscal* serem analisados juntos: um juro real alto torna difícil estabilizar a dívida.
+
+=== A lei de Okun
+
+A *lei de Okun* relaciona atividade e desemprego: quando o PIB cresce acima do potencial, a taxa de desemprego tende a cair. Numa versão simples, $ Delta u = -beta (g - g^*) $. Com $beta = "0,5"$, crescimento de 4% e potencial de 2%, o desemprego cai $"0,5" times 2 = 1$ ponto percentual. O coeficiente varia entre países e épocas; a relação serve como regra empírica, e não como lei exata, e dá o elo entre o ciclo (capítulo 2) e a *curva de Phillips* vista adiante.
+
+=== Política monetária não convencional
+
+Quando o juro de curto prazo chega perto de zero, os bancos centrais usam instrumentos adicionais: a *flexibilização quantitativa* (compra de títulos em larga escala para reduzir juros longos e injetar liquidez), a *comunicação sobre o juro futuro* (*forward guidance*) e, em casos extremos, juros negativos. Esses instrumentos foram usados após a crise de 2008 e na pandemia. Efeitos colaterais incluem *alta dos preços de ativos*, *desigualdade* e dificuldade de *normalizar* o balanço do banco central. Em economias emergentes com juros reais altos, como o Brasil, o debate é outro: a transmissão do juro ao crédito e o prêmio de risco fiscal.
+
 == Estudo de Caso Resolvido: Lendo uma Decisão do Copom
 
 *Situação.* O IPCA acumulado em 12 meses é de 5,5%, a meta é de 3% (teto da banda de 4,5%), as expectativas do Focus para os próximos 12 meses estão em 4,8% e a Selic está em 15%. O hiato do produto é próximo de zero.
