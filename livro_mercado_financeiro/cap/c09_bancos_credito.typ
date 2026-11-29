@@ -351,6 +351,20 @@ No *bail-out*, o Estado (ou o banco central) injeta recursos para salvar o banco
 
 Instrumentos de capital (como *letras financeiras subordinadas* e títulos perpétuos) pagam mais justamente porque *absorvem perdas antes* dos demais credores e *não são cobertos pelo FGC*. Quem compra esses papéis assume risco comparável ao de ações em cenários extremos. A comparação correta é entre o *retorno adicional* e a *posição na cascata*, e não apenas entre taxas.
 
+== Provisão pela Perda Esperada: Os Três Estágios
+
+=== A lógica dos estágios
+
+As normas contábeis modernas (IFRS 9, e a Resolução CMN 4.966/2021 no Brasil) exigem que os bancos provisionem a *perda esperada*, e não apenas a perda já ocorrida. A provisão depende do *estágio* da operação: no *estágio 1* (crédito sem aumento significativo de risco), provisiona-se a perda esperada de *12 meses*; no *estágio 2* (aumento significativo de risco desde a concessão), a perda esperada ao *longo da vida* do contrato; e no *estágio 3* (crédito em inadimplência ou com problema de recuperação), a perda esperada sobre a exposição já deteriorada. A perda esperada é $"EL" = "PD" times "LGD" times "EAD"$.
+
+=== Exemplo numérico
+
+Uma carteira de R\$ 1.000 milhões, com LGD de 45%: R\$ 900 milhões em estágio 1 (PD de 12 meses de 2%), R\$ 80 milhões em estágio 2 (PD ao longo da vida de 12%) e R\$ 20 milhões em estágio 3 (PD de 100%). As provisões são de $900 times 2% times 45% = 8,1$ no estágio 1, $80 times 12% times 45% = 4,32$ no estágio 2 e $20 times 100% times 45% = 9,0$ no estágio 3, num total de *R\$ 21,42 milhões*, ou *2,14%* da carteira. Se R\$ 100 milhões migrarem do estágio 1 para o 2, a provisão sobe $100 times (12% - 2%) times 45% = "R\$" 4,5$ milhões: o *efeito degrau* mostra que a piora da qualidade de crédito pode afetar o resultado antes de qualquer calote.
+
+=== Consequências
+
+O modelo é *pró-cíclico* (as provisões sobem quando a economia piora, reduzindo o capital justamente quando ele é mais necessário), por isso as autoridades discutem amortecedores e *testes de estresse*. A qualidade das estimativas de PD e LGD, as *projeções macroeconômicas* e os critérios para o "aumento significativo de risco" são julgamentos, e a transparência (divulgação por estágio) permite ao investidor comparar bancos. As regras e prazos de implementação no Brasil devem ser conferidos na regulamentação vigente.
+
 == Estudo de Caso Resolvido: Precificando um Empréstimo a uma Empresa
 
 *Situação.* Um banco avalia um empréstimo de *R\$ 500.000 por 24 meses* a uma pequena empresa, com garantia de recebíveis. *Custo de captação:* CDI de 13,65% ao ano. *Perda esperada anual:* PD de 3% e LGD de 45% (garantia de recebíveis), logo $"EL" = 1,35\%$. *Custos operacionais:* 1,5%. *Margem desejada:* 2,0%.
