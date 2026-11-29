@@ -1,0 +1,318 @@
+= Investimentos no Exterior e Criptoativos
+
+#objetivos(
+  [Comparar as formas de investir no exterior (BDRs, ETFs, fundos, contas diretas) e seus custos e riscos.],
+  [Calcular retorno em reais combinando ativo e câmbio, e avaliar diversificação geográfica e cambial.],
+  [Descrever tributação e obrigações de declaração, de forma geral, e o risco sucessório e de custódia.],
+  [Entender como funcionam blockchain, bitcoin, stablecoins e os riscos dos criptoativos.],
+)
+
+#block(inset: 8pt, fill: rgb("#EDF2F7"), radius: 3pt, width: 100%)[
+  *Nota sobre fontes.* Leis, limites e episódios citados vêm do meu conhecimento e *não foram conferidos em fontes oficiais nesta sessão*. Tributação, declaração e regulação de cripto e do exterior mudam com frequência; confirme com a Receita Federal e o Banco Central.
+]
+
+== Contexto e Conceitos
+
+=== Por que investir fora
+
+O mercado brasileiro representa uma pequena fração do mercado global de ações e títulos. Investir no exterior permite *diversificar país, moeda e setor*, acessar empresas inexistentes na B3 (tecnologia, saúde e consumo globais) e reduzir a dependência do *risco Brasil* (fiscal, político, cambial). Para quem tem despesas futuras em dólar (estudo, viagens, aposentadoria no exterior), é também uma forma de *casar ativos e passivos* na mesma moeda.
+
+=== Cripto: o que é
+
+*Criptoativos* são representações digitais de valor registradas em *blockchain*, um livro-razão replicado em milhares de computadores, protegido por criptografia, sem autoridade central. O *Bitcoin* (proposto em 2008 por "Satoshi Nakamoto" e lançado em 2009) é o pioneiro; seguiram-se *plataformas de contratos inteligentes* (como o Ethereum), as *stablecoins* (indexadas a uma moeda) e milhares de tokens. É uma classe jovem, volátil e pouco regulada em muitos países.
+
+=== Como surgiu e evoluiu
+
+O investimento internacional moderno cresceu com a liberalização dos mercados de capitais nos anos 1980 e 1990 e com os *ADRs* (recibos de ações estrangeiras negociados nos EUA, de 1927) e *BDRs* (recibos de ações estrangeiras no Brasil). Os *ETFs* surgiram em 1993 (SPY) e se expandiram a todo o mundo. O Bitcoin passou de curiosidade (2009) a classe de ativos negociada em bolsas e ETFs (aprovação de ETFs de bitcoin à vista nos EUA em janeiro de 2024). O Brasil regulou os criptoativos pela *Lei 14.478/2022* e normas do Banco Central e da Receita Federal.
+
+=== Terminologia completa
+
+#tabela(
+  columns: (auto, 1.7fr),
+  header: ([Termo], [Significado]),
+  [BDR (níveis I, II, III)], [Recibo de ação estrangeira na B3; níveis refletem o grau de adesão às regras da CVM],
+  [ADR], [Recibo de ação estrangeira negociado nos EUA],
+  [ETF global], [Fundo de índice com ativos estrangeiros],
+  [Conta internacional], [Conta em corretora no exterior para compra direta],
+  [Fundo offshore], [Fundo domiciliado e regulado no exterior],
+  [Diversificação cambial], [Redução de risco por exposição a várias moedas],
+  [S&P 500, MSCI World, Nasdaq], [Índices de ações globais],
+  [Treasuries], [Títulos do governo americano],
+  [DXY], [Índice do dólar contra uma cesta de moedas],
+  [Blockchain], [Livro-razão distribuído e criptografado],
+  [Prova de trabalho e prova de participação], [Mecanismos de validação de transações],
+  [Wallet e chave privada], [Carteira digital e senha que dá acesso aos ativos],
+  [Exchange e custódia], [Plataforma de negociação e guarda de ativos],
+  [Stablecoin], [Criptoativo que acompanha o valor de outra moeda],
+  [DeFi], [Finanças descentralizadas, sem intermediários tradicionais],
+  [NFT], [Token que representa um ativo único],
+  [Halving], [Redução programada da emissão de novos bitcoins],
+  [DCBE e DBE], [Declarações de capitais brasileiros no exterior],
+)
+
+== Mecânica Detalhada
+
+=== Formas de investir no exterior
+
+#tabela(
+  columns: (auto, 1.4fr, 1.3fr),
+  header: ([Via], [Como funciona], [Pontos de atenção]),
+  [BDRs], [Negociados na B3, em reais; recibos lastreados em ações estrangeiras], [Liquidez pode ser baixa; spread; preço pode divergir do ativo; níveis diferentes de regulação],
+  [ETFs globais na B3], [Cotas replicam índices estrangeiros (por exemplo, S&P 500)], [Taxa de administração; variação do câmbio entra no resultado],
+  [Fundos de investimento no exterior], [Gestão profissional, com ativos externos], [Taxas; regras de tributação; investidores elegíveis],
+  [Conta em corretora global], [Compra direta de ações, ETFs e títulos no exterior], [Remessa, câmbio, impostos no Brasil e no exterior, risco de custódia e sucessório],
+  [Previdência e fundos com exposição externa], [Exposição indireta], [Taxas e regras específicas],
+)
+
+=== Custos e eficiência
+
+Custos incluem *spread de câmbio*, *IOF* (conforme as regras vigentes), *taxas de corretagem e de câmbio*, *custos de custódia* e *taxas de fundos*. Para comparar BDRs e ETFs, considere o *tracking error* e a *liquidez* (spread bid-ask). Contas internacionais costumam ter custos menores, mas exigem mais trabalho operacional.
+
+=== Riscos específicos
+
+- *Risco cambial:* o resultado em reais depende da variação do câmbio.
+- *Risco de país e regulatório:* mudanças de regras e tributação.
+- *Risco de custódia e de contraparte:* a corretora estrangeira pode falir.
+- *Risco sucessório:* não residentes nos EUA podem estar sujeitos ao imposto sobre herança (*estate tax*) sobre ativos nos EUA acima de um limite baixo (cerca de US\$ 60 mil); considere estruturas e orientações.
+- *Risco de liquidez:* BDRs menos negociados.
+- *Risco de concentração:* índices americanos concentram em poucas empresas de tecnologia.
+
+=== Tributação e declaração (visão geral)
+
+- *BDRs e ETFs negociados na B3:* ganhos de capital tributados, em regra, a *15%*, sem a isenção de R\$ 20 mil válida para ações; dividendos de BDRs seguem regras próprias.
+- *Conferência (página oficial da Receita, nesta sessão):* a página "Isenções" da renda variável cita a isenção de vendas de até R\$ 20.000 no mês apenas para *ações e ouro*; os resultados de busca no `gov.br` também indicam IRRF de *15%* para ETFs listados no país (exceto de renda fixa) e *15% anuais* sobre aplicações financeiras no exterior (Lei 14.754/2023; no texto consolidado da lei publicado pela Câmara, o art. 3º, § 1º, fixa o IRPF de 15% no ajuste anual sobre a parcela anual dos rendimentos, sem dedução da base). *Não confirmei* o tratamento de BDRs nem se vale hoje o entendimento de 2021 (Solução de Consulta Cosit 84/2021) que isentava ETFs negociados no exterior com vendas de até R\$ 35.000 no mês; confirme na Receita ou com um contador.
+- *Aplicações financeiras no exterior (contas próprias, fundos, dividendos externos):* A *Lei 14.754/2023* estabeleceu tributação de *15% sobre rendimentos e ganhos*, com apuração anual e *declaração específica*; as *entidades controladas no exterior* têm regras próprias.
+- *Obrigações:* O contribuinte deve informar bens e direitos no exterior na declaração de IR e, acima de certos valores, enviar a *Declaração de Capitais Brasileiros no Exterior (DCBE)* ao Banco Central (anual a partir de US\$ 1 milhão; trimestral acima de US\$ 100 milhões).
+- *Câmbio:* conversão dos ganhos em reais pela cotação do dia ou da data prevista na norma.
+
+=== Como funciona a blockchain
+
+Transações são agrupadas em *blocos* encadeados por *hashes* (impressões digitais criptográficas); cada bloco contém o hash do anterior, de modo que alterar o passado exigiria refazer todos os blocos seguintes. Os participantes (_nós_) validam as transações por um *mecanismo de consenso*: na *prova de trabalho* (Bitcoin), mineradores gastam energia computacional para propor blocos; na *prova de participação* (Ethereum desde 2022), validadores depositam ativos como garantia. As *chaves privadas* dão acesso aos fundos: quem as perde, perde os ativos.
+
+=== Tipos de criptoativos
+
+#tabela(
+  columns: (auto, 1.4fr, 1.3fr),
+  header: ([Tipo], [Característica], [Risco]),
+  [Bitcoin], [Oferta limitada a 21 milhões; usado como reserva de valor digital], [Alta volatilidade; sem fluxo de caixa],
+  [Plataformas (Ethereum etc.)], [Executam contratos inteligentes; tokens e aplicativos], [Risco tecnológico e regulatório],
+  [Stablecoins], [Atreladas ao dólar ou a outras moedas; usadas em pagamentos], [Risco do emissor e do lastro (colapsos já ocorreram)],
+  [Tokens e altcoins], [Milhares de projetos com usos variados], [Fraude, liquidez e queda a zero],
+  [ETFs de cripto], [Exposição sem custódia direta], [Mantém a volatilidade do ativo],
+)
+
+=== Regulação e supervisão
+
+No Brasil, a *Lei 14.478/2022* criou o marco legal das prestadoras de serviços de ativos virtuais, com o *Banco Central* como supervisor (regras específicas de autorização e conduta editadas posteriormente); a *CVM* atua quando o ativo é um valor mobiliário. A *Receita Federal* exige informação de operações em plataformas e declaração anual. Em diversas jurisdições, a regulação ainda evolui.
+
+=== Normas de origem
+
+#tabela(
+  columns: (1.1fr, 1.5fr),
+  header: ([Tema], [Norma (a conferir)]),
+  [Tributação de aplicações no exterior], [Lei 14.754/2023],
+  [DCBE e câmbio], [Lei 14.286/2021 e normas do Banco Central],
+  [BDRs], [Normas da CVM e da B3],
+  [Criptoativos], [Lei 14.478/2022; normas do Banco Central e da Receita Federal (por exemplo, IN 1.888/2019)],
+  [IR de ganhos em cripto], [Normas da Receita Federal],
+)
+
+== Matemática: Câmbio, Risco e Cripto
+
+=== Retorno em reais
+
+$ 1 + R_("BRL") = (1 + R_("USD")) (1 + Delta e) $
+com $Delta e$ a variação de R\$ por US\$. Se um índice sobe 10% em dólares e o dólar cai 8%: $1,10 times 0,92 - 1 = 1,2\%$; se sobe 8%: $1,10 times 1,08 - 1 = 18,8\%$. Para uma carteira com peso $w$ em ativos externos, o retorno em reais é $R = (1 - w) R_("BR") + w R_("BRL"^"ext")$.
+
+=== Risco combinado de ativo e moeda
+
+A variância do retorno em reais de um ativo externo é $sigma_("BRL")^2 = sigma_("ativo")^2 + sigma_("fx")^2 + 2 rho sigma_("ativo") sigma_("fx")$. Quando a correlação $rho$ entre o ativo (em dólares) e o câmbio é *negativa* (por exemplo, quando bolsas globais caem, o dólar sobe frente ao real), a volatilidade em reais é menor que a soma: o dólar *amortece* quedas externas. Com $sigma_("ativo") = 15\%$, $sigma_("fx") = 12\%$ e $rho = -0,3$: $sigma_("BRL") = sqrt(225 + 144 - 2 times 0,3 times 15 times 12) = sqrt(261) = 16,2\%$ (contra 21,8% com $rho = +0,3$).
+
+=== Custos e retorno líquido
+
+Com taxa de administração $f$ e custo de câmbio $c$, o retorno líquido aproximado é $(1 + R)(1 - f)(1 - c) - 1$. Para $R = 10\%$, $f = 0,1\%$ e $c = 0,5\%$: $1,10 times 0,999 times 0,995 - 1 = 9,3\%$.
+
+=== Volatilidade e queda de cripto
+
+Para um ativo com volatilidade anual de 70%, a volatilidade diária aproximada é $70\% / sqrt(365) = 3,66\%$; o VaR paramétrico de 95% em um dia para R\$ 100.000 é $1,645 times 3,66\% times 100.000 = "R\$" 6.027$. Uma queda de 77% (como a do bitcoin de cerca de US\$ 69 mil em novembro de 2021 para cerca de US\$ 16 mil no fim de 2022) exige uma alta de $1 / 0,23 - 1 = 335\%$ para recuperar.
+
+=== Tributação de ganhos em cripto (visão geral)
+
+Em operações no mercado brasileiro, o ganho tributável é o preço de venda menos o custo médio, e aplicam-se alíquotas progressivas a partir de 15% quando o total de vendas no mês supera R\$ 35 mil. Com vendas de R\$ 40.000 e ganho de R\$ 5.000, o IR seria de $15\% times 5.000 = "R\$" 750$ (sujeito à regra vigente).
+
+*Conferência (nesta sessão):* na página oficial da Receita Federal sobre a DeCripto constam a *Instrução Normativa RFB nº 2.291, de 14/11/2025*, o *ADE Copes nº 2, de 31/12/2025* e o *Manual de Orientação do Leiaute da DeCripto v1.0* (lido em parte); o manual descreve a declaração como nova forma de captação de dados sobre operações com criptoativos, em linha com o padrão internacional CARF, e a Receita informa que a IN trata só da *prestação de informações*, não da tributação. Matérias dão a vigência prática em 1º/7/2026, mas não li o texto da IN. A *isenção de R\$ 35 mil em vendas mensais* e os limites de reporte de operações fora de exchanges brasileiras seguem confirmados só por *fontes secundárias* (que a citam como vigente em 2026; a MP 1.303/2025, que a eliminaria, perdeu a vigência); confira a norma vigente antes de declarar.
+
+== Exemplos Graduados
+
+=== Nível 1 — Retorno em reais
+
+Uma carteira de ações americanas sobe 10% em dólares em um ano; o dólar cai de R\$ 5,00 para R\$ 4,60 (queda de 8%): retorno em reais de 1,2%. Se o dólar sobe de R\$ 5,00 para R\$ 5,40, o retorno é de $1,10 times 1,08 - 1 = 18,8\%$.
+
+=== Nível 2 — Escolhendo a via
+
+Quem quer comprar R\$ 10.000 em exposição ao S&P 500 pode usar um *ETF na B3* (custo de administração, compra em reais, imposto de 15% sobre o ganho, sem a isenção de R\$ 20 mil), um *BDR* de ETF (liquidez a verificar) ou uma *conta internacional* (compra o ETF em dólares, paga imposto de 15% anual, declara e assume o risco sucessório). A diferença de custo pode ser pequena; o que muda é a *operação*, a *tributação* e a *proteção*.
+
+=== Nível 3 — Diversificação e risco
+
+Um investidor brasileiro com 100% em ativos locais aumenta a diversificação ao alocar 20% em ativos globais: com $sigma_("local") = 22\%$, $sigma_("global em reais") = 16\%$ e correlação de 0,5, a volatilidade da carteira 80/20 é $sqrt(0,64 times 0,0484 + 0,04 times 0,0256 + 2 times 0,8 times 0,2 times 0,5 times 0,22 times 0,16) = 19,4\%$, abaixo dos 22% locais, com retorno esperado possivelmente semelhante: um bom exemplo de redução de risco por correlação menor que um.
+
+=== Nível 4 — Cripto: riscos práticos
+
+Um investidor aloca R\$ 20.000 (5% da carteira de R\$ 400.000) em bitcoin; com volatilidade de 70% ao ano, o VaR de 95% em um mês é cerca de $1,645 times 70\% / sqrt(12) times 20.000 approx "R\$" 6.650$ (33% do valor aplicado). Se o ativo cair 77% como em 2021–2022, a perda é de R\$ 15.400, ou 3,85% do patrimônio total, suportável; com 50% em cripto, seria de 38,5%, devastadora. O *tamanho da posição* é a principal defesa. Quanto à custódia, quem mantém os ativos em uma exchange depende da empresa (risco de insolvência e de fraude); em carteira própria, o risco é perder a chave.
+
+== Casos Reais
+
+#tabela(
+  columns: (auto, 1.7fr, 1.4fr),
+  header: ([Episódio], [O que aconteceu], [Lição]),
+  [Mundo, 2000–2002], [Estouro da bolha das ".com": o Nasdaq caiu cerca de 78%], [Ativos globais também sofrem grandes quedas; diversificar não é imunidade],
+  [Mundo, 2008], [Crise financeira global; o dólar valorizou-se frente ao real; bolsas caíram], [O dólar amorteceu perdas de quem tinha ativos externos],
+  [Mt. Gox, 2014], [Principal exchange de bitcoin da época perdeu centenas de milhares de bitcoins e faliu], [Risco de custódia em exchanges],
+  [Terra/LUNA, 2022], [A stablecoin algorítmica perdeu a paridade e destruiu dezenas de bilhões de dólares], [Stablecoins sem lastro robusto podem colapsar],
+  [FTX, 2022], [Uma das maiores exchanges quebrou após uso indevido de recursos de clientes], [Fraude e falta de governança em plataformas],
+  [Bitcoin, 2021–2022], [Queda de cerca de 77% entre o pico e o fundo], [Volatilidade extrema],
+  [EUA, 2024], [Aprovação de ETFs de bitcoin à vista], [A institucionalização aumenta acesso, mas não elimina o risco],
+  [Brasil, 2021 — Braiscompany e esquemas semelhantes], [Pirâmides prometendo ganhos altos com criptoativos], [Promessas de retorno garantido indicam fraude],
+)
+
+Os resumos acima são fatos amplamente noticiados; confira valores e datas em fontes primárias.
+
+== Comparativos e Quando Usar Cada Via
+
+#tabela(
+  columns: (auto, 1fr, 1fr, 1fr),
+  header: ([Via], [Vantagens], [Desvantagens], [Perfil]),
+  [BDR], [Simplicidade; em reais; sem remessa], [Liquidez e spread; custos; restrições a alguns níveis], [Quem quer começar com pouco trabalho],
+  [ETF global na B3], [Custo baixo; diversificação], [Tributação de 15% sem isenção; câmbio embutido], [Investidor de longo prazo, via B3],
+  [Conta internacional], [Acesso total; custos baixos], [Declaração, imposto, sucessão], [Patrimônio maior, perfil global],
+  [Fundo de investimento no exterior], [Gestão e comodidade], [Taxas e regras], [Quem prefere delegar],
+  [ETF de bitcoin], [Exposição sem custódia direta], [Volatilidade; taxa], [Pequena parcela da carteira],
+  [Cripto direto], [Controle, acesso a DeFi], [Custódia e segurança, golpes], [Experientes e conscientes do risco],
+)
+
+#tabela(
+  columns: (auto, 1fr, 1fr),
+  header: ([Aspecto], [Ações e títulos globais], [Criptoativos]),
+  [Fluxo de caixa], [Dividendos e juros], [Em geral, nenhum],
+  [Valor fundamental], [Lucros e fluxo de caixa], [Difícil de estimar],
+  [Volatilidade], [Média a alta], [Muito alta],
+  [Regulação], [Madura], [Em evolução],
+  [Papel na carteira], [Núcleo de diversificação], [Pequena parcela de risco],
+)
+
+== Erros Comuns e Casos-Limite
+
+*Erros comuns*
+1. Achar que BDR é igual a ter a ação no exterior.
+2. Ignorar o câmbio ao avaliar o resultado de ativos externos.
+3. Esquecer a declaração de bens no exterior e a DCBE.
+4. Deixar patrimônio relevante nos EUA sem planejar a sucessão.
+5. Comprar cripto por moda (FOMO) ou por promessas de retorno garantido.
+6. Deixar todos os criptoativos em uma única exchange.
+7. Concentrar o patrimônio em uma única moeda ou país.
+8. Confundir volatilidade do ativo com a volatilidade em reais.
+
+*Casos-limite*
+- *Dólar sobe e bolsa cai:* a perda externa pode ser compensada pelo câmbio.
+- *Hedge cambial:* ETFs com hedge cambial eliminam o efeito do câmbio, mas têm custo.
+- *Dupla tributação:* dividendos podem sofrer retenção na fonte no exterior; é preciso avaliar a compensação.
+- *Perda da chave privada:* ativos irrecuperáveis.
+- *Forks e airdrops:* eventos em redes cripto podem gerar novos ativos e obrigações tributárias.
+- *Stablecoins:* podem perder a paridade em estresse.
+- *Regulação em mudança:* normas podem restringir o acesso ou alterar a tributação.
+
+== Exercícios
+
+*Nível 1 — Básico*
+1. Uma ação sobe 10% em dólares e o dólar cai 8%. Qual o retorno em reais?
+2. E se o dólar subir 8%?
+3. Cite duas formas de investir no exterior sem sair da B3.
+4. O que é uma stablecoin?
+5. O que significa "chave privada" em cripto?
+6. Qual a alíquota geral de IR sobre ganhos de BDRs e ETFs na B3?
+7. Cite dois riscos de manter ativos em exchange.
+8. Qual a oferta máxima de bitcoins?
+
+*Nível 2 — Intermediário*
+9. Com $sigma_("ativo") = 15\%$, $sigma_("fx") = 12\%$ e $rho = -0,3$, qual a volatilidade em reais? E com $rho = +0,3$?
+10. Retorno de 10%, taxa de administração de 0,1% e custo de câmbio de 0,5%: retorno líquido aproximado.
+11. Calcule o VaR de 95% em 1 dia de R\$ 100.000 em um ativo com volatilidade de 70% ao ano.
+12. Qual a alta necessária para recuperar uma queda de 77%?
+13. Uma carteira de R\$ 400.000 tem 5% em bitcoin e o ativo cai 77%. Qual a perda na carteira?
+14. Vendas mensais de cripto de R\$ 40.000 com ganho de R\$ 5.000: IR a 15%?
+15. Compare BDR e conta internacional quanto a tributação e sucessão.
+16. Um ETF do S&P 500 custa 0,1% ao ano. Qual o impacto em 20 anos sobre R\$ 100.000 com retorno bruto de 10%?
+
+*Nível 3 — Avançado*
+17. Deduza a variância do retorno em reais de um ativo externo.
+18. Explique por que o dólar tende a amortecer quedas externas para o investidor brasileiro.
+19. Carteira 80% local e 20% global: volatilidade com $sigma_("local") = 22\%$, $sigma_("glob") = 16\%$ e $rho = 0,5$.
+20. Compare riscos de custódia em exchange e em carteira própria.
+21. Por que stablecoins sem lastro robusto podem colapsar?
+22. Quais perguntas fazer antes de investir em um produto cripto que promete rendimento fixo?
+
+== Gabarito Comentado
+
+*Nível 1*
+1. $1,10 times 0,92 - 1 = 1,2\%$.
+2. $1,10 times 1,08 - 1 = 18,8\%$.
+3. *BDRs* e *ETFs globais* negociados na B3 (também fundos com exposição externa).
+4. Criptoativo desenhado para acompanhar o valor de outra moeda, como o dólar.
+5. É a senha criptográfica que dá controle sobre os ativos; quem a perde, perde os ativos.
+6. *15%* sobre o ganho, sem a isenção de R\$ 20 mil para ações.
+7. Insolvência ou fraude da plataforma; hackeamento; bloqueio de saques.
+8. *21 milhões* de bitcoins.
+
+*Nível 2*
+9. $sqrt(15^2 + 12^2 + 2 times (-0,3) times 15 times 12) = sqrt(261) = 16,2\%$; com $rho = +0,3$: $sqrt(225 + 144 + 108) = sqrt(477) = 21,8\%$.
+10. $1,10 times 0,999 times 0,995 - 1 = 9,3\%$.
+11. $1,645 times 70\% / sqrt(365) times 100.000 = "R\$" 6.027$.
+12. $1 / 0,23 - 1 = 335\%$.
+13. $77\% times 20.000 = "R\$" 15.400$, ou $3,85\%$ da carteira.
+14. $15\% times 5.000 = "R\$" 750$ (sujeito à regra vigente).
+15. *BDR:* tributação como renda variável (15%, sem isenção), sem declaração externa e sem risco sucessório nos EUA; *conta internacional:* 15% com apuração anual, declaração específica e risco sucessório.
+16. $100.000 times 1,10^(20) = 672.750$; com taxa de 0,1%: $100.000 times (1,10 times 0,999)^(20) = 100.000 times 1,0989^(20) approx 659.422$; o custo é de cerca de R\$ 13.330 (2,0% do resultado): taxas baixas custam pouco, mas existem.
+
+*Nível 3*
+17. $R_("BRL") approx R_("ativo") + Delta e$; $"Var"(R_("BRL")) = "Var"(R_("ativo")) + "Var"(Delta e) + 2 "Cov"(R_("ativo"), Delta e)$, e $"Cov" = rho sigma_("ativo") sigma_("fx")$.
+18. Em crises globais, o investidor busca o dólar, que se valoriza frente a moedas emergentes: o ganho cambial compensa parte da queda do ativo (correlação negativa entre ativo e câmbio).
+19. $sqrt(0,64 times 0,0484 + 0,04 times 0,0256 + 2 times 0,8 times 0,2 times 0,5 times 0,22 times 0,16) = sqrt(0,0310 + 0,0010 + 0,0056) = sqrt(0,0376) = 19,4\%$ (aprox.; menor que 22%).
+20. *Exchange:* risco de insolvência, fraude e hackeamento, mas com recuperação de acesso; *carteira própria:* sem risco da plataforma, mas perda de chave ou erro de operação são irreversíveis.
+21. Sem lastro robusto, a manutenção da paridade depende de confiança e de mecanismos frágeis; uma corrida de resgates pode quebrar o ciclo (como no caso Terra/LUNA).
+22. Quem é o emissor? Há autorização? De onde vem o rendimento? Qual o lastro? Quem custodia? Qual o risco de contraparte? A promessa é compatível com o mercado? O que ocorre em estresse?
+
+
+== Estudo de Caso Resolvido: Alocando 20% no Exterior
+
+*Situação.* Uma carteira de *R\$ 500.000* destina *20% (R\$ 100.000)* a um ETF do S&P 500 (via B3 ou conta internacional). O restante fica no Brasil. Avalia-se o resultado em três cenários de um ano.
+
+#tabela(
+  columns: (auto, auto, auto, auto, auto),
+  header: ([Cenário], [Retorno em dólares], [Câmbio], [Retorno em reais], [Contribuição na carteira]),
+  [A], [+10%], [−8%], [+1,2%], [+0,24%],
+  [B], [+10%], [+8%], [+18,8%], [+3,76%],
+  [C (crise global)], [−20%], [+15%], [−8,0%], [−1,6%],
+)
+
+*Interpretação.* No cenário A, o dólar fraco consome quase todo o ganho do ativo. No B, o dólar forte amplifica. No C, uma crise global derruba a bolsa, mas o dólar sobe frente ao real: *a queda de 20% vira 8% em reais*, o que ilustra o *amortecimento cambial*. Para a carteira total, a alocação de 20% limitou a perda a 1,6% no cenário C.
+
+*Custos e tributação.* Um ETF de custo de 0,1% ao ano, spread de câmbio de 0,5% e IOF reduzem o retorno; os ganhos são tributados a *15%* (ETF na B3, sem isenção de R\$ 20 mil; conta internacional com apuração anual conforme a Lei 14.754/2023). *Sucessão:* ativos diretamente nos EUA acima de um valor baixo podem sofrer imposto de herança americano para não residentes; considere esse risco.
+
+*Decisão.* Alocar 20% no exterior é uma escolha de *diversificação geográfica e cambial*, não de retorno garantido; reavalie periodicamente e rebalanceie. Quem tem passivos em dólar (estudo, viagens) tem *razão econômica adicional* para a exposição.
+
+== Resumo e Leituras Recomendadas
+
+#checklist[
+  - Investir fora diversifica país e moeda; o resultado em reais é $(1 + R_("USD"))(1 + Delta e) - 1$.
+  - BDRs e ETFs na B3 são simples; contas internacionais dão acesso total, com declaração, impostos e risco sucessório.
+  - Aplicações no exterior seguem tributação própria (15%, Lei 14.754/2023) e exigem declarações específicas (DCBE acima de limites).
+  - Cripto: blockchain, chave privada, volatilidade extrema, risco de custódia e de fraude; tamanho da posição é a principal defesa.
+  - Cuidado com promessas de retorno garantido e plataformas sem autorização.
+]
+
+*Leituras recomendadas*
+- NAKAMOTO, Satoshi. _Bitcoin: A Peer-to-Peer Electronic Cash System_ (2008).
+- NARAYANAN, Arvind et al. _Bitcoin and Cryptocurrency Technologies_. Princeton.
+- KRUGMAN, Paul; OBSTFELD, Maurice. _Economia Internacional_. Pearson.
+- BOGLE, John. _The Little Book of Common Sense Investing_. Wiley.
+- Portais: Receita Federal, Banco Central, CVM, B3 e sites dos emissores de ETFs.

@@ -1,0 +1,277 @@
+#heading(level: 1, numbering: none)[Apêndice A — Formulário]
+
+Resumo das principais fórmulas do livro, agrupadas por área. Em todas, as taxas devem estar em *fração* (por exemplo, 0,10 para 10%) e na *mesma unidade de tempo* dos períodos.
+
+#heading(level: 2, numbering: none)[A.1 Matemática financeira]
+
+#tabela(
+  columns: (1.2fr, 2fr),
+  header: ([Conceito], [Fórmula]),
+  [Montante (juros compostos)], [$M = C (1 + i)^n$],
+  [Valor presente], [$"VP" = M / (1 + i)^n$],
+  [Juros simples], [$M = C (1 + i n)$],
+  [Capitalização contínua], [$M = C e^(r t)$],
+  [Taxa equivalente], [$i_s = (1 + i_a)^(1 / k) - 1$],
+  [Taxa efetiva de uma nominal], [$(1 + j / m)^m - 1$],
+  [Taxa real (Fisher)], [$r = (1 + n) / (1 + pi) - 1$],
+  [Tempo para dobrar], [$n = ln 2 / ln(1 + i) approx 72 / i$],
+  [Valor presente de série postecipada], [$"VP" = P (1 - (1 + i)^(-n)) / i$],
+  [Valor futuro de série], [$"VF" = P ((1 + i)^n - 1) / i$],
+  [Parcela (Price)], [$P = "VP" times i / (1 - (1 + i)^(-n))$],
+  [Perpetuidade], [$"VP" = P / i$ ou $P_1 / (i - g)$],
+  [VPL], [$"VPL" = sum F_t / (1 + k)^t$],
+  [Valor anual equivalente], [$"VAE" = "VPL" / a_(n,k)$],
+  [Parcela para uma meta], [$"PMT" = "VF" times i / ((1 + i)^n - 1)$],
+)
+
+#heading(level: 2, numbering: none)[A.2 Renda fixa]
+
+#tabela(
+  columns: (1.2fr, 2fr),
+  header: ([Conceito], [Fórmula]),
+  [Preço de zero cupom (base 252)], [$"PU" = "VN" / (1 + i)^("du" / 252)$],
+  [Preço de título com cupom], [$P = sum F_t / (1 + y)^t$],
+  [Duration de Macaulay], [$D = (sum t F_t / (1 + y)^t) / P$],
+  [Duration modificada], [$D_("mod") = D / (1 + y)$],
+  [DV01], [$D_("mod") times P times 0,0001$],
+  [Convexidade], [$C = (sum t (t + 1) F_t / (1 + y)^(t + 2)) / P$],
+  [Variação de preço], [$Delta P / P approx - D_("mod") Delta y + 1 / 2 C (Delta y)^2$],
+  [Taxa a termo], [$f_(1,2) = (1 + z_2)^2 / (1 + z_1) - 1$],
+  [Inflação implícita], [$pi_("impl") = (1 + i_("pré")) / (1 + r_("real")) - 1$],
+  [Fator de % do CDI], [$product (1 + p times "TDI"_k)$ com $"TDI" = (1 + "CDI")^(1 / 252) - 1$],
+  [Taxa líquida de IR], [$F_L = 1 + (F - 1)(1 - t)$],
+  [Equivalente isento], [$p_("iso") = p_("CDB") times (1 - t)$],
+  [Perda esperada], [$"PD" times "LGD" times "EAD"$],
+)
+
+#heading(level: 2, numbering: none)[A.3 Renda variável e valuation]
+
+#tabela(
+  columns: (1.2fr, 2fr),
+  header: ([Conceito], [Fórmula]),
+  [Retorno total], [$R = (P_1 - P_0 + D) / P_0$],
+  [Retorno anualizado (CAGR)], [$g = (V_n / V_0)^(1 / n) - 1$],
+  [Alta para recuperar uma queda $p$], [$x = 1 / (1 - p) - 1$],
+  [P/L, dividend yield, payout], [$P / "LPA"$; $"DPA" / P$; $"DPA" / "LPA"$],
+  [EV], [$"EV" = "Valor de mercado" + "Dívida líquida"$],
+  [Preço teórico pós-subscrição], [$"TERP" = (N P + M S) / (N + M)$],
+  [Gordon], [$P = D_1 / (k - g)$],
+  [CAPM], [$k = r_f + beta (r_m - r_f)$],
+  [Beta alavancado (Hamada)], [$beta_L = beta_U [1 + (1 - t) D / E]$],
+  [WACC], [$E / (E + D) k_e + D / (E + D) k_d (1 - t)$],
+  [Valor terminal], [$"VT" = "FCFF"_n (1 + g) / ("WACC" - g)$],
+  [P/VP justificado], [$("ROE" - g) / (k_e - g)$],
+  [Lucro residual], [$("ROE" - k_e) times "PL"$],
+)
+
+#heading(level: 2, numbering: none)[A.4 Carteira, estatística e risco]
+
+#tabela(
+  columns: (1.2fr, 2fr),
+  header: ([Conceito], [Fórmula]),
+  [Retorno de carteira], [$mu_p = sum w_i mu_i$],
+  [Risco de carteira], [$sigma_p^2 = sum_i sum_j w_i w_j sigma_i sigma_j rho_(i j)$],
+  [Mínima variância (2 ativos)], [$w_A^* = (sigma_B^2 - rho sigma_A sigma_B) / (sigma_A^2 + sigma_B^2 - 2 rho sigma_A sigma_B)$],
+  [Sharpe], [$(R_p - R_f) / sigma_p$],
+  [Treynor], [$(R_p - R_f) / beta_p$],
+  [Alfa de Jensen], [$alpha = R_i - [r_f + beta (R_m - r_f)]$],
+  [Beta], [$"Cov"(R_a, R_m) / "Var"(R_m)$],
+  [Retorno logarítmico], [$ln(P_1 / P_0)$],
+  [Anualização da volatilidade], [$sigma_("anual") = sigma_("diária") sqrt(252)$],
+  [VaR paramétrico], [$z times sigma_("diária") times sqrt(h) times V$],
+  [Intervalo de confiança da média], [$overline(r) plus.minus 1,96 s / sqrt(n)$],
+  [Expectativa matemática], [$p G - (1 - p) P$],
+  [Kelly], [$f^* = p - (1 - p) / b$],
+)
+
+#heading(level: 2, numbering: none)[A.5 Derivativos e câmbio]
+
+#tabela(
+  columns: (1.2fr, 2fr),
+  header: ([Conceito], [Fórmula]),
+  [PU do DI], [$100.000 / (1 + i)^("du" / 252)$],
+  [Futuro de ativo com carrego], [$F = S (1 + r + u - y)^T$],
+  [Paridade coberta de juros], [$F = S ((1 + r_("BRL")) / (1 + r_("USD")))^T$],
+  [Paridade put-call], [$C - P = S - K e^(-r T)$],
+  [Black-Scholes (Call)], [$C = S N(d_1) - K e^(-r T) N(d_2)$],
+  [Binomial (1 período)], [$C = (q C_u + (1 - q) C_d) / (1 + r)$ com $q = (1 + r - d) / (u - d)$],
+  [Retorno em reais de ativo externo], [$(1 + R_("ativo")) (1 + Delta e) - 1$],
+  [Custo de dívida em moeda estrangeira], [$(1 + c_("USD")) (1 + Delta e) - 1$],
+  [Câmbio real], [$e_("real") = e P^* / P$],
+)
+
+#heading(level: 2, numbering: none)[A.6 Contabilidade, macroeconomia e bancos]
+
+#tabela(
+  columns: (1.2fr, 2fr),
+  header: ([Conceito], [Fórmula]),
+  [Equação fundamental], [$"Ativo" = "Passivo" + "PL"$],
+  [FCO (indireto)], [$"LL" + "Depreciação" plus.minus Delta "NCG"$],
+  [FCL], [$"FCO" - "Capex"$],
+  [Dupont], [$"ROE" = "Margem" times "Giro" times "Alavancagem"$],
+  [ROIC], [$"NOPAT" / "Capital investido"$],
+  [Ciclo financeiro], [$"PMR" + "PME" - "PMP"$],
+  [PIB (despesa)], [$C + I + G + (X - M)$],
+  [Multiplicador keynesiano], [$1 / (1 - c)$],
+  [Regra de Taylor], [$i = r^* + pi + alpha (pi - pi^*) + beta y$],
+  [Primário estabilizador], [$p^* = b (i - g) / (1 + g)$],
+  [Índice de Basileia], [$"PR" / "RWA"$],
+  [Alavancagem bancária], [$"Ativo" / "PL"$],
+  [Cap rate], [$"Renda líquida" / "Valor do imóvel"$],
+)
+
+#heading(level: 1, numbering: none)[Apêndice B — Glossário]
+
+#set par(justify: false)
+
+- *Ação:* fração do capital social de uma sociedade anônima.
+- *Ágio e deságio:* preço acima ou abaixo do valor de referência.
+- *Alavancagem:* uso de dívida ou derivativos para ampliar a exposição além do capital próprio.
+- *Alfa:* retorno acima do esperado para o risco assumido.
+- *Alienação fiduciária:* garantia em que o bem fica em propriedade do credor até a quitação.
+- *Amortização:* redução do saldo devedor ou do valor de um ativo ao longo do tempo.
+- *ANBIMA:* associação de autorregulação do mercado financeiro e de capitais.
+- *Arbitragem:* lucro sem risco explorando diferenças de preço.
+- *Ativo:* bens e direitos de uma entidade.
+- *Aval e fiança:* garantias pessoais de pagamento por terceiro.
+- *B3:* bolsa e infraestrutura do mercado de capitais brasileiro.
+- *Backtest:* teste de uma estratégia com dados históricos.
+- *Balança comercial:* exportações menos importações de bens.
+- *Basileia:* conjunto de padrões internacionais de capital e liquidez para bancos.
+- *Benchmark:* referência de comparação de desempenho.
+- *Beta:* sensibilidade de um ativo ao mercado.
+- *BDR:* recibo, negociado na B3, de ações estrangeiras.
+- *Bolha:* preço muito acima do valor fundamental, sustentado por expectativa de revenda.
+- *Bonificação:* distribuição gratuita de novas ações.
+- *Bookbuilding:* coleta de intenções de compra para precificar uma oferta.
+- *Call:* opção de compra.
+- *Capex:* investimento em bens de capital.
+- *Capital de giro:* recursos para sustentar a operação do dia a dia.
+- *CDB:* certificado de depósito bancário.
+- *CDI:* taxa média dos empréstimos interbancários de um dia.
+- *CET:* custo efetivo total do crédito.
+- *Circuit breaker:* interrupção automática de negociações após queda ou alta forte.
+- *CMN:* Conselho Monetário Nacional.
+- *COE:* certificado de operações estruturadas.
+- *Come-cotas:* antecipação semestral de IR em fundos, por redução de cotas.
+- *Commodity:* bem padronizado, negociado globalmente.
+- *Compulsório:* depósitos que os bancos mantêm no Banco Central.
+- *Contango e backwardation:* futuro acima do spot; futuro abaixo do spot.
+- *Convexidade:* curvatura da relação entre preço e yield.
+- *Copom:* comitê do Banco Central que define a Selic meta.
+- *Correlação:* medida de movimento conjunto, de −1 a +1.
+- *Cota:* fração do patrimônio de um fundo.
+- *Covenant:* cláusula de proteção ao credor.
+- *CPR:* cédula de produto rural.
+- *CRA e CRI:* certificados de recebíveis do agronegócio e imobiliários.
+- *Curva de juros:* taxas de juros por prazo.
+- *CVM:* Comissão de Valores Mobiliários.
+- *Custódia:* guarda e registro de ativos.
+- *D+2:* dois dias úteis após a negociação (liquidação de ações).
+- *Data com e data ex:* última data com direito ao provento e primeira sem direito.
+- *Debênture:* título de dívida de empresas.
+- *DI futuro:* contrato futuro de taxa de juros do CDI.
+- *Dívida líquida:* dívida bruta menos caixa.
+- *Dividendo:* parcela do lucro distribuída aos acionistas.
+- *Drawdown:* queda do pico ao vale.
+- *DRE:* demonstração do resultado do exercício.
+- *Duration:* prazo médio ponderado dos fluxos; mede a sensibilidade a juros.
+- *EBIT e EBITDA:* lucro antes de juros e impostos; antes também de depreciação e amortização.
+- *ETF:* fundo de índice negociado em bolsa.
+- *EV (valor da firma):* valor de mercado mais dívida líquida.
+- *Expected Shortfall:* perda média nos casos piores que o VaR.
+- *FCL:* fluxo de caixa livre.
+- *FGC:* Fundo Garantidor de Créditos.
+- *FIDC:* fundo de investimento em direitos creditórios.
+- *FII e Fiagro:* fundos imobiliários e das cadeias agroindustriais.
+- *Free float:* parcela das ações em livre circulação.
+- *Futuro:* contrato padronizado de compra ou venda a prazo, com ajuste diário.
+- *Gregas:* sensibilidades do prêmio de uma opção (delta, gama, teta, vega, rô).
+- *Hedge:* operação de proteção contra variações adversas.
+- *Ibovespa:* principal índice de ações da B3.
+- *IGP-M e IPCA:* índices de preços (FGV e IBGE).
+- *Inflação:* aumento generalizado de preços.
+- *Informação privilegiada:* informação relevante ainda não pública.
+- *IOF:* imposto sobre operações financeiras.
+- *IPO:* oferta pública inicial de ações.
+- *JCP:* juros sobre capital próprio.
+- *Juros compostos:* juros sobre o capital e sobre os juros acumulados.
+- *Lastro:* ativo que garante um título.
+- *LCA, LCI e LF:* letras de crédito do agronegócio e imobiliário; letra financeira.
+- *Liquidez:* facilidade de converter em dinheiro sem perda relevante.
+- *Marcação a mercado:* avaliação pelo preço atual de mercado.
+- *Margem de garantia:* depósito exigido em operações com derivativos.
+- *Moat:* vantagem competitiva duradoura.
+- *NCG:* necessidade de capital de giro.
+- *Nocional:* valor de referência de um derivativo.
+- *OPA:* oferta pública de aquisição de ações.
+- *Open Finance:* compartilhamento de dados financeiros com consentimento.
+- *Opção:* direito de comprar (call) ou vender (put) a preço fixo.
+- *Passivo:* obrigações com terceiros.
+- *Patrimônio líquido:* diferença entre ativos e passivos.
+- *Payout:* parcela do lucro distribuída.
+- *PGBL e VGBL:* planos de previdência privada aberta.
+- *PIB:* valor da produção final de uma economia em um período.
+- *Pix:* sistema de pagamentos instantâneos do Banco Central.
+- *Prêmio:* preço de uma opção ou de um seguro.
+- *Price e SAC:* sistemas de amortização com parcelas fixas e com amortização constante.
+- *P/L e P/VP:* preço sobre lucro e sobre valor patrimonial.
+- *PTAX:* cotação média do dólar calculada pelo Banco Central.
+- *Put:* opção de venda.
+- *Rating:* nota de risco de crédito.
+- *Rebalanceamento:* retorno aos pesos-alvo de uma carteira.
+- *Renda fixa e renda variável:* empréstimo com regra de remuneração conhecida; participação com retorno incerto.
+- *ROE e ROIC:* retorno sobre o patrimônio e sobre o capital investido.
+- *Selic:* taxa básica de juros da economia brasileira.
+- *Sharpe:* retorno excedente por unidade de risco.
+- *Short (venda a descoberto):* venda de ativo emprestado, apostando na queda.
+- *Spread:* diferença entre duas taxas ou entre compra e venda.
+- *Stop:* ordem de gatilho para limitar perdas ou realizar ganhos.
+- *Suitability:* adequação do produto ao perfil do investidor.
+- *Swap:* troca de fluxos entre duas partes.
+- *Tag along:* direito de venda de minoritários pelo preço pago ao controlador.
+- *Taxa real:* taxa descontada da inflação.
+- *Tesouro Direto:* programa de venda de títulos públicos a pessoas físicas.
+- *TIR:* taxa que zera o valor presente líquido.
+- *TR:* taxa referencial.
+- *Unit:* certificado que reúne ações de uma empresa.
+- *Valor presente:* valor de um fluxo futuro descontado a uma taxa.
+- *VaR:* valor em risco.
+- *Volatilidade:* intensidade das oscilações de preço.
+- *VPL:* valor presente líquido.
+- *WACC:* custo médio ponderado de capital.
+- *Yield (YTM):* taxa interna de retorno de um título mantido até o vencimento.
+- *Zero cupom:* título sem pagamentos intermediários.
+
+#heading(level: 1, numbering: none)[Apêndice C — Siglas e Instituições]
+
+#tabela(
+  columns: (auto, 1.7fr),
+  header: ([Sigla], [Significado]),
+  [ANBIMA], [Associação Brasileira das Entidades dos Mercados Financeiro e de Capitais],
+  [ANCORD], [Associação Nacional das Corretoras e Distribuidoras (certificação de assessores)],
+  [B3], [Brasil, Bolsa, Balcão],
+  [BCB], [Banco Central do Brasil],
+  [BSM], [BM&FBovespa Supervisão de Mercados],
+  [CAM], [Câmara de Arbitragem do Mercado],
+  [CFC], [Conselho Federal de Contabilidade],
+  [CMN], [Conselho Monetário Nacional],
+  [CNPC], [Conselho Nacional de Previdência Complementar],
+  [CNSP], [Conselho Nacional de Seguros Privados],
+  [COAF], [Conselho de Controle de Atividades Financeiras],
+  [Copom], [Comitê de Política Monetária],
+  [CPC], [Comitê de Pronunciamentos Contábeis],
+  [CVM], [Comissão de Valores Mobiliários],
+  [FGC], [Fundo Garantidor de Créditos],
+  [FGTS], [Fundo de Garantia do Tempo de Serviço],
+  [IBGE], [Instituto Brasileiro de Geografia e Estatística],
+  [INSS], [Instituto Nacional do Seguro Social],
+  [PREVIC], [Superintendência Nacional de Previdência Complementar],
+  [SUSEP], [Superintendência de Seguros Privados],
+  [SPB], [Sistema de Pagamentos Brasileiro],
+  [STR], [Sistema de Transferência de Reservas],
+  [FMI], [Fundo Monetário Internacional],
+  [BIS], [Banco de Compensações Internacionais],
+  [IFRS], [Normas Internacionais de Relatório Financeiro],
+  [FATF/GAFI], [Grupo de Ação Financeira Internacional],
+)
