@@ -8926,6 +8926,20 @@ Ao receber 13º salário, abono de férias, restituição de imposto ou bônus, 
 
 1. Quanto poupar por mês para ter R\$ 1.500.000 (valores de hoje) em 25 anos, com retorno real de 0,5% ao mês? *Resposta:* $"PMT" = 1.500.000 times "0,005" / ("1,005"^300 - 1) approx "R$" "2.164,52"$ por mês.
 
+== Quanto Seguro de Vida? O Método da Reposição de Renda
+
+=== A lógica
+
+Seguro de vida protege *dependentes*, não o próprio segurado. A pergunta é: de quanto *capital* a família precisa para manter o padrão de vida e quitar dívidas se a renda do segurado cessar? O *método da reposição de renda* calcula o valor presente da renda a ser reposta pelo período necessário, soma as *dívidas e despesas pontuais* (financiamentos, educação, custos finais) e subtrai os *ativos já disponíveis*: $ "Capital" = "VP da renda" + "Dívidas" + "Despesas" - "Ativos líquidos" $.
+
+=== Exemplo
+
+Uma família precisa repor R\$ 8.000 por mês (valores de hoje) por 15 anos, com retorno real de 4% ao ano. O valor presente é $8.000 times (1 - (1 + i)^(-180)) / i approx "R$" 1.086.795$ (com $i$ a taxa mensal equivalente), ou cerca de *11,3 vezes* a renda anual de R\$ 96.000. Somam-se R\$ 150.000 de dívidas (como um financiamento) e subtraem-se R\$ 600.000 de ativos líquidos já existentes: o capital segurado necessário é de cerca de *R\$ 636.795*. A conta mostra por que a regra comum de "dez vezes a renda anual" é só um ponto de partida: o resultado depende do período de reposição, da taxa real, dos ativos e das dívidas. Contas com *dois provedores de renda*, *filhos pequenos* e *dívidas altas* tendem a precisar de capital maior.
+
+=== Tipo de seguro e custos
+
+Para necessidade *temporária* (enquanto há filhos dependentes e dívidas), o *seguro temporário* costuma ser bem mais barato que o de vida inteira; para necessidade *permanente* (sucessão, impostos sobre herança), a cobertura de longo prazo pode fazer sentido. Confira *carência*, *exclusões* (profissões e esportes de risco, doenças preexistentes), *beneficiários* e a *solidez da seguradora*; a decisão de comprar seguro é mais prioritária que a escolha do produto e deve vir *antes* de investir em ativos de maior risco. Os números aqui são ilustrativos.
+
 == Estudo de Caso Resolvido: Um Casal de 35 Anos
 
 *Situação.* Um casal de 35 anos tem renda líquida de *R\$ 12.000*, despesas de *R\$ 7.500*, dívida de cartão de *R\$ 6.000* (14% ao mês), reserva de *R\$ 15.000* e meta de aposentar-se aos 65 anos com renda de *R\$ 6.000 por mês* em valores de hoje (retorno real de 4% ao ano).
@@ -9598,6 +9612,20 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 21. Políticas e código de conduta; KYC e PLD; suitability; segregação de funções; monitoramento de ordens e best execution; canal de denúncias; treinamento; auditoria interna e relatórios.
 22. Não é atividade autorizada se não houver registro de consultor; 20% ao mês equivale a $"1,20"^(12) - 1 = "791,6"\%$ ao ano, impossível de sustentar: forte indício de fraude.
 
+
+== Conflitos de Interesses na Distribuição: Como a Remuneração Molda a Recomendação
+
+=== O problema
+
+Quem recomenda um produto pode ser remunerado *pelo produto* (comissão de distribuição, parte da taxa de administração, *rebate*), o que cria um *conflito de interesses*: o produto que paga mais ao distribuidor não é necessariamente o melhor para o cliente. A regulação trata o tema por meio de deveres de *adequação ao perfil* (suitability, Resolução CVM 30), *transparência* sobre a remuneração e *segregação de funções*; além disso, o *consultor* independente é, em tese, remunerado apenas pelo cliente. As categorias de profissionais e os deveres de cada uma devem ser conferidos na regulamentação da CVM e nos códigos da ANBIMA.
+
+=== O que o conflito custa
+
+Um investidor aplica R\$ 100.000 por 10 anos, com retorno bruto de 9% ao ano. O *produto A* cobra *taxa de entrada de 2%* e taxa total de 1,5% ao ano; o *produto B* não cobra entrada e tem taxa total de 0,5% ao ano. Ao fim de 10 anos, o investidor tem $100.000 times "0,98" times "1,075"^(10) approx "R$" 201.981$ no produto A e $100.000 times "1,085"^(10) approx "R$" 226.098$ no B: uma diferença de *R\$ 24.117* (cerca de *12%* a mais no B). Se o distribuidor recebe os 2% iniciais (R\$ 2.000) e 0,5 ponto percentual da taxa anual no produto A (cerca de *R\$ 7 mil* em 10 anos), a recomendação do A rende ao distribuidor cerca de R\$ 9 mil, e a do B, bem menos: o incentivo existe, mesmo sem má-fé. O papel das regras é *tornar o conflito visível* e limitar seus efeitos.
+
+=== Perguntas para o cliente
+
+*Como você é remunerado?* *Há alternativas mais baratas e equivalentes, e por que não foram recomendadas?* *Qual o custo total em 10 anos, em reais?* *Existe vínculo entre o distribuidor e o gestor do fundo?* As respostas devem constar de materiais obrigatórios (lâmina, regulamento, termo de ciência). Os números do exemplo são ilustrativos e não representam nenhum produto real.
 
 == Estudo de Caso Resolvido: Identificando Indícios de Informação Privilegiada
 

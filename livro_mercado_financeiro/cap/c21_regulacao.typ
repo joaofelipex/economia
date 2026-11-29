@@ -287,6 +287,20 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 22. Não é atividade autorizada se não houver registro de consultor; 20% ao mês equivale a $1,20^(12) - 1 = 791,6\%$ ao ano, impossível de sustentar: forte indício de fraude.
 
 
+== Conflitos de Interesses na Distribuição: Como a Remuneração Molda a Recomendação
+
+=== O problema
+
+Quem recomenda um produto pode ser remunerado *pelo produto* (comissão de distribuição, parte da taxa de administração, *rebate*), o que cria um *conflito de interesses*: o produto que paga mais ao distribuidor não é necessariamente o melhor para o cliente. A regulação trata o tema por meio de deveres de *adequação ao perfil* (suitability, Resolução CVM 30), *transparência* sobre a remuneração e *segregação de funções*; além disso, o *consultor* independente é, em tese, remunerado apenas pelo cliente. As categorias de profissionais e os deveres de cada uma devem ser conferidos na regulamentação da CVM e nos códigos da ANBIMA.
+
+=== O que o conflito custa
+
+Um investidor aplica R\$ 100.000 por 10 anos, com retorno bruto de 9% ao ano. O *produto A* cobra *taxa de entrada de 2%* e taxa total de 1,5% ao ano; o *produto B* não cobra entrada e tem taxa total de 0,5% ao ano. Ao fim de 10 anos, o investidor tem $100.000 times 0,98 times 1,075^(10) approx "R\$" 201.981$ no produto A e $100.000 times 1,085^(10) approx "R\$" 226.098$ no B: uma diferença de *R\$ 24.117* (cerca de *12%* a mais no B). Se o distribuidor recebe os 2% iniciais (R\$ 2.000) e 0,5 ponto percentual da taxa anual no produto A (cerca de *R\$ 7 mil* em 10 anos), a recomendação do A rende ao distribuidor cerca de R\$ 9 mil, e a do B, bem menos: o incentivo existe, mesmo sem má-fé. O papel das regras é *tornar o conflito visível* e limitar seus efeitos.
+
+=== Perguntas para o cliente
+
+*Como você é remunerado?* *Há alternativas mais baratas e equivalentes, e por que não foram recomendadas?* *Qual o custo total em 10 anos, em reais?* *Existe vínculo entre o distribuidor e o gestor do fundo?* As respostas devem constar de materiais obrigatórios (lâmina, regulamento, termo de ciência). Os números do exemplo são ilustrativos e não representam nenhum produto real.
+
 == Estudo de Caso Resolvido: Identificando Indícios de Informação Privilegiada
 
 *Situação.* Uma companhia anuncia, em $t = 0$, uma oferta de aquisição por prêmio de 40%. A fiscalização estuda os *dois dias anteriores* ($t = -2$ e $t = -1$), em que não havia notícia pública. A volatilidade diária da ação (estimada em uma janela anterior) é de 1,5%. O *retorno anormal acumulado (CAR)* nos dois dias é de *+6%*.

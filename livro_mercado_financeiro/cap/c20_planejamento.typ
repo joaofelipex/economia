@@ -312,6 +312,20 @@ Ao receber 13º salário, abono de férias, restituição de imposto ou bônus, 
 
 1. Quanto poupar por mês para ter R\$ 1.500.000 (valores de hoje) em 25 anos, com retorno real de 0,5% ao mês? *Resposta:* $"PMT" = 1.500.000 times 0,005 / (1,005^300 - 1) approx "R\$" 2.164,52$ por mês.
 
+== Quanto Seguro de Vida? O Método da Reposição de Renda
+
+=== A lógica
+
+Seguro de vida protege *dependentes*, não o próprio segurado. A pergunta é: de quanto *capital* a família precisa para manter o padrão de vida e quitar dívidas se a renda do segurado cessar? O *método da reposição de renda* calcula o valor presente da renda a ser reposta pelo período necessário, soma as *dívidas e despesas pontuais* (financiamentos, educação, custos finais) e subtrai os *ativos já disponíveis*: $ "Capital" = "VP da renda" + "Dívidas" + "Despesas" - "Ativos líquidos" $.
+
+=== Exemplo
+
+Uma família precisa repor R\$ 8.000 por mês (valores de hoje) por 15 anos, com retorno real de 4% ao ano. O valor presente é $8.000 times (1 - (1 + i)^(-180)) / i approx "R\$" 1.086.795$ (com $i$ a taxa mensal equivalente), ou cerca de *11,3 vezes* a renda anual de R\$ 96.000. Somam-se R\$ 150.000 de dívidas (como um financiamento) e subtraem-se R\$ 600.000 de ativos líquidos já existentes: o capital segurado necessário é de cerca de *R\$ 636.795*. A conta mostra por que a regra comum de "dez vezes a renda anual" é só um ponto de partida: o resultado depende do período de reposição, da taxa real, dos ativos e das dívidas. Contas com *dois provedores de renda*, *filhos pequenos* e *dívidas altas* tendem a precisar de capital maior.
+
+=== Tipo de seguro e custos
+
+Para necessidade *temporária* (enquanto há filhos dependentes e dívidas), o *seguro temporário* costuma ser bem mais barato que o de vida inteira; para necessidade *permanente* (sucessão, impostos sobre herança), a cobertura de longo prazo pode fazer sentido. Confira *carência*, *exclusões* (profissões e esportes de risco, doenças preexistentes), *beneficiários* e a *solidez da seguradora*; a decisão de comprar seguro é mais prioritária que a escolha do produto e deve vir *antes* de investir em ativos de maior risco. Os números aqui são ilustrativos.
+
 == Estudo de Caso Resolvido: Um Casal de 35 Anos
 
 *Situação.* Um casal de 35 anos tem renda líquida de *R\$ 12.000*, despesas de *R\$ 7.500*, dívida de cartão de *R\$ 6.000* (14% ao mês), reserva de *R\$ 15.000* e meta de aposentar-se aos 65 anos com renda de *R\$ 6.000 por mês* em valores de hoje (retorno real de 4% ao ano).
