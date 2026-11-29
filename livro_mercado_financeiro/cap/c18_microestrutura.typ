@@ -325,6 +325,20 @@ O *spread efetivo* mede o custo pago por quem executa: $2 times |"preço" - "pon
 
 Ordens grandes e informadas pagam mais; ordens pequenas e *desinformadas* são mais lucrativas para os formadores, e por isso corretoras de varejo às vezes direcionam ordens a locais que pagam por elas (prática regulada em vários países). Aprender a *quando negociar* (evitar o leilão de abertura em dias de notícias), *como negociar* (ordens limitadas) e *quanto negociar* (fatiar ordens) reduz o custo. Os números aqui são ilustrativos.
 
+== Testando a Eficiência: Autocorrelação, Razão de Variância e Limites à Arbitragem
+
+=== Preços seguem um passeio aleatório?
+
+A *eficiência na forma fraca* diz que os retornos passados não ajudam a prever os futuros: os preços seguem, aproximadamente, um *passeio aleatório*. O teste mais simples é a *autocorrelação de primeira ordem* $rho_1$ dos retornos. Sob a hipótese nula, $rho_1$ tem desvio padrão de cerca de $1/sqrt(N)$ para $N$ observações. Com $N = 1.000$ dias e $rho_1 = 0,05$, o erro padrão é de $3,2%$ e a estatística $t$ é de *1,6*: não rejeita a hipótese. Com $N = 2.500$ e $rho_1 = -0,10$, o erro padrão é de $2%$ e $t = -5$: *rejeita* (há reversão estatisticamente significativa). A *razão de variância* de dois períodos é $"VR"(2) = 1 + rho_1$: $1,05$ no primeiro caso e $0,90$ no segundo; valores abaixo de 1 indicam reversão e acima de 1, continuidade (momentum). Significância estatística, porém, *não é sinônimo de lucro*: o efeito pode ser pequeno demais para superar *custos de transação*.
+
+=== Limites à arbitragem
+
+Mesmo quando existe uma distorção de preço, explorá-la é arriscado e caro: é o que se chama de *limites à arbitragem*. Considere uma distorção de 2% que deve se fechar em 60 dias, explorada com compra de um ativo e venda a descoberto de outro. O ganho bruto de 2% equivale a cerca de *12,8% ao ano*. Descontando custos de execução de 0,5% e aluguel do ativo vendido a 3% ao ano (0,49% em 60 dias), o ganho líquido é de cerca de *1,0%* em 60 dias, ou *6,3% ao ano*. Pior, se a distorção *aumentar* 3 pontos percentuais antes de fechar, a operação perde cerca de *4,0%* (3% da marcação, 0,5% de custos e 0,49% de aluguel) e pode exigir *margem adicional* ou ser encerrada à força. Quem tem *capital limitado* e *horizonte curto* (fundos que sofrem resgates) pode ser obrigado a sair no pior momento: por isso distorções podem *persistir*.
+
+=== Consequências para o investidor
+
+A evidência favorece uma versão *moderada* da eficiência: preços incorporam informação rapidamente, e anomalias exploráveis são *difíceis*, *arriscadas* e *custosas* de capturar, o que explica por que a gestão ativa média, líquida de custos, tende a ficar abaixo do índice (como visto neste capítulo). A *disciplina de custos*, a *diversificação* e a *paciência* superam, para a maioria dos investidores, a tentativa de explorar distorções temporárias. Os números aqui são ilustrativos.
+
 == Estudo de Caso Resolvido: Executando uma Ordem Grande
 
 *Situação.* Um gestor precisa comprar *R\$ 5 milhões* de uma ação cujo volume diário médio (ADV) é de *R\$ 25 milhões* (20% do volume diário) e com volatilidade diária de 2%.
