@@ -2661,6 +2661,7 @@ As sociedades por ações modernas nasceram no século XVII, com a Companhia Hol
 - *Voto:* ON votam; PN geralmente não, mas têm prioridade nos proventos.
 - *Direito de preferência* na subscrição e *direito de retirada* em certos casos.
 - *Tag along:* Garantido por lei a ON em 80% do preço pago ao controlador; os segmentos Novo Mercado e Nível 2 oferecem 100%.
+- *Conferência (página oficial de segmentos de listagem da B3, nesta sessão):* para o *Novo Mercado* (regras a partir de 22/02/2023), só são permitidas *ações ordinárias*; o *free float* mínimo é de *20%* (regra geral) ou *15%* (regra alternativa, por exemplo com ADTV de pelo menos R\$ 20 milhões nos últimos 12 meses ou em IPO de oferta grande, nas condições do regulamento); e o conselho de administração tem *no mínimo 3 membros*, dos quais ao menos *2 ou 20% (o que for maior) independentes*, com *mandato unificado de até 2 anos*. Materiais mais antigos citam 25% de free float; esse número foi superado. Não li o texto do regulamento.
 
 === Eventos corporativos e linha do tempo de um provento
 
