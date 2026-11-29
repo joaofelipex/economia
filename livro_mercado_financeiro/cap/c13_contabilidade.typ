@@ -377,6 +377,20 @@ Os resumos acima são fatos amplamente noticiados; confira valores e datas em fo
 22. Com preços caindo, o PEPS dá CMV maior (custos antigos mais altos) e lucro menor que o custo médio; o efeito se inverte em relação ao cenário de alta.
 
 
+== Modelos de Diagnóstico: Z-Score de Altman, Piotroski e Alavancagem Operacional
+
+=== Z-Score de Altman
+
+O *Z-Score* de Altman (1968) combina cinco razões contábeis em um índice para estimar o risco de dificuldades financeiras de empresas industriais de capital aberto: $ Z = 1,2 X_1 + 1,4 X_2 + 3,3 X_3 + 0,6 X_4 + 1,0 X_5 $, em que $X_1$ é capital de giro ÷ ativo total, $X_2$ lucros retidos ÷ ativo total, $X_3$ EBIT ÷ ativo total, $X_4$ valor de mercado do patrimônio ÷ passivo total e $X_5$ receita ÷ ativo total. Na versão original, $Z > 2,99$ indica zona *segura*, entre $1,81$ e $2,99$ *zona cinzenta* e abaixo de $1,81$ zona de *risco*. Considere uma empresa com ativo de R\$ 1.200, capital de giro de R\$ 150, lucros retidos de R\$ 300, EBIT de R\$ 200, valor de mercado do patrimônio de R\$ 900, passivo de R\$ 700 e receita de R\$ 1.500: $X_1 = 0,125$, $X_2 = 0,25$, $X_3 = 0,167$, $X_4 = 1,286$, $X_5 = 1,25$, e $Z = 3,07$, na zona segura. Uma empresa pressionada (ativo de R\$ 1.000, capital de giro de −R\$ 50, prejuízos acumulados de R\$ 100, EBIT de R\$ 20, patrimônio a mercado de R\$ 150, passivo de R\$ 900 e receita de R\$ 800) tem $Z = 0,77$, em zona de risco. Há variantes para empresas não industriais e mercados emergentes, com coeficientes e faixas diferentes; o modelo é uma *triagem*, não uma previsão, e funciona melhor em empresas de perfil semelhante às da amostra original.
+
+=== F-Score de Piotroski
+
+O *F-Score* de Piotroski (2000) soma nove critérios binários (1 ponto cada) para medir a qualidade financeira, em geral aplicado a empresas de baixo P/VP. *Rentabilidade:* ROA positivo, fluxo de caixa operacional positivo, ROA crescente, fluxo de caixa operacional maior que o lucro líquido (qualidade dos lucros). *Alavancagem e liquidez:* queda da dívida de longo prazo em relação ao ativo, liquidez corrente crescente, sem emissão de novas ações. *Eficiência:* margem bruta crescente e giro do ativo crescente. Pontuações de 8 ou 9 indicam fundamentos fortes; de 0 a 2, fracos. A ideia é separar, entre as empresas "baratas", as que melhoram das que se deterioram. Como qualquer filtro, ele precisa ser validado antes de ser usado e não captura o preço pago.
+
+=== Alavancagem operacional e ponto de equilíbrio
+
+A estrutura de custos fixos e variáveis determina quanto o lucro responde a mudanças na receita. O *grau de alavancagem operacional* é $ "GAO" = "Margem de contribuição" / "EBIT" $. Com receita de R\$ 1.000, custos variáveis de R\$ 600 e custos fixos de R\$ 250, a margem de contribuição é de R\$ 400 (40%), o EBIT é de R\$ 150 e $"GAO" = 400/150 = 2,67$. Um aumento de 10% na receita eleva o EBIT em 26,7% (de R\$ 150 para R\$ 190), e uma queda de 10% o reduz na mesma proporção (para R\$ 110). O *ponto de equilíbrio contábil* é $ "Receita de equilíbrio" = "Custos fixos" / "Margem de contribuição (%)" = 250 / 0,40 = 625 $. Empresas com muitos custos fixos (aviação, siderurgia, infraestrutura) têm alavancagem operacional alta: lucram muito na alta e sofrem na queda. Somada à alavancagem *financeira* (dívida), a alavancagem total multiplica a volatilidade do lucro por ação.
+
 == Estudo de Caso Resolvido: Sinais de Alerta na Beta S.A.
 
 *Situação.* A Beta S.A. reportou no ano 1: receita de R\$ 1.000, lucro líquido de R\$ 80, contas a receber de R\$ 150 e fluxo de caixa operacional (FCO) de R\$ 90. No ano 2: receita de R\$ 1.100 (+10%), lucro líquido de R\$ 95 (+19%), contas a receber de R\$ 210 (+40%) e FCO de R\$ 20.

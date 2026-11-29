@@ -3632,6 +3632,24 @@ Os resumos acima são fatos amplamente noticiados; confira valores e datas em fo
 22. Porque, dado o modelo, o prêmio de mercado corresponde a uma única volatilidade; cotar a volatilidade é cotar o preço, e compara-se entre opções de strikes e prazos diferentes.
 
 
+== Mercado a Termo, Volatilidade Implícita e o Sorriso de Volatilidade
+
+=== Mercado a termo de ações
+
+No *mercado a termo*, comprador e vendedor combinam hoje a compra e a venda de um ativo em data futura por um *preço a termo*, que embute os juros do período. Para uma ação à vista de R\$ 20,00, com 63 dias úteis até a data de vencimento e taxa de 14,65% ao ano (ilustrativa), o preço a termo teórico é $20 times "1,1465"^(63/252) = "R$" "20,70"$, isto é, um prêmio de cerca de *3,48%* sobre o preço à vista no período. Para o comprador a termo, a operação funciona como uma *compra financiada*: ele paga só no vencimento e assume o risco de preço e de crédito da contraparte, mitigado por garantias. As regras de operação, liquidação e tributação do termo estão no regulamento da B3 e na legislação tributária; confira-as.
+
+=== Volatilidade implícita
+
+A *volatilidade implícita* é a volatilidade $sigma$ que, inserida no modelo de Black-Scholes, reproduz o *preço de mercado* da opção; não é observável diretamente, é inferida (resolvendo $"BS"(sigma) = "preço"$ por busca numérica). Exemplo: uma opção de compra no dinheiro (preço do ativo e de exercício de R\$ 100, 3 meses, juros de 10% ao ano) vale R\$ 5,30 com volatilidade de 20% e R\$ 7,22 com 30%. Se o mercado negocia essa opção a *R\$ 5,60*, a volatilidade implícita é de cerca de *21,6%*. Assim, o preço da opção é, em essência, uma *cotação de volatilidade*: comprar uma opção é comprar volatilidade, e a implícita resume as expectativas do mercado sobre o risco futuro (o índice VIX, nos Estados Unidos, é uma medida desse tipo).
+
+=== O sorriso (ou *skew*) de volatilidade
+
+Se Black-Scholes fosse exato, a volatilidade implícita seria a mesma para todos os preços de exercício. Na prática ela varia: em mercados de ações, opções de venda fora do dinheiro têm volatilidade implícita *maior* (demanda por proteção contra quedas), o que produz um *skew* (inclinação) ou *sorriso*. Exemplo ilustrativo, com o ativo a R\$ 100 e prazo de 3 meses: a put de exercício R\$ 90 com volatilidade de 30% custa *R\$ 1,49*; a opção de exercício R\$ 100 a 25% custa *R\$ 6,25* (call); a call de exercício R\$ 110 a 23% custa *R\$ 1,97*. O padrão mostra que o mercado precifica caudas gordas e assimetria, que o modelo de volatilidade constante não captura, e por isso se usam *superfícies de volatilidade* (por exercício e por prazo) e modelos com volatilidade estocástica ou saltos. Os valores são ilustrativos, não correspondem a nenhum ativo real.
+
+=== O que o operador deve saber
+
+A *volatilidade implícita* tende a ser comparada à *realizada*: comprar opções quando a implícita está baixa em relação à histórica ou à esperada, e vender quando está alta, é uma lógica comum, mas tem risco (venda de volatilidade perde muito em eventos extremos). Outro cuidado é o *vega*: a posição ganha ou perde valor conforme a volatilidade muda, independentemente do preço do ativo.
+
 == Estudo de Caso Resolvido: Collar para Proteger uma Posição
 
 *Situação.* Um investidor tem *10.000 ações* a *R\$ 30,00* (R\$ 300.000) e teme uma queda nos próximos 3 meses, mas não quer vender (por razões fiscais e de longo prazo). Ele monta um *collar*: *compra uma Put de strike R\$ 28,00 por R\$ 0,90* e *vende uma Call de strike R\$ 34,00 por R\$ 0,80*. O custo líquido é de $"0,90" - "0,80" = "0,10"$ por ação (R\$ 1.000 no total).
@@ -5691,6 +5709,20 @@ Os resumos acima são fatos amplamente noticiados; confira valores e datas em fo
 21. Marginalmente *não*: ROIC < WACC indica retorno abaixo do custo de capital (destruição leve de valor), embora a diferença seja pequena e dependa das estimativas.
 22. Com preços caindo, o PEPS dá CMV maior (custos antigos mais altos) e lucro menor que o custo médio; o efeito se inverte em relação ao cenário de alta.
 
+
+== Modelos de Diagnóstico: Z-Score de Altman, Piotroski e Alavancagem Operacional
+
+=== Z-Score de Altman
+
+O *Z-Score* de Altman (1968) combina cinco razões contábeis em um índice para estimar o risco de dificuldades financeiras de empresas industriais de capital aberto: $ Z = "1,2" X_1 + "1,4" X_2 + "3,3" X_3 + "0,6" X_4 + "1,0" X_5 $, em que $X_1$ é capital de giro ÷ ativo total, $X_2$ lucros retidos ÷ ativo total, $X_3$ EBIT ÷ ativo total, $X_4$ valor de mercado do patrimônio ÷ passivo total e $X_5$ receita ÷ ativo total. Na versão original, $Z > "2,99"$ indica zona *segura*, entre $"1,81"$ e $"2,99"$ *zona cinzenta* e abaixo de $"1,81"$ zona de *risco*. Considere uma empresa com ativo de R\$ 1.200, capital de giro de R\$ 150, lucros retidos de R\$ 300, EBIT de R\$ 200, valor de mercado do patrimônio de R\$ 900, passivo de R\$ 700 e receita de R\$ 1.500: $X_1 = "0,125"$, $X_2 = "0,25"$, $X_3 = "0,167"$, $X_4 = "1,286"$, $X_5 = "1,25"$, e $Z = "3,07"$, na zona segura. Uma empresa pressionada (ativo de R\$ 1.000, capital de giro de −R\$ 50, prejuízos acumulados de R\$ 100, EBIT de R\$ 20, patrimônio a mercado de R\$ 150, passivo de R\$ 900 e receita de R\$ 800) tem $Z = "0,77"$, em zona de risco. Há variantes para empresas não industriais e mercados emergentes, com coeficientes e faixas diferentes; o modelo é uma *triagem*, não uma previsão, e funciona melhor em empresas de perfil semelhante às da amostra original.
+
+=== F-Score de Piotroski
+
+O *F-Score* de Piotroski (2000) soma nove critérios binários (1 ponto cada) para medir a qualidade financeira, em geral aplicado a empresas de baixo P/VP. *Rentabilidade:* ROA positivo, fluxo de caixa operacional positivo, ROA crescente, fluxo de caixa operacional maior que o lucro líquido (qualidade dos lucros). *Alavancagem e liquidez:* queda da dívida de longo prazo em relação ao ativo, liquidez corrente crescente, sem emissão de novas ações. *Eficiência:* margem bruta crescente e giro do ativo crescente. Pontuações de 8 ou 9 indicam fundamentos fortes; de 0 a 2, fracos. A ideia é separar, entre as empresas "baratas", as que melhoram das que se deterioram. Como qualquer filtro, ele precisa ser validado antes de ser usado e não captura o preço pago.
+
+=== Alavancagem operacional e ponto de equilíbrio
+
+A estrutura de custos fixos e variáveis determina quanto o lucro responde a mudanças na receita. O *grau de alavancagem operacional* é $ "GAO" = "Margem de contribuição" / "EBIT" $. Com receita de R\$ 1.000, custos variáveis de R\$ 600 e custos fixos de R\$ 250, a margem de contribuição é de R\$ 400 (40%), o EBIT é de R\$ 150 e $"GAO" = 400/150 = "2,67"$. Um aumento de 10% na receita eleva o EBIT em 26,7% (de R\$ 150 para R\$ 190), e uma queda de 10% o reduz na mesma proporção (para R\$ 110). O *ponto de equilíbrio contábil* é $ "Receita de equilíbrio" = "Custos fixos" / "Margem de contribuição (%)" = 250 / "0,40" = 625 $. Empresas com muitos custos fixos (aviação, siderurgia, infraestrutura) têm alavancagem operacional alta: lucram muito na alta e sofrem na queda. Somada à alavancagem *financeira* (dívida), a alavancagem total multiplica a volatilidade do lucro por ação.
 
 == Estudo de Caso Resolvido: Sinais de Alerta na Beta S.A.
 

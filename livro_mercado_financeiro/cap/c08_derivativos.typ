@@ -363,6 +363,24 @@ Os resumos acima são fatos amplamente noticiados; confira valores e datas em fo
 22. Porque, dado o modelo, o prêmio de mercado corresponde a uma única volatilidade; cotar a volatilidade é cotar o preço, e compara-se entre opções de strikes e prazos diferentes.
 
 
+== Mercado a Termo, Volatilidade Implícita e o Sorriso de Volatilidade
+
+=== Mercado a termo de ações
+
+No *mercado a termo*, comprador e vendedor combinam hoje a compra e a venda de um ativo em data futura por um *preço a termo*, que embute os juros do período. Para uma ação à vista de R\$ 20,00, com 63 dias úteis até a data de vencimento e taxa de 14,65% ao ano (ilustrativa), o preço a termo teórico é $20 times 1,1465^(63/252) = "R\$" 20,70$, isto é, um prêmio de cerca de *3,48%* sobre o preço à vista no período. Para o comprador a termo, a operação funciona como uma *compra financiada*: ele paga só no vencimento e assume o risco de preço e de crédito da contraparte, mitigado por garantias. As regras de operação, liquidação e tributação do termo estão no regulamento da B3 e na legislação tributária; confira-as.
+
+=== Volatilidade implícita
+
+A *volatilidade implícita* é a volatilidade $sigma$ que, inserida no modelo de Black-Scholes, reproduz o *preço de mercado* da opção; não é observável diretamente, é inferida (resolvendo $"BS"(sigma) = "preço"$ por busca numérica). Exemplo: uma opção de compra no dinheiro (preço do ativo e de exercício de R\$ 100, 3 meses, juros de 10% ao ano) vale R\$ 5,30 com volatilidade de 20% e R\$ 7,22 com 30%. Se o mercado negocia essa opção a *R\$ 5,60*, a volatilidade implícita é de cerca de *21,6%*. Assim, o preço da opção é, em essência, uma *cotação de volatilidade*: comprar uma opção é comprar volatilidade, e a implícita resume as expectativas do mercado sobre o risco futuro (o índice VIX, nos Estados Unidos, é uma medida desse tipo).
+
+=== O sorriso (ou *skew*) de volatilidade
+
+Se Black-Scholes fosse exato, a volatilidade implícita seria a mesma para todos os preços de exercício. Na prática ela varia: em mercados de ações, opções de venda fora do dinheiro têm volatilidade implícita *maior* (demanda por proteção contra quedas), o que produz um *skew* (inclinação) ou *sorriso*. Exemplo ilustrativo, com o ativo a R\$ 100 e prazo de 3 meses: a put de exercício R\$ 90 com volatilidade de 30% custa *R\$ 1,49*; a opção de exercício R\$ 100 a 25% custa *R\$ 6,25* (call); a call de exercício R\$ 110 a 23% custa *R\$ 1,97*. O padrão mostra que o mercado precifica caudas gordas e assimetria, que o modelo de volatilidade constante não captura, e por isso se usam *superfícies de volatilidade* (por exercício e por prazo) e modelos com volatilidade estocástica ou saltos. Os valores são ilustrativos, não correspondem a nenhum ativo real.
+
+=== O que o operador deve saber
+
+A *volatilidade implícita* tende a ser comparada à *realizada*: comprar opções quando a implícita está baixa em relação à histórica ou à esperada, e vender quando está alta, é uma lógica comum, mas tem risco (venda de volatilidade perde muito em eventos extremos). Outro cuidado é o *vega*: a posição ganha ou perde valor conforme a volatilidade muda, independentemente do preço do ativo.
+
 == Estudo de Caso Resolvido: Collar para Proteger uma Posição
 
 *Situação.* Um investidor tem *10.000 ações* a *R\$ 30,00* (R\$ 300.000) e teme uma queda nos próximos 3 meses, mas não quer vender (por razões fiscais e de longo prazo). Ele monta um *collar*: *compra uma Put de strike R\$ 28,00 por R\$ 0,90* e *vende uma Call de strike R\$ 34,00 por R\$ 0,80*. O custo líquido é de $0,90 - 0,80 = 0,10$ por ação (R\$ 1.000 no total).
