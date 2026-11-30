@@ -2023,6 +2023,59 @@ sns.pairplot(df[["pib", "inflacao", "desemprego", "populacao"]])
 sns.boxplot(data=df, x="regiao", y="pib")
 ```
 
+=== 14.5 Escolhendo o gráfico pela pergunta
+<escolhendo-o-gráfico-pela-pergunta>
+O seaborn organiza-se em torno de #strong[perguntas], não de tipos de gráfico: "como duas variáveis se relacionam?" (`regplot`, `scatterplot`), "como uma variável se distribui?" (`histplot`, `kdeplot`) e "como a distribuição muda entre grupos?" (`boxplot`, `violinplot`, `stripplot`). Os três gráficos abaixo usam #strong[dados simulados] (120 municípios fictícios, semente 42) para que o exemplo rode offline.
+
+```python
+import numpy as np, pandas as pd, seaborn as sns, matplotlib.pyplot as plt
+
+rng = np.random.default_rng(42)
+n = 120
+regiao = rng.choice(["Norte", "Nordeste", "Sudeste", "Sul"], n)
+base = {"Norte": 28, "Nordeste": 25, "Sudeste": 48, "Sul": 44}
+educ = rng.normal(8, 2, n).clip(3, 14)
+pib = np.array([base[r] for r in regiao]) + 3.2 * (educ - 8) + rng.normal(0, 5, n)
+df = pd.DataFrame({"regiao": regiao, "educacao": educ, "pib_per_capita": pib})
+
+print(df.groupby("regiao")["pib_per_capita"].agg(["count", "mean", "std"]).round(1))
+print("corr educ x pib:", round(df.educacao.corr(df.pib_per_capita), 3))
+
+sns.set_theme(style="whitegrid")
+ordem = ["Norte", "Nordeste", "Sudeste", "Sul"]
+fig, ax = plt.subplots(1, 3, figsize=(15, 4.2))
+sns.regplot(data=df, x="educacao", y="pib_per_capita",
+            scatter_kws={"alpha": 0.5}, line_kws={"color": "crimson"}, ax=ax[0])
+sns.boxplot(data=df, x="regiao", y="pib_per_capita", order=ordem, ax=ax[1])
+sns.violinplot(data=df, x="regiao", y="pib_per_capita", order=ordem, inner="quartile", ax=ax[2])
+fig.tight_layout()
+fig.savefig("figurasli/seaborn_trio.png", dpi=130)
+```
+
+```
+          count  mean   std
+regiao
+Nordeste     29  23.3   6.5
+Norte        28  26.3   6.5
+Sudeste      29  46.7   7.5
+Sul          34  45.2   7.3
+corr educ x pib: 0.371
+```
+
+#figure(image("figurasli/seaborn_trio.png", width: 100%), caption: [Relação (regplot) e distribuição por grupo (boxplot e violinplot) com dados simulados.])
+
+#exemplo("lendo os três gráficos")[
+  A correlação de 0,37 entre educação e PIB per capita parece modesta, mas a tabela mostra por quê: boa parte da variação está #strong[entre regiões]
+  (Sudeste e Sul ficam perto de 46, Norte e Nordeste perto de 25), não dentro delas. O boxplot resume essa diferença em cinco números por grupo;
+  o violino acrescenta a #strong[forma] da distribuição, útil quando há assimetria ou duas modas. Com 30 observações por grupo, prefira o boxplot
+  com os pontos sobrepostos (`sns.stripplot`), pois um violino suaviza demais amostras pequenas.
+]
+
+#atencao[
+  Uma reta de regressão num `regplot` que mistura grupos diferentes pode contar uma história enganosa (paradoxo de Simpson). Se a pergunta é sobre
+  a relação #emph[dentro] de cada região, use `sns.lmplot(..., hue="regiao")` ou estime a regressão com variáveis binárias de região (Capítulo 16).
+]
+
 #line()
 
 == Capítulo 15 --- Gráficos para Economia
@@ -2634,6 +2687,70 @@ fig.tight_layout()
 fig.savefig("previsao.png", dpi=150)
 ```
 
+=== 21.1 O baseline vem antes do modelo
+<o-baseline-vem-antes-do-modelo>
+Antes de ajustar um SARIMA, calcule a previsão mais simples possível: o #strong[ingênuo sazonal], que prevê para cada mês o valor do mesmo mês do ano anterior. Um modelo só se justifica se vencer esse baseline em #strong[dados fora da amostra]. O código acima depende da API do BCB; o laboratório abaixo usa uma série mensal #strong[simulada] (240 meses a partir de jan/2005, sazonalidade senoidal mais um componente AR(1) com $phi = 0,55$), de modo que o resultado seja reproduzível offline.
+
+```python
+import numpy as np, pandas as pd
+from statsmodels.tsa.statespace.sarimax import SARIMAX
+from statsmodels.stats.diagnostic import acorr_ljungbox
+
+rng = np.random.default_rng(7)
+idx = pd.date_range("2005-01-01", periods=240, freq="MS")
+sazon = 0.15 * np.sin(2 * np.pi * (idx.month - 1) / 12) + 0.10 * np.cos(2 * np.pi * (idx.month - 1) / 12)
+e = rng.normal(0, 0.18, len(idx)); ar = np.zeros(len(idx))
+for t in range(1, len(idx)):
+    ar[t] = 0.55 * ar[t - 1] + e[t]
+serie = pd.Series(0.45 + sazon + ar, index=idx, name="ipca_sim")
+train, test = serie[:-12], serie[-12:]
+
+mae = lambda a, b: float(np.mean(np.abs(a - b)))
+print("MAE naive sazonal:", round(mae(test, serie.shift(12)[-12:]), 3))
+
+m1 = SARIMAX(train, order=(1, 0, 0), seasonal_order=(1, 0, 0, 12)).fit(disp=False)
+print("MAE SARIMA(1,0,0)(1,0,0,12):", round(mae(test, m1.get_forecast(12).predicted_mean), 3), "AIC", round(m1.aic, 1))
+
+m2 = SARIMAX(train, order=(1, 1, 1), seasonal_order=(1, 1, 1, 12),
+             enforce_stationarity=False, enforce_invertibility=False).fit(disp=False)
+print("MAE SARIMA(1,1,1)(1,1,1,12):", round(mae(test, m2.forecast(12)), 3), "AIC", round(m2.aic, 1))
+
+lb = acorr_ljungbox(m1.resid[12:], lags=[12], return_df=True)
+print("Ljung-Box p (lag12):", round(float(lb.lb_pvalue.iloc[0]), 3))
+```
+
+```
+MAE naive sazonal: 0.22
+MAE SARIMA(1,0,0)(1,0,0,12): 0.258 AIC -107.9
+MAE SARIMA(1,1,1)(1,1,1,12): 0.177 AIC -108.0
+Ljung-Box p (lag12): 0.018
+```
+
+#exemplo("o que esses números dizem")[
+  (1) O SARIMA mais simples (MAE 0,258) #strong[perdeu] do ingênuo sazonal (0,220): num horizonte de 12 meses, modelo mais sofisticado não é sinônimo de
+  previsão melhor. (2) O modelo com diferenças (1,1,1)(1,1,1,12) venceu o baseline (0,177), mas o AIC é praticamente igual (−108,0 contra −107,9);
+  a diferença de MAE numa única janela de 12 pontos pode ser acaso. (3) O teste de Ljung-Box com p = 0,018 rejeita resíduos sem autocorrelação, sinal de
+  que o primeiro modelo deixou estrutura para trás.
+]
+
+=== 21.2 Avaliação em origem rolante
+<avaliação-em-origem-rolante>
+Uma única divisão treino/teste dá uma estimativa de erro com variância enorme. A #strong[origem rolante] (_rolling origin_) repete o exercício deslocando o
+corte: ajusta-se até $t$, prevê-se $t+1, dots, t+12$, avança-se um ano e repete-se. Na simulação acima, os MAE do SARIMA(1,0,0)(1,0,0,12) em três janelas
+consecutivas foram 0,205, 0,124 e 0,258, uma dispersão de mais de 2 vezes entre a melhor e a pior janela. Reporte a #strong[média e a dispersão] dos erros,
+não o resultado de uma janela escolhida.
+
+#atencao[
+  Nunca escolha o modelo olhando o erro no conjunto de teste e depois relate esse mesmo erro como desempenho esperado: o teste passa a fazer parte do
+  ajuste. Selecione por AIC ou validação cruzada no treino e use o teste uma única vez, no fim.
+]
+
+#resumo[
+  Fluxo do projeto: (i) baixe e inspecione a série; (ii) calcule o baseline ingênuo sazonal; (iii) ajuste candidatos e compare por AIC no treino;
+  (iv) cheque resíduos (Ljung-Box, correlograma); (v) avalie fora da amostra em origem rolante; (vi) reporte MAE médio, dispersão e intervalo de previsão.
+]
+
+
 == Capítulo 22 --- Projeto Final: Estrutura de TCC
 <capítulo-22-projeto-final-estrutura-de-tcc>
 ```
@@ -2651,6 +2768,52 @@ meu_tcc/
 ├── environment.yml     # Ambiente replicável
 └── README.md
 ```
+
+=== 22.1 Do script ao trabalho replicável
+<do-script-ao-trabalho-replicável>
+A estrutura de pastas só funciona se cada etapa for #strong[idempotente] (rodar de novo dá o mesmo resultado) e se os dados brutos nunca forem editados à mão.
+Três hábitos garantem isso: (1) #strong[semente fixa] em toda simulação (`np.random.default_rng(42)`); (2) #strong[caminhos relativos] à raiz do projeto, via `pathlib.Path`;
+(3) um script `run_all.py` que executa as etapas em ordem, para que o orientador reproduza tudo com um comando.
+
+```python
+# run_all.py
+import subprocess, sys
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent
+ETAPAS = ["01_baixar.py", "02_limpeza.py", "03_descritiva.py", "04_modelos.py", "05_graficos.py"]
+
+for etapa in ETAPAS:
+    print(f"==> {etapa}")
+    r = subprocess.run([sys.executable, str(RAIZ / "scripts" / etapa)], cwd=RAIZ)
+    if r.returncode != 0:
+        sys.exit(f"Falhou em {etapa}")
+```
+
+=== 22.2 Roteiro e checklist
+<roteiro-e-checklist>
+#table(
+  columns: (auto, 1fr),
+  [*Seção*], [*Pergunta que ela responde*],
+  [Introdução], [Qual é a pergunta e por que ela importa para a economia brasileira?],
+  [Revisão de literatura], [O que já se sabe e onde está a lacuna?],
+  [Dados], [Fonte, período, unidade, tratamento de _outliers_ e dados faltantes.],
+  [Metodologia], [Modelo, hipóteses de identificação e testes de diagnóstico.],
+  [Resultados], [Tabelas e gráficos, com intervalo de confiança e não só o ponto estimado.],
+  [Robustez], [O resultado sobrevive a outra amostra, outra especificação, erros robustos?],
+  [Conclusão], [Resposta à pergunta, limitações e próximos passos.],
+)
+
+#atencao[
+  Correlação e previsão não são causalidade. Se o trabalho afirma que $X$ #emph[causa] $Y$, explique a estratégia de identificação (variável instrumental,
+  diferenças em diferenças, descontinuidade) ou reescreva a conclusão como associação. Bancas de economia perguntam isso primeiro.
+]
+
+#resumo[
+  Um TCC replicável tem: dados brutos intocados, scripts numerados, semente fixa, ambiente declarado (`environment.yml`) e um `README.md` com o comando que reproduz
+  todas as tabelas e figuras.
+]
+
 
 #exemplo("laboratório de projeto: decompondo a Selic implícita da regra de Taylor com dados reais")[
   A regra do repositório é $i^* = r^* + pi + "0,5" (pi - pi^*)$: juro neutro mais compensação da inflação mais reação ao desvio da meta. O
