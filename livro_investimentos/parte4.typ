@@ -186,48 +186,133 @@ Dívida infinita não é ótima: ela aumenta os custos esperados de dificuldades
 
 == Capítulo 13 --- Contratos a termo, futuros e swaps
 
-=== 13.1 Derivativos e suas funções
+=== 13.1 Derivativos: funções e instrumentos lineares
 
-Um derivativo é um contrato cujo valor deriva de outro ativo ou variável (o #emph[ativo subjacente]). Servem a três funções: #strong[proteção] (#emph[hedge]), #strong[especulação] e #strong[arbitragem].
-Contratos a termo são bilaterais e feitos sob medida; contratos futuros são padronizados, negociados em bolsa, com contraparte central e ajuste diário de margens.
+Um derivativo é um contrato cujo valor deriva de outro ativo ou variável (o #emph[ativo subjacente]): ação, índice, taxa de juros, câmbio, mercadoria, evento de crédito. Os derivativos servem a três funções: #strong[proteção] (#emph[hedge]), #strong[especulação] e #strong[arbitragem]. Dividem-se em #emph[lineares] (a termo, futuros e swaps), cujo payoff é linear no subjacente, e #emph[não lineares] (opções, Capítulo 14).
+
+#definicao("contrato a termo")[
+  Acordo entre duas partes para comprar ou vender um ativo, em data futura $T$, a um preço $F$ fixado hoje (o #emph[preço a termo]). Não há desembolso inicial. No vencimento, o comprador (posição #emph[longa]) recebe $S_T - F$ por unidade, e o vendedor (#emph[curta]), $F - S_T$.
+]
+
+#strong[Termo versus futuro.] O contrato futuro é a versão #emph[padronizada] e negociada em bolsa do contrato a termo, com três diferenças relevantes:
+
+#table(
+  columns: (auto, 1fr, 1fr),
+  table.header([], [Termo], [Futuro]),
+  [Negociação], [Balcão; sob medida.], [Bolsa; contratos padronizados em tamanho, qualidade e vencimento.],
+  [Risco de contraparte], [Bilateral; depende do crédito da contraparte.], [Contraparte central; garantias e ajuste diário (Capítulo 18).],
+  [Liquidação financeira], [Uma vez, no vencimento.], [Todos os dias (#emph[marcação a mercado], ajuste diário).],
+  [Liquidez e saída], [Difícil sair antes do vencimento.], [Fácil: basta fazer a operação inversa.],
+)
+
+#strong[Ajuste diário.] Ao fim de cada dia, a posição é marcada ao preço de ajuste, e a variação do dia é paga em dinheiro: quem ganhou recebe, quem perdeu paga. O contrato futuro funciona, assim, como uma série de contratos de um dia. Há #strong[margem inicial] (garantia para abrir a posição) e, em muitos sistemas, #strong[margem de manutenção]; se a garantia cai abaixo do mínimo, a chamada de margem exige novo depósito.
+
+#mercado[
+  Na B3, o contrato futuro de dólar comercial (DOL) tem tamanho de US\$ 50.000, cotação em reais por US\$ 1.000 e vencimento no primeiro dia útil do mês do contrato; o mini-contrato de dólar (WDO) tem 20% do tamanho (US\$ 10.000). O ajuste diário é a variação do preço multiplicada pelo número de unidades de US\$ 1.000: se o preço de ajuste vai de R\$ 5.000,00 para R\$ 5.040,00 (por US\$ 1.000), uma posição comprada em um DOL ganha $40 times 50 = $ R\$ 2.000, e em um WDO, $40 times 10 = $ R\$ 400. O contrato futuro de DI de um dia (DI1) negocia a taxa do CDI até o vencimento (Capítulo 6), e há futuros de índice de ações, de câmbio e de mercadorias agrícolas. Regras de último dia de negociação e de vencimento são ajustadas por comunicados da B3: consulte as especificações vigentes.
+]
 
 === 13.2 Preço a termo e custo de carregamento
 
-Sob ausência de arbitragem, o preço futuro de um ativo que não gera rendimento e que pode ser guardado sem custo, com vencimento em $T$ anos e taxa livre de risco $r$ (contínua), é
-$ F_0 = S_0 e^(r T). $
-Se o ativo paga rendimento contínuo $q$ (dividendos, #emph[carry]) e tem custo de armazenagem $u$, vale $F_0 = S_0 e^((r - q + u) T)$.
-
-#proposicao("argumento de arbitragem")[
-  Se $F_0 > S_0 e^(r T)$, compra-se o ativo a vista financiado a taxa $r$ e vende-se o futuro, travando lucro sem risco. Se $F_0 < S_0 e^(r T)$, faz-se a operação inversa. Em equilíbrio, vale a relação acima.
+#proposicao("preço a termo de um ativo sem rendimento")[
+  Para um ativo que pode ser comprado e guardado sem custo nem rendimento, a taxa livre de risco contínua $r$ e o prazo $T$ (em anos),
+  $ F_0 = S_0 e^(r T). $
+  Em capitalização discreta, $F_0 = S_0 (1 + r)^T$.
 ]
 
-#exemplo("futuro de um ativo")[
-  $S_0 = 100$, $r = "10%"$ a.a. em capitalização composta, $T = "0,5"$. $F_0 = 100 times ("1,10")^("0,5") approx "104,88"$. Se o futuro estiver sendo negociado a 106, vende-se o futuro e compra-se o ativo financiado;
-  ao vencimento obtém-se $106 - "104,88" = "1,12"$ por unidade sem risco.
+#strong[Demonstração por arbitragem.] Suponha $F_0 > S_0 e^(r T)$. Hoje: tomar emprestado $S_0$ à taxa $r$, comprar o ativo e vender o contrato a termo a $F_0$. No vencimento: entregar o ativo e receber $F_0$, pagar a dívida $S_0 e^(r T)$: lucro sem risco de $F_0 - S_0 e^(r T) > 0$, sem desembolso inicial (#emph[cash-and-carry]). Se $F_0 < S_0 e^(r T)$: vender o ativo a descoberto, aplicar o produto a $r$ e comprar o termo (#emph[reverse cash-and-carry]), com lucro de $S_0 e^(r T) - F_0$. A ausência de arbitragem impõe a igualdade. $square$
+
+#strong[Rendimentos e custos.] Se o ativo paga rendimento contínuo $q$ (dividendos, #emph[carry]) e tem custo de armazenagem $u$,
+$ F_0 = S_0 e^((r - q + u) T). $
+Para mercadorias há ainda o #emph[rendimento de conveniência] $y$ (o benefício de ter o bem físico à mão): $F_0 = S_0 e^((r + u - y) T)$.
+
+#exemplo("futuro de índice de ações (valores hipotéticos)")[
+  Índice a 130.000 pontos, juro de 13,75% ao ano, rendimento de dividendos de 5% ao ano e prazo de 3 meses: $F_0 = 130.000 times ("1,1375" / "1,05")^("0,25") = 132.628$ pontos. A diferença para o à vista (2.628 pontos, ou 2,0%) é o custo de carregamento líquido: o juro que se deixa de ganhar menos os dividendos que se recebem.
 ]
+
+#exemplo("mercadoria com armazenagem e rendimento de conveniência")[
+  $S_0 = 100$, $r = "10%"$, armazenagem $u = "2%"$ e rendimento de conveniência $y = "5%"$, prazo de 1 ano (taxas contínuas): $F_0 = 100 e^("0,10" + "0,02" - "0,05") = "107,25"$.
+]
+
+#strong[Contango e backwardation.] A curva de preços futuros é #emph[normal] (em #strong[contango]) quando $F > S$, o que ocorre se o custo de carregamento supera o rendimento de conveniência; é #emph[invertida] (em #strong[backwardation]) quando $F < S$, em geral por escassez imediata do bem. Pela teoria da armazenagem (Kaldor, Working), o rendimento de conveniência é maior quando os estoques são baixos. Pela teoria de Keynes (#emph[normal backwardation]), os especuladores recebem um prêmio por carregar o risco de preços que os produtores querem se livrar, de modo que o preço futuro seria menor que o preço à vista esperado.
+
+#strong[Termos de juros e de câmbio.] O preço a termo de uma taxa de juros é a taxa forward do Capítulo 6, $f_(n-1,n) = d_(n-1) / d_n - 1$. O câmbio a termo é determinado pela paridade coberta: $F = S (1 + i) / (1 + i^*)$ (Capítulo 3). Essas relações, embora aplicáveis a ativos financeiros, valem sob ausência de arbitragem e podem ser violadas na prática por custos e restrições (por exemplo, limites de balanço de bancos, restrições à venda a descoberto).
+
+#strong[Futuros versus termo.] Com taxas de juros constantes ou determinísticas, os preços futuros e a termo coincidem. Com taxas estocásticas, o ajuste diário introduz um efeito de convexidade (Cox, Ingersoll e Ross, 1981): se o preço do ativo e as taxas de juros são positivamente correlacionados, o ganho diário é reinvestido a taxas maiores, e o futuro vale um pouco mais que o termo. No Brasil, o ajuste diário dos contratos de DI é corrigido pela própria taxa do dia, o que preserva a equivalência do contrato com um termo de taxa (consulte a especificação).
 
 === 13.3 Hedge
 
-Um exportador que receberá dólares em 3 meses pode vender dólar futuro para travar a taxa de câmbio. O #strong[risco de base] surge quando o ativo ou o vencimento do hedge não coincide com o do contrato.
-A razão de hedge de variância mínima é $h^* = rho sigma_S / sigma_F$, em que $rho$ é a correlação entre variações do preço a vista e do futuro, e $sigma_S$, $sigma_F$ as volatilidades respectivas.
+#strong[Hedge de venda e de compra.] Quem tem a receber um ativo ou uma moeda no futuro (um exportador) protege-se #emph[vendendo] futuros (hedge curto); quem tem a pagar (um importador, um devedor em dólar) protege-se #emph[comprando] (hedge longo). Um hedge perfeito elimina o risco, mas também o ganho favorável. O #strong[risco de base] é a diferença entre o preço à vista do que se protege e o preço futuro usado, que pode variar mesmo com o hedge: ocorre quando o ativo, a data ou o local do hedge não coincidem com os do contrato.
+
+#proposicao("razão de hedge de variância mínima")[
+  Ao proteger a variação $Delta S$ do preço à vista com $h$ unidades de futuros, cuja variação é $Delta F$, a variância do resultado $Delta S - h Delta F$ é mínima para
+  $ h^* = (rho sigma_S) / sigma_F = "Cov"(Delta S, Delta F) / "Var"(Delta F), $
+  em que $rho$ é a correlação entre $Delta S$ e $Delta F$. A fração da variância eliminada é $rho^2$ (a efetividade do hedge).
+]
+
+#strong[Demonstração.] $"Var"(Delta S - h Delta F) = sigma_S^2 + h^2 sigma_F^2 - 2 h rho sigma_S sigma_F$. Derivando em $h$ e igualando a zero: $2 h sigma_F^2 - 2 rho sigma_S sigma_F = 0$. A variância mínima é $sigma_S^2 (1 - rho^2)$. $square$
+
+#exemplo("hedge de um exportador com DOL")[
+  Um exportador receberá US\$ 2.000.000 em 3 meses. A volatilidade da variação do câmbio à vista é de 4,0% e a do futuro, 4,1%, com correlação de 0,95. $h^* = "0,95" times "4,0" / "4,1" = "0,927"$. O número de contratos DOL é $2.000.000 times "0,927" / 50.000 approx 37$ posições vendidas. A fração da variância eliminada é $"0,95"^2 = "90,3%"$, e o risco residual é $"4,0%" times sqrt(1 - "0,9025") = "1,25%"$ da exposição. O hedge reduz o risco, mas não o zera.
+]
+
+#strong[Hedge de carteira de ações com futuro de índice.] O número de contratos é $N = beta V_p / V_F$, em que $V_p$ é o valor da carteira, $beta$ o seu beta em relação ao índice e $V_F$ o valor de um contrato. Para uma carteira de R\$ 10 milhões com $beta = "1,2"$ e contrato de R\$ 130.000 (valor hipotético), $N = "1,2" times 10.000.000 / 130.000 approx 92$ contratos vendidos.
+
+#strong[Hedge de juros com DI1.] O risco de um título ou carteira é medido pelo DV01 (Capítulo 5). Para um DI1 com PU $= 100.000 / (1 + i)^n$, $n$ em anos, o DV01 do contrato é $n times "PU" / (1 + i) times "0,0001"$. Para $i = "13%"$ e $n = 2$: $"PU" = 78."314,67"$ e $"DV01" = "13,86"$ reais por contrato. Uma carteira com DV01 de R\$ 5.000 é protegida com $5.000 / "13,86" approx 361$ contratos. O hedge protege contra deslocamentos paralelos; exposições a inclinação e curvatura exigem contratos de vértices diferentes (key rate durations, Capítulo 6).
 
 === 13.4 Swaps
 
-Um #strong[swap] troca fluxos de caixa de dois indexadores sobre um valor nocional. Um swap #emph[DI × pré] troca o CDI acumulado por uma taxa prefixada: quem recebe pré e paga CDI
-se beneficia da queda dos juros e quem faz o inverso protege-se da alta. O valor de um swap é a diferença entre os valores presentes das duas pernas; no início, a taxa fixa é escolhida de modo que o valor seja zero.
+Um #strong[swap] é um acordo para trocar fluxos de caixa, em datas futuras, calculados sobre um valor #emph[nocional] (que, em geral, não é trocado). Um #strong[swap de juros] plain vanilla troca uma taxa fixa por uma flutuante. Um swap pode ser visto como uma carteira de contratos a termo, uma por data de troca, ou como a diferença entre dois títulos: o pagador da taxa fixa está #emph[vendido] em um título de taxa fixa e #emph[comprado] em um título de taxa flutuante.
+
+#strong[Valor e taxa do swap.] O título de taxa flutuante vale o valor de face nas datas de reajuste. Assim, no início, o valor do swap é zero se a taxa fixa $s$ é tal que o título de taxa fixa vale a face: $s$ é a #emph[taxa de título ao par] do Capítulo 6,
+$ s = (1 - d_N) / (sum_(i=1)^N d_i), $
+em que $d_i$ são os fatores de desconto da curva. Com a curva hipotética do Capítulo 6, a taxa do swap de 3 anos é 11,41% e a de 5 anos, 11,85%.
+
+#exemplo("reavaliação de um swap")[
+  Um swap de 3 anos, nocional de R\$ 1.000.000, em que se paga 11,41% fixo e se recebe a taxa flutuante. Após 1 ano, restam 2 anos, e a taxa de swap de 2 anos passa a ser 12,50% (hipotético). O valor do swap para o pagador de taxa fixa é a diferença entre a nova taxa e a contratada, vezes o fator de anuidade: $("12,50%" - "11,41%") times (1 / "1,125" + 1 / "1,125"^2) times 1.000.000 = "0,0109" times "1,679" times 1.000.000 approx$ R\$ 18.300. Quem paga fixo ganha com a alta dos juros, como quem vendeu um título.
+]
+
+#strong[Swaps no Brasil.] O #strong[swap DI × pré] troca o CDI acumulado por uma taxa prefixada: quem recebe pré e paga CDI ganha com a queda dos juros. O #strong[swap DI × dólar] (ou cambial) troca a variação cambial mais um cupom por uma taxa em CDI, e é o instrumento clássico de empresas com dívida em dólar. O Banco Central usa swaps cambiais, que replicam a variação cambial sem entrega de moeda, como instrumento de atuação no mercado de câmbio (Capítulo 3). O #strong[swap DI × IPCA] troca inflação por CDI. Os swaps são registrados em câmaras de compensação, e a margem e o ajuste dependem do tipo de contrato.
+
+#exemplo("transformando dívida em dólar em dívida em reais")[
+  Uma empresa tem dívida de US\$ 10 milhões, a US\$ 1 = R\$ 5,00 (R\$ 50 milhões), com juros de 6% ao ano em dólares. Contrata um swap em que #emph[recebe] a variação cambial mais 6% e #emph[paga] 105% do CDI sobre R\$ 50 milhões. Após um ano, o dólar subiu 8% e o CDI é de 14%. O custo da dívida em reais é $("1,08" times "1,06" - 1) = "14,48%"$ de R\$ 50 milhões, ou R\$ 7,24 milhões; o swap compensa esse custo ao receber R\$ 7,24 milhões e paga $"1,05" times "14%" = "14,70%"$, ou R\$ 7,35 milhões. O custo líquido da empresa, nesse ano, é de 105% do CDI, independentemente do câmbio. A empresa trocou risco cambial por risco de juros em reais.
+]
+
+#strong[Outros swaps.] Swaps de moedas (#emph[cross-currency]) trocam principal e juros em moedas distintas; swaps de mercadorias fixam o preço de insumos; #emph[total return swaps] transferem o retorno total de um ativo contra uma taxa; e o #emph[credit default swap] (Capítulo 7) transfere risco de crédito. #strong[Risco de contraparte] em swaps bilaterais: o valor de mercado do swap pode se tornar positivo para uma parte, que passa a ter exposição ao crédito da outra. Mitiga-se com garantias, acordos de compensação (#emph[netting]) e câmaras de compensação.
+
+=== 13.5 Alavancagem e margem
+
+Futuros exigem apenas uma fração do valor nocional como garantia, e por isso são #strong[alavancados]. Considere um DOL de nocional de US\$ 50.000 a R\$ 5,00, isto é, R\$ 250.000, e suponha margem inicial de R\$ 15.000 (valor hipotético, 6%). A alavancagem é $250.000 / 15.000 approx "16,7"$ vezes. Uma variação cambial de 3% altera o valor da posição em R\$ 7.500, ou 50% da margem. Uma queda de 6% do câmbio, contra a posição comprada, consome toda a margem inicial. Por isso, as chamadas de margem são frequentes em mercados voláteis, e a #emph[liquidez de financiamento] (capacidade de repor garantias) é parte central do risco.
+
+#strong[Rolagem e retorno de futuros.] Posições longas em futuros de mercadorias precisam ser #emph[roladas] (vende-se o contrato próximo e compra-se o seguinte). Em contango, a rolagem tem custo (compra-se mais caro do que se vende); em backwardation, tem ganho. O retorno de uma posição em futuros decompõe-se em retorno do preço à vista, #emph[roll yield] e o retorno do colateral aplicado.
+
+=== 13.6 Riscos e lições de episódios
+
+Os derivativos permitem transferir e dimensionar risco, mas expõem a riscos próprios: de #emph[alavancagem] (perdas proporcionais ao nocional), de #emph[liquidez de financiamento] (chamadas de margem), de #emph[base] e de #emph[modelo], de #emph[contraparte] e operacional.
+
+- *Metallgesellschaft (1993)*: a subsidiária americana vendia contratos de longo prazo de petróleo a preço fixo e se protegia com futuros de curto prazo, rolando-os. Quando o petróleo caiu e a curva entrou em contango, os ajustes diários drenaram caixa antes de as receitas dos contratos de longo prazo chegarem, e a posição foi liquidada com perdas da ordem de 1 bilhão de dólares. O hedge estava economicamente justificado, mas o #emph[descasamento de liquidez] o destruiu.
+- *Orange County (1994)*: um fundo municipal alavancou uma carteira em títulos estruturados, apostando na estabilidade dos juros; a alta dos juros levou a perdas de cerca de 1,7 bilhão de dólares.
+- *Sadia e Aracruz (2008)*: empresas exportadoras brasileiras tiveram perdas de bilhões de reais com derivativos cambiais exóticos (como contratos de dólar a termo com alavancagem assimétrica), nos quais vendiam proteção cambial em troca de ganhos pequenos enquanto o real se valorizava. Com a desvalorização abrupta do real no fim de 2008, as perdas foram desproporcionais. A lição: um derivativo de proteção que embute venda de opções vira especulação.
+- *Barings (1995)*, discutido no Capítulo 18, ilustra a falha de segregação de funções.
 
 #atencao[
-  Derivativos alavancam: o ganho e a perda são proporcionais ao nocional, e não ao capital investido em margem. O risco principal não é o instrumento, e sim a posição sem controle de limites.
+  Derivativos alavancam: o ganho ou a perda é proporcional ao nocional, e não ao capital investido em garantia. O risco principal não está no instrumento, mas na posição sem controle de limites, de liquidez e de objetivo. Distinga, sempre, a posição que reduz uma exposição existente da que cria uma nova.
 ]
 
 #resumo[
-  O preço a termo decorre do custo de carregamento por arbitragem. Futuros são padronizados e liquidados diariamente; swaps trocam indexadores. O hedge reduz risco, mas sobra o risco de base.
+  Termo e futuro fixam hoje o preço de uma transação futura; o futuro é padronizado, tem ajuste diário e contraparte central. O preço a termo decorre do custo de carregamento por arbitragem (cash-and-carry), com rendimentos, armazenagem e rendimento de conveniência. O hedge de variância mínima usa $h^* = rho sigma_S / sigma_F$, e o risco de base permanece; o DV01 dimensiona o hedge de juros com DI1. O swap de juros tem taxa fixa igual à taxa de título ao par da curva, e vale a diferença entre taxas, vezes a anuidade; swaps no Brasil (DI × pré, DI × dólar, DI × IPCA) transformam exposições. Alavancagem e chamadas de margem tornam a liquidez de financiamento um risco central, como mostram Metallgesellschaft e Sadia e Aracruz.
 ]
 
 #exercicios[
-  + Calcule o preço futuro de um ativo a vista de R\$ 50, $r = "12%"$ a.a. (composta), por 1 ano e sem rendimento. Resposta: R\$ 56,00.
-  + Se $rho = "0,9"$, $sigma_S = "20%"$ e $sigma_F = "18%"$, qual a razão de hedge de variância mínima? Resposta: 1,0.
-  + Descreva a posição em swap DI × pré de quem espera queda dos juros.
+  + Calcule o preço futuro de um ativo à vista de R\$ 50, $r = "12%"$ a.a. (composta), por 1 ano e sem rendimento. Se o futuro negociar a R\$ 58, descreva a arbitragem e o lucro.
+  + Um índice a 120.000 pontos, juro de 14% ao ano, dividendos de 4% ao ano e prazo de 6 meses (composição discreta): calcule o preço a termo.
+  + Calcule o ajuste diário de uma posição comprada em 3 contratos DOL, se o preço de ajuste vai de 5.100,00 para 5.060,00 (por US\$ 1.000).
+  + Se $rho = "0,9"$, $sigma_S = "20%"$ e $sigma_F = "18%"$, calcule a razão de hedge de variância mínima, a efetividade e o risco residual.
+  + Um importador deve pagar US\$ 1.500.000 em 60 dias, com razão de hedge 0,96. Quantos contratos DOL e qual a posição?
+  + Calcule o número de contratos para proteger uma carteira de R\$ 20 milhões, com $beta = "0,9"$, com contratos de R\$ 125.000.
+  + Para um DI1 de 252 dias úteis a 14%, calcule o PU e o DV01 por contrato. Quantos contratos protegem um DV01 de R\$ 3.000?
+  + Com a taxa de swap de 3 anos de 11,41% e uma alta imediata de 1 ponto na curva (a taxa passa a 12,41%), com fator de anuidade de 2,4, calcule o ganho do pagador fixo sobre nocional de R\$ 5.000.000.
+  + No exemplo da dívida em dólar, recalcule o resultado líquido se o dólar tivesse subido 20% e o CDI fosse de 14%.
+  + Explique por que a Metallgesellschaft teve problemas de liquidez, embora o hedge fosse economicamente defensável.
 ]
 
 == Capítulo 14 --- Opções

@@ -4,48 +4,117 @@
 
 == Capítulo 8 --- Retorno, risco e utilidade
 
-=== 8.1 Retornos
+=== 8.1 Retornos: definições e agregação
 
-O retorno simples de um ativo entre $t-1$ e $t$, incluindo rendimentos distribuídos $D_t$, é
+O #strong[retorno simples] de um ativo entre $t-1$ e $t$, incluindo rendimentos distribuídos $D_t$ (dividendos, cupons), é
 $ R_t = (P_t + D_t) / P_(t-1) - 1. $
-O retorno logarítmico é $r_t = ln(1 + R_t)$. Retornos simples agregam-se #emph[entre ativos] de forma linear (o retorno de uma carteira é a média ponderada dos retornos dos ativos),
-enquanto retornos logarítmicos agregam-se #emph[no tempo] por soma. A escolha depende do uso: carteiras em um período usam retorno simples; modelos de séries temporais costumam usar retornos logarítmicos.
+Esse é o retorno #emph[total], que difere da simples variação de preço: uma ação que sobe de 100 para 110 e paga 5 de dividendos rendeu $(110 + 5) / 100 - 1 = "15%"$, e não 10%. O #strong[retorno logarítmico] é $r_t = ln(1 + R_t)$. As duas medidas diferem pouco para variações pequenas, mas divergem nas grandes: um ganho de 50% equivale a $ln "1,5" = +"40,5%"$ e uma perda de 50%, a $ln "0,5" = -"69,3%"$ (retornos logarítmicos são simétricos em torno de zero em termos de fator de capitalização, enquanto os simples não: perder 50% exige ganhar 100% para voltar ao ponto de partida).
 
-=== 8.2 Média, variância e covariância
+#strong[Agregação.] O retorno simples de uma carteira é a média ponderada dos retornos dos ativos, $R_p = sum_i w_i R_i$ (agregação #emph[entre ativos]). O retorno logarítmico soma-se #emph[no tempo]: $r_(0,T) = sum_t r_t$, enquanto o simples multiplica-se: $1 + R_(0,T) = product_t (1 + R_t)$. A escolha depende do uso: carteiras em um período usam retorno simples; modelos de séries temporais usam, em geral, retornos logarítmicos.
 
-Seja $R$ uma variável aleatória de retornos. Seu retorno esperado é $mu = bb(E)[R]$, sua variância é $sigma^2 = "Var"(R) = bb(E)[(R - mu)^2]$ e o desvio-padrão $sigma$, chamado de #strong[volatilidade],
-é a medida padrão de risco total. Para dois ativos,
-$ "Cov"(R_i, R_j) = sigma_(i j) = rho_(i j) sigma_i sigma_j, quad -1 <= rho_(i j) <= 1. $
-A volatilidade anualiza-se, sob hipótese de independência temporal, por $sigma_"anual" = sigma_"dia" sqrt(252)$, e a média por $mu_"anual" = 252 mu_"dia"$ para retornos logarítmicos.
+#strong[Retorno real, em excesso e em moeda.] O retorno #emph[real] desconta a inflação: $(1 + R) / (1 + pi) - 1$. O retorno em #emph[excesso] subtrai a taxa livre de risco: $R - r_f$. O retorno de um ativo estrangeiro para um investidor local compõe-se do retorno local e do câmbio: $(1 + R_"BRL") = (1 + R_"local")(1 + R_"câmbio")$. Uma ação americana que sobe 10% em dólares, com o dólar se valorizando 5% frente ao real, rende $"1,10" times "1,05" - 1 = "15,5%"$ em reais. Em carteiras internacionais, o câmbio é, muitas vezes, parte relevante do risco e do retorno.
 
-=== 8.3 Utilidade esperada e aversão ao risco
+=== 8.2 Distribuição dos retornos: momentos e fatos estilizados
 
-Para formalizar a preferência por retorno e aversão a risco, a teoria da utilidade esperada (von Neumann e Morgenstern) supõe que o agente maximiza $bb(E)[U(W)]$, com $U$ crescente.
-O agente é #strong[avesso ao risco] se $U$ é côncava: $bb(E)[U(W)] < U(bb(E)[W])$ (desigualdade de Jensen). O #strong[equivalente certo] $"EC"$ é o valor certo que gera a mesma utilidade que a loteria,
-e o #strong[prêmio de risco] é $bb(E)[W] - "EC"$.
+Os momentos resumem a distribuição de $R$:
 
-Para pequenas variâncias, o prêmio de risco é aproximadamente $1/2 A sigma_W^2$, em que $A = -U''(W) / U'(W)$ é o coeficiente de aversão absoluta ao risco de Arrow-Pratt.
-Uma função de utilidade comum em finanças é a média-variância,
-$ U = mu_p - 1/2 A sigma_p^2. $
+- *Média* $mu = bb(E)[R]$ e *variância* $sigma^2 = bb(E)[(R - mu)^2]$; a #strong[volatilidade] $sigma$ é a medida padrão de risco total.
+- *Assimetria* $S = bb(E)[(R - mu)^3] / sigma^3$: positiva se há cauda longa à direita (ganhos extremos), negativa se à esquerda.
+- *Curtose* $K = bb(E)[(R - mu)^4] / sigma^4$: a normal tem $K = 3$; $K > 3$ indica caudas mais pesadas (#emph[leptocurtose]).
 
-#exemplo("equivalente certo")[
-  Uma loteria paga R\$ 100 ou R\$ 0 com iguais probabilidades. Um agente com $U(W) = sqrt(W)$ tem utilidade esperada $"0,5" sqrt(100) + "0,5" sqrt(0) = 5$, logo $"EC" = 5^2 = $ R\$ 25.
-  O valor esperado é R\$ 50, e o prêmio de risco é R\$ 25.
+Para dois ativos, $"Cov"(R_i, R_j) = sigma_(i j) = rho_(i j) sigma_i sigma_j$ com $-1 <= rho_(i j) <= 1$. A volatilidade anualiza-se, sob independência temporal, por $sigma_"anual" = sigma_"dia" sqrt(252)$.
+
+#strong[Fatos estilizados dos retornos de ativos financeiros:]
+
++ *Caudas pesadas*: eventos extremos são muito mais frequentes do que na normal. O pior dia da bolsa americana, em 19 de outubro de 1987, com queda de cerca de 20%, seria, com volatilidade diária de 1%, um evento de aproximadamente 20 desvios-padrão, de probabilidade praticamente nula sob a normal.
++ *Agrupamento de volatilidade*: períodos de alta volatilidade se agrupam (Capítulo 15).
++ *Assimetria negativa* em índices de ações e *efeito alavancagem*: quedas de preço elevam a volatilidade futura.
++ *Baixa autocorrelação dos retornos*, mas alta autocorrelação dos retornos absolutos ou ao quadrado.
++ *Gaussianidade agregacional*: em horizontes mais longos (mensais, anuais), a distribuição se aproxima mais da normal, embora o risco de cauda persista.
+
+#strong[Teste de normalidade.] A estatística de Jarque-Bera combina assimetria e curtose: $"JB" = n / 6 (S^2 + (K - 3)^2 / 4) tilde.op chi^2_2$ sob normalidade. Com $n = 250$ dias, $S = -"0,5"$ e $K = 5$: $"JB" = 250 / 6 times ("0,25" + 1) = "52,1"$, muito acima do valor crítico de 5,99 (5% de significância): rejeita-se a normalidade.
+
+#strong[Lognormalidade.] Se os retornos logarítmicos são normais, $r tilde.op N(m, s^2)$, os #emph[preços] são lognormais, e o retorno simples esperado é $bb(E)[1 + R] = e^(m + s^2 slash 2)$. Com $m = "8%"$ e $s = "20%"$, $bb(E)[1 + R] = e^("0,08" + "0,02") = "1,1052"$: o retorno simples esperado, de 10,5%, excede o logarítmico esperado de 8% pela metade da variância (arrasto de volatilidade, Capítulo 16).
+
+=== 8.3 Utilidade esperada
+
+A teoria da utilidade esperada de von Neumann e Morgenstern (1944) mostra que, se as preferências do agente sobre loterias satisfazem quatro axiomas, existe uma função de utilidade $U$ tal que o agente prefere a loteria com maior $bb(E)[U(W)]$:
+
++ *Completude*: para quaisquer loterias A e B, o agente prefere A a B, B a A, ou é indiferente.
++ *Transitividade*: se A é preferida a B e B a C, então A é preferida a C.
++ *Continuidade*: nenhuma loteria é infinitamente melhor ou pior que outra (sempre existe uma combinação de uma loteria melhor e uma pior que iguala uma intermediária).
++ *Independência*: se A é preferida a B, então uma loteria que dá A com probabilidade $p$ e C com $1 - p$ é preferida à que dá B com $p$ e C com $1 - p$, para qualquer C.
+
+#definicao("atitudes perante o risco")[
+  O agente é #strong[avesso ao risco] se $U$ é côncava ($U'' < 0$), pois, pela desigualdade de Jensen, $bb(E)[U(W)] < U(bb(E)[W])$. O #strong[equivalente certo] $"EC"$ é o valor certo que gera a mesma utilidade que a loteria, $U("EC") = bb(E)[U(W)]$, e o #strong[prêmio de risco] é $pi_R = bb(E)[W] - "EC"$.
 ]
 
-=== 8.4 Dominância média-variância
+=== 8.4 Medidas de aversão ao risco
 
-Dadas duas carteiras, A domina B se $mu_A >= mu_B$ e $sigma_A <= sigma_B$, com pelo menos uma desigualdade estrita. O investidor avesso ao risco, sob preferências média-variância,
-só escolhe carteiras #strong[eficientes], isto é, as que não são dominadas.
+Arrow (1965) e Pratt (1964) definem duas medidas:
+$ A(W) = - (U''(W)) / (U'(W)) quad "(aversão absoluta)", quad R(W) = - W (U''(W)) / (U'(W)) quad "(aversão relativa)". $
+Para um risco pequeno $epsilon$ de variância $sigma^2$, o prêmio de risco é aproximadamente
+$ pi_R approx 1/2 A(W) sigma^2. $
+
+#strong[Funções de utilidade usuais.]
+
+#table(
+  columns: (auto, auto, auto, auto),
+  table.header([Classe], [$U(W)$], [Aversão], [Implicação]),
+  [CARA (exponencial)], [$-e^(-a W)$], [$A = a$, constante], [Aversão absoluta constante: o valor monetário de risco aceito não depende da riqueza.],
+  [CRRA (potência)], [$W^(1 - gamma) / (1 - gamma)$; $ln W$ se $gamma = 1$], [$R = gamma$, constante], [Fração da riqueza em risco constante; consistente com carteiras que crescem com a riqueza.],
+  [Quadrática], [$W - b W^2 / 2$], [$A$ crescente em $W$], [Gera preferências média-variância, mas tem saciedade (utilidade decrescente para $W$ alto) e aversão crescente com a riqueza.],
+)
+
+#exemplo("o mesmo risco sob três utilidades")[
+  Loteria 50/50: riqueza de 50 ou 150 (média 100). (i) CRRA com $gamma = 3$: $bb(E)[U] = "0,5" times 50^(-2) / (-2) + "0,5" times 150^(-2) / (-2)$, o que dá $"EC" = "67,08"$ e prêmio de risco de 32,92. A aproximação $1/2 gamma (sigma / W)^2 W = "37,5"$ erra por ser de segunda ordem. (ii) Utilidade logarítmica ($gamma = 1$): $"EC" = sqrt(50 times 150) = "86,60"$, prêmio de 13,40. (iii) CARA com $a = "0,02"$: $"EC" = -(1 / a) ln("0,5" e^(-a 50) + "0,5" e^(-a 150)) = "78,31"$, prêmio de 21,69. Quanto maior a aversão ao risco, maior o prêmio exigido para aceitar a mesma loteria.
+]
+
+#proposicao("média-variância como caso particular")[
+  Se a riqueza final $W tilde.op N(mu, sigma^2)$ e a utilidade é CARA, $U = -e^(-a W)$, então $bb(E)[U] = -exp(-a mu + 1/2 a^2 sigma^2)$ e o equivalente certo é exatamente
+  $ "EC" = mu - 1/2 a sigma^2. $
+]
+
+#strong[Demonstração.] Pela função geradora de momentos da normal, $bb(E)[e^(-a W)] = exp(-a mu + 1/2 a^2 sigma^2)$. O equivalente certo satisfaz $-e^(-a "EC") = -exp(-a mu + 1/2 a^2 sigma^2)$, ou seja, $"EC" = mu - 1/2 a sigma^2$. $square$
+
+Assim, o critério média-variância do Capítulo 9, $U = mu_p - 1/2 A_r sigma_p^2$, é exato sob normalidade e utilidade exponencial, e uma aproximação de segunda ordem em geral (Taylor da utilidade). Fora da normalidade, momentos de ordem superior (assimetria, curtose) também importam: investidores gostam de assimetria positiva e detestam caudas esquerdas pesadas.
+
+=== 8.5 Dominância estocástica
+
+Uma forma de comparar loterias sem especificar $U$ é a #strong[dominância estocástica]:
+
+- *Primeira ordem (FSD)*: A domina B se $F_A(x) <= F_B(x)$ para todo $x$ (a distribuição de A está sempre à direita). Equivale a todo agente com $U' > 0$ preferir A.
+- *Segunda ordem (SSD)*: A domina B se $integral_(-infinity)^x [F_B(t) - F_A(t)] d t >= 0$ para todo $x$. Equivale a todo agente avesso ao risco ($U' > 0$, $U'' < 0$) preferir A. Uma condição suficiente é que B seja uma #emph[dispersão com preservação da média] de A (Rothschild e Stiglitz, 1970).
+
+#exemplo("dispersão com preservação da média")[
+  A paga 50 ou 150 com iguais probabilidades; B paga 40 ou 160, com a mesma média de 100, porém mais dispersa. Todo agente avesso ao risco prefere A, qualquer que seja $U$. Em A, o desvio-padrão é 50; em B, 60. A dominância média-variância concorda aqui, mas é só condição suficiente quando a utilidade não é quadrática nem os retornos são normais.
+]
+
+=== 8.6 Além da utilidade esperada
+
+#strong[Paradoxo de Allais.] Considere as loterias: A: R\$ 1 milhão com certeza; B: 10% de R\$ 5 milhões, 89% de R\$ 1 milhão e 1% de zero; C: 11% de R\$ 1 milhão e 89% de zero; D: 10% de R\$ 5 milhões e 90% de zero. Muita gente prefere A a B e D a C. Normalizando $U(0) = 0$: preferir A a B implica $U(1) > "0,10" U(5) + "0,89" U(1)$, isto é, $"0,11" U(1) > "0,10" U(5)$; preferir D a C implica $"0,10" U(5) > "0,11" U(1)$: as duas preferências são #emph[incompatíveis] com a utilidade esperada. O axioma da independência é violado: a certeza tem um peso especial (#emph[certainty effect]).
+
+#strong[Paradoxo de Ellsberg.] Agentes preferem apostas com probabilidades conhecidas a apostas com probabilidades desconhecidas (#emph[aversão à ambiguidade]), o que é inconsistente com crenças probabilísticas únicas. Essas evidências motivam alternativas, como a teoria do prospecto (Capítulo 11), utilidades dependentes da posição (#emph[rank-dependent]) e preferências robustas à ambiguidade.
+
+=== 8.7 Quão avessos ao risco somos?
+
+Estimativas de aversão relativa ao risco a partir de escolhas de carteira e de experimentos situam-se em geral entre 1 e 5. Em contraste, o #strong[quebra-cabeça do prêmio de risco das ações] (Mehra e Prescott, 1985) mostra que, com utilidade CRRA e dados de consumo agregado, é necessário um $gamma$ muito alto para explicar o prêmio histórico das ações. Em um modelo de consumo, $bb(E)[R] - r_f approx gamma "Cov"(Delta ln C, R)$. Com volatilidade do crescimento do consumo de 2%, volatilidade das ações de 18% e correlação de 0,2 (valores hipotéticos), $"Cov" = "0,02" times "0,18" times "0,2" = "0,00072"$, e um prêmio de 6% exigiria $gamma = "0,06" / "0,00072" approx 83$. Respostas teóricas incluem preferências com formação de hábito, risco de desastres raros, aversão à perda e heterogeneidade de investidores. A lição prática é que o prêmio de risco observado é maior do que o que um investidor moderadamente avesso, com consumo estável, exigiria.
 
 #resumo[
-  Retornos simples agregam-se entre ativos; logarítmicos, no tempo. A volatilidade é a medida de risco total da teoria média-variância. A concavidade da utilidade gera aversão a risco e prêmio de risco.
+  Retornos simples agregam-se entre ativos e logarítmicos no tempo; retornos reais e em moeda compõem-se multiplicativamente. Retornos reais têm caudas pesadas, volatilidade agrupada e assimetria, o que questiona a normalidade (Jarque-Bera). A utilidade esperada, sob os axiomas de von Neumann-Morgenstern, representa preferências; a concavidade gera aversão ao risco, medida por $A(W)$ e $R(W)$; sob normalidade e CARA, o equivalente certo é exatamente $mu - 1/2 a sigma^2$. A dominância estocástica ordena loterias sem especificar $U$. O paradoxo de Allais e o quebra-cabeça do prêmio de risco mostram os limites do modelo-base.
 ]
 
 #exercicios[
-  + Um ativo cai 20% e depois sobe 25%. Qual o retorno acumulado e o retorno logarítmico?
+  + Um ativo cai 20% e depois sobe 25%. Calcule o retorno acumulado, o logarítmico total e o retorno geométrico por período.
+  + Uma ação paga dividendo de 4, e o preço sobe de 80 para 90. Calcule o retorno total e o retorno só de preço.
+  + Um fundo de ações americanas rendeu 8% em dólares, enquanto o dólar caiu 6% frente ao real. Calcule o retorno em reais.
   + Se a volatilidade diária é de 1,2%, qual a volatilidade anual aproximada (252 dias)?
-  + Por que a utilidade logarítmica $U(W) = ln W$ representa aversão ao risco?
+  + Com $n = 500$, $S = -"0,3"$ e $K = "4,2"$, calcule a estatística de Jarque-Bera e conclua sobre a normalidade.
+  + Para retornos logarítmicos $N("0,09"; "0,25"^2)$, calcule o retorno simples esperado $bb(E)[1 + R]$.
+  + Utilidade $U(W) = ln W$ e loteria 50/50 entre 80 e 120. Calcule o equivalente certo e o prêmio de risco.
+  + Mostre que $U(W) = ln W$ tem aversão relativa ao risco constante igual a 1.
+  + Sob CARA com $a = "0,04"$ e riqueza normal com média 100 e desvio 15, calcule o equivalente certo.
+  + Mostre, com as preferências típicas do paradoxo de Allais, que elas violam o axioma da independência.
 ]
 
 == Capítulo 9 --- Teoria moderna de carteiras
@@ -336,46 +405,118 @@ O alfa de um fundo é o intercepto da regressão sobre os fatores relevantes, e 
 
 === 11.1 A hipótese dos mercados eficientes
 
-Fama (1970) define um mercado eficiente como aquele em que os preços refletem plenamente a informação disponível. Distinguem-se três formas:
+Fama (1970) define um mercado #strong[eficiente] como aquele em que os preços refletem plenamente a informação disponível. Distinguem-se três formas, segundo o conjunto de informação:
 
 #table(
-  columns: (auto, 1fr),
-  table.header([Forma], [Conjunto de informação refletido]),
-  [Fraca], [Preços e volumes passados; a análise técnica não produz retornos anormais.],
-  [Semiforte], [Toda informação pública; a análise fundamentalista não produz retornos anormais.],
-  [Forte], [Toda informação, inclusive privada; nem o #emph[insider] ganha de forma consistente.],
+  columns: (auto, 1fr, 1fr),
+  table.header([Forma], [Informação refletida nos preços], [Implicação testável]),
+  [Fraca], [Preços e volumes passados.], [A análise técnica não gera retornos anormais.],
+  [Semiforte], [Toda informação pública.], [A análise fundamentalista não gera retornos anormais; preços reagem rápido a anúncios.],
+  [Forte], [Toda informação, inclusive privada.], [Nem o #emph[insider] ganha de forma consistente.],
 )
 
-A HME é #strong[conjunta] com um modelo de equilíbrio (#emph[joint hypothesis problem]): testar a eficiência exige supor um modelo de retornos esperados, e um alfa pode refletir ineficiência ou um modelo errado.
+#strong[Eficiência e passeio aleatório.] Eficiência não implica que os preços sigam um passeio aleatório. Em geral, ela implica que o retorno esperado ajustado ao risco não pode ser previsto com a informação disponível: $bb(E)[P_(t+1) | Omega_t] = P_t (1 + bb(E)[R_(t+1) | Omega_t])$, em que o retorno esperado pode variar no tempo com o risco. Se o retorno esperado é constante, o preço descontado é uma #emph[martingale] (Samuelson, 1965: "preços corretamente antecipados flutuam aleatoriamente"). O passeio aleatório, com incrementos independentes, é um caso particular.
 
-=== 11.2 Evidências
+#strong[O problema da hipótese conjunta.] Testar a eficiência exige um modelo de retornos esperados (CAPM, Fama-French). Um retorno anormal pode refletir ineficiência ou um modelo mal especificado. Por isso, resultados empíricos devem ser lidos como testes #emph[conjuntos].
 
-Estudos de evento mostram ajuste rápido a anúncios; a maioria dos gestores ativos não supera o índice após custos; mas há anomalias (momento, valor, efeito calendário, #emph[post-earnings announcement drift]). Grossman e Stiglitz (1980)
-argumentam que a eficiência plena é impossível: se os preços refletissem toda a informação, ninguém teria incentivo para pagar por ela.
+=== 11.2 Testes de eficiência
 
-=== 11.3 Finanças comportamentais
+#strong[Forma fraca: previsibilidade.] Os testes usam autocorrelações e a razão de variâncias (Lo e MacKinlay, 1988). Sob passeio aleatório, a variância do retorno em $q$ períodos é $q$ vezes a de um período, de modo que $"VR"(q) = "Var"(r_t (q)) / (q "Var"(r_t)) = 1$. Aproximadamente, $"VR"(q) approx 1 + 2 sum_(k=1)^(q-1) (1 - k / q) rho_k$. Se o desvio diário é de 1% e o de 5 dias é de 2,5%, $"VR"(5) = "0,025"^2 / (5 times "0,01"^2) = "1,25"$: autocorrelações positivas (#emph[momentum] de curto prazo, como em carteiras de ações menos líquidas).
 
-Em contraste com o agente racional, a literatura comportamental documenta desvios sistemáticos. Kahneman e Tversky (1979) propõem a #strong[teoria do prospecto]: agentes avaliam ganhos e perdas em relação a um ponto de referência,
-são avessos a perdas (a dor de perder supera o prazer de ganhar o mesmo valor) e distorcem probabilidades. Vieses frequentes:
+#strong[Estudos de evento (forma semiforte).] Medem a reação de preços a anúncios. O retorno anormal é $"AR"_t = R_t - bb(E)[R_t]$, em que o esperado vem de um modelo (por exemplo, o modelo de mercado, $R_t = alpha + beta R_(M t) + epsilon_t$), e o #strong[retorno anormal acumulado] é $"CAR" = sum_t "AR"_t$. Com erro-padrão diário do retorno anormal de 1,5% e retornos anormais de 1,8%, 1,2% e 1,5% nos três dias do evento, $"CAR" = "4,5%"$, e $t = "4,5" / ("1,5" sqrt(3)) = "1,73"$. Resultados clássicos: o preço reage rapidamente a anúncios de resultados, de dividendos e de fusões, em um dia ou menos nos mercados líquidos (Fama, Fisher, Jensen e Roll, 1969).
 
-- *Excesso de confiança*: negociação excessiva e subestimação de riscos.
-- *Efeito disposição*: tendência a vender vencedores cedo e a manter perdedores por tempo demais.
-- *Ancoragem e viés de confirmação*: apego a valores de referência e a informações que confirmam crenças.
-- *Comportamento de manada*: imitação de outros, que amplifica bolhas e quedas.
+#strong[Anomalias.] Os padrões não explicados pelos modelos usuais incluem:
 
-Os limites à arbitragem (Shleifer e Vishny, 1997) explicam por que preços podem permanecer distantes dos fundamentos: arbitrar é arriscado, exige capital e horizonte, e o preço pode se afastar ainda mais antes de convergir.
+- *Momentum* (Jegadeesh e Titman, 1993): ações vencedoras nos últimos 3 a 12 meses tendem a superar as perdedoras nos meses seguintes.
+- *Reversão de longo prazo* (De Bondt e Thaler, 1985): perdedoras de 3 a 5 anos tendem a superar as vencedoras.
+- *Valor* e *tamanho* (Fama e French, 1992, 1993): ações baratas em relação ao valor contábil, e pequenas, rendem mais.
+- *Deriva pós-anúncio de resultados* (Ball e Brown, 1968; Bernard e Thomas, 1989): o preço continua a se ajustar por meses após surpresas positivas ou negativas de lucro.
+- *Efeitos de calendário* (janeiro, dia da semana), em geral menos robustos.
 
-=== 11.4 Implicações práticas
+#strong[Volatilidade excessiva e previsibilidade dos retornos.] Shiller (1981) argumenta que preços de ações oscilam mais do que seria justificado pelas mudanças nos dividendos futuros (limite de variância). Campbell e Shiller (1988) e a literatura posterior mostram que razões como dividendo/preço e lucro/preço (ajustado ao ciclo) prevêem retornos de longo prazo; Cochrane (2008) interpreta o resultado como #emph[variação no tempo do prêmio de risco], em vez de ineficiência. Na prática, o poder preditivo é baixo no curto prazo e exige amostras longas.
 
-Se o mercado é aproximadamente eficiente, estratégias passivas de baixo custo e diversificadas são a referência razoável. Se há ineficiências, elas são limitadas, instáveis e disputadas. A disciplina de processo (regras de
-rebalanceamento, políticas de investimento escritas) funciona, em parte, como proteção contra vieses.
+#strong[Gestores profissionais.] A evidência indica que o gestor ativo médio não supera o #emph[benchmark] líquido de custos, o que é compatível com mercados razoavelmente eficientes (Capítulo 16). Em mercados emergentes e menos líquidos, os resultados são mistos e dependem do período, da liquidez e dos custos de transação; a eficiência pode ser menor para ativos pouco líquidos, mas a capacidade de explorar ineficiências é limitada por esses mesmos custos.
+
+=== 11.3 Limites à arbitragem
+
+Se os preços se afastam dos fundamentos, arbitradores racionais deveriam corrigi-los. O argumento falha quando arbitrar é arriscado e custoso (Shleifer e Vishny, 1997):
+
+- *Risco fundamental*: não há substitutos perfeitos.
+- *Risco de investidores irracionais (noise trader risk)*: o desvio de preço pode aumentar antes de diminuir (De Long, Shleifer, Summers e Waldmann, 1990).
+- *Custos de implementação*: custos de transação, de empréstimo de ativos e restrições de venda a descoberto.
+- *Risco de financiamento e de horizonte*: arbitradores usam capital de terceiros e são avaliados periodicamente. Se o desvio piora, são forçados a liquidar no pior momento.
+
+#exemplo("por que o arbitrador pode ser forçado a sair")[
+  Um arbitrador com capital de 100 monta uma posição de 500 (alavancagem de 5 vezes) em um desvio de preço de 2% entre dois ativos quase idênticos. Se o desvio aumenta em outros 2% antes de convergir, a perda é $"0,02" times 500 = 10$, isto é, 10% do capital; com chamadas de margem e investidores resgatando, a posição é liquidada exatamente quando o desvio é maior. A convergência esperada não paga o risco de ser liquidado antes dela. Isso explica a persistência de desvios, como a da diferença entre o valor das empresas controladas e controladoras em casos históricos (por exemplo, a 3Com e a Palm em 2000, em que a participação de 3Com na Palm valia mais do que a própria 3Com, implicando valor negativo para o restante da empresa: Lamont e Thaler, 2003).
+]
+
+Grossman e Stiglitz (1980) reforçam o ponto: se os preços refletissem toda a informação, ninguém teria incentivo para pagar por ela, e o mercado não poderia ser eficiente. Em equilíbrio, os mercados são #emph[eficientemente ineficientes] (Pedersen, 2015): a ineficiência é suficiente para remunerar os custos de produção de informação, e não mais.
+
+=== 11.4 Finanças comportamentais: a teoria do prospecto
+
+As finanças comportamentais substituem o agente racional por agentes com psicologia realista. A teoria do prospecto (Kahneman e Tversky, 1979; versão cumulativa, Tversky e Kahneman, 1992) tem quatro elementos:
+
++ *Ponto de referência*: ganhos e perdas são avaliados em relação a um ponto de referência (em geral, o status quo), e não à riqueza total.
++ *Aversão à perda*: a perda pesa mais que o ganho de mesmo tamanho.
++ *Sensibilidade decrescente*: a função de valor é côncava para ganhos e convexa para perdas.
++ *Ponderação de probabilidades*: pequenas probabilidades são superavaliadas e grandes são subavaliadas.
+
+A função de valor estimada é $v(x) = x^alpha$ para $x >= 0$ e $v(x) = -lambda (-x)^beta$ para $x < 0$, com $alpha = beta approx "0,88"$ e $lambda approx "2,25"$. A função de ponderação é $w(p) = p^delta / (p^delta + (1 - p)^delta)^(1/delta)$, com $delta approx "0,61"$ para ganhos.
+
+#exemplo("rejeitando uma aposta favorável")[
+  Com os parâmetros acima, $v(100) = 100^("0,88") = "57,5"$ e $v(-100) = -"2,25" times "57,5" = -"129,5"$. A aposta 50/50 de ganhar 120 ou perder 100 tem valor esperado positivo (+10), mas, na teoria do prospecto (sem ponderação de probabilidades), seu valor é $"0,5" times "67,6" + "0,5" times (-"129,5") = -"31,0" < 0$: o agente rejeita. Para aceitá-la, o ganho teria de ser de cerca de 250 (valor de $-"0,3"$, próximo da indiferença). A ponderação distorce probabilidades: $w("1%") = "5,5%"$ e $w("99%") = "91,2%"$, o que explica a compra simultânea de seguros e de loterias.
+]
+
+#strong[Implicações para investimentos.] A aversão à perda e o ponto de referência explicam o #strong[efeito disposição] (Shefrin e Statman, 1985): investidores vendem vencedores cedo e mantêm perdedores. Odean (1998) mostra que investidores de corretoras americanas realizavam uma proporção maior dos ganhos (cerca de 14,8%) do que das perdas (cerca de 9,8%), o contrário do que sugeriria o planejamento tributário. A aversão à perda também ajuda a explicar o #emph[quebra-cabeça do prêmio de risco] (Benartzi e Thaler, 1995): quem avalia a carteira com frequência vê mais perdas, e exige um prêmio de risco alto (#emph[myopic loss aversion]).
+
+=== 11.5 Vieses de julgamento e comportamento
+
+#table(
+  columns: (auto, 1fr, 1fr),
+  table.header([Viés], [Descrição], [Manifestação nos mercados]),
+  [Excesso de confiança], [Superestimar a precisão da própria informação e capacidade.], [Negociação excessiva: Barber e Odean (2000) encontram que os domicílios que mais negociavam obtiveram retorno anual de cerca de 11,4%, contra 17,9% do mercado.],
+  [Ancoragem], [Apoiar-se em valores de referência irrelevantes.], [Preço de compra como referência para venda; metas arbitrárias de preço.],
+  [Representatividade], [Julgar por semelhança, ignorando a taxa-base.], [Extrapolar tendências recentes; falácia do apostador; crença em mãos quentes.],
+  [Disponibilidade], [Superestimar eventos de fácil lembrança.], [Subestimar riscos raros em calmaria; exagerar após crises.],
+  [Viés de confirmação], [Buscar informação que confirma crenças.], [Gestão de carteira apegada a teses; resistência a reconhecer erros.],
+  [Contabilidade mental], [Separar o dinheiro em "contas" distintas (Thaler).], [Tratar dividendos como "renda" e gastar, preferindo-os ao resgate de cotas de mesmo valor; aposta com o "dinheiro da casa".],
+  [Viés doméstico], [Concentrar a carteira em ativos locais (French e Poterba, 1991).], [Pouca diversificação internacional; concentração no mercado nacional.],
+  [Manada], [Imitar outros.], [Amplifica bolhas e quedas.],
+)
+
+#strong[Sentimento e bolhas.] O sentimento do investidor pode afetar preços quando há limites à arbitragem (Baker e Wurgler, 2006): ações difíceis de avaliar e de arbitrar (pequenas, jovens, sem lucro, de crescimento) são mais sensíveis. O ciclo de uma bolha segue o padrão de Kindleberger e Minsky: deslocamento (inovação), expansão do crédito e do preço, euforia, realização de lucros e pânico. Bolhas são mais fáceis de identificar depois do que durante.
+
+#strong[Modelos comportamentais de preços.] Barberis, Shleifer e Vishny (1998) e Daniel, Hirshleifer e Subrahmanyam (1998) ligam #emph[subreação] a notícias (momentum) e #emph[sobrereação] a sequências de notícias (reversão) a vieses de conservadorismo e de excesso de confiança. Hong e Stein (1999) combinam difusão gradual da informação e extrapolação por agentes de momentum.
+
+=== 11.6 Eficiência racional e comportamental: síntese
+
+A divisão não é estanque. Os fatos documentados admitem três leituras: (i) #strong[risco]: os retornos médios mais altos compensam riscos que o modelo omite (valor como risco de dificuldades financeiras); (ii) #strong[erros de precificação]: vieses e limites à arbitragem explicam desvios; (iii) #strong[acaso e mineração de dados]: parte das anomalias não resiste fora da amostra (Capítulo 10). Lo (2004) propõe a #strong[hipótese dos mercados adaptativos]: a eficiência varia no tempo e entre mercados, conforme as condições competitivas e a evolução dos participantes.
+
+#strong[Implicações práticas.]
+
+- Se o mercado é aproximadamente eficiente, estratégias passivas, diversificadas e de baixo custo são a referência razoável.
+- Se há ineficiências, elas são limitadas, instáveis e disputadas; exigem capacidade de assumir risco e de resistir a períodos de desempenho ruim.
+- #strong[Arquitetura de escolha]: o comportamento dos investidores é sensível ao desenho das opções. Madrian e Shea (2001) mostram que a adesão automática a planos de poupança (a omissão é participar) elevou a participação de cerca de 37% para 86% dos funcionários. Padrões bem escolhidos (#emph[defaults]), poupança automática, rebalanceamento por regras e uma política de investimento escrita (Capítulo 17) ajudam a mitigar vieses.
+- #strong[Disciplina de processo]: listas de verificação, registro das teses de investimento com critérios de saída, revisão independente e limites de perda aumentam a consistência.
+
+#atencao[
+  Conhecer os vieses não garante evitá-los. Eles afetam também profissionais, e o remédio mais eficaz é institucional: regras, processos e incentivos que não dependam de força de vontade.
+]
 
 #resumo[
-  A eficiência de mercado é uma hipótese conjunta e um benchmark útil, não um dogma. Finanças comportamentais documentam vieses e limites à arbitragem; juntas, indicam cautela com a promessa de superar o mercado de modo consistente.
+  A eficiência é uma hipótese conjunta com um modelo de retornos esperados, com três formas. A evidência é mista: reação rápida a anúncios e dificuldade de o gestor médio superar o mercado, mas também anomalias (momentum, valor, deriva pós-anúncio), volatilidade excessiva e previsibilidade de longo prazo, interpretadas por variação no prêmio de risco ou por erros de precificação. Limites à arbitragem (risco de financiamento e de investidores irracionais) permitem a persistência de desvios, e Grossman-Stiglitz mostra que a eficiência plena é impossível. A teoria do prospecto (ponto de referência, aversão à perda, ponderação de probabilidades) e os vieses (excesso de confiança, disposição, ancoragem) explicam comportamentos de investidores. Na prática, convém combinar bom desenho de processos com cautela perante a promessa de superar o mercado.
 ]
 
 #exercicios[
-  + Explique por que um gestor que identifica persistentemente retornos anormais pode ser compatível com a hipótese semiforte, ou não.
+  + Explique por que um mercado pode ser eficiente sem que os preços sigam um passeio aleatório.
+  + A volatilidade diária é 1,2% e a de 10 dias, 4,5%. Calcule a razão de variâncias $"VR"(10)$ e interprete.
+  + Em um estudo de evento, os retornos anormais em 5 dias foram 0,5%, 2,0%, 1,0%, -0,3% e 0,8%, com erro-padrão diário de 1,2%. Calcule o CAR e a estatística $t$.
+  + Calcule $v(150)$ e $v(-150)$ com $alpha = beta = "0,88"$ e $lambda = "2,25"$. A aposta 50/50 entre ganhar 150 e perder 100 é aceita sem ponderação de probabilidades?
+  + Um arbitrador com capital de 200 e alavancagem de 8 vezes enfrenta um aumento do desvio de 1,5% antes da convergência. Qual a perda em relação ao capital?
   + Descreva o efeito disposição e uma regra de processo que o mitigue.
-  + O que diz o paradoxo de Grossman-Stiglitz?
+  + Por que a hipótese conjunta dificulta concluir que uma anomalia indica ineficiência?
+  + O paradoxo de Grossman-Stiglitz implica que mercados são ineficientes? Explique.
+  + Diferencie as explicações de risco e comportamental para o prêmio de valor.
+  + Dê um exemplo de #emph[default] bem desenhado que melhora a poupança de longo prazo e explique por quê.
 ]
+
