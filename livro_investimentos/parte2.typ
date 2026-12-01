@@ -4,56 +4,112 @@
 
 == Capítulo 4 --- Valor do dinheiro no tempo e taxas de juros
 
-=== 4.1 Capitalização e desconto
+=== 4.1 Por que o dinheiro tem valor no tempo
 
-Um real hoje vale mais que um real amanhã por três razões: preferência temporal, risco e inflação. Com capitalização composta a uma taxa efetiva $i$ por período,
-o valor futuro (VF) e o valor presente (VP) de um fluxo único são
-$ "VF" = "VP" (1 + i)^n, quad "VP" = "VF" / (1 + i)^n. $
-Para um conjunto de fluxos $C_1, dots, C_n$, o valor presente é a soma dos fluxos descontados,
-$ "VP" = sum_(t=1)^n C_t / (1 + i)^t. $
+Um real hoje vale mais que um real amanhã por três razões: (i) #strong[preferência temporal] (os agentes preferem consumir cedo), (ii) #strong[risco] (o fluxo futuro é incerto) e (iii) #strong[inflação] (o poder de compra se erode). O juro é o preço desse tempo. O princípio central de toda a matemática financeira é que só se somam, comparam e subtraem valores #emph[na mesma data]: para comparar fluxos em datas distintas, leva-se cada um à mesma data por capitalização (para a frente) ou desconto (para trás), a uma taxa que reflita o risco do fluxo.
 
-#definicao("taxa interna de retorno (TIR)")[
-  A TIR de um fluxo $(C_0, C_1, dots, C_n)$ é a taxa $y$ que anula o valor presente líquido:
-  $ sum_(t=0)^n C_t / (1 + y)^t = 0. $
-  Em geral não há solução fechada e usa-se método numérico. Fluxos com mais de uma troca de sinal podem ter múltiplas TIRs, o que limita seu uso como critério único.
+=== 4.2 Capitalização simples e composta
+
+Na capitalização #strong[simples], os juros incidem sempre sobre o capital inicial: $"VF" = "VP" (1 + i n)$. Na #strong[composta], incidem sobre o saldo acumulado: $"VF" = "VP" (1 + i)^n$. Para $n < 1$ período, os juros simples superam os compostos; para $n > 1$, ocorre o inverso, e a diferença cresce rapidamente. A capitalização composta é o padrão do mercado financeiro (renda fixa, fundos, derivativos), e a simples aparece em convenções específicas (como contas de curto prazo e alguns descontos).
+
+#strong[Desconto.] Há dois conceitos de desconto de um título de valor nominal $N$ com $n$ períodos para vencer:
+
+- *Desconto racional (por dentro)*: o valor presente, $V = N / (1 + i)^n$ (composto) ou $V = N / (1 + i n)$ (simples).
+- *Desconto comercial ou bancário (por fora)*: aplica a taxa de desconto $d$ sobre o valor nominal, $D = N d n$, e $V = N (1 - d n)$.
+
+#exemplo("desconto de uma duplicata")[
+  Duplicata de R\$ 10.000 vencendo em 3 meses, descontada à taxa de desconto comercial de 2% ao mês. $D = 10.000 times "0,02" times 3 = $ R\$ 600; o banco paga $V = $ R\$ 9.400. A taxa #emph[efetiva] de juros dessa operação é $(10.000 / 9.400)^(1/3) - 1 = "2,08%"$ ao mês, maior que os 2% anunciados, porque o desconto incide sobre o valor de face e não sobre o valor efetivamente recebido. Esse é o motivo pelo qual operações de desconto devem ser sempre comparadas por sua taxa efetiva.
 ]
 
-=== 4.2 Equivalência de taxas
+=== 4.3 Equivalência de taxas
 
-Taxas efetivas em períodos distintos são equivalentes quando geram o mesmo fator de capitalização. Se $i_a$ é a taxa anual e $i_m$ a mensal,
+Taxas efetivas em períodos distintos são #strong[equivalentes] quando geram o mesmo fator de capitalização. Se $i_a$ é a taxa anual e $i_m$ a mensal,
 $ (1 + i_a) = (1 + i_m)^12 quad arrow.r.double quad i_m = (1 + i_a)^(1/12) - 1. $
-Taxas #emph[nominais] (por exemplo, "12% ao ano capitalizado mensalmente") devem ser convertidas para efetivas antes de qualquer comparação.
+Taxas #emph[proporcionais] (como 12% ao ano = 1% ao mês) não são equivalentes em regime composto. Taxas #strong[nominais] (por exemplo, "12% ao ano capitalizados mensalmente") são taxas anunciadas em um período e capitalizadas em outro; a taxa efetiva correspondente é $(1 + "0,12" / 12)^12 - 1 = "12,68%"$. A comparação entre produtos exige sempre converter para a #emph[taxa efetiva] na mesma base.
 
-#mercado[
-  O mercado brasileiro de renda fixa usa a convenção de #strong[dias úteis] com base de 252 dias por ano: o fator de capitalização de uma taxa anual $i$ por $d$ dias úteis é
-  $(1 + i)^(d/252)$. Taxas de CDI e do DI futuro seguem essa convenção. Já a caderneta de poupança e muitos contratos bancários usam dias corridos.
+#strong[Taxa contínua.] A capitalização contínua à taxa $r$ gera $"VF" = "VP" e^(r n)$. A taxa contínua equivalente a uma efetiva $i$ é $r = ln(1 + i)$. Retornos contínuos somam-se no tempo, e isso simplifica modelos de tempo contínuo (Capítulo 14).
+
+#strong[Base de contagem.] No mercado brasileiro de renda fixa, a convenção é de #strong[dias úteis], com base de 252 dias por ano: o fator de capitalização de uma taxa anual $i$ por $d$ dias úteis é $(1 + i)^(d slash 252)$. As taxas de CDI e do DI futuro seguem essa convenção, e a de crédito ao consumidor e muitos contratos bancários usam dias corridos (base de 360 ou 365). Planilhas, por padrão, usam 365 dias corridos nas funções de TIR para fluxos com datas (XIRR); aplicar essa função a fluxos em base de dias úteis gera diferenças pequenas, mas sistemáticas.
+
+#exemplo("CDI em fatores diários e mensais")[
+  Com CDI de 14,65% ao ano: o fator diário é $"1,1465"^(1/252) - 1 = "0,0543%"$ ao dia útil; em um mês com 21 dias úteis, o rendimento é $"1,1465"^(21/252) - 1 = "1,146%"$. Um mês com 22 dias úteis rende mais que um com 20. Já a taxa mensal "mensalizada" pela raiz 12, $"1,1465"^(1/12) - 1 = "1,146%"$, só é igual quando o mês tem 21 dias úteis.
 ]
 
-=== 4.3 Perpetuidades e anuidades
+#strong[Taxa real, nominal e aparente.] A taxa #emph[aparente] (nominal) incorpora a inflação; a taxa #emph[real] a exclui, pela relação de Fisher (Capítulo 3). Um erro frequente é comparar uma taxa real com uma aparente, ou descontar fluxos reais a uma taxa nominal.
 
-Uma perpetuidade que paga $C$ por período, a partir do próximo, a uma taxa $i$, vale $C/i$. Uma anuidade de $n$ pagamentos iguais vale
-$ "VP" = C (1 - (1 + i)^(-n)) / i. $
-Essas fórmulas sustentam a precificação de financiamentos e de títulos com cupons constantes, e a ideia de perpetuidade com crescimento reaparece em
-avaliação de ações (Capítulo 12).
+#strong[Custo efetivo total.] O custo de um empréstimo inclui, além dos juros, tarifas, seguros e impostos (como o IOF). O #strong[Custo Efetivo Total] (CET) é a taxa que iguala o valor líquido recebido ao valor presente das prestações, e é a medida adequada para comparar ofertas de crédito.
 
-=== 4.4 Taxas contínuas
+=== 4.4 Valor presente de séries: anuidades e perpetuidades
 
-A capitalização contínua à taxa $r$ gera $"VF" = "VP" e^(r n)$. A taxa contínua equivalente a uma taxa efetiva $i$ é $r = ln(1 + i)$. A vantagem analítica é a aditividade:
-retornos contínuos (logarítmicos) de períodos sucessivos somam-se, o que simplifica modelos de tempo contínuo como o de Black e Scholes (Capítulo 14).
+Uma série de $n$ pagamentos iguais $C$ ao fim de cada período (#emph[postecipada]) tem valor presente
+$ "VP" = C sum_(t=1)^n 1 / (1 + i)^t = C (1 - (1 + i)^(-n)) / i. $
+Se os pagamentos ocorrem no início de cada período (#emph[antecipada]), o valor presente é multiplicado por $(1 + i)$. Para $n arrow.r infinity$ obtém-se a #strong[perpetuidade] $"VP" = C / i$, e, se os fluxos crescem à taxa $g < i$,
+$ "VP" = C_1 / (i - g) quad "(perpetuidade crescente)", quad "VP" = C_1 / (i - g) [1 - ((1 + g) / (1 + i))^n] quad "(anuidade crescente)". $
+Para um fluxo de $n$ pagamentos, o valor futuro é $"VF" = C ((1 + i)^n - 1) / i$. Essas fórmulas sustentam a avaliação de financiamentos, de títulos com cupons e, no caso crescente, da avaliação de ações pelo modelo de Gordon (Capítulo 12).
 
-#exemplo("equivalência e fator em dias úteis")[
-  Uma taxa de 13% a.a. equivale a $("1,13")^(1/12) - 1 approx "1,02%"$ ao mês composto. Um título prefixado que vence em 126 dias úteis, a 13% a.a., tem fator de capitalização
-  $("1,13")^(126/252) approx "1,0630"$. Seu preço unitário de R\$ 1.000 no vencimento vale hoje $1000/"1,0630" approx$ R\$ 940,7.
+#exemplo("prestação de um financiamento")[
+  Valor presente de uma anuidade de R\$ 500 por mês, durante 24 meses, a 1% ao mês: $500 times (1 - "1,01"^(-24)) / "0,01" = $ R\$ 10.621,74. Inversamente, uma dívida de R\$ 20.000 em 24 prestações mensais a 1,5% ao mês exige prestação de $20.000 times "0,015" / (1 - "1,015"^(-24)) = $ R\$ 998,48.
 ]
+
+=== 4.5 Sistemas de amortização
+
+Em um empréstimo, cada prestação é a soma de #strong[juros] sobre o saldo devedor e #strong[amortização] do principal. Os dois sistemas mais usados são:
+
+- *Sistema Price (ou francês)*: prestações #emph[iguais]; os juros são decrescentes e a amortização, crescente. A prestação é $"PMT" = P i / (1 - (1 + i)^(-n))$.
+- *Sistema de Amortização Constante (SAC)*: amortização constante, $P / n$; prestações #emph[decrescentes], pois os juros diminuem com o saldo.
+
+#exemplo("Price versus SAC")[
+  Empréstimo de R\$ 100.000 em 3 prestações anuais a 10% ao ano. #strong[Price]: $"PMT" = 100.000 times "0,10" / (1 - "1,10"^(-3)) = $ R\$ 40.211,48; juros de R\$ 10.000,00; 6.978,85 e 3.655,59; amortizações de R\$ 30.211,48; 33.232,63 e 36.555,89; juros totais R\$ 20.634,44. #strong[SAC]: amortização de R\$ 33.333,33; prestações de R\$ 43.333,33; 40.000,00 e 36.666,67; juros totais de R\$ 20.000,00.
+
+  O SAC tem prestação inicial maior, mas paga menos juros no total, porque amortiza o saldo mais rápido. O Price tem prestação inicial menor, e por isso exige menor renda para a contratação, mas o saldo devedor cai mais devagar nos primeiros períodos.
+]
+
+O #strong[saldo devedor] após $k$ prestações, no Price, é o valor presente das prestações restantes: $S_k = "PMT" times (1 - (1 + i)^(-(n - k))) / i$. Em financiamentos imobiliários no Brasil, SAC e Price são ambos usados, e o contratante deve avaliar a capacidade de pagamento inicial e o custo total.
+
+=== 4.6 Avaliação de investimentos: VPL, TIR e suas armadilhas
+
+#strong[Valor presente líquido (VPL).] Para um projeto com fluxos $C_0, C_1, dots, C_n$ e taxa de desconto $r$ (o custo de oportunidade do capital, ajustado ao risco; Capítulo 12), $"VPL" = sum_(t=0)^n C_t / (1 + r)^t$. A regra de decisão é aceitar projetos de VPL positivo: o VPL mede, em unidades monetárias de hoje, a riqueza criada. É aditivo (o VPL de um conjunto de projetos independentes é a soma dos VPLs) e usa todos os fluxos, o que não vale para métodos alternativos.
+
+#strong[Taxa interna de retorno (TIR).] É a taxa $y$ que anula o VPL. Aceita-se o projeto se $y$ supera o custo de capital. Problemas bem conhecidos:
+
+- *Múltiplas TIRs*: fluxos com mais de uma troca de sinal podem ter várias raízes. O fluxo $(-100, +230, -132)$ tem VPL nulo em 10% e em 20%.
+- *Premissa de reinvestimento*: a TIR supõe que os fluxos intermediários são reinvestidos à própria TIR, o que é irrealista para TIRs altas.
+- *Projetos mutuamente exclusivos*: a TIR pode ordenar mal, por ignorar a escala e o tempo.
+- *Fluxos não convencionais*: financiamentos (entrada primeiro) invertem a regra.
+
+#exemplo("conflito entre VPL e TIR")[
+  Projeto A: fluxos $(-100, 20, 50, 80)$; projeto B: $(-100, 70, 40, 30)$. TIR de A: 18,8%; de B: 22,6%. B é melhor por TIR, mas com taxa de desconto de 8%, $"VPL"_A = "24,89"$ e $"VPL"_B = "22,92"$: A é melhor. As curvas de VPL se cruzam em 10,5% (a taxa de Fisher): abaixo dela, A é preferível; acima, B (a 15%, $"VPL"_A = "7,80"$ e $"VPL"_B = "10,84"$). B devolve o dinheiro mais cedo, o que é mais valioso quando a taxa de desconto é alta. Para projetos exclusivos, vale o VPL.
+]
+
+#strong[TIR modificada (MTIR).] Corrige o problema de reinvestimento: leva os fluxos positivos ao final à taxa de reinvestimento e desconta os negativos à taxa de financiamento. A MTIR é única e mais realista. #strong[#emph[Payback]] (prazo de recuperação do investimento) é simples, mas ignora fluxos após o prazo e, na versão simples, o valor do tempo; deve ser usado só como medida de risco ou de liquidez. O #strong[índice de lucratividade] ($"VP dos fluxos futuros" / "investimento"$) é útil quando há racionamento de capital.
+
+#strong[Projetos com vidas diferentes.] O VPL só é comparável quando os horizontes coincidem. Usa-se o custo anual equivalente (CAE), que transforma o valor presente dos custos em uma anuidade.
+
+#exemplo("custo anual equivalente")[
+  Máquina A: custo de 100, vida de 2 anos, custo operacional de 20 ao ano; máquina B: custo de 150, vida de 4 anos, custo operacional de 10 ao ano. Taxa de 10%. Valor presente dos custos: A $= 100 + 20 times "1,7355" = "134,71"$; B $= 150 + 10 times "3,1699" = "181,70"$. CAE de A $= "134,71" / "1,7355" = "77,62"$; de B $= "181,70" / "3,1699" = "57,32"$. A máquina B é mais barata por ano, embora seu custo total seja maior.
+]
+
+#strong[Consistência com inflação e imposto.] Fluxos nominais descontam-se a taxas nominais; fluxos reais, a taxas reais. O imposto sobre a renda reduz os fluxos, e a depreciação gera escudo fiscal; o VPL deve ser calculado depois do imposto, e o custo de capital também (Capítulo 12).
+
+=== 4.7 Desconto e comportamento
+
+O desconto exponencial, em que o fator por período é constante, implica #emph[consistência temporal]: quem prefere R\$ 110 em 31 dias a R\$ 100 em 30 dias também prefere R\$ 110 amanhã a R\$ 100 hoje. A evidência comportamental mostra #strong[desconto hiperbólico]: as pessoas descontam muito o futuro imediato e pouco o futuro distante (Laibson, 1997, com o modelo $beta$-$delta$), de modo que preferem R\$ 110 em 31 dias a R\$ 100 em 30, mas preferem R\$ 100 hoje a R\$ 110 amanhã. Isso explica a procrastinação da poupança, o uso excessivo de crédito caro de curto prazo e a utilidade de mecanismos de compromisso (como a poupança automática e a previdência), que se alinham com o interesse de longo prazo do poupador (Capítulos 11 e 17).
 
 #resumo[
-  Valor presente e TIR são os instrumentos básicos. Taxas devem ser sempre convertidas a efetivas e à mesma base antes de comparadas; no Brasil, a base de 252 dias úteis rege a renda fixa.
+  O dinheiro tem valor no tempo por preferência temporal, risco e inflação, e só se comparam valores na mesma data. Em regime composto, taxas equivalentes (e não proporcionais) é que se comparam; o desconto por fora oculta uma taxa efetiva maior. A base de 252 dias úteis rege a renda fixa brasileira. Anuidades e perpetuidades sustentam financiamentos e avaliações; Price e SAC distribuem juros e amortização de formas distintas, com custo total menor no SAC. O VPL é a regra de decisão consistente; a TIR pode ter múltiplas raízes, supõe reinvestimento à própria taxa e pode ordenar mal projetos exclusivos. O desconto hiperbólico explica comportamentos inconsistentes.
 ]
 
 #exercicios[
   + Converta 18% a.a. em taxa mensal equivalente e em taxa contínua.
+  + Calcule a taxa efetiva anual de uma taxa nominal de 24% ao ano capitalizada mensalmente.
+  + Uma duplicata de R\$ 20.000 vence em 90 dias e é descontada por fora à taxa de 3% ao mês. Calcule o valor recebido e a taxa efetiva mensal.
   + Um título paga R\$ 1.000 em 2 anos e custa R\$ 800 hoje. Calcule a TIR anual.
-  + Calcule o valor presente de uma anuidade de R\$ 500 por mês, durante 24 meses, a 1% ao mês.
+  + Calcule o valor presente de uma anuidade de R\$ 300 por mês durante 36 meses a 0,8% ao mês e a prestação de um empréstimo de R\$ 50.000 em 48 meses a 1,2% ao mês.
+  + Um empréstimo de R\$ 60.000 é pago em 3 prestações anuais a 12% ao ano pelo Price e pelo SAC. Calcule a primeira prestação em cada sistema e os juros totais.
+  + Calcule o valor presente de uma perpetuidade de R\$ 2.000 anuais a 8% e de uma perpetuidade crescente com primeiro fluxo de R\$ 2.000, $g = "3%"$ e $i = "8%"$.
+  + Projeto com fluxos $(-1.000, 400, 400, 400)$ e taxa de 10%: calcule o VPL e a TIR aproximada. O projeto deve ser aceito?
+  + Mostre que o fluxo $(-100, 230, -132)$ tem VPL nulo em 10% e em 20% e explique por que a TIR não é um critério confiável nesse caso.
+  + Explique por que um desconto comercial de 3% ao mês equivale a uma taxa efetiva superior a 3% ao mês.
 ]
 
 == Capítulo 5 --- Precificação de títulos, duration e convexidade
@@ -309,45 +365,128 @@ Por exemplo, com 14,0% para 126 du e 13,5% para 252 du, $f = "13,00%"$ ao ano pa
 
 == Capítulo 7 --- Risco de crédito e crédito privado
 
-=== 7.1 Componentes da perda esperada
+#atencao[
+  #strong[Data de referência.] Os fatos sobre o mercado de crédito privado brasileiro (volumes, spreads, regras do FGC) refletem fontes secundárias consultadas em dezembro de 2026 e mudam com rapidez. Os modelos e a lógica do capítulo são o conteúdo durável; confirme os dados e as normas nas fontes oficiais.
+]
 
-O risco de crédito é o risco de que o emissor não honre o pagamento. A perda esperada decompõe-se em três parâmetros:
+=== 7.1 Componentes do risco de crédito
+
+O risco de crédito é o risco de perda por inadimplência da contraparte ou por deterioração de sua qualidade de crédito. Em um instrumento de dívida, a perda #emph[esperada] decompõe-se em
 $ "PE" = "PD" times "LGD" times "EAD", $
-em que PD é a probabilidade de inadimplência no horizonte, LGD a perda dado o inadimplemento (1 menos a taxa de recuperação) e EAD a exposição no momento do inadimplemento.
+em que:
+
+- $"PD"$ é a #strong[probabilidade de inadimplência] no horizonte (em geral, um ano);
+- $"LGD"$ é a #strong[perda dado o inadimplemento] ($1 - R$, em que $R$ é a taxa de recuperação);
+- $"EAD"$ é a #strong[exposição no momento do inadimplemento] (para derivativos e linhas de crédito, é incerta e depende de uso e de valor de mercado).
+
+Há ainda o #strong[prazo] (maturidade), pois a probabilidade acumulada cresce com ele. A inadimplência é definida por um critério objetivo: em bancos, atraso superior a 90 dias; em títulos, falha no pagamento de principal ou juros (ou, ainda, reestruturação, recuperação judicial ou falência).
 
 #exemplo("perda esperada")[
-  Debênture de R\$ 1.000.000, PD de 2% ao ano e recuperação de 40% (LGD = 60%): $"PE" = "0,02" times "0,60" times 1.000.000 = $ R\$ 12.000 por ano, ou 1,2% da exposição.
+  Debênture de R\$ 1.000.000, PD de 2% ao ano e recuperação de 40% (LGD de 60%): $"PE" = "0,02" times "0,60" times 1.000.000 = $ R\$ 12.000 por ano, ou 1,2% da exposição.
 ]
 
-=== 7.2 Spread de crédito
+#strong[Perda esperada e inesperada.] A perda esperada é um custo previsível e deve ser coberta por #emph[provisões] e #emph[preços] (spreads). A #strong[perda inesperada] (UL) é a variabilidade em torno da esperada, e o #strong[capital econômico] é o colchão para cobrir perdas extremas, a um nível de confiança elevado. Em carteiras de crédito, a distribuição de perdas é #emph[assimétrica] e de #emph[cauda longa]: muitos anos de perdas pequenas, e poucos de perdas severas, quando os defaults se concentram porque dependem de um fator comum (o ciclo econômico).
 
-O #strong[spread de crédito] é a diferença entre a taxa de um título com risco de crédito e a de um título livre de risco de mesmo prazo. Em uma aproximação simples, com perda dada pela PD e LGD, o spread
-pode ser lido como $s approx "PD" times "LGD" + "prêmio de risco e liquidez"$. A parcela de prêmio compensa a incerteza sobre a perda, a baixa liquidez e a correlação com ciclos de crise,
-razão pela qual o spread observado costuma superar a perda esperada.
+=== 7.2 Correlação, concentração e a carteira de crédito
 
-=== 7.3 Ratings e modelos
+#strong[Correlação de inadimplência.] Sob independência, a probabilidade de que dois devedores quebrem juntos é $"PD"_1 "PD"_2$. Com correlação de inadimplência $rho_D$, a probabilidade conjunta é
+$ P(D_1 inter D_2) = "PD"_1 "PD"_2 + rho_D sqrt("PD"_1 (1 - "PD"_1) "PD"_2 (1 - "PD"_2)). $
+Para dois devedores com PD de 2% e $rho_D = "0,1"$, a probabilidade conjunta é $"0,0004" + "0,1" times "0,02" times "0,98" = "0,00236"$: 5,9 vezes a probabilidade sob independência. Pequenas correlações são suficientes para multiplicar a probabilidade de perdas simultâneas.
 
-Agências de classificação de risco atribuem notas que sintetizam a capacidade de pagamento. O grau de investimento e o grau especulativo dividem as notas em dois blocos. Modelos
-estruturais (Merton, 1974) tratam o capital próprio como uma opção de compra sobre os ativos da firma, o que conecta risco de crédito a opções; modelos de forma reduzida modelam o
-inadimplemento como evento de intensidade estocástica.
+#strong[O modelo de fator único (Vasicek).] Cada devedor tem um valor de ativos $A_i = sqrt(rho) Z + sqrt(1 - rho) epsilon_i$, em que $Z$ é um fator sistêmico comum e $epsilon_i$, o risco específico. O devedor quebra se $A_i$ cai abaixo do limiar $N^(-1)("PD")$. Condicional a $Z$, a probabilidade de inadimplência é
+$ "PD"(Z) = N((N^(-1)("PD") - sqrt(rho) Z) / sqrt(1 - rho)). $
+Em uma carteira muito granular, a taxa de inadimplência da carteira converge para $"PD"(Z)$, e a taxa no cenário em que $Z$ está no seu percentil $q$ mais adverso é
+$ "WCDR" = N((N^(-1)("PD") + sqrt(rho) N^(-1)(q)) / sqrt(1 - rho)). $
+Esta é a base do requisito de capital do #emph[Internal Ratings-Based] de Basileia: o capital é $K = "LGD" times ("WCDR" - "PD")$ (a perda inesperada, descontada a esperada, em um cenário de 99,9%).
 
-=== 7.4 Crédito privado no Brasil
+#exemplo("perda inesperada versus esperada")[
+  $"PD" = "2%"$, $rho = "0,15"$ e $"LGD" = "60%"$. Para $q = "99,9%"$, $N^(-1)(q) = "3,09"$ e $N^(-1)("PD") = -"2,05"$: $"WCDR" = N((-"2,05" + "0,387" times "3,09") / "0,922") = N(-"0,929") = "17,6%"$. A perda esperada é $"2%" times "60%" = "1,2%"$ da carteira; no cenário de 99,9%, a taxa de inadimplência salta de 2% para 17,6%, e o capital exigido é $"0,60" times ("17,6%" - "2%") = "9,4%"$: oito vezes a perda esperada. A causa é a correlação: sem ela, a taxa de inadimplência da carteira ficaria próxima de 2%.
+]
 
-Entre os instrumentos mais usados estão CDB, LC, debêntures, CRI e CRA, além de LCI e LCA. A emissão de debêntures é regulada pela CVM e acompanhada pelo agente fiduciário.
-O #strong[Fundo Garantidor de Créditos (FGC)] cobre depósitos e alguns títulos bancários dentro de limites por CPF e por instituição, e #strong[não] cobre debêntures, CRI, CRA, ações nem fundos.
-Verifique o limite vigente na página do FGC.
+#strong[Concentração.] Mesmo com muitos devedores, a concentração em um setor, emissor ou região eleva a probabilidade de perdas simultâneas. Para uma carteira de 20 emissores, cada um com PD de 2% e independentes, a probabilidade de três ou mais defaults é 0,7%; com correlação positiva, ela é maior. Limites por emissor, setor e garantidor, e testes de estresse com defaults simultâneos, são ferramentas essenciais.
+
+=== 7.3 Medição da probabilidade de inadimplência
+
+#strong[Históricos e ratings.] Agências de classificação de risco atribuem notas que sintetizam a capacidade de pagamento; elas se dividem em #emph[grau de investimento] e #emph[grau especulativo]. Tabelas de #emph[migração] fornecem a probabilidade de passagem entre classes em um ano, e, como cadeia de Markov, permitem calcular PDs acumuladas.
+
+#exemplo("matriz de migração")[
+  Três estados: A (bom), B (frágil) e D (inadimplente, absorvente). Em um ano: de A, 95% ficam em A, 4% vão a B e 1% a D; de B, 5% vão a A, 85% ficam em B e 10% vão a D. A PD de dois anos para A é $"0,95" times "0,01" + "0,04" times "0,10" + "0,01" times 1 = "2,35%"$; para B, $"0,05" times "0,01" + "0,85" times "0,10" + "0,10" = "18,55%"$. Em cinco anos, as PDs acumuladas são 7,8% (A) e 37,7% (B). A PD acumulada cresce com o prazo, e o risco de uma empresa frágil acumula-se rapidamente.
+]
+
+#strong[Intensidade de inadimplência.] No modelo de #strong[forma reduzida], o default é o primeiro salto de um processo de Poisson de intensidade $lambda$ (taxa instantânea de default): a probabilidade de sobreviver até $t$ é $e^(-lambda t)$, e a PD acumulada, $1 - e^(-lambda t)$. Para PD anual de 2%, $lambda = -ln("0,98") = "2,02%"$ e a PD em 5 anos é $1 - "0,98"^5 = "9,6%"$.
+
+#strong[Modelos de escore.] O #strong[Z-score de Altman] (1968) combina razões contábeis: $Z = "1,2" X_1 + "1,4" X_2 + "3,3" X_3 + "0,6" X_4 + "1,0" X_5$, com $X_1$ = capital de giro/ativo, $X_2$ = lucros retidos/ativo, $X_3$ = EBIT/ativo, $X_4$ = valor de mercado do patrimônio/passivo e $X_5$ = vendas/ativo. Para empresas industriais abertas, $Z > "2,99"$ indica zona segura e $Z < "1,81"$, zona de risco. Com $X = ("0,15"; "0,20"; "0,10"; "0,80"; "1,10")$, $Z = "0,18" + "0,28" + "0,33" + "0,48" + "1,10" = "2,37"$: zona cinzenta. Os coeficientes foram estimados para um conjunto de empresas americanas e devem ser usados com cautela em outros contextos.
+
+#strong[O modelo de Merton.] O capital próprio é uma call sobre os ativos da firma (Capítulo 14). A #strong[distância ao default] é
+$ "DD" = (ln(V / D) + (mu - sigma_V^2 / 2) T) / (sigma_V sqrt(T)), $
+e a PD no mundo real é $N(-"DD")$. Com $V = 100$, $D = 80$, $sigma_V = "25%"$, $mu = "10%"$ e $T = 1$: $"DD" = "1,17"$ e a $"PD" = N(-"1,17") = "12,1%"$. Sob a medida neutra ao risco, a probabilidade é $N(-d_2) = "16,7%"$ (Capítulo 14), maior que a real: ela embute o prêmio de risco.
+
+=== 7.4 Precificação de dívida arriscada e spreads
+
+#strong[Precificação com PD e recuperação.] Considere um título zero cupom de 1 ano e face 100, com juro livre de risco de 10%, PD de 4% e recuperação de 50% da face. O fluxo esperado (sob neutralidade ao risco) é $"0,96" times 100 + "0,04" times 50 = 98$, e o preço é $98 / "1,10" = "89,09"$. O #emph[yield] é $100 / "89,09" - 1 = "12,24%"$, e o spread de crédito, 2,24 pontos percentuais, próximo de $"PD" times "LGD" = "2%"$. A pequena diferença decorre de a perda ser descontada, e não do prêmio.
+
+#strong[O triângulo do crédito.] Em intervalos curtos, o spread de crédito aproxima-se de
+$ s approx lambda (1 - R) quad arrow.r.double quad lambda approx s / (1 - R). $
+Um spread de 300 pontos-base com recuperação de 40% implica $lambda = "3%" / "0,60" = "5%"$ ao ano, ou PD anual de $1 - e^(-"0,05") = "4,9%"$.
+
+#strong[Spread observado versus perda esperada.] Na prática, os spreads de mercado excedem a perda esperada medida por dados históricos (o "quebra-cabeça do spread de crédito", Elton et al., 2001), pois compensam também: o prêmio pela correlação das perdas com crises (risco sistemático), o prêmio de liquidez, efeitos tributários e a incerteza sobre PD e LGD. Parte do spread é, assim, remuneração por risco que o investidor não pode diversificar.
+
+#strong[Derivativos de crédito.] No #strong[#emph[credit default swap]] (CDS), o comprador de proteção paga um prêmio periódico (o spread) e, em caso de default, recebe $(1 - R)$ vezes o nocional. Para um nocional de R\$ 10 milhões e spread de 250 pontos-base, o prêmio é R\$ 250.000 por ano; em caso de default com recuperação de 40%, a proteção paga R\$ 6.000.000. O CDS transfere o risco sem vender o título, e o CDS soberano é referência de risco-país. O mercado de CDS corporativo no Brasil é pequeno em comparação com o de títulos.
+
+=== 7.5 Instrumentos de crédito privado no Brasil
+
+#table(
+  columns: (auto, 1fr, 1fr),
+  table.header([Instrumento], [Características], [Pontos de atenção]),
+  [CDB, LC, RDB], [Dívida de bancos; liquidez e prazos variados; cobertos pelo FGC dentro do limite.], [Risco do emissor; cobertura limitada; concentração por instituição.],
+  [LCI, LCA], [Lastreados em créditos imobiliários e do agronegócio; emissão por bancos.], [Risco do banco emissor; prazos mínimos; cobertura do FGC.],
+  [Debêntures], [Dívida de companhias abertas e fechadas; garantias e #emph[covenants] variados; incentivadas de infraestrutura.], [Risco de crédito direto; não coberta pelo FGC; liquidez secundária limitada.],
+  [CRI, CRA], [Títulos lastreados em recebíveis imobiliários e do agronegócio, emitidos por securitizadoras, com patrimônio separado.], [Risco do devedor final e da estrutura; análise de lastro e de garantias.],
+  [FIDC], [Fundo que compra direitos creditórios, com cotas sênior e subordinadas.], [Qualidade e diversificação dos recebíveis; subordinação; liquidez de cotas.],
+  [Notas comerciais, CPR], [Instrumentos de crédito empresarial e agrícola.], [Risco de crédito direto; garantias.],
+)
+
+#strong[Estrutura de capital e subordinação.] Em securitizações e FIDC, as perdas são absorvidas em #emph[ordem]: primeiro pela cota subordinada, depois pela sênior. É o mecanismo de #emph[reforço de crédito]. Considere uma carteira de 100 financiada por cotas sênior de 80 e subordinada de 20. Se as perdas somam 12, a subordinada absorve todas (60% de sua cota) e a sênior nada perde. Se somam 30, a subordinada perde tudo (20) e a sênior perde 10 (12,5% de sua cota). A cota sênior é, portanto, uma posição de baixa probabilidade de perda e perda severa, porque se a subordinação é consumida, as perdas atingem integralmente a sênior; sua qualidade depende de subordinação adequada e de baixa correlação entre os recebíveis.
+
+#strong[Garantias e cláusulas.] #emph[Garantias reais] (alienação fiduciária de imóveis e de ações, cessão fiduciária de recebíveis) e #emph[fidejussórias] (aval, fiança) aumentam a recuperação. #emph[Covenants] são obrigações contratuais, financeiras (por exemplo, dívida líquida sobre EBITDA abaixo de um limite, ou índice de cobertura do serviço da dívida acima de um mínimo) ou de conduta (restrições a dividendos, à venda de ativos ou a novo endividamento). Seu descumprimento pode causar #emph[vencimento antecipado]. O #emph[agente fiduciário] representa os debenturistas, e a #emph[assembleia de debenturistas] delibera sobre waivers e reestruturações.
+
+#strong[Recuperação em caso de inadimplência.] A recuperação judicial (Lei 11.101/2005, com alterações da Lei 14.112/2020) é o processo pelo qual uma empresa em crise negocia um plano com seus credores sob supervisão judicial, com suspensão das execuções por prazo limitado. Na falência, a ordem de pagamento prioriza, nessa sequência, créditos trabalhistas (limitados a 150 salários mínimos por credor) e de acidentes de trabalho, créditos com garantia real (até o valor do bem), créditos tributários e, por fim, os quirografários (sem garantia), segundo as fontes consultadas; confirme no art. 83 da lei. A posição do credor, portanto, depende #emph[da garantia e da classe] em que se enquadra, e a recuperação de credores sem garantia é historicamente baixa e lenta.
+
+#strong[Fundo Garantidor de Créditos.] O FGC cobre, até R\$ 250 mil por CPF ou CNPJ e por instituição, com limite global de R\$ 1 milhão a cada quatro anos (limites vigentes na data de redação), depósitos e alguns títulos bancários (como CDB, LC, LCI, LCA e poupança). #strong[Não] cobre debêntures, CRI, CRA, ações, cotas de fundos nem títulos públicos. Em 2026, o CMN endureceu as regras de captação de bancos com a garantia do FGC, segundo as fontes consultadas. O FGC reduz a necessidade de o depositante avaliar o risco do banco até o limite, e, por isso, pode gerar #emph[risco moral]: o banco paga a taxa e capta recursos, e o investidor busca a taxa maior sem avaliar a solidez, razão pela qual a regra de captação é objeto de supervisão.
+
+=== 7.6 O mercado de crédito privado: ciclos e riscos
+
+Segundo as fontes consultadas, as emissões de debêntures atingiram valor recorde em 2025 (da ordem de R\$ 490 bilhões), com spreads comprimidos; no primeiro semestre de 2026 houve abertura de spreads, resgates em fundos de crédito e maior seletividade, seguida de nova compressão no segundo semestre. A inadimplência no sistema financeiro, que havia subido no fim de 2025 e começo de 2026, e um número elevado de recuperações judiciais foram apontados por gestoras como sinais de deterioração dos fundamentos, em contraste com spreads apertados. Esses dados ilustram princípios duradouros:
+
+- *Ciclo de crédito*: em períodos de otimismo, os spreads comprimem, e as emissões crescem, inclusive com qualidade menor; a deterioração vem depois, quando a inadimplência sobe e a liquidez some.
+- *Assimetria do retorno*: o investidor em crédito recebe um ganho limitado (cupom) em quase todos os cenários e perde muito em poucos: a distribuição tem #emph[assimetria negativa]. Um spread alto não é "retorno grátis".
+- *Descasamento de liquidez em fundos*: fundos de crédito com cotização rápida e ativos pouco líquidos sofrem quando há resgates; o gestor vende o que é líquido primeiro, e os cotistas remanescentes herdam os ativos piores.
+- *Marcação a mercado e preços de referência*: a baixa liquidez dificulta a marcação; preços "teóricos" de curvas de referência (como as da Anbima) podem diferir de preços executáveis.
+- *Efeito de mudanças tributárias*: títulos isentos (Capítulo 20) têm spread muito sensível a mudanças legislativas.
 
 #atencao[
-  Spreads altos não são "retorno extra grátis": refletem risco de crédito, baixa liquidez, estruturas complexas e risco de concentração. A diversificação em crédito privado é especialmente importante porque a distribuição
-  de perdas tem cauda longa: muitos ganhos pequenos e poucas perdas grandes.
+  Spreads altos não são retorno extra sem custo: refletem risco de crédito, baixa liquidez, estruturas complexas e risco de concentração. A diversificação é especialmente importante, porque a distribuição de perdas tem cauda longa, e a análise de crédito (fluxo de caixa, alavancagem, garantias, #emph[covenants]) não pode ser substituída pela nota de uma agência.
 ]
 
+=== 7.7 Provisionamento e informação
+
+Bancos reconhecem perdas esperadas em suas demonstrações: o modelo de #strong[perda esperada de crédito] (IFRS 9) classifica ativos em estágios (1: sem aumento relevante de risco, com provisão de 12 meses; 2: aumento significativo, com provisão pela vida do ativo; 3: ativo em inadimplência) e antecipa o reconhecimento de perdas, em comparação com o modelo anterior de perda incorrida. No Brasil, a regulamentação do Conselho Monetário Nacional adaptou o modelo para as instituições financeiras (a Resolução CMN 4.966, em vigor desde 2025, segundo as informações disponíveis; confira).
+
+#strong[Agências de rating e suas limitações.] As notas são insumos úteis, mas têm limitações: conflito de interesses (o emissor paga pela nota), defasagem em relação ao mercado, e erros em produtos estruturados (como na crise de 2007--2009, quando títulos lastreados em hipotecas com nota máxima sofreram perdas severas). Mitigam-se com análise própria, uso de múltiplas fontes e leitura crítica dos pressupostos.
+
 #resumo[
-  A perda esperada é PD × LGD × EAD. O spread compensa perda esperada e prêmios de risco e liquidez. O FGC protege somente determinados produtos bancários e não substitui análise de crédito.
+  A perda esperada é $"PD" times "LGD" times "EAD"$; a perda inesperada, que depende da correlação, determina o capital. O modelo de Vasicek mostra como pequenas correlações multiplicam as perdas no cenário adverso (a perda inesperada pode ser várias vezes a esperada). A PD estima-se por históricos e migração, intensidades, escores e modelos estruturais (Merton). Spreads compensam perda esperada e prêmios de risco e de liquidez; o CDS transfere o risco. No Brasil, o crédito privado inclui CDB, LCI e LCA, debêntures, CRI, CRA e FIDC, com garantias, covenants, subordinação e ordem de credores; o FGC protege só produtos bancários dentro de limites. O mercado é cíclico, a distribuição de retorno é assimétrica e a análise de crédito não se delega a ratings.
 ]
 
 #exercicios[
   + Um título tem PD de 3% ao ano e recuperação de 50%. Qual a perda esperada anual por real investido?
-  + Explique, usando a analogia de Merton, por que o capital próprio é uma opção de compra.
-  + Por que o spread de crédito observado tende a exceder a perda esperada?
+  + Uma debênture de R\$ 2.000.000 tem PD de 1,5%, recuperação de 35% e EAD igual ao principal. Calcule a perda esperada.
+  + Para um zero cupom de 1 ano com face 100, juro livre de risco de 8%, PD de 5% e recuperação de 40%, calcule o preço, o #emph[yield] e o spread.
+  + Um spread de 450 pontos-base e recuperação de 30%: calcule a intensidade de default e a PD de 1 ano implícitas (triângulo do crédito).
+  + Dois devedores com PD de 3% cada e correlação de inadimplência de 0,2: calcule a probabilidade conjunta e compare com a sob independência.
+  + Com a matriz de migração do texto, calcule a PD de 3 anos para A.
+  + Calcule o Z-score de Altman para $X = ("0,05"; "0,10"; "0,05"; "0,40"; "0,90")$ e classifique a firma.
+  + Um FIDC tem carteira de 200, cota sênior de 150 e subordinada de 50. Calcule a perda de cada cota se as perdas da carteira forem de 30 e de 80.
+  + Quais produtos o FGC cobre e quais não cobre? Por que o limite por instituição existe?
+  + Por que o spread de crédito observado tende a exceder a perda esperada medida por dados históricos?
 ]
