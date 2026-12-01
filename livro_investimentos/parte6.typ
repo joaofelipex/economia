@@ -41,6 +41,10 @@ Uma operação com valores mobiliários atravessa etapas encadeadas, e cada uma 
 
 #strong[Margens.] A CCP exige margem inicial, calculada como o quantil de perdas durante o #emph[período de liquidação] da posição de um participante inadimplente, e margem de variação, paga diariamente conforme o preço da posição se move (marcação a mercado diária). Para uma posição de R\$ 1.000.000, com volatilidade diária de 1,2% e liquidação em 2 dias, uma margem de 99% (normal) é $"2,326" times "1,2%" times sqrt(2) times 1.000.000 approx$ R\$ 39.479. Na prática, modelos de margem incluem testes de estresse e correlações entre ativos (a B3 usa um modelo próprio de risco para calcular as garantias; consulte a documentação vigente).
 
+#fig("fig27_ciclo", [Etapas do ciclo de uma operação com valores mobiliários.])
+
+#fig("fig28_netting", [Compensação multilateral: obrigações brutas de 260 reduzem-se a uma posição líquida de 20 (exemplo do texto).])
+
 === 18.2 Posições, movimentações e eventos corporativos
 
 A relação contábil básica é $"Posição"_t = "Posição"_(t-1) + sum "Movimentações"_t$, em que movimentações incluem negócios, aportes, resgates, amortizações e eventos. Os #strong[eventos corporativos] alteram a quantidade ou o valor dos ativos e exigem processamento correto: dividendos e juros sobre capital próprio, bonificações, desdobramentos (#emph[splits]), grupamentos, subscrições, fusões e incorporações. Cada evento tem três datas relevantes: a #emph[data com] (último dia em que a ação é negociada com direito ao provento), a #emph[data ex] (primeiro dia sem o direito) e a #emph[data de pagamento].
@@ -222,6 +226,8 @@ Mais de 98% dos alertas são falsos, o que exige recursos de análise elevados. 
   Comunicar ao COAF não é acusar: é cumprir o dever legal de reportar indícios, sem avisar o cliente. Do outro lado, a #emph[abordagem excessivamente defensiva] (#emph[de-risking]: encerrar relações com categorias inteiras de clientes) tem custo de exclusão financeira, e a proporcionalidade ao risco é parte do desenho.
 ]
 
+#fig("fig29_alertas", [Alertas de PLD no exemplo de 100.000 clientes (0,1% suspeitos, sensibilidade de 90% e 5% de falsos positivos): precisão de 1,77%.])
+
 === 19.6 Informação privilegiada, manipulação e a microestrutura
 
 #strong[Uso de informação privilegiada.] Negociar com base em informação relevante, ainda não divulgada, obtida em razão de função ou relação com o emissor (#emph[insider trading]) é infração administrativa e crime no Brasil (Lei 6.385/1976, art. 27-D), assim como a manipulação de mercado (art. 27-C), que cria condições artificiais de demanda, oferta ou preço. As formas de manipulação incluem #emph[spoofing] (ordens enviadas e canceladas para induzir movimento de preços), #emph[painting the tape] e esquemas de inflar preço e vender (#emph[pump and dump]). A lei societária impõe aos administradores dever de lealdade e de sigilo.
@@ -274,6 +280,8 @@ $ W_"anual" = (1 + r (1 - tau))^n quad "(imposto pago todo ano)", quad W_"diferi
 Para $r = "10%"$, $tau = "15%"$ e $n = 20$: $W_"anual" = "5,11"$ e $W_"diferido" = "5,87"$, ou seja, o diferimento rende 14,8% a mais. O diferimento equivale a um empréstimo sem juros do Estado ao investidor, e é a razão do interesse em produtos sem come-cotas e em previdência.
 
 #strong[O imposto sobre ganhos nominais e a inflação.] Como o imposto incide sobre o rendimento #emph[nominal], ele corrói mais o retorno real do que sugere a alíquota. Um investimento rende 10% nominais com inflação de 5%; o retorno real antes do imposto é $"1,10" / "1,05" - 1 = "4,76%"$. Com alíquota de 15% sobre o nominal, o rendimento líquido é de 8,5% e o retorno real após imposto é $"1,085" / "1,05" - 1 = "3,33%"$. A #emph[alíquota efetiva real] é $1 - "3,33" / "4,76" = "30%"$, o dobro da alíquota nominal. Em ambientes de inflação elevada, a tributação nominal pode absorver a maior parte do ganho real.
+
+#fig("fig30_diferimento", [Valor do diferimento tributário: R\$ 1 investido a 10% a.a., com imposto de 15% sobre o ganho.])
 
 === 20.2 Renda fixa
 

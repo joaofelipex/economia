@@ -72,6 +72,8 @@ Em um empréstimo, cada prestação é a soma de #strong[juros] sobre o saldo de
 
 O #strong[saldo devedor] após $k$ prestações, no Price, é o valor presente das prestações restantes: $S_k = "PMT" times (1 - (1 + i)^(-(n - k))) / i$. Em financiamentos imobiliários no Brasil, SAC e Price são ambos usados, e o contratante deve avaliar a capacidade de pagamento inicial e o custo total.
 
+#fig("fig04_price_sac", [Prestações e composição em juros e amortização nos sistemas Price e SAC (empréstimo de R\$ 100.000, 3 anos, 10% a.a.).])
+
 === 4.6 Avaliação de investimentos: VPL, TIR e suas armadilhas
 
 #strong[Valor presente líquido (VPL).] Para um projeto com fluxos $C_0, C_1, dots, C_n$ e taxa de desconto $r$ (o custo de oportunidade do capital, ajustado ao risco; Capítulo 12), $"VPL" = sum_(t=0)^n C_t / (1 + r)^t$. A regra de decisão é aceitar projetos de VPL positivo: o VPL mede, em unidades monetárias de hoje, a riqueza criada. É aditivo (o VPL de um conjunto de projetos independentes é a soma dos VPLs) e usa todos os fluxos, o que não vale para métodos alternativos.
@@ -96,6 +98,8 @@ O #strong[saldo devedor] após $k$ prestações, no Price, é o valor presente d
 ]
 
 #strong[Consistência com inflação e imposto.] Fluxos nominais descontam-se a taxas nominais; fluxos reais, a taxas reais. O imposto sobre a renda reduz os fluxos, e a depreciação gera escudo fiscal; o VPL deve ser calculado depois do imposto, e o custo de capital também (Capítulo 12).
+
+#fig("fig05_vpl", [Perfis de VPL dos projetos A e B. As curvas se cruzam na taxa de Fisher, de 10,5%: abaixo dela, a TIR ordena os projetos de forma oposta ao VPL.])
 
 === 4.7 Desconto e comportamento
 
@@ -182,6 +186,8 @@ A convexidade é sempre positiva para títulos sem opções embutidas, aumenta c
 
 #strong[Duration efetiva.] Quando os fluxos dependem das taxas (títulos com opção de resgate antecipado, pré-pagamento de recebíveis), a fórmula acima não vale. Usa-se a #emph[duration efetiva], estimada por reavaliar o título após pequenos choques para cima e para baixo: $D_"ef" = (P_- - P_+) / (2 P_0 Delta y)$. Para títulos com opção de venda de volta ao emissor, a convexidade pode ficar #emph[negativa] à medida que os juros caem.
 
+#fig("fig06_preco_yield", [Preço do título de 3 anos com cupom de 10% em função do yield. A reta tangente em 12% é a aproximação por duration; a curva tracejada inclui a convexidade.])
+
 === 5.5 Imunização
 
 Uma instituição com passivos futuros (fundo de pensão, seguradora) precisa que o valor dos ativos acompanhe o do passivo quando os juros mudam. Redington (1952) mostrou que isso pode ser garantido, localmente, por três condições.
@@ -208,6 +214,8 @@ Uma instituição com passivos futuros (fundo de pensão, seguradora) precisa qu
 ]
 
 #strong[Limitações.] (a) Vale para deslocamentos #emph[paralelos] da curva; mudanças de inclinação e curvatura (Capítulo 6) quebram a imunização, e por isso se usam #emph[key rate durations]. (b) A duration muda com o tempo e com os juros, exigindo #emph[rebalanceamento]. (c) Custos de transação e restrições de oferta de títulos limitam a perfeição do casamento. (d) Um casamento de fluxos (#emph[cash flow matching]) elimina o risco de taxa, mas é mais custoso.
+
+#fig("fig07_imunizacao", [Excedente (ativo menos passivo) da carteira imunizada do exemplo após um choque paralelo do yield: nulo no yield inicial e positivo nos demais.])
 
 === 5.6 Títulos públicos federais brasileiros
 
@@ -322,6 +330,8 @@ Cada termo tem interpretação econômica (Diebold e Li, 2006):
   A taxa parte de 9% (curto prazo, $beta_0 + beta_1$) e converge a 12% (longo prazo, $beta_0$). O modelo de Svensson (1994) acrescenta um quarto termo de curvatura para ajustar duas corcovas, e é usado por vários bancos centrais.
 ]
 
+#fig("fig08_curvas", [Esquerda: taxas à vista, a termo e de título ao par da curva hipotética do exemplo. Direita: curva de Nelson-Siegel (β₀ = 12%, β₁ = −3%, β₂ = 2%, λ = 2) e seus componentes.])
+
 === 6.4 O que determina a forma da curva
 
 Seja $r_t$ a taxa de curto prazo. Uma decomposição geral da taxa à vista de prazo $n$ é
@@ -428,6 +438,8 @@ Esta é a base do requisito de capital do #emph[Internal Ratings-Based] de Basil
 ]
 
 #strong[Concentração.] Mesmo com muitos devedores, a concentração em um setor, emissor ou região eleva a probabilidade de perdas simultâneas. Para uma carteira de 20 emissores, cada um com PD de 2% e independentes, a probabilidade de três ou mais defaults é 0,7%; com correlação positiva, ela é maior. Limites por emissor, setor e garantidor, e testes de estresse com defaults simultâneos, são ferramentas essenciais.
+
+#fig("fig09_vasicek", [Distribuição da taxa de inadimplência de uma carteira granular (modelo de Vasicek, PD = 2%, ρ = 0,15). A taxa no percentil de 99,9% (17,6%) supera muito a perda esperada (2%).])
 
 === 7.3 Medição da probabilidade de inadimplência
 

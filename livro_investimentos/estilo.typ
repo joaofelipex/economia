@@ -28,3 +28,9 @@
 #let resumo(corpo) = caixa("Síntese do capítulo", cor-primaria, cor-suave, corpo)
 #let exercicios(corpo) = caixa("Exercícios", rgb("#475569"), rgb("#f8fafc"), corpo)
 #let objetivos(corpo) = caixa("O que você vai aprender", cor-primaria, cor-suave, corpo)
+
+// Figura vetorial da pasta figuras/, com legenda numerada.
+#let fig(arquivo, legenda, largura: 100%) = figure(
+  image("figuras/" + arquivo + ".svg", width: largura),
+  caption: legenda,
+)

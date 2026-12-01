@@ -51,6 +51,8 @@ A transformação de liquidez gera fragilidade. No modelo de Diamond e Dybvig h�
 
 As respostas institucionais são o #strong[seguro de depósitos] (no Brasil, o Fundo Garantidor de Créditos, Capítulo 7) e o #strong[emprestador de última instância] (o banco central), que removem o incentivo à corrida. Ambos criam #emph[risco moral]: bancos e depositantes assumem mais risco por saberem do amparo, razão pela qual vêm acompanhados de regulação prudencial (exigências de capital e de liquidez, Capítulo 2).
 
+#fig("fig01_corrida", [Limiar de uma corrida bancária (exemplo da seção 1.3). Se mais de 28% dos depositantes sacarem no primeiro período, o valor disponível cai abaixo do devido aos demais.])
+
 === 1.4 Informação assimétrica
 
 A hipótese de mercados perfeitos supõe que todos têm a mesma informação. Quando uma parte sabe algo que a outra não sabe, surgem dois problemas.
@@ -127,6 +129,8 @@ O Sistema Financeiro Nacional (SFN) é o conjunto de instituições, normas e in
 )
 
 #strong[A autonomia do Banco Central.] A Lei Complementar 179/2021 estabelece a autonomia do Banco Central: o presidente e os diretores têm mandatos fixos, o do presidente de quatro anos, que começa no terceiro ano do mandato do Presidente da República, e os dos diretores escalonados, com dois diretores iniciando mandato a cada ano; a exoneração só ocorre nas hipóteses previstas em lei. O objetivo fundamental é assegurar a estabilidade de preços, e, sem prejuízo dele, zelar pela estabilidade e a eficiência do sistema financeiro, suavizar as flutuações do nível de atividade e fomentar o pleno emprego. A razão econômica é a #emph[inconsistência temporal]: governos têm incentivo a inflar a economia no curto prazo, e uma autoridade monetária com horizonte e mandato independentes ancora as expectativas de inflação (Kydland e Prescott, 1977; Rogoff, 1985). A lei foi questionada no Supremo Tribunal Federal (ADI 6.696); confira o estado da ação.
+
+#fig("fig02_sfn", [Estrutura do Sistema Financeiro Nacional: órgãos normativos, entidades supervisoras, operadores e infraestrutura de mercado.])
 
 === 2.2 Instituições financeiras e o capital bancário
 
@@ -256,6 +260,8 @@ A regra de Taylor (1993), na forma $i_t = r^* + pi_t + alpha (pi_t - pi^*) + bet
 ]
 
 #strong[Curva de Phillips e custo de desinflação.] A relação de curto prazo entre inflação e desemprego é instável e depende das expectativas (Friedman, 1968; Phelps, 1967): se as expectativas são ancoradas, desinflacionar custa menos produto; se não, mais. A razão de sacrifício (pontos de produto perdidos por ponto de inflação reduzido) é menor sob credibilidade alta.
+
+#fig("fig03_taylor", [Princípio de Taylor. Com reação à inflação maior que 1 (φπ = 1,5), o juro real sobe quando a inflação sobe; com φπ = 0,5, cai. Valores hipotéticos: r\* = 5% e meta de 3%.])
 
 === 3.5 Transmissão e defasagens
 

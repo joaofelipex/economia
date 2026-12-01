@@ -73,6 +73,17 @@
 #show table: set par(justify: false)
 #show table: set block(above: 1.1em, below: 1.1em)
 
+// ---- Figuras ---------------------------------------------------------------
+#set figure(supplement: "Figura", gap: 8pt)
+#set figure.caption(separator: [. ])
+#show figure: set block(above: 1.3em, below: 1.3em)
+#show figure.caption: it => {
+  set text(size: 9pt, fill: luma(80), font: fonte-titulo)
+  set par(justify: false, leading: 0.55em)
+  strong(text(fill: cor-primaria)[#it.supplement #context it.counter.display(it.numbering)#it.separator])
+  it.body
+}
+
 // ---- Sumário ------------------------------------------------------------------
 #show outline.entry.where(level: 1): it => {
   v(8pt, weak: true)
@@ -148,6 +159,9 @@ Cada capítulo traz, no início, os objetivos de aprendizagem e, no fim, uma sí
 #strong[Convenções.] Usa-se a vírgula como separador decimal e o ponto para milhares (R\$ 1.000,50). Retornos são expressos em decimais ou em percentuais, conforme o contexto; $bb(E)[dot]$ denota esperança, $"Var"$ variância e $"Cov"$ covariância; vetores e matrizes aparecem em negrito e maiúsculas. O Apêndice A reúne a notação e o Apêndice B, o glossário. Termos em inglês de uso corrente no mercado (#emph[hedge], #emph[swap], #emph[spread], #emph[duration]) são mantidos; os demais aparecem em itálico na primeira ocorrência.
 
 #outline(title: "Sumário", depth: 2, indent: auto)
+
+#pagebreak(weak: true)
+#outline(title: "Lista de figuras", target: figure)
 
 #include "livro_investimentos/parte1.typ"
 #include "livro_investimentos/parte2.typ"

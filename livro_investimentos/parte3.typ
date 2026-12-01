@@ -85,6 +85,8 @@ $ pi_R approx 1/2 A(W) sigma^2. $
 
 Assim, o critério média-variância do Capítulo 9, $U = mu_p - 1/2 A_r sigma_p^2$, é exato sob normalidade e utilidade exponencial, e uma aproximação de segunda ordem em geral (Taylor da utilidade). Fora da normalidade, momentos de ordem superior (assimetria, curtose) também importam: investidores gostam de assimetria positiva e detestam caudas esquerdas pesadas.
 
+#fig("fig10_utilidade", [Utilidade côncava (CRRA, γ = 3) e loteria 50/50 entre 50 e 150: o equivalente certo (67,1) é menor que o valor esperado (100), e a diferença é o prêmio de risco.])
+
 === 8.5 Dominância estocástica
 
 Uma forma de comparar loterias sem especificar $U$ é a #strong[dominância estocástica]:
@@ -161,6 +163,8 @@ O risco que se dilui é o das variâncias individuais, isto é, o risco específ
   Metade do ganho possível obtém-se com poucos ativos; depois de algumas dezenas de ativos, o ganho adicional é pequeno. O piso de 16,4% é $sqrt(overline(c))$: é o risco que sobra quando as correlações são positivas. Estudos clássicos de ações americanas (Evans e Archer, 1968; Elton e Gruber, 1977) encontram o mesmo padrão.
 ]
 
+#fig("fig11_diversificacao", [Volatilidade de uma carteira igualmente ponderada em função do número de ativos (σ = 30% por ativo, correlação média de 0,3).])
+
 === 9.3 Dois ativos: a geometria da diversificação
 
 Com dois ativos, e peso $w$ no ativo 1,
@@ -187,6 +191,8 @@ No caso $rho = -1$, $w_1 = sigma_2 / (sigma_1 + sigma_2)$ e $sigma_p = 0$.
 
   Para $rho = "0,3"$, $w_1 = ("0,0625" - "0,01125") / ("0,0225" + "0,0625" - "0,0225") = "0,82"$. A volatilidade de 14,3% é menor que a do ativo menos arriscado (15%), o que é impossível numa carteira de um único ativo: o ativo 2, bem mais arriscado, #emph[reduz] o risco da carteira porque suas oscilações não coincidem com as do ativo 1. Com $rho = 1$ a carteira de ativos arriscados não teria essa propriedade, e a matriz $Sigma$ seria singular (os ativos seriam redundantes).
 ]
+
+#fig("fig12_dois_ativos", [Combinações de dois ativos (μ₁ = 10%, σ₁ = 15%; μ₂ = 14%, σ₂ = 25%) para diferentes correlações. GMV: carteira de variância mínima.])
 
 === 9.4 A fronteira eficiente com $n$ ativos
 
@@ -222,6 +228,8 @@ Para dois ativos, a tangente tem forma fechada: $w_1 prop (mu_1 - r_f) sigma_2^2
 #exemplo("carteira tangente")[
   Dados do exemplo anterior, com $rho = "0,3"$ e $r_f = "6%"$: $w_1 prop "0,04" times "0,0625" - "0,08" times "0,01125" = "0,0016"$ e $w_2 prop "0,08" times "0,0225" - "0,04" times "0,01125" = "0,00135"$. Normalizando, $w_1 = "54,2%"$ e $w_2 = "45,8%"$. A carteira tangente tem retorno esperado de 11,83%, volatilidade de 15,9% e Sharpe de 0,367, melhor que o de qualquer dos ativos isolados (0,267 e 0,32).
 ]
+
+#fig("fig13_fronteira", [Fronteira eficiente e Linha do Mercado de Capitais (ρ = 0,3; taxa livre de risco de 6%). A carteira tangente maximiza o índice de Sharpe.])
 
 === 9.6 Separação e escolha ótima do investidor
 
@@ -336,6 +344,8 @@ Um ativo acima da SML tem alfa positivo (retorno esperado maior que o exigido pe
 #exemplo("custo do capital próprio e alfa")[
   Com $r_f = "6%"$, prêmio de mercado de 5% e $beta = "1,2"$, o retorno exigido é $"6%" + "1,2" times "5%" = "12%"$. Se a expectativa de retorno do analista para o ativo é 13,5%, o alfa esperado é de 1,5 ponto percentual.
 ]
+
+#fig("fig14_sml", [Linha do Mercado de Títulos com valores hipotéticos: um ativo acima da linha tem alfa positivo, e abaixo da linha, negativo.])
 
 === 10.5 Estimação do beta
 
@@ -492,6 +502,8 @@ A função de valor estimada é $v(x) = x^alpha$ para $x >= 0$ e $v(x) = -lambda
 ]
 
 #strong[Implicações para investimentos.] A aversão à perda e o ponto de referência explicam o #strong[efeito disposição] (Shefrin e Statman, 1985): investidores vendem vencedores cedo e mantêm perdedores. Odean (1998) mostra que investidores de corretoras americanas realizavam uma proporção maior dos ganhos (cerca de 14,8%) do que das perdas (cerca de 9,8%), o contrário do que sugeriria o planejamento tributário. A aversão à perda também ajuda a explicar o #emph[quebra-cabeça do prêmio de risco] (Benartzi e Thaler, 1995): quem avalia a carteira com frequência vê mais perdas, e exige um prêmio de risco alto (#emph[myopic loss aversion]).
+
+#fig("fig15_prospecto", [Teoria do prospecto: função de valor (α = β = 0,88; λ = 2,25) e função de ponderação de probabilidades (δ = 0,61).])
 
 === 11.5 Vieses de julgamento e comportamento
 

@@ -110,6 +110,10 @@ Pontos de atenção: (i) o WACC depende da estrutura de capital, que por sua vez
 
 Uma variação de 2 pontos percentuais no WACC altera o valor por ação entre 30% e 50% (de 9,24 para 14,18 com WACC de 10%, ou para 6,30 com 14%), e a mesma variação em $g$ move-o em cerca de 5 a 10%. Por isso, a estimativa do custo de capital é a variável mais crítica. Resultados devem ser apresentados como #emph[faixas] e cenários, e não como um número único.
 
+#fig("fig17_ponte_ev", [Do valor da firma ao valor do capital próprio no exemplo de DCF (R\$ milhões, valores hipotéticos): 78% do valor da firma vem do valor terminal.])
+
+#fig("fig16_dcf", [Valor por ação em função do WACC, para três taxas de crescimento perpétuo (exemplo do DCF; valores hipotéticos).])
+
 === 12.6 Da firma ao acionista
 
 Para passar do valor da firma ao valor por ação: subtrai-se a dívida líquida (dívida bruta menos caixa e equivalentes), as participações de acionistas minoritários e passivos semelhantes à dívida (obrigações de previdência, contingências relevantes); somam-se ativos não operacionais (participações em coligadas avaliadas à parte, imóveis ociosos); e divide-se pelas ações #emph[diluídas] (com opções e instrumentos conversíveis). Um desconto por falta de liquidez ou por falta de controle pode ser aplicado em empresas fechadas e em participações minoritárias; deve ser justificado, e não presumido.
@@ -271,6 +275,8 @@ Para mercadorias há ainda o #emph[rendimento de conveniência] $y$ (o benefíci
 
 #strong[Hedge de juros com DI1.] O risco de um título ou carteira é medido pelo DV01 (Capítulo 5). Para um DI1 com PU $= 100.000 / (1 + i)^n$, $n$ em anos, o DV01 do contrato é $n times "PU" / (1 + i) times "0,0001"$. Para $i = "13%"$ e $n = 2$: $"PU" = 78."314,67"$ e $"DV01" = "13,86"$ reais por contrato. Uma carteira com DV01 de R\$ 5.000 é protegida com $5.000 / "13,86" approx 361$ contratos. O hedge protege contra deslocamentos paralelos; exposições a inclinação e curvatura exigem contratos de vértices diferentes (key rate durations, Capítulo 6).
 
+#fig("fig18_hedge", [Risco do resultado em função da razão de hedge (σS = 4,0%; σF = 4,1%; ρ = 0,95). O mínimo ocorre em h\* = 0,927.])
+
 === 13.4 Swaps
 
 Um #strong[swap] é um acordo para trocar fluxos de caixa, em datas futuras, calculados sobre um valor #emph[nocional] (que, em geral, não é trocado). Um #strong[swap de juros] plain vanilla troca uma taxa fixa por uma flutuante. Um swap pode ser visto como uma carteira de contratos a termo, uma por data de troca, ou como a diferença entre dois títulos: o pagador da taxa fixa está #emph[vendido] em um título de taxa fixa e #emph[comprado] em um título de taxa flutuante.
@@ -399,6 +405,8 @@ A lógica econômica de cada uma: o lançamento coberto vende parte do potencial
   O lançador de opções descobertas assume perdas muito maiores que o prêmio recebido. Estratégias de venda de volatilidade têm retornos regulares e perdas raras e grandes, o que as faz parecer seguras (índice de Sharpe alto) até a ocorrência de um evento de cauda.
 ]
 
+#fig("fig19_payoffs", [Resultado no vencimento de quatro estratégias com opções (valores hipotéticos da seção 14.3).])
+
 === 14.4 O modelo binomial
 
 #strong[Um período.] O ativo vale $S_0$ e, ao fim do período, $u S_0$ (alta) ou $d S_0$ (queda), com $d < 1 + r < u$ (condição de ausência de arbitragem, em que $r$ é a taxa do período). Uma opção paga $c_u$ ou $c_d$. Replica-se a opção com $Delta$ unidades do ativo e um empréstimo ou investimento $B$ em renda fixa:
@@ -428,6 +436,8 @@ O número $q in (0, 1)$ é a #strong[probabilidade neutra ao risco]: aquela sob 
 
 #strong[Convergência.] Parametrizando $u = e^(sigma sqrt(Delta t))$, $d = 1 / u$ e $q = (e^(r Delta t) - d) / (u - d)$, com $Delta t = T / n$, o modelo binomial (Cox, Ross e Rubinstein, 1979) converge ao de Black e Scholes quando $n arrow.r infinity$. Para a call ATM com $S = K = 100$, $T = 1$, $r = "5%"$ e $sigma = "20%"$, os valores por número de passos são: 12,16 (1), 9,54 (2), 10,81 (5), 10,25 (10), 10,41 (50), 10,44 (200), contra 10,45 do modelo de Black e Scholes. A convergência é oscilatória, e a árvore é o método natural para opções americanas.
 
+#fig("fig21_binomial", [Preço da call no modelo binomial (CRR) conforme o número de passos, comparado ao de Black-Scholes (S = K = 100; T = 1; r = 5%; σ = 20%).])
+
 === 14.5 O modelo de Black-Scholes-Merton
 
 #strong[Hipóteses.] O ativo segue um movimento geométrico browniano, $d S = mu S d t + sigma S d W$, com $sigma$ e a taxa livre de risco $r$ constantes; negociação contínua e sem custos; sem arbitragem; ativo sem dividendos (relaxável).
@@ -453,6 +463,8 @@ Note que $mu$ desaparece: a taxa de retorno esperada do ativo não afeta o preç
 ]
 
 #strong[Opções binárias.] Uma opção digital que paga uma unidade monetária se $S_T > K$ vale $e^(-r T) N(d_2)$; no exemplo, $"0,9512" times "0,5596" = "0,532"$. Um portfólio de opções digitais aproxima payoffs arbitrários, e a derivada do preço da call em relação a $K$ é o valor (negativo) da digital: $partial c slash partial K = - e^(-r T) N(d_2)$.
+
+#fig("fig20_black_scholes", [Esquerda: preço da call europeia (K = 100; T = 1; r = 5%; σ = 20%), limite inferior e valor intrínseco. Direita: delta.])
 
 === 14.6 As gregas
 

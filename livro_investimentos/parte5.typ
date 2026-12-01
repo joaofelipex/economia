@@ -104,6 +104,8 @@ O ES é coerente. Para perdas normais com média $0$ e desvio $sigma$, $"ES"_alp
 
 Duas lições: (i) a normalidade pode #emph[superestimar] o VaR a 95% e #emph[subestimar] a 99%, pois a $t$ concentra mais massa no centro e nas caudas; (ii) o ES é muito mais sensível à cauda (no nível 99%, é 38% maior que o ES normal, enquanto o VaR é 14% maior), o que o torna mais informativo para risco extremo, ao custo de estimação mais difícil.
 
+#fig("fig22_var_es", [Esquerda: VaR e Expected Shortfall de 95% para perdas normais. Direita: cauda da normal e da t com 4 graus de liberdade (mesma variância), em escala logarítmica.])
+
 === 15.5 Backtesting
 
 Um modelo de VaR de 99% deve gerar, em $N$ dias, número de exceções $X tilde.op "Binomial"(N, "1%")$ se bem calibrado. Para $N = 250$, espera-se 2,5 exceções.
@@ -226,6 +228,8 @@ Comparar apenas retornos é insuficiente: um gestor pode ter retorno maior simpl
 $ "IR" approx "IC" times sqrt(N). $
 Com $"IC" = "0,05"$ e 100 apostas independentes, $"IR" = "0,5"$; com $"IC" = "0,10"$ e 25 apostas, também 0,5. Habilidade (IC) pode ser trocada por amplitude (N). Isso explica por que gestores sistemáticos, que operam muitos ativos com pequena vantagem em cada um, podem rivalizar com gestores concentrados de alta convicção: um IC de 0,05 é modesto, mas aplicado a muitas apostas independentes rende um IR relevante. A contrapartida: as apostas devem ser de fato independentes, e o IC se degrada com a capacidade e a concorrência.
 
+#fig("fig23_sharpe", [Retorno e risco de dois fundos e do mercado (taxa livre de risco de 6%): a inclinação da reta até cada ponto é o índice de Sharpe.])
+
 === 16.3 Modelos de fatores e evidência sobre gestores ativos
 
 O alfa de Jensen mede o retorno em excesso do CAPM, mas gestores podem apenas ter exposição a fatores conhecidos (tamanho, valor, momento) e cobrar taxa por algo que se obtém barato em produtos passivos. Estima-se, então, o alfa em uma regressão com os fatores relevantes (Capítulo 10):
@@ -260,6 +264,8 @@ O termo de alocação, na forma de Brinson-Fachler, usa $(R_i^B - R_B)$: sobrepe
 ]
 
 #strong[Limitações.] (a) A atribuição de um período não se soma, de modo simples, ao longo de vários períodos, pois os retornos compõem-se geometricamente; usam-se #emph[ajustes de ligação] (Carino, Menchero) para que os efeitos somem ao retorno ativo acumulado. (b) A decomposição depende da classificação em classes e do #emph[benchmark]. (c) Em renda fixa, a atribuição decompõe o retorno em #emph[carry] (renda), efeito de curva (movimentos de nível, inclinação e curvatura) e efeito de spread de crédito (Capítulos 5 a 7). (d) A atribuição por fatores (exposição a fatores contra retorno específico) é complementar à setorial.
+
+#fig("fig24_brinson", [Atribuição de desempenho do exemplo de três classes: alocação, seleção e interação somam o retorno ativo de 1,25 ponto percentual.])
 
 === 16.5 Benchmarks, custos e armadilhas
 
@@ -364,6 +370,10 @@ Para famílias, a abordagem de #strong[gestão por metas] (#emph[goals-based]) o
 ]
 
 #strong[Risco de sequência na aposentadoria.] Na fase de retiradas, a ordem dos retornos importa, mesmo que a média seja a mesma. Com patrimônio inicial de 1.000 e retiradas de 50 por ano durante 5 anos, a sequência de retornos +20%, +10%, 0%, −10%, −20% deixa 751; a mesma sequência invertida (−20% primeiro) deixa 651, uma diferença de 13%, embora o retorno acumulado seja idêntico (−5%). Perdas no início, quando o patrimônio está no auge e os saques se somam, são as mais danosas. Isso justifica reduzir o risco perto da aposentadoria e manter reservas de liquidez para os primeiros anos de saques. Regras de retirada (como a de 4% ao ano, popularizada por Bengen, 1994) são heurísticas dependentes de premissas de mercado e de longevidade, e devem ser revistas.
+
+#fig("fig25_metas", [Probabilidade de atingir uma meta de riqueza em 10 anos, conforme o nível da meta, para uma carteira agressiva e uma conservadora.])
+
+#fig("fig26_sequencia", [Risco de sequência: os mesmos retornos (+20%, +10%, 0%, −10%, −20%), em ordem inversa, geram patrimônios finais diferentes quando há retiradas.])
 
 === 17.7 Gestão patrimonial (#emph[wealth management])
 
