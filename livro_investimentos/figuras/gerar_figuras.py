@@ -432,6 +432,36 @@ def fig_diferimento():
     ax.set_xlim(0, 22.5); ax.set_xlabel("Anos"); ax.set_ylabel("Capital por unidade investida"); ax.yaxis.set_major_formatter(F(0)); ax.legend(loc="upper left")
     titulo(ax, "O diferimento do imposto vale 14,8% a mais em 20 anos"); salvar(fig, "fig30_diferimento")
 
+# ---------------- Capítulo 12: múltiplos justos (P/L e P/VPA)
+def fig_multiplos():
+    r = 0.12; g = np.linspace(0, 0.10, 200)
+    fig, (A, B) = plt.subplots(1, 2, figsize=(6.5, 3.3))
+    for roe, cor in [(0.08, CINZA), (0.12, AMB), (0.16, TEAL), (0.20, AZUL)]:
+        ok = g <= roe + 1e-12   # payout não negativo: g não pode exceder o ROE
+        A.plot(g[ok] * 100, ((roe - g) / (r - g))[ok], color=cor, label=f"ROE = {pt(roe*100,0)}%")
+        B.plot(g[ok] * 100, ((1 - g / roe) / (r - g))[ok], color=cor)
+    A.axhline(1, color=CINZA, lw=1, ls=":"); A.plot([6], [(0.16 - 0.06) / (r - 0.06)], "o", color=ESC); rotulo(A, 6.3, 1.15, "ROE 16%, g = 6%:\nP/VPA = 1,67", color=ESC)
+    A.set_ylim(0, 4); A.set_xlim(0, 10); A.set_xlabel("Crescimento perpétuo g (%)"); A.set_ylabel("P/VPA justo = (ROE − g) / (r − g)"); A.legend(fontsize=7.6, loc="upper left", ncol=2); titulo(A, "P/VPA justo (r = 12%)")
+    B.plot([8], [(1 - 0.08 / 0.16) / (r - 0.08)], "o", color=ESC); rotulo(B, 4.6, 14.5, "ROE 16%, g = 8%:\nP/L = 12,5", color=ESC)
+    B.set_ylim(0, 30); B.set_xlim(0, 10); B.set_xlabel("Crescimento perpétuo g (%)"); B.set_ylabel("P/L justo = payout / (r − g)"); titulo(B, "P/L justo (r = 12%)")
+    for ax in (A, B): ax.xaxis.set_major_formatter(F(0)); ax.yaxis.set_major_formatter(F(0))
+    A.yaxis.set_major_formatter(F(1)); fig.tight_layout(); salvar(fig, "fig31_multiplos")
+
+# ---------------- Capítulo 20: tabela regressiva de IR e comparação líquida
+def fig_tabela_ir():
+    faixas = ["Até 180\ndias", "181 a 360\ndias", "361 a 720\ndias", "Acima de\n720 dias"]; aliq = [22.5, 20.0, 17.5, 15.0]
+    cdi = 14.65; liq = [cdi * (1 - a / 100) for a in aliq]
+    fig, (A, B) = plt.subplots(1, 2, figsize=(6.5, 3.3))
+    A.bar(range(4), aliq, color=[LAR, AMB, TEAL, ESC], width=0.6)
+    for i, a in enumerate(aliq): A.text(i, a + 0.5, pt(a, 1) + "%", ha="center", fontsize=8.5, color=ESC)
+    A.set_xticks(range(4)); A.set_xticklabels(faixas, fontsize=8); A.set_ylim(0, 27); A.set_ylabel("Alíquota de IR sobre o rendimento (%)"); A.grid(axis="x", visible=False); A.yaxis.set_major_formatter(F(0)); titulo(A, "Tabela regressiva")
+    B.bar(range(4), liq, color=[LAR, AMB, TEAL, ESC], width=0.6)
+    for i, v in enumerate(liq): B.text(i, v + 0.12, pt(v, 2) + "%", ha="center", fontsize=8.5, color=ESC)
+    B.axhline(0.90 * cdi, color=VERDE, lw=1.4, ls="--"); B.axhline(0.92 * cdi, color=ROXO, lw=1.4, ls=":")
+    B.text(-0.45, 0.90 * cdi - 0.5, "LCI 90% do CDI (isenta): 13,19%", fontsize=7.6, color=VERDE, ha="left"); B.text(-0.45, 0.92 * cdi + 0.12, "LCI 92% do CDI: 13,48%", fontsize=7.6, color=ROXO, ha="left")
+    B.set_xticks(range(4)); B.set_xticklabels(faixas, fontsize=8); B.set_ylim(9, 14.4); B.set_ylabel("CDB 100% do CDI, líquido (% a.a.)"); B.grid(axis="x", visible=False); B.yaxis.set_major_formatter(F(0)); titulo(B, "Líquido de um CDB (CDI = 14,65%)")
+    fig.tight_layout(); salvar(fig, "fig32_tabela_ir")
+
 if __name__ == "__main__":
     for nome, fn in list(globals().items()):
         if nome.startswith("fig_") and callable(fn):

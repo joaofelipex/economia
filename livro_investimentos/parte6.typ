@@ -306,6 +306,8 @@ Em resgates com menos de 30 dias, incide ainda o #strong[IOF], de forma regressi
   Com CDI de 14,65% ao ano: um CDB de 100% do CDI rende, líquido, $"14,65%" times (1 - tau)$: 11,35% (resgate em até 180 dias), 11,72% (181 a 360), 12,09% (361 a 720) e 12,45% (acima de 720). Uma LCI a 90% do CDI rende 13,19% sem imposto, e a 92%, 13,48%: ambas superam o CDB líquido em qualquer prazo, mas só se a isenção estiver vigente e a liquidez, o crédito do emissor e o prazo mínimo forem aceitáveis.
 ]
 
+#fig("fig32_tabela_ir", [Tabela regressiva de IR da renda fixa e retorno líquido de um CDB de 100% do CDI (CDI hipotético de 14,65%), comparado a uma LCI isenta a 90% e 92% do CDI. A comparação só vale se a isenção estiver vigente.])
+
 === 20.3 Fundos de investimento
 
 #strong[Come-cotas.] Nos fundos sujeitos a este regime, o imposto é antecipado semestralmente (nos últimos dias úteis de maio e novembro), mediante redução do número de cotas, à alíquota de 15% (fundos de longo prazo, com prazo médio da carteira acima de 365 dias) ou 20% (fundos de curto prazo), com ajuste no resgate pela tabela regressiva (de 22,5% a 15%). O efeito não altera a alíquota final, mas antecipa o pagamento: o capital que sai do fundo deixa de render juros sobre juros.

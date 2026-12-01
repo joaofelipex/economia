@@ -132,6 +132,8 @@ A segunda decorre de $D_1 = E_1 (1 - g slash "ROE")$ e $E_1 = "ROE" times "VPA"_
 
 Para comparar empresas, os múltiplos devem ser ajustados por crescimento, risco e rentabilidade. O #emph[PEG] (P/L dividido pela taxa de crescimento em pontos percentuais) é uma tentativa, mas ignora risco e retorno sobre o capital. Armadilhas habituais: comparar P/L entre empresas de diferente alavancagem (use múltiplos de firma, como EV/EBITDA, para neutralizá-la); usar lucros não recorrentes; selecionar comparáveis de forma enviesada; usar média de múltiplos dominada por #emph[outliers] (prefira a mediana). Um múltiplo de mercado só compara o preço com o preço de outros ativos, e herda o erro de precificação do setor.
 
+#fig("fig31_multiplos", [Múltiplos justos no modelo de Gordon (r = 12%). Esquerda: P/VPA justo em função do crescimento, para diferentes ROE; com ROE igual ao custo do capital, o múltiplo é 1 para qualquer g. Direita: P/L justo, que é constante (8,3) quando ROE = r.])
+
 === 12.8 O modelo de lucro residual
 
 O valor do capital próprio pode ser escrito como valor patrimonial mais o valor presente do lucro que excede o custo do capital (o #strong[lucro residual] ou lucro econômico):

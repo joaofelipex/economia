@@ -1,6 +1,6 @@
 # Auditoria e revisão editorial: *Investimentos, Economia e Mercado Financeiro*
 
-Relatório da auditoria feita sobre os 20 capítulos e os 4 apêndices (139 páginas no PDF atual, com 30 figuras). Este documento separa
+Relatório da auditoria feita sobre os 20 capítulos e os 4 apêndices (139 páginas no PDF atual, com 32 figuras). Este documento separa
 (1) o que foi verificado e está consistente, (2) o que foi encontrado e corrigido, (3) o que **continua dependendo de
 conferência** e (4) recomendações para uma próxima edição.
 
@@ -97,7 +97,7 @@ ilustrações, e não dados de mercado. Não devem ser usados como parâmetros.
 
 ## 6. Lacunas e recomendações para a próxima edição
 
-1. **Figuras (feito).** Foram incluídas 30 figuras vetoriais (fronteira eficiente e CML, SML, curvas de juros e Nelson-Siegel, payoffs de opções, VaR e ES, ciclo de liquidação, entre outras), com os números dos exemplos do texto; o gerador está em `figuras/gerar_figuras.py`. Ainda faltam figuras para os Capítulos 12 (comparação de múltiplos) e 20 (tabela regressiva de IR), e gráficos com dados reais de mercado.
+1. **Figuras (feito).** Foram incluídas 32 figuras vetoriais (fronteira eficiente e CML, SML, curvas de juros e Nelson-Siegel, payoffs de opções, VaR e ES, ciclo de liquidação, entre outras), com os números dos exemplos do texto; o gerador está em `figuras/gerar_figuras.py`. O livro continua sem gráficos com dados reais de mercado.
 2. **Revisão por especialistas**, em especial de direito tributário (Cap. 20), regulação de mercado de capitais (Cap. 19) e matemática financeira aplicada (Caps. 4 a 6).
 3. **Conferência da bibliografia** em base acadêmica e inclusão de DOI.
 4. **Índice remissivo** e lista de símbolos por capítulo.
