@@ -365,3 +365,59 @@ A lista reúne as obras citadas no texto e algumas leituras de apoio, em ordem a
 - Treynor, J. (1965). How to rate management of investment funds. #emph[Harvard Business Review], 43(1).
 - Treynor, J.; Mazuy, K. (1966). Can mutual funds outguess the market? #emph[Harvard Business Review], 44(4).
 - Tversky, A.; Kahneman, D. (1992). Advances in prospect theory: cumulative representation of uncertainty. #emph[Journal of Risk and Uncertainty], 5(4).
+
+== Apêndice E --- Estudos de caso brasileiros
+
+#atencao[
+  Os fatos abaixo vêm de fontes secundárias (imprensa econômica, comunicados e documentos oficiais citados nas notícias) consultadas em dezembro de 2026, e alguns valores variam conforme a fonte e a data. Os casos ilustram os conceitos do livro; para qualquer uso formal, confira os documentos oficiais. Nenhuma afirmação sobre responsabilidade individual está feita: processos citados estão em andamento ou seguem as versões das partes.
+]
+
+=== E.1 O Plano Real, a âncora cambial e a adoção das metas (1994 a 1999)
+
+#strong[O que aconteceu.] Antes do Plano Real, a inflação brasileira chegou a cerca de 2.500% ao ano. O plano usou uma fase de indexação universal por uma unidade de conta, a URV, e, em 1º de julho de 1994, converteu-a na nova moeda, o real, à paridade de 1 real por 1 URV. Em outubro de 1994, o governo passou a ancorar os preços no câmbio, com bandas assimétricas. Em janeiro de 1999, o Banco Central abandonou o regime de bandas, e o real passou a flutuar; em junho de 1999, adotou-se o regime de metas para a inflação (Decreto 3.088).
+
+#strong[Mecanismo econômico.] Uma âncora cambial tira a credibilidade do câmbio fixo e a empresta à política antiinflacionária, mas, com mobilidade de capitais, a política monetária deixa de ser independente (o #emph[trilema], Capítulo 3): para defender a banda, os juros tiveram de subir diante de choques externos, e as reservas foram consumidas. A transição ao regime de metas trocou a âncora cambial por uma âncora de expectativas, apoiada em um banco central com objetivo explícito.
+
+#strong[Ligações.] Capítulo 3 (trilema, metas, inconsistência temporal), Capítulo 4 (taxas reais em alta inflação, tributação nominal), Capítulo 6 (curva de juros e prêmio de prazo).
+
+#strong[Questões.] (1) Por que o regime de bandas cambiais é incompatível, a longo prazo, com juros determinados por objetivos internos? (2) Que papel desempenhou a credibilidade na redução do custo de desinflação? (3) Como a tributação sobre ganhos nominais corrói o retorno real em alta inflação (Capítulo 20)?
+
+=== E.2 Sadia e Aracruz: derivativos cambiais na crise de 2008
+
+#strong[O que aconteceu.] No segundo semestre de 2008, o real, que vinha se valorizando, desvalorizou-se de forma abrupta. A Sadia registrou prejuízo líquido de R\$ 2,48 bilhões no ano, o primeiro em décadas, atribuído a perdas com derivativos e à desvalorização; a Aracruz registrou prejuízo líquido de R\$ 4,1 bilhões, com perdas em derivativos de cerca de US\$ 2,1 bilhões, segundo a imprensa econômica. Ambas tinham posições em derivativos cambiais exóticos com alavancagem assimétrica.
+
+#strong[Mecanismo econômico.] Uma exportadora com receita em dólares está #emph[comprada] em dólar e se protege vendendo dólar a termo. Contratos que embutem a venda de opções e multiplicam o nocional quando o real se desvaloriza transformam proteção em especulação: ganhos pequenos e limitados enquanto o real se valoriza, e perdas grandes quando o câmbio sobe (a distribuição de resultados de quem vende opções, Capítulo 14). Ao mesmo tempo, as chamadas de margem e o encarecimento do crédito pressionaram a liquidez (Capítulo 13).
+
+#strong[Ligações.] Capítulos 13 e 14 (hedge, opções, risco de base, liquidez de financiamento), Capítulo 15 (estresse), Capítulo 19 (governança e divulgação de derivativos).
+
+#strong[Questões.] (1) Desenhe o resultado de uma empresa com receita em dólares que vende dólar a termo: é um #emph[hedge]? (2) Como o acréscimo de uma opção vendida muda o perfil de resultado? (3) Que limites e que relatórios de risco a diretoria deveria exigir?
+
+=== E.3 O Joesley Day (18 de maio de 2017)
+
+#strong[O que aconteceu.] Na noite de 17 de maio de 2017, divulgou-se uma gravação envolvendo o então Presidente da República. No dia seguinte, o Ibovespa caiu cerca de 8,8% (fechou em 61.597 pontos), a maior queda diária desde outubro de 2008, e o #emph[circuit breaker] foi acionado pela primeira vez desde 2008, suspendendo a negociação por 30 minutos; o dólar à vista subiu cerca de 8%.
+
+#strong[Mecanismo econômico.] Notícia política com efeito sobre expectativas de reformas e de juros gerou revisão abrupta de preços. Com volatilidade diária de 1,2% (valor hipotético), uma queda de 8,8% equivale a 7,3 desvios-padrão: sob a normal, a probabilidade é de cerca de $"1,1" times 10^(-13)$, ou um dia em cada 35 bilhões de anos; sob uma $t$ de Student com 4 graus de liberdade e mesma variância, é de $"2,4" times 10^(-4)$, um dia em cerca de 16 anos. As caudas pesadas (Capítulos 8 e 15) tornam esses dias parte esperada do processo.
+
+#strong[Ligações.] Capítulos 8 e 15 (caudas pesadas, VaR e ES, estresse), Capítulo 11 (reação de preços a informação), Capítulo 18 (mecanismos de proteção do mercado).
+
+#strong[Questões.] (1) Por que o VaR paramétrico normal falha em dias como esse? (2) O que um teste de estresse histórico de maio de 2017 mostraria a um gestor de ações? (3) Qual o papel do #emph[circuit breaker] na liquidez e no risco de pânico?
+
+=== E.4 Americanas (2023)
+
+#strong[O que aconteceu.] Em janeiro de 2023, a Americanas comunicou inconsistências contábeis de cerca de R\$ 20 bilhões, associadas à contabilização de operações de risco sacado (com data-base de 30/9/2022), e poucos dias depois pediu recuperação judicial, com dívidas declaradas superiores a R\$ 43 bilhões; os bancos eram os principais credores. Depois, a empresa identificou indícios de manipulação contábil por parte da antiga diretoria, em valores de cerca de R\$ 25,3 bilhões, e a CVM abriu processos administrativos, inclusive contra auditores; as partes contestam as acusações, e os processos seguem em andamento.
+
+#strong[Mecanismo econômico.] A assimetria de informação (Capítulo 1) é o núcleo: o mercado de crédito precificava a Americanas por demonstrações que não refletiam a alavancagem real. Quando a informação mudou, o preço das ações e dos títulos caiu de forma abrupta, ocorreu o vencimento antecipado de dívidas e a recuperação judicial (Capítulo 7). Credores com garantia real e quirografários são tratados de forma distinta na falência (art. 83 da Lei 11.101, Capítulo 7), e o FGC não cobre debêntures (Capítulo 2).
+
+#strong[Ligações.] Capítulo 1 (assimetria de informação), Capítulo 7 (crédito privado, covenants, recuperação judicial), Capítulo 12 (avaliação com dados contábeis), Capítulo 19 (deveres de informação, auditoria e supervisão).
+
+#strong[Questões.] (1) Que sinais de alerta a análise de crédito poderia ter detectado em um balanço com risco sacado? (2) Como a classe do credor altera a recuperação esperada? (3) Que papel têm auditores e a CVM na redução da assimetria de informação?
+
+=== E.5 O Banco Master e o Fundo Garantidor de Créditos (2025 e 2026)
+
+#strong[O que aconteceu.] O Banco Central decretou a liquidação extrajudicial do Banco Master em 18 de novembro de 2025. O FGC estimou um desembolso de cerca de R\$ 40 bilhões para cobrir os depósitos garantidos (até R\$ 250 mil por CPF ou CNPJ), o maior da história do fundo; até 29 de janeiro de 2026, tinha pago R\$ 32,5 bilhões a cerca de 580 mil credores. Em 2026, o CMN endureceu as regras de captação de bancos com a garantia do FGC.
+
+#strong[Mecanismo econômico.] A garantia limitada a R\$ 250 mil por instituição torna o depósito bancário quase livre de risco de crédito para o investidor, que, em consequência, procura a maior taxa sem avaliar a solidez do banco: o #emph[risco moral] do seguro de depósitos (Capítulo 1). Um banco de risco elevado pode captar a custo baixo porque o FGC, financiado por todos os bancos, assume a perda: por isso as regras de captação e de contribuição são ajustadas ao risco.
+
+#strong[Ligações.] Capítulo 1 (corridas, risco moral), Capítulo 2 (FGC e supervisão), Capítulo 7 (crédito privado, FGC e limites), Capítulo 19 (distribuição e suitability: recomendar produtos bancários).
+
+#strong[Questões.] (1) Por que a regra por CPF e por instituição incentiva a pulverização de depósitos? (2) Como a captação de bancos com garantia do FGC pode induzir assunção excessiva de risco? (3) Que dever tem o distribuidor ao oferecer um CDB de alta taxa a um cliente com perfil conservador?

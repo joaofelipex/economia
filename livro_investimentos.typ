@@ -170,3 +170,4 @@ Cada capítulo traz, no início, os objetivos de aprendizagem e, no fim, uma sí
 #include "livro_investimentos/parte5.typ"
 #include "livro_investimentos/parte6.typ"
 #include "livro_investimentos/apendices.typ"
+#include "livro_investimentos/apendice_indice.typ"

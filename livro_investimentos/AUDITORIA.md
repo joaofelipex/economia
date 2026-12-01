@@ -1,6 +1,6 @@
 # Auditoria e revisão editorial: *Investimentos, Economia e Mercado Financeiro*
 
-Relatório da auditoria feita sobre os 20 capítulos e os 4 apêndices (140 páginas no PDF atual, com 32 figuras). Este documento separa
+Relatório da auditoria feita sobre os 20 capítulos e os 4 apêndices (145 páginas no PDF atual, com 32 figuras, 5 estudos de caso e índice remissivo). Este documento separa
 (1) o que foi verificado e está consistente, (2) o que foi encontrado e corrigido, (3) o que **continua dependendo de
 conferência** e (4) recomendações para uma próxima edição.
 
@@ -41,48 +41,54 @@ para os fatos institucionais, regulatórios e tributários mais sujeitos a mudan
 | 7 | Capítulos sem objetivos de aprendizagem | Baixa | Caixa "O que você vai aprender" no início de cada capítulo |
 | 8 | Erro de conversão de taxa mensal no Capítulo 4 (1,13 → 0,99% em vez de 1,02%) e outros erros numéricos de rascunho | Média | Corrigidos durante a redação; o texto atual foi recalculado |
 
-## 4. Itens que ainda exigem conferência
+## 4. Conferência contra fontes oficiais e bases (dezembro de 2026)
 
-### 4.1 Alta prioridade: normas e tributação (mudam com frequência)
+Após a auditoria inicial, foi liberado o acesso a fontes oficiais (CVM, Senado, Câmara, Banco Central, B3, Crossref) e feita nova conferência.
+O texto do Planalto e o site do FGC não puderam ser lidos (bloqueio de rede), e o Senado e a Câmara foram usados como fontes oficiais alternativas.
 
-O texto marca esses pontos como "confira", e os Capítulos 1, 2, 3, 7, 19 e 20 trazem aviso de data de referência. Mesmo assim, antes de qualquer uso
-profissional, conferir **no texto oficial**:
+### 4.1 Confirmado em texto oficial (e, quando preciso, corrigido no livro)
 
-| Tema | O que conferir | Onde |
+| Tema | Resultado | Fonte lida |
 |---|---|---|
-| Dividendos (Lei 15.270/2025) | Retenção de 10% sobre o valor *total* pago no mês acima de R$ 50 mil (ou só sobre o excedente?); imposto mínimo; regra de transição para lucros até 2025; Simples Nacional | Planalto, Receita Federal |
-| JCP (LC 224/2025) | Alíquota de 17,5% a partir de 2026; regra de transição | Planalto, Receita |
-| LCI, LCA, CRI, CRA, debêntures incentivadas | Isenção mantida em 2026; situação do PL 5.853/2026 (proposta de 7,5%) | Congresso, Receita |
-| Ações | Isenção de R$ 20 mil/mês; 15% e 20%; tratamento de ETFs, BDRs e FIIs | Receita |
-| Fundos | Come-cotas; Lei 14.754/2023; fundos fechados, exclusivos e investimentos no exterior | Planalto, Receita |
-| IOF sobre VGBL | Vigência e limites em 2026 (as fontes divergiram) | Decreto e Receita |
-| PGBL/VGBL | Limite de dedução de 12%; tabelas regressiva e progressiva | Receita, Susep |
-| Resoluções CVM | Números e escopo das Resoluções 19, 21, 30, 35, 50 (alterada pela 245/2026), 160 e 175; limiar de 25% do beneficiário final e prazos de guarda de registros da Resolução 50 (**não confirmados**) | CVM |
-| Suitability | Limiares de R$ 1 milhão e R$ 10 milhões e prazo de 24 meses (confirmados em fonte secundária) | Resolução CVM 30 |
-| FGC | R$ 250 mil por CPF por instituição e R$ 1 milhão a cada 4 anos; regras de captação endurecidas pelo CMN em 2026 | FGC, CMN |
-| Política monetária | Selic de 13,75% (Copom de 4/11/2026); decisão de 8 e 9/12/2026 **não verificada**; meta contínua de 3% com tolerância de 1,5 ponto | Banco Central |
-| Estrutura | Composição do CMN; parâmetros brasileiros de Basileia III (adicionais de capital) | Banco Central |
-| Infraestrutura | Ciclo de liquidação D+2 e projeto D+1 (previsto para 2028); especificação dos contratos DOL e WDO e do ajuste do DI1 | B3 |
-| Falência e recuperação | Ordem de pagamento do art. 83 (Lei 11.101/2005, com a Lei 14.112/2020) | Planalto |
-| Contabilidade bancária | Resolução CMN 4.966 (perda esperada, em vigor desde 2025) | Banco Central |
+| Dividendos (Lei 15.270/2025) | Confirmado: retenção de 10% sobre o **total** pago no mês acima de R$ 50.000 (art. 6º-A da Lei 9.250); isenção de lucros apurados até 2025 com distribuição aprovada até 31/12/2025; tributação mínima a partir de R$ 600 mil (10% em R$ 1,2 milhão); redução do IR mensal até R$ 7.350. Texto do livro reescrito com os artigos. O trecho "retenção funciona como antecipação" não foi encontrado na lei e foi removido | Portal do Senado (texto da lei) |
+| JCP (LC 224/2025) | Confirmado: 17,5% na data do pagamento ou crédito, efeitos desde 1/1/2026; limite pela TJLP; retenção definitiva para pessoa física | Lei 9.249 consolidada (Câmara) |
+| Fundos (Lei 14.754/2023) | Confirmado: tributação periódica no último dia útil de maio e novembro (15% longo prazo; 20% curto prazo); aplicações no exterior a 15% | Lei 14.754 consolidada (Câmara) |
+| IOF sobre VGBL (Decreto 12.499/2025) | Confirmado no decreto: 5% sobre o que exceder R$ 300 mil em 2025 (por seguradora) e R$ 600 mil por ano desde 2026 (somados os planos); prêmios pagos por empregador ficam fora. **Não verificadas** alterações posteriores | Decreto (Câmara) |
+| MP 1.303/2025 | Confirmado: retirada de pauta e perda de vigência (votação de 251 a 193) | Agência Câmara |
+| CVM 30 | **Corrigido**: perfil do cliente com intervalo máximo de 5 anos (art. 9º, I); reclassificação dos produtos em até 24 meses (art. 9º, II); profissional R$ 10 mi e qualificado R$ 1 mi, com atestado por escrito (arts. 11 e 12). A versão anterior atribuía os 24 meses ao perfil | Texto consolidado (CVM) |
+| CVM 50 | Confirmado e detalhado: beneficiário final com mais de 25% (art. 2º, IX); guarda mínima de 5 anos (art. 26); comunicação ao COAF em 24 horas da conclusão da análise (art. 22, § 3º); art. 17-A da Res. 245/2026 | Texto consolidado (CVM) |
+| CVM 19, 21, 35, 160, 175 | Escopos conferidos pelas ementas (a Res. 35 foi redescrita) | Textos consolidados (CVM) |
+| Lei 6.385, arts. 27-C e 27-D | Manipulação: reclusão de 1 a 8 anos; informação privilegiada: 1 a 5 anos; multa de até 3 vezes a vantagem | Lei consolidada (Câmara) |
+| Falência (art. 83, Lei 11.101) | Confirmada a ordem: trabalhistas (até 150 salários mínimos), garantia real, tributários, quirografários | Lei consolidada (Câmara) |
+| LC 179/2021 | Confirmados objetivo fundamental, nove diretores, mandatos de 4 anos escalonados e uma recondução | Portal do Senado |
+| CMN | Composição (três membros, Lei 9.069/1995); Res. 4.557/2017 e 4.966/2021 (vigor desde 1/1/2025); fator de 8% do PR (Res. 4.958/2021) | Páginas do BCB e do governo |
+| FGC | R$ 250 mil por CPF ou CNPJ e por instituição, com teto global de R$ 1 milhão a cada 4 anos | Portal do investidor (gov.br) |
+| B3 | Ciclo D+1 previsto para fevereiro de 2028 (comunicado de 5/9/2025); contrato DOL de US$ 50.000 | Páginas da B3 |
 
-### 4.2 Média prioridade: evidências empíricas e episódios citados de memória
+### 4.2 Evidências e episódios
 
-Números atribuídos a estudos ou casos, que devem ser conferidos nas fontes antes de citação:
-Odean (1998): 14,8% contra 9,8%; Barber e Odean (2000): 11,4% contra 17,9%; Madrian e Shea (2001): 37% para 86%;
-Ibbotson e Kaplan (2000): 90%, 40% e 100%; Tversky e Kahneman (1992): parâmetros $alpha = 0,88$, $lambda = 2,25$, $delta = 0,61$;
-Lo (2002), erro-padrão do Sharpe; Altman (1968), zonas 2,99 e 1,81; King e Levine (1993); Arcand, Berkes e Panizza (2015);
-Mehra e Prescott (1985); 3Com e Palm (Lamont e Thaler, 2003);
-Barings (cerca de 800 milhões de libras), Société Générale (4,9 bilhões de euros), Knight Capital (440 milhões de dólares),
-Metallgesellschaft (cerca de 1 bilhão), Orange County (1,7 bilhão), Sadia e Aracruz (2008); dados de mercado de crédito privado de 2025 e 2026
-(emissões, spreads, inadimplência), de fontes secundárias.
+Confirmados em fonte consultada: Barber e Odean (2000): 11,4%, 16,4% e 17,9%, 66.465 domicílios, 1991 a 1996; Ibbotson e Kaplan (2000): 90%, 40% (fundos mútuos; 35% em fundos de pensão) e 100%; Madrian e Shea (2001): aumento de 48 pontos percentuais; Odean (1998): 14,8% e 9,8% (via revisão de Kaustia); Barings (£ 827 milhões); Société Générale (€ 4,9 bilhões); Knight Capital (US$ 440 milhões segundo a empresa, mais de US$ 460 milhões segundo a SEC); Metallgesellschaft (cerca de US$ 1,3 bilhão, com estimativas entre 1,2 e 1,5); Orange County (US$ 1,6 a 1,7 bilhão); Sadia (R$ 2,48 bilhões) e Aracruz (R$ 4,1 bilhões; US$ 2,1 bilhões em derivativos). Valores ajustados no texto.
 
-### 4.3 Baixa prioridade: bibliografia
+**Ainda não verificados:** os níveis exatos de 37% e 86% de Madrian e Shea (só o aumento de 48 pontos foi confirmado); parâmetros de Tversky e Kahneman (1992); erro-padrão do Sharpe (Lo, 2002); zonas de Altman (1968); King e Levine (1993); Arcand, Berkes e Panizza (2015); Mehra e Prescott (1985).
 
-Todos os volumes, números e anos das 134 referências foram escritos de memória. Os anos e autores são, em geral, confiáveis, mas é provável que
-haja imprecisões em volume e edição. Itens como Svensson (1994, *NBER Working Paper* 4871) e CPMI-IOSCO (2012) merecem conferência prioritária.
+### 4.3 Bibliografia
 
-### 4.4 Premissas e valores hipotéticos
+Das 134 entradas, **100 artigos foram conferidos contra o Crossref** (título, periódico, ano, volume e número). Correção feita: Sharpe (1966) é o suplemento (39(1), parte 2). As divergências restantes eram apenas de data de publicação on-line contra impressa ou de reedições. **Não conferidas** (34): livros, relatórios e clássicos antigos não indexados (por exemplo, Friedman 1968, Hayek 1945, Grossman e Stiglitz 1980, Modigliani e Miller 1958, Samuelson 1965, Treynor 1965).
+
+### 4.4 Ainda pendente
+
+| Tema | Por que continua pendente |
+|---|---|
+| Ações (isenção de R$ 20 mil/mês; 15% e 20%), ETF, BDR, FII | Apenas fontes secundárias; o texto oficial não foi lido |
+| PGBL (dedução de 12%) e tabelas regressiva e progressiva | Não verificado em fonte oficial |
+| LCI, LCA, CRI, CRA, debêntures incentivadas | A isenção em 2026 e o projeto de lei de novembro de 2026 (7,5%) constam só de imprensa |
+| Selic (13,75%) e a reunião de 8 e 9/12/2026 | A reunião ainda não havia ocorrido; revisar o Capítulo 3 depois |
+| Parâmetros de Basileia III (adicionais), especificações do DI1 e de margem da B3 | Não lidos no texto oficial |
+| Fundos: exceções por veículo (FIP, FIDC, ETF) e FII | Resumo baseado na Receita Federal e em fontes secundárias |
+| Regulamento do FGC e regras de captação endurecidas em 2026 | Site do FGC bloqueado; dados em fonte secundária |
+| **Revisão por especialista humano** | Direito tributário (Cap. 20), regulação (Cap. 19) e matemática financeira (Caps. 4 a 6) |
+
+### 4.5 Premissas e valores hipotéticos
 
 Os exemplos marcados como "hipotético" (curva de juros do Capítulo 6, índice a 130.000 pontos, câmbio, dívida/PIB, margem de 6%, WACC etc.) são
 ilustrações, e não dados de mercado. Não devem ser usados como parâmetros.
@@ -99,9 +105,9 @@ ilustrações, e não dados de mercado. Não devem ser usados como parâmetros.
 
 1. **Figuras (feito).** Foram incluídas 32 figuras vetoriais (fronteira eficiente e CML, SML, curvas de juros e Nelson-Siegel, payoffs de opções, VaR e ES, ciclo de liquidação, entre outras), com os números dos exemplos do texto; o gerador está em `figuras/gerar_figuras.py`. O livro continua sem gráficos com dados reais de mercado.
 2. **Revisão por especialistas**, em especial de direito tributário (Cap. 20), regulação de mercado de capitais (Cap. 19) e matemática financeira aplicada (Caps. 4 a 6).
-3. **Conferência da bibliografia** em base acadêmica e inclusão de DOI.
-4. **Índice remissivo** e lista de símbolos por capítulo.
-5. **Estudos de caso brasileiros** (Americanas, crise de 2008 no Brasil, Plano Real, crises de câmbio) para ilustrar os Capítulos 3, 7, 13 e 15.
+3. **Conferência das 34 entradas restantes da bibliografia** (livros e clássicos antigos) e inclusão de DOI.
+4. **Índice remissivo (feito).** Apêndice F, com 127 entradas, gerado por `gerar_indice.py` a partir do PDF.
+5. **Estudos de caso brasileiros (feito).** Apêndice E: Plano Real e metas, Sadia e Aracruz, Joesley Day, Americanas e Banco Master com o FGC.
 6. **Atualização periódica** dos Capítulos 2, 3, 7, 19 e 20 (por exemplo, a cada semestre) e publicação das datas de referência.
 7. **Exercícios com dados reais**, em volume complementar, quando o autor chegar à etapa computacional.
 
@@ -129,12 +135,12 @@ ilustrações, e não dados de mercado. Não devem ser usados como parâmetros.
 | Objetivos de aprendizagem (item 7) | Resolvido | Em todos os 20 capítulos |
 | Figuras (seção 6, item 1) | Resolvido | 32 figuras; sem dados reais de mercado |
 | Design e tipografia | Feito | Fontes livres embutidas, capa, caixas e tabelas redesenhadas |
-| Conferência de normas e tributação (seção 4.1) | **Pendente** | Nenhuma conferência nova desde a auditoria; depende de texto oficial ou de especialista |
-| Evidências e episódios de memória (seção 4.2) | **Pendente** | Idem |
-| Conferência da bibliografia (seção 4.3) | **Pendente** | Idem |
+| Conferência de normas e tributação (seção 4.1) | **Em grande parte feito** | Dividendos, JCP, fundos, IOF/VGBL, CVM 30 e 50, falência, LC 179 e outros conferidos em texto oficial; ver seções 4.1 e 4.4 |
+| Evidências e episódios de memória (seção 4.2) | **Em grande parte feito** | Maioria confirmada; ver seção 4.2 |
+| Conferência da bibliografia (seção 4.3) | **Parcial** | 100 de 134 entradas conferidas no Crossref |
 | Revisão por especialistas (seção 6, item 2) | **Pendente** | Principalmente Capítulos 19 e 20 |
-| Índice remissivo (seção 6, item 4) | Pendente | Possível de gerar |
-| Estudos de caso brasileiros (seção 6, item 5) | Pendente | Possível de escrever |
+| Índice remissivo (seção 6, item 4) | Resolvido | Apêndice F |
+| Estudos de caso brasileiros (seção 6, item 5) | Resolvido | Apêndice E, com cinco casos |
 | Exercícios com dados reais (seção 6, item 7) | Adiado | Depende da etapa computacional, por decisão do autor |
 
 **Observação sobre a Selic.** O texto registra a Selic de 13,75% (Copom de 4/11/2026). A reunião de 8 e 9/12/2026 ainda não havia ocorrido na data de redação, e o Capítulo 3 deve ser revisado depois dela.
