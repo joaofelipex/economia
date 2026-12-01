@@ -2,129 +2,264 @@
 
 = Parte VI --- Infraestrutura, Regulação e Tributação
 
-== Capítulo 18 --- Operações de investimento: custódia, liquidação e conciliação
-
-=== 18.1 Posições, movimentações e saldos
-
-Três conceitos estruturam a informação de uma carteira. A #strong[posição] é a quantidade (e o valor) de cada ativo em uma data. A #strong[movimentação] é cada evento que altera a posição (compra, venda, aporte, resgate, amortização, evento corporativo).
-O #strong[saldo] é o valor financeiro resultante. A relação contábil é
-$ "Posição"_t = "Posição"_(t-1) + sum "Movimentações"_t, $
-e qualquer divergência entre a posição calculada e a posição registrada por um terceiro (custodiante, depositário) é uma #emph[quebra] a ser investigada.
-
-=== 18.2 Custódia
-
-A #strong[custódia] compreende guarda, controle da titularidade e processamento de eventos (dividendos, juros, bonificações, desdobramentos). Em estruturas modernas, a titularidade é escritural: o ativo existe como registro em um depositário central,
-e o custodiante mantém a conta do investidor. #strong[Consolidação] é a reunião, em uma visão única, de posições distribuídas em várias instituições, condição para medir risco e desempenho de um patrimônio inteiro.
-
-=== 18.3 Negociação, compensação e liquidação
-
-Entre a execução e a transferência final há um intervalo. A #strong[liquidação] pode ser #emph[bruta] (cada operação isoladamente) ou #emph[líquida] (apuração de saldos multilaterais, reduzindo a necessidade de liquidez).
-O princípio de #strong[entrega contra pagamento] (DvP) assegura que o ativo só é entregue se o pagamento ocorrer, eliminando o risco de principal. O ciclo e os prazos variam por mercado; no mercado de ações brasileiro, o prazo padrão de liquidação é de dois dias úteis após a negociação (D+2),
-e títulos públicos e outros instrumentos podem liquidar em D+0 ou D+1. Confira os prazos vigentes.
-
-=== 18.4 Conciliação
-
-A #strong[conciliação] compara duas fontes independentes, tipicamente a posição e o saldo do sistema interno com o extrato do custodiante e com o do banco. Um processo robusto segue o roteiro:
-
-+ Extrair as bases com a mesma data de corte.
-+ Padronizar identificadores (ISIN, CNPJ, código do ativo).
-+ Comparar quantidade e valor, com tolerância definida.
-+ Classificar as quebras (timing, preço, quantidade, evento não registrado, erro de cadastro).
-+ Corrigir na origem, registrar o motivo e acompanhar o prazo de resolução.
-
-Exemplo: o sistema interno registra 500 ações de VALE3 e o custodiante, 480; PETR4 e LFT conferem. A conciliação aponta uma #emph[quebra] de 20 ações em VALE3, a investigar (evento corporativo não registrado, operação em liquidação, erro de cadastro).
-
-=== 18.5 Rentabilidade de fundos: cota e patrimônio
-
-Em um fundo, o investidor possui cotas. O valor da cota é $"cota"_t = "PL"_t / "número de cotas"_t$, e o retorno entre duas datas é a variação da cota, líquida de taxa de administração (que é provisionada diariamente no PL).
-Aplicações e resgates convertem-se em cotas pelo valor de cota do dia da conversão, que pode ser D+0, D+1 ou posterior conforme o regulamento; a liquidação financeira ocorre em outra data. O desconhecimento desses prazos é fonte comum de erro em projeções de caixa.
-
-=== 18.6 Qualidade e integridade da informação
-
-Controles recomendados: separação de funções (quem executa não aprova), dupla conferência (#emph[four eyes]), trilha de auditoria, validação automática de limites e formatos, e documentação de fontes. O risco operacional é frequentemente um risco de dados:
-um ativo com identificador errado, um evento corporativo omitido ou uma planilha com fórmula alterada produzem perdas sem que o mercado tenha se movido.
-
 #atencao[
-  Automatizar um processo com erro apenas acelera o erro. Antes de automatizar, mapeie o processo, defina controles e testes e mantenha a revisão humana sobre exceções.
+  #strong[Data de referência.] Os capítulos 19 e 20 descrevem normas e alíquotas segundo informações consultadas em dezembro de 2026, a partir de fontes secundárias (notícias, informativos de escritórios e de instituições de mercado), e não do texto oficial de cada norma. A regulação e a tributação mudaram várias vezes entre 2023 e 2026, e há projetos em tramitação. Use os capítulos para entender #emph[mecanismos e lógica], e confirme a regra vigente nas fontes oficiais antes de qualquer decisão.
 ]
 
+== Capítulo 18 --- Operações de investimento: custódia, liquidação e conciliação
+
+=== 18.1 O ciclo de vida de uma operação
+
+Uma operação com valores mobiliários atravessa etapas encadeadas, e cada uma tem riscos distintos.
+
+#table(
+  columns: (auto, 1fr, 1fr),
+  table.header([Etapa], [O que acontece], [Risco principal]),
+  [Pré-negociação], [Cadastro do cliente, limites, verificação de adequação e de saldo, roteamento de ordens.], [Operacional e regulatório (cadastro incompleto, ordem sem limite).],
+  [Negociação], [A ordem é executada e casada com a contraparte no livro de ofertas.], [Mercado (preço de execução), erro de digitação (#emph[fat finger]).],
+  [Confirmação e alocação], [Conferência das condições com a contraparte; rateio entre contas ou fundos.], [Operacional (alocação indevida, rateio injusto).],
+  [Compensação], [Apuração das obrigações líquidas de cada participante.], [Crédito e liquidez.],
+  [Liquidação], [Entrega do ativo contra pagamento do valor financeiro.], [Principal e liquidez (falha de entrega ou de pagamento).],
+  [Custódia e serviços de ativos], [Guarda, registro de titularidade, processamento de eventos corporativos.], [Operacional e legal (titularidade).],
+)
+
+#strong[Liquidação.] No mercado de ações brasileiro, o ciclo padrão de liquidação é de dois dias úteis após o negócio (D+2). A B3 anunciou, em 2025, um projeto para reduzir o ciclo para D+1, com previsão de entrada em vigor em 2028 (verifique o cronograma). Títulos públicos federais liquidam, em geral, no mesmo dia (D+0) ou no dia seguinte, no sistema de custódia do Banco Central (Selic), e a liquidação do lado financeiro ocorre em moeda de banco central, em sistemas de transferência de reservas. Quanto menor o ciclo, menor o #emph[risco de exposição] ao longo do intervalo, mas maior a pressão operacional sobre os participantes (por exemplo, para mercados em fusos horários diferentes ou para operações de câmbio associadas).
+
+#strong[Entrega contra pagamento (DvP).] O princípio de DvP garante que a entrega do ativo só ocorra se o pagamento ocorrer, e vice-versa, eliminando o #emph[risco de principal] (entregar sem receber). Classificam-se três modelos: (1) liquidação bruta dos dois lados, operação por operação; (2) ativos liquidados brutos e dinheiro líquido; e (3) ativos e dinheiro líquidos. O risco de principal em câmbio (o caso do Banco Herstatt, em 1974, que pagou marcos pela manhã e faliu antes de receber os dólares) motivou os sistemas de liquidação simultânea.
+
+#strong[Contraparte central e compensação multilateral.] Na compensação com contraparte central (CCP), cada negócio é #emph[novado]: a CCP torna-se vendedora para o comprador e compradora para o vendedor, de modo que cada participante tem uma única contraparte, solvente e regulada. A CCP gerencia o risco de inadimplência de um participante por camadas: margens de cada participante, contribuições a um fundo mutualizado e capital próprio da CCP. A regulação internacional das infraestruturas do mercado financeiro baseia-se nos Princípios do CPMI-IOSCO (2012).
+
+#exemplo("ganho de liquidez com compensação multilateral")[
+  Três participantes têm obrigações brutas: A deve 100 a B; B deve 80 a C; C deve 60 a A; B deve 20 a A. O total bruto a liquidar é $100 + 80 + 60 + 20 = 260$. Líquido por participante: A paga $100 - 60 - 20 = 20$; B, nada ($+100 - 80 - 20 = 0$); C recebe $80 - 60 = 20$. A liquidação líquida exige apenas 20 de caixa para liquidar obrigações de 260, uma redução de 92%. A compensação é a razão pela qual os sistemas de pagamentos operam com muito menos liquidez do que o volume bruto negociado.
+]
+
+#strong[Margens.] A CCP exige margem inicial, calculada como o quantil de perdas durante o #emph[período de liquidação] da posição de um participante inadimplente, e margem de variação, paga diariamente conforme o preço da posição se move (marcação a mercado diária). Para uma posição de R\$ 1.000.000, com volatilidade diária de 1,2% e liquidação em 2 dias, uma margem de 99% (normal) é $"2,326" times "1,2%" times sqrt(2) times 1.000.000 approx$ R\$ 39.479. Na prática, modelos de margem incluem testes de estresse e correlações entre ativos (a B3 usa um modelo próprio de risco para calcular as garantias; consulte a documentação vigente).
+
+=== 18.2 Posições, movimentações e eventos corporativos
+
+A relação contábil básica é $"Posição"_t = "Posição"_(t-1) + sum "Movimentações"_t$, em que movimentações incluem negócios, aportes, resgates, amortizações e eventos. Os #strong[eventos corporativos] alteram a quantidade ou o valor dos ativos e exigem processamento correto: dividendos e juros sobre capital próprio, bonificações, desdobramentos (#emph[splits]), grupamentos, subscrições, fusões e incorporações. Cada evento tem três datas relevantes: a #emph[data com] (último dia em que a ação é negociada com direito ao provento), a #emph[data ex] (primeiro dia sem o direito) e a #emph[data de pagamento].
+
+#exemplo("desdobramento e provento")[
+  Uma carteira tem 100 ações compradas a R\$ 20 e 100 a R\$ 24: preço médio de R\$ 22 e custo total de R\$ 4.400. Um desdobramento de 1 para 2 gera 400 ações e leva o preço médio a R\$ 11; o custo total e o valor da posição não mudam. Se uma ação cotada a R\$ 20 paga R\$ 1 de dividendo, espera-se que na data ex o preço caia para cerca de R\$ 19, pois o valor foi transferido ao acionista; um retorno medido apenas pela variação de preço, sem o provento, subestima o retorno total.
+]
+
+Erros de eventos corporativos são fonte frequente de quebras: um desdobramento não processado faz a posição aparecer pela metade, e um dividendo não registrado distorce o caixa e a rentabilidade.
+
+=== 18.3 Custódia
+
+A #strong[custódia] compreende a guarda (hoje escritural), o registro de titularidade, a liquidação das operações e o processamento de eventos. A titularidade pode ser mantida em conta individualizada do investidor, no depositário central, ou em conta global (#emph[omnibus]) do custodiante, que a mantém em nome de vários clientes, com controles internos de segregação. A segregação patrimonial (os ativos do cliente não se confundem com os da instituição) é a proteção essencial em caso de insolvência do custodiante. Cada ativo é identificado por códigos como o #emph[ISIN] e, para fundos, o CNPJ, que são a base da conciliação.
+
+A #emph[cadeia de custódia] de uma carteira internacional é mais longa (custodiante global, subcustodiante local, depositário central), e cada elo é uma fonte potencial de atraso e de divergência de informação.
+
+=== 18.4 Fundos: patrimônio, cota e prazos
+
+O patrimônio líquido de um fundo é $"PL" = "ativos" - "passivos"$, com os ativos marcados a mercado e os passivos incluindo provisões de taxas. O valor da cota é $"cota"_t = "PL"_t / N_t$, com $N_t$ o número de cotas. Um investidor que aplica $A$ recebe $A / "cota"_t$ cotas, e o retorno da cota no período é a variação percentual do valor da cota (líquida de taxa de administração e, quando houver, de performance).
+
+#exemplo("cota, aplicação e taxa")[
+  PL de R\$ 10.000.000 e 8.000.000 de cotas: cota de R\$ 1,25. Uma aplicação de R\$ 50.000 compra 40.000 cotas. Com taxa de administração de 1% ao ano, a provisão diária (base de 252 dias úteis) é $"1,01"^(1/252) - 1 approx "0,00395%"$ do PL ao dia útil. Se um título da carteira cai 2% e representa 40% do PL, a cota cai 0,8% no dia (efeito da marcação a mercado).
+]
+
+#strong[Cotização e liquidação.] O regulamento define o prazo de #emph[conversão] (a data cuja cota se usa para converter aplicação ou resgate em cotas: D+0, D+1 ou posterior) e o de #emph[liquidação financeira]. Resgate com conversão em D+30 e pagamento em D+32 significa que o investidor fica exposto ao fundo por trinta dias sem saber o valor que receberá. Esses prazos são um instrumento de #emph[gestão de liquidez]: fundos com ativos pouco líquidos têm prazos longos, para evitar o descasamento entre prazo de resgate e liquidez dos ativos (Capítulo 15). Desconhecer os prazos é fonte comum de erro em projeções de caixa.
+
+=== 18.5 Conciliação e controles
+
+A #strong[conciliação] compara duas ou mais fontes independentes da mesma informação: base interna, extrato do custodiante, relatório do administrador e extrato bancário. Estruturam-se #strong[conciliações triplas] em fundos (gestor, administrador e custodiante). Um processo robusto:
+
++ Extrair as bases com a mesma data de corte.
++ Padronizar identificadores (ISIN, CNPJ, código de negociação).
++ Comparar quantidade e valor, com tolerância definida.
++ Classificar as quebras: de #emph[timing] (operação em liquidação), de preço, de quantidade, de evento não registrado, de cadastro.
++ Corrigir na #emph[origem], registrar a causa e o prazo de resolução, e acompanhar o envelhecimento (#emph[aging]) das pendências.
+
+Indicadores de qualidade: taxa de quebras (quebras sobre posições conciliadas), tempo médio de resolução, percentual de operações processadas sem intervenção manual (#emph[straight-through processing]) e idade da quebra mais antiga. Por exemplo, o sistema interno registra 500 ações de VALE3 e o custodiante, 480: a diferença de 20 ações é uma quebra, cuja causa pode ser um evento corporativo não processado, uma operação em liquidação ou um erro de cadastro.
+
+#strong[Controles-chave.] #emph[Segregação de funções] (quem executa não aprova nem concilia); #emph[dupla conferência] (#emph[maker-checker], ou "quatro olhos"); controle de acesso e de mudanças em sistemas e planilhas (planilhas críticas operadas por usuários, o risco de #emph[end-user computing], merecem versionamento e revisão); trilha de auditoria; reconciliação automática; e documentação de processos. Relatórios de controles internos auditados por terceiros (por exemplo, no padrão ISAE 3402) são usados por clientes e administradores para avaliar prestadores de serviço.
+
+=== 18.6 Risco operacional
+
+O risco operacional é a perda decorrente de falha ou inadequação de processos, pessoas e sistemas, ou de eventos externos. O Comitê de Basileia o classifica em sete categorias: fraude interna, fraude externa, práticas trabalhistas e segurança, clientes, produtos e práticas de negócio, danos a ativos físicos, interrupção de negócios e falhas de sistemas, e execução, entrega e gestão de processos.
+
+Casos históricos ilustram a importância dos controles:
+
+- *Barings (1995)*: um operador responsável por registrar e liquidar suas próprias operações ocultou perdas em uma conta de erros; a falta de segregação de funções levou à falência do banco centenário, com perdas da ordem de 800 milhões de libras.
+- *Société Générale (2008)*: um operador de arbitragem burlou controles com operações fictícias, gerando perdas de cerca de 4,9 bilhões de euros.
+- *Knight Capital (2012)*: um erro de implantação de software enviou ordens indevidas ao mercado por cerca de 45 minutos, com perda de aproximadamente 440 milhões de dólares, o que quase levou a firma à falência.
+
+Em comum, estão falhas de segregação, de monitoramento e de controle de mudanças, e não de modelagem de preços.
+
+#strong[Continuidade e segurança da informação.] Planos de continuidade de negócios e de recuperação de desastres definem o tempo máximo tolerável de indisponibilidade (#emph[RTO]) e a perda máxima aceitável de dados (#emph[RPO]). A proteção de dados pessoais de clientes é disciplinada pela Lei Geral de Proteção de Dados (Lei 13.709/2018), e instituições reguladas estão sujeitas a políticas de segurança cibernética definidas por seus reguladores.
+
+#atencao[
+  Automatizar um processo com erro apenas acelera o erro. Antes de automatizar, mapeie o processo, defina controles e testes e mantenha a revisão humana sobre exceções. Ferramentas de inteligência artificial devem ser tratadas como modelos: validação, controle de versão, limites de uso e responsabilidade clara por decisão.
+]
+
+=== 18.7 Falhas de liquidação e empréstimo de ativos
+
+Uma #strong[falha de liquidação] ocorre quando uma das partes não entrega o ativo ou o pagamento na data. Os efeitos incluem multas, custo de recompra (#emph[buy-in]) e reposição de posições. O #strong[empréstimo de ativos] (por exemplo, o aluguel de ações em câmara de compensação) permite a venda a descoberto e ameniza falhas, remunerando o doador por uma taxa e exigindo garantias; também é fonte de risco de contraparte e de risco de liquidez das garantias.
+
 #resumo[
-  Posição, movimentação e saldo formam a base da informação. Custódia guarda e processa eventos; liquidação DvP elimina risco de principal; conciliação independente detecta divergências. Controles de dados são parte do controle de risco.
+  Uma operação percorre negociação, compensação, liquidação e custódia, com riscos próprios. A entrega contra pagamento elimina o risco de principal, a contraparte central reduz o risco de contraparte e a compensação multilateral economiza liquidez (92% no exemplo). Eventos corporativos, cotização de fundos e conciliação independente são as principais fontes de erro operacional, e controles de segregação, dupla conferência e trilha de auditoria as principais defesas. Os grandes episódios de perda operacional decorreram mais de falhas de controle do que de risco de mercado.
 ]
 
 #exercicios[
-  + Descreva o princípio de entrega contra pagamento e o risco que ele elimina.
-  + Um fundo tem PL de R\$ 10.000.000 e 8.000.000 de cotas. Qual o valor da cota? Se um investidor aplicar R\$ 50.000, quantas cotas receberá (sem taxas)? Resposta: R\$ 1,25; 40.000 cotas.
-  + Liste três causas possíveis de uma quebra de quantidade entre sistema interno e custodiante.
+  + Explique por que a entrega contra pagamento elimina o risco de principal, e por que isso não elimina o risco de liquidez.
+  + Quatro participantes têm as obrigações: A deve 50 a B; B deve 30 a C; C deve 40 a A; D deve 20 a A; C deve 10 a D. Calcule o total bruto, o líquido por participante e a economia de liquidez.
+  + Calcule a margem inicial de 99% de uma posição de R\$ 2.000.000, com volatilidade diária de 1,5% e liquidação em 3 dias.
+  + Uma carteira compra 200 ações a R\$ 30 e 100 a R\$ 36. Calcule o preço médio. Após um grupamento de 5 para 1, qual o novo preço médio e a nova quantidade?
+  + Um fundo tem PL de R\$ 36.000.000 e 24.000.000 de cotas. Calcule o valor da cota e o número de cotas recebidas em uma aplicação de R\$ 90.000.
+  + Qual a diferença entre prazo de conversão e prazo de liquidação financeira? Por que o resgate com conversão em D+30 expõe o cotista a risco?
+  + Descreva, em cinco passos, um processo de conciliação entre sistema interno e custodiante, e três causas de quebra.
+  + Por que o caso Barings é, em essência, uma falha de segregação de funções?
+  + Dê dois indicadores de qualidade da conciliação e explique o que cada um mede.
+  + Por que a redução do ciclo de liquidação de D+2 para D+1 diminui o risco de contraparte, mas aumenta a pressão operacional?
 ]
 
 == Capítulo 19 --- Regulação, suitability e prevenção à lavagem de dinheiro
 
-=== 19.1 Fundamentos da regulação de mercado de capitais
+=== 19.1 Por que regular o mercado financeiro
 
-A regulação de mercado de capitais justifica-se por falhas de mercado: assimetria de informação, externalidades (risco sistêmico) e conflitos de interesse entre intermediários e clientes. Seus pilares são
-#emph[transparência] (#emph[disclosure]), #emph[conduta] (deveres de lealdade, diligência e informação), #emph[prudência] (capital e liquidez) e #emph[integridade do mercado] (combate a manipulação e a uso de informação privilegiada).
+A regulação de mercado de capitais justifica-se por falhas de mercado (Capítulo 1):
 
-=== 19.2 Arcabouço aplicável a gestão e distribuição
+- *Assimetria de informação*: o emissor e o intermediário sabem mais que o investidor. A resposta é a exigência de divulgação (#emph[disclosure]) e de conduta.
+- *Externalidades e risco sistêmico*: a falência de uma instituição pode contagiar outras (Capítulo 18). A resposta é a regulação prudencial (capital, liquidez) e a das infraestruturas de mercado.
+- *Conflitos de interesse*: o intermediário remunerado por produto não é neutro. A resposta são deveres fiduciários, de adequação e de melhor execução.
+- *Investidores com capacidade limitada de avaliação*: a proteção ao investidor de varejo, com regimes diferentes para investidores profissionais.
+- *Poder de mercado e integridade*: combate a manipulação, uso de informação privilegiada e abuso.
 
-Entre as normas mais relevantes para quem atua com investimentos no Brasil estão, na regulação da CVM, as que tratam de administração de carteiras de valores mobiliários, de consultoria, de fundos de investimento, de adequação de produtos ao perfil do cliente
-(suitability) e de prevenção à lavagem de dinheiro. Os instrumentos mudam; consulte os normativos vigentes no site da CVM e do Banco Central, e as regras de autorregulação aplicáveis (por exemplo, códigos da Anbima).
+Há custos: a regulação aumenta custos de conformidade, pode reduzir a inovação e criar #emph[risco moral] (a garantia de depósitos incentiva a tomada de risco). A regulação ótima equilibra benefícios e custos, e as respostas institucionais variam entre #emph[regras] (precisas, fáceis de verificar, mas fáceis de contornar) e #emph[princípios] (flexíveis, mas dependentes de julgamento), entre #emph[regulação estatal] e #emph[autorregulação] (no Brasil, entidades como a Anbima e a B3, por meio de sua supervisão de mercados, complementam a ação da CVM), e entre #emph[regulação por instituição] e #emph[por atividade].
 
-#mercado[
-  Como referência de partida (verifique a versão vigente): Resolução CVM 21 (administração de carteiras), Resolução CVM 19 (consultoria), Resolução CVM 30 (suitability), Resolução CVM 50 (PLD-FT) e Resolução CVM 175 (fundos de investimento);
-  e a Lei 9.613/1998 (lavagem de dinheiro).
-]
+=== 19.2 O arcabouço brasileiro
 
-=== 19.3 Suitability
+A estrutura do Sistema Financeiro Nacional (Capítulo 2) distribui competências: o Conselho Monetário Nacional e o Banco Central fixam e supervisionam regras prudenciais e monetárias; a Comissão de Valores Mobiliários (CVM) regula e fiscaliza o mercado de valores mobiliários, as companhias abertas, os fundos e os intermediários, nos termos da Lei 6.385/1976; a Lei 6.404/1976 disciplina as sociedades por ações. Entre as normas da CVM mais relevantes para quem atua com investimentos, estão (verifique a versão vigente de cada uma):
 
-O dever de #strong[adequação] (suitability) obriga o intermediário a verificar se produto, serviço ou operação é compatível com os objetivos de investimento, a situação financeira e o conhecimento do cliente. Seu processo inclui:
+#table(
+  columns: (auto, 1fr),
+  table.header([Norma], [Assunto]),
+  [Resolução CVM 21], [Administração de carteiras de valores mobiliários (gestores e administradores fiduciários).],
+  [Resolução CVM 19], [Consultoria de valores mobiliários.],
+  [Resolução CVM 30], [Adequação de produtos, serviços e operações ao perfil do cliente (suitability) e classificação de investidores.],
+  [Resolução CVM 35], [Normas de conduta e de intermediação de operações.],
+  [Resolução CVM 50], [Prevenção à lavagem de dinheiro, ao financiamento do terrorismo e à proliferação de armas de destruição em massa (PLD/FTP).],
+  [Resolução CVM 160], [Ofertas públicas de distribuição de valores mobiliários.],
+  [Resolução CVM 175], [Fundos de investimento (estrutura de classes e subclasses, prestadores de serviços essenciais, regras gerais e anexos por tipo de fundo).],
+)
 
-+ Levantamento de perfil: objetivos, horizonte, situação financeira, experiência e tolerância a risco.
-+ Classificação do cliente (e dos produtos, por risco e complexidade).
-+ Verificação de compatibilidade antes da recomendação e, quando incompatível, alerta formal e registro da decisão do cliente.
-+ Atualização periódica do perfil e guarda de evidências.
+Em julho de 2026, a CVM alterou pontualmente a Resolução 50 (Resolução CVM 245), para reforçar a diligência sobre investidores não residentes ligados a jurisdições de alto risco. A CVM também tem na agenda regulatória projetos de revisão mais ampla da norma. O exemplo ilustra que as normas são vivas.
 
-O #strong[conflito de interesses] (por exemplo, comissão maior em produto menos adequado) exige divulgação e gestão, e o dever fiduciário do consultor impõe o interesse do cliente em primeiro lugar.
+Outras fontes: Lei 9.613/1998 (crime de lavagem de dinheiro e deveres dos setores obrigados); Lei 13.260/2016 (terrorismo); Lei 13.810/2019 (cumprimento de sanções do Conselho de Segurança da ONU e indisponibilidade de ativos); Lei 13.709/2018 (proteção de dados); e códigos de autorregulação e melhores práticas da Anbima.
 
-=== 19.4 KYC e PLD-FT
+=== 19.3 Quem é quem: papéis e deveres
+
+Papéis com deveres distintos:
+
+#table(
+  columns: (auto, 1fr, 1fr),
+  table.header([Papel], [Atividade], [Natureza do dever]),
+  [Gestor de recursos], [Decide a composição da carteira de fundos e mandatos.], [Dever fiduciário: lealdade e diligência perante os cotistas; política de investimento e de risco.],
+  [Administrador fiduciário], [Responde pela constituição, funcionamento e conformidade do fundo; fiscaliza prestadores.], [Fiduciário e de controle (marcação, enquadramento, divulgação).],
+  [Custodiante], [Guarda e processa eventos (Capítulo 18).], [Segregação e conciliação.],
+  [Distribuidor], [Oferece produtos e recebe pela distribuição.], [Adequação (suitability) e informação; sujeito a conflitos de remuneração.],
+  [Consultor], [Recomenda sem intermediar a negociação; remunerado pelo cliente.], [Dever fiduciário e independência; vedações à remuneração por terceiros.],
+  [Assessor de investimento], [Atua em nome de uma corretora, vinculado a ela.], [Conduta e adequação; sujeito às regras de seu intermediário.],
+)
+
+A distinção mais relevante para o cliente é entre a #strong[recomendação fiduciária] (deve colocar o interesse do cliente em primeiro lugar) e a #strong[venda de produto] (deve apenas ser adequada ao perfil).
+
+=== 19.4 Suitability: adequação ao perfil
+
+O dever de #strong[adequação] (suitability) obriga o intermediário a verificar se produto, serviço ou operação é compatível com os objetivos de investimento, a situação financeira e o conhecimento do cliente. O processo, segundo a lógica da Resolução CVM 30, tem quatro componentes:
+
++ *Perfil do investidor*: questionário sobre objetivos (horizonte, tolerância a risco, finalidade), situação financeira (patrimônio, renda, necessidade de liquidez) e conhecimento e experiência com produtos. O perfil deve ser atualizado periodicamente (a norma fixa um prazo máximo; confira) e quando houver mudança relevante.
++ *Classificação dos produtos*: por risco de mercado, de crédito e de liquidez, complexidade, custos e existência de garantias.
++ *Verificação de adequação*: a recomendação ou a execução só prossegue se produto e perfil forem compatíveis.
++ *Alerta e registro*: se o cliente insistir em operação incompatível, a instituição deve alertar formalmente, documentar a ciência e a decisão, e manter registros por período mínimo.
+
+#strong[Categorias de investidores.] A norma distingue investidores de #emph[varejo], #emph[qualificados] e #emph[profissionais], com base em patrimônio financeiro (os limites, na data de redação, são de R\$ 1 milhão para qualificado e de R\$ 10 milhões para profissional, além de outras hipóteses, como certificações), e prevê que produtos mais complexos, ofertas com dispensa de registro e alguns fundos sejam reservados a categorias mais sofisticadas. Para investidores profissionais, o dever de adequação é afastado ou reduzido. A lógica econômica é a de que quem tem mais capacidade de avaliar e de absorver perdas precisa de menos proteção, ao custo de menor acesso para os de varejo.
+
+#strong[Limites do suitability.] (i) Questionários captam mal a #emph[disposição] ao risco, pois a resposta muda com o ciclo de mercado e com o enquadramento das perguntas (Capítulo 11); (ii) a classificação de produtos é mecânica e pode confundir risco de volatilidade com risco de perda permanente; (iii) um cumprimento formal pode gerar proteção jurídica ao intermediário, sem proteger o cliente; (iv) o perfil não equivale a um plano financeiro. Por isso, o dever de adequação é uma condição mínima, e não a substituição de um processo de planejamento (Capítulo 17).
+
+#strong[Conflitos de interesse e melhor execução.] O intermediário deve identificar, divulgar e gerir conflitos: remuneração por produto, #emph[rebates] de gestores a distribuidores, recomendação de produtos próprios, e alocação de oportunidades entre contas. A #emph[melhor execução] exige que a ordem do cliente seja executada nas melhores condições disponíveis, e o #emph[rateio] de operações entre contas deve ser feito por critérios predefinidos e equitativos, para evitar que o gestor favoreça contas preferidas ao alocar ganhos e perdas após a operação. A prática de #emph[front running] (negociar à frente das ordens de clientes com base na informação delas) é vedada.
+
+=== 19.5 Prevenção à lavagem de dinheiro e ao financiamento do terrorismo
 
 #definicao("lavagem de dinheiro")[
-  Processo de dissimular a origem de recursos ilícitos para que pareçam legítimos, tipicamente em três fases: #strong[colocação] (inserção no sistema), #strong[ocultação] (camadas de transações para dificultar o rastro) e #strong[integração] (retorno à economia com aparência legal).
+  Processo de dissimular a origem de recursos ilícitos para que pareçam legítimos. O modelo de três fases é: #strong[colocação] (introdução dos recursos no sistema financeiro), #strong[ocultação] ou #emph[layering] (camadas de operações que dificultam o rastreio) e #strong[integração] (retorno à economia com aparência legal). No #strong[financiamento do terrorismo], a origem pode ser lícita; o ilícito é o destino.
 ]
 
-O programa de PLD-FT (prevenção à lavagem de dinheiro e ao financiamento do terrorismo) apoia-se em: #strong[Conheça seu Cliente] (KYC: identificação, beneficiário final, origem do patrimônio, pessoas expostas politicamente),
-#strong[abordagem baseada em risco] (diligência proporcional ao risco de cliente, produto, canal e geografia), #strong[monitoramento] de operações atípicas e #strong[comunicação] de operações suspeitas ao COAF (Conselho de Controle de Atividades Financeiras).
-Exemplos de sinais de alerta: movimentação incompatível com a capacidade financeira, fracionamento para evitar limites, uso de terceiros sem justificativa, resistência em fornecer informações.
+O programa de PLD/FTP, que a Resolução CVM 50 exige das instituições reguladas, apoia-se em pilares que se reforçam:
+
+- *Governança*: política aprovada pela alta administração, diretor responsável e estrutura independente.
+- *Abordagem baseada em risco*: avaliação interna de risco da instituição (clientes, produtos e serviços, canais, países) e diligência proporcional ao risco.
+- *Conheça seu cliente (KYC)*: identificação e qualificação, inclusive a do #emph[beneficiário final] (a pessoa natural que, em última instância, controla ou se beneficia da entidade, em geral identificada por um limite de participação), a origem dos recursos e a condição de pessoa exposta politicamente (PEP), que exige diligência reforçada. A conformidade se estende a funcionários, parceiros e fornecedores.
+- *Monitoramento*: análise de operações atípicas, a partir de regras e cenários.
+- *Comunicação*: operações suspeitas devem ser comunicadas à unidade de inteligência financeira (COAF), sem dar ciência ao cliente (vedação do #emph[tipping off]). Boa-fé não elimina o dever de comunicação, e a comunicação de boa-fé não gera responsabilidade para o comunicante.
+- *Sanções*: verificação de listas de sanções e cumprimento imediato de ordens de indisponibilidade de ativos.
+- *Guarda de registros*: manutenção de cadastros e registros pelo prazo regulamentar (no mínimo cinco anos, segundo a norma; confira).
+
+#exemplo("classificação de risco do cliente (ilustrativa)")[
+  Um modelo simples atribui pontos a fatores: PEP (3), residência em jurisdição de alto risco (3), atividade intensiva em dinheiro (2), estrutura societária complexa com intermediários (2), origem de recursos não documentada (3), canal sem contato presencial (1). Somando: até 3, risco baixo (diligência simplificada); de 4 a 6, médio; 7 ou mais, alto (diligência reforçada, aprovação da alta administração, monitoramento intensificado). Um cliente com PEP (3) e estrutura complexa (2) e canal remoto (1) soma 6, risco médio, mas o acréscimo de uma origem de recursos não documentada o levaria a 9, risco alto. Modelos reais são calibrados e testados, mas a lógica é a mesma.
+]
+
+#strong[Sinais de alerta típicos.] Movimentação incompatível com a capacidade financeira do cliente; fracionamento de depósitos ou de operações para evitar limites (#emph[structuring] ou #emph[smurfing]); transferências sucessivas entre contas sem justificativa econômica; resistência em fornecer informações; uso de terceiros ou de empresas de fachada; operações com preços muito diferentes do mercado (por exemplo, compra e venda do mesmo ativo entre partes ligadas, em condições que transferem valor); aplicações seguidas de resgate rápido sem motivo, e mudança súbita de perfil de comportamento.
+
+#strong[A matemática dos alertas: taxa-base e falsos positivos.] Suponha que 0,1% dos clientes realizem operações suspeitas, e que um sistema de monitoramento detecte 90% delas (sensibilidade) e gere alerta falso para 5% dos clientes regulares. A probabilidade de que um alerta corresponda a uma operação de fato suspeita é, pelo teorema de Bayes,
+$ P("suspeita" | "alerta") = ("0,90" times "0,001") / ("0,90" times "0,001" + "0,05" times "0,999") approx "1,77%". $
+Mais de 98% dos alertas são falsos, o que exige recursos de análise elevados. Isso mostra, de um lado, a necessidade de #emph[calibrar] regras para melhorar a precisão e, de outro, que um baixo percentual de acerto não indica falha do sistema, mas a consequência de eventos raros. Reduzir falsos positivos sem perder sensibilidade é o principal desafio, e o uso de modelos estatísticos e de aprendizado de máquina deve ser acompanhado por validação.
 
 #atencao[
-  Comunicar ao COAF não é acusar: é cumprir o dever legal de reportar indícios, sem avisar o cliente. Em geral é vedado dar ciência da comunicação a quem a operação diz respeito (#emph[tipping off]).
+  Comunicar ao COAF não é acusar: é cumprir o dever legal de reportar indícios, sem avisar o cliente. Do outro lado, a #emph[abordagem excessivamente defensiva] (#emph[de-risking]: encerrar relações com categorias inteiras de clientes) tem custo de exclusão financeira, e a proporcionalidade ao risco é parte do desenho.
 ]
 
-=== 19.5 Informação privilegiada e manipulação
+=== 19.6 Informação privilegiada, manipulação e a microestrutura
 
-O uso de informação relevante, ainda não divulgada, para negociar (#emph[insider trading]) e a criação de condições artificiais de preço (manipulação) são ilícitos com sanções administrativas e penais. Barreiras de informação
-(#emph[Chinese walls]) separam áreas e restringem a circulação de informação sensível, e políticas de negociação pessoal limitam os conflitos do corpo funcional.
+#strong[Uso de informação privilegiada.] Negociar com base em informação relevante, ainda não divulgada, obtida em razão de função ou relação com o emissor (#emph[insider trading]) é infração administrativa e crime no Brasil (Lei 6.385/1976, art. 27-D), assim como a manipulação de mercado (art. 27-C), que cria condições artificiais de demanda, oferta ou preço. As formas de manipulação incluem #emph[spoofing] (ordens enviadas e canceladas para induzir movimento de preços), #emph[painting the tape] e esquemas de inflar preço e vender (#emph[pump and dump]). A lei societária impõe aos administradores dever de lealdade e de sigilo.
+
+#strong[Por que a informação privilegiada é custosa para o mercado.] O modelo de #strong[Glosten e Milgrom (1985)] mostra que um formador de mercado, que não sabe se a contraparte é informada, protege-se com o #emph[spread]. Suponha um ativo que vale 90 ou 110, com igual probabilidade; uma fração $mu$ dos negociadores é informada (compra se o valor é 110 e vende se é 90) e os demais negociam aleatoriamente, comprando ou vendendo com igual chance.
+
+#exemplo("spread como compensação por seleção adversa")[
+  Com $mu = "20%"$: $P("compra" | V = 110) = "0,2" + "0,8" times "0,5" = "0,6"$ e $P("compra" | V = 90) = "0,4"$. Logo $P(V = 110 | "compra") = "0,6"$, e o preço de venda do formador é $E[V | "compra"] = "0,6" times 110 + "0,4" times 90 = 102$; por simetria, o preço de compra é 98. O #emph[spread] é de 4 (cerca de 4% do valor). Com $mu = "40%"$, o preço de venda sobe a 104 e o spread dobra para 8: o spread é proporcional à fração de informados, $"spread" = mu times 20$. Sem informados, o spread é zero.
+]
+
+A conclusão: o uso de informação privilegiada #emph[reduz a liquidez] e eleva o custo de capital de todos os investidores desinformados, razão pela qual a regulação o proíbe, apesar de haver argumentos de que ele acelera a incorporação da informação nos preços (Manne, 1966). Kyle (1985) mostra, em outro modelo, como um negociador informado distribui suas ordens ao longo do tempo para ocultar sua informação.
+
+#strong[Barreiras e controles.] Barreiras de informação (#emph[Chinese walls]) entre áreas que lidam com informação privilegiada (por exemplo, banco de investimento e mesa de negociação), listas de restrição e de observação, políticas de negociação pessoal, registro de comunicações e canal de denúncias.
+
+=== 19.7 Supervisão, sanções e a função de #emph[compliance]
+
+As sanções para infrações têm natureza administrativa (advertência, multa, suspensão e inabilitação, aplicadas pela CVM e pelo Banco Central), civil (responsabilidade por danos) e penal. O modelo de #strong[três linhas] organiza a responsabilidade: a primeira linha (áreas de negócio e operações) é dona do risco e dos controles; a segunda (risco, #emph[compliance] e jurídico) define políticas e monitora; a terceira (auditoria interna) fornece avaliação independente. Programas eficazes de #emph[compliance] contam com a alta administração (#emph[tone at the top]), treinamento, canal de denúncias e testes periódicos.
 
 #resumo[
-  A regulação responde a falhas de mercado com transparência, conduta e integridade. Suitability alinha produto e cliente; KYC e PLD-FT buscam impedir o uso do sistema por recursos ilícitos; informação privilegiada e manipulação são vedadas.
+  A regulação responde a falhas de mercado com transparência, conduta, prudência e integridade. A CVM e o Banco Central dividem competências, e a autorregulação complementa. Papéis distintos (gestor, administrador, distribuidor, consultor) têm deveres distintos. O suitability exige perfil, classificação de produtos, verificação e alerta, com limites práticos; conflitos de interesse exigem gestão ativa. A PLD/FTP se organiza em torno do risco, do KYC, do monitoramento e da comunicação ao COAF, e a taxa-base explica por que a maioria dos alertas é falsa. Informação privilegiada encarece a liquidez, como mostra o spread de Glosten-Milgrom, e a governança em três linhas dá efetividade ao conjunto.
 ]
 
 #exercicios[
-  + Diferencie capacidade de risco do cliente da classificação de risco do produto no processo de suitability.
-  + Cite três sinais de alerta de lavagem de dinheiro em operações de investimento.
-  + Por que a abordagem baseada em risco é preferível a aplicar a mesma diligência a todos os clientes?
+  + Diferencie a recomendação feita por consultor da venda de produto por distribuidor, em termos de dever e de conflito de interesse.
+  + Um investidor de R\$ 800 mil em ativos financeiros pode ser classificado como qualificado ou profissional, nos limites citados? E um com R\$ 2 milhões?
+  + Com sensibilidade de 95%, taxa de falsos positivos de 3% e taxa-base de 0,2%, calcule a probabilidade de que um alerta seja de fato suspeito.
+  + No modelo de Glosten-Milgrom do texto, calcule o spread para $mu = "10%"$ e para $mu = "50%"$.
+  + Calcule a pontuação de risco de um cliente com PEP (3), origem de recursos não documentada (3) e canal remoto (1), e classifique-o pelas faixas do texto.
+  + Quais são as três fases da lavagem de dinheiro? Dê um exemplo de operação em cada uma, no mercado de capitais.
+  + Por que o dever de não avisar o cliente (#emph[tipping off]) é central para a eficácia da comunicação ao COAF?
+  + Distinga #emph[spoofing] de #emph[front running] e dê o dano de cada um.
+  + Explique o modelo de três linhas e dê um exemplo de atribuição para cada uma, em uma gestora.
+  + Por que o questionário de perfil tem limitações como medida da disposição ao risco?
 ]
 
 == Capítulo 20 --- Tributação de investimentos e previdência
 
-=== 20.1 Princípios
+=== 20.1 Princípios e a matemática do imposto
 
-A tributação altera o retorno que o investidor de fato recebe, e comparações entre produtos devem ser feitas #strong[após impostos]. As regras variam por instrumento, prazo, tipo de investidor e momento do pagamento do imposto
-(na fonte, no resgate, antecipado ou diferido). A legislação é alterada com frequência; as alíquotas a seguir ilustram a lógica e #strong[devem ser confirmadas] antes de uso.
+A tributação reduz o retorno que o investidor de fato recebe e muda a escolha entre produtos. As regras variam por instrumento, prazo, tipo de investidor e #emph[momento] do pagamento (na fonte, no resgate, antecipado, ou diferido). A comparação entre ativos deve ser feita #strong[após os impostos] e, idealmente, em termos reais.
+
+#strong[Imposto sobre ganho realizado e o valor do diferimento.] Se o ganho é tributado apenas na realização (venda ou resgate), em vez de a cada ano, o imposto é #emph[diferido]. Com retorno $r$ ao ano, alíquota $tau$ e $n$ anos, o capital final por unidade investida é
+$ W_"anual" = (1 + r (1 - tau))^n quad "(imposto pago todo ano)", quad W_"diferido" = 1 + ((1 + r)^n - 1)(1 - tau) quad "(imposto no fim)". $
+Para $r = "10%"$, $tau = "15%"$ e $n = 20$: $W_"anual" = "5,11"$ e $W_"diferido" = "5,87"$, ou seja, o diferimento rende 14,8% a mais. O diferimento equivale a um empréstimo sem juros do Estado ao investidor, e é a razão do interesse em produtos sem come-cotas e em previdência.
+
+#strong[O imposto sobre ganhos nominais e a inflação.] Como o imposto incide sobre o rendimento #emph[nominal], ele corrói mais o retorno real do que sugere a alíquota. Um investimento rende 10% nominais com inflação de 5%; o retorno real antes do imposto é $"1,10" / "1,05" - 1 = "4,76%"$. Com alíquota de 15% sobre o nominal, o rendimento líquido é de 8,5% e o retorno real após imposto é $"1,085" / "1,05" - 1 = "3,33%"$. A #emph[alíquota efetiva real] é $1 - "3,33" / "4,76" = "30%"$, o dobro da alíquota nominal. Em ambientes de inflação elevada, a tributação nominal pode absorver a maior parte do ganho real.
 
 === 20.2 Renda fixa
 
-A renda fixa tradicional sujeita-se à tabela regressiva de Imposto de Renda sobre o rendimento, que diminui com o prazo da aplicação:
+#strong[Tabela regressiva.] A renda fixa tradicional tem Imposto de Renda retido na fonte, sobre o rendimento, na tabela regressiva pelo prazo da aplicação:
 
 #table(
   columns: (auto, auto),
@@ -135,28 +270,41 @@ A renda fixa tradicional sujeita-se à tabela regressiva de Imposto de Renda sob
   [Acima de 720 dias], [15,0%],
 )
 
-Há também IOF regressivo nos primeiros 30 dias. Alguns títulos de financiamento (como LCI, LCA, CRI, CRA e debêntures incentivadas) tinham isenção para pessoa física em regra aplicável à data de redação; essa isenção foi objeto de discussão legislativa e deve ser verificada.
+Em resgates com menos de 30 dias, incide ainda o #strong[IOF], de forma regressiva, que cobra 96% do rendimento no primeiro dia e cai a zero no trigésimo. A tributação segue a lógica de que o investidor de longo prazo paga menos, o que incentiva a poupança de longo prazo.
 
-#exemplo("comparação líquida")[
-  Um CDB rendendo 14,65% brutos em um ano (alíquota de 17,5% se resgatado entre 361 e 720 dias) rende $"14,65%" times (1 - "0,175") approx "12,09%"$ líquidos. Para investimentos mantidos por mais de 720 dias, a alíquota cai a 15% e o líquido sobe a 12,45%.
-  Um produto isento só é vantajoso se seu rendimento bruto superar o líquido do concorrente: com alíquota de 17,5%, uma LCI paga 90% do CDI equivale a um CDB de $"0,90" / (1 - "0,175") approx "109%"$ do CDI.
+#strong[Títulos isentos para pessoa física.] LCI, LCA, CRI, CRA, LIG e debêntures incentivadas (de infraestrutura) gozaram de isenção de Imposto de Renda para pessoa física, instituída para direcionar poupança a crédito imobiliário, agrícola e de infraestrutura. Segundo as fontes consultadas, a isenção permaneceu em vigor em 2026, apesar de propostas de tributação (como a Medida Provisória 1.303/2025, em sua versão original, que não prosperou nesse ponto). Em novembro de 2026, foi apresentado projeto de lei que proporia alíquota de 7,5% sobre esses títulos; trata-se de proposta, sem aprovação até a data de referência. Em caso de mudança, a regra de transição (preservação de títulos já emitidos) será decisiva.
+
+#strong[Equivalência bruta.] A taxa bruta que equivale a uma isenta é $i_"isenta" / (1 - tau)$. Com $tau = "17,5%"$, uma LCI a 90% do CDI equivale a um CDB a $"0,90" / "0,825" = "109,1%"$ do CDI; com 15%, a 105,9%. A decisão deve incorporar o #emph[risco de crédito] e a #emph[liquidez] (as isentas têm, em geral, prazos mínimos e menor liquidez), além do FGC (Capítulo 7).
+
+#exemplo("comparação líquida (valores hipotéticos)")[
+  Com CDI de 14,65% ao ano: um CDB de 100% do CDI rende, líquido, $"14,65%" times (1 - tau)$: 11,35% (resgate em até 180 dias), 11,72% (181 a 360), 12,09% (361 a 720) e 12,45% (acima de 720). Uma LCI a 90% do CDI rende 13,19% sem imposto, e a 92%, 13,48%: ambas superam o CDB líquido em qualquer prazo, mas só se a isenção estiver vigente e a liquidez, o crédito do emissor e o prazo mínimo forem aceitáveis.
 ]
 
-=== 20.3 Fundos e come-cotas
+=== 20.3 Fundos de investimento
 
-Fundos abertos de renda fixa e multimercado sofriam o #strong[come-cotas]: antecipação semestral (maio e novembro) do imposto, retida mediante a redução do número de cotas, com ajuste final no resgate. O efeito não eleva a alíquota nominal, mas
-#emph[antecipa] o recolhimento, e o capital que sai deixa de render juros sobre juros.
+#strong[Come-cotas.] Nos fundos sujeitos a este regime, o imposto é antecipado semestralmente (nos últimos dias úteis de maio e novembro), mediante redução do número de cotas, à alíquota de 15% (fundos de longo prazo, com prazo médio da carteira acima de 365 dias) ou 20% (fundos de curto prazo), com ajuste no resgate pela tabela regressiva (de 22,5% a 15%). O efeito não altera a alíquota final, mas antecipa o pagamento: o capital que sai do fundo deixa de render juros sobre juros.
 
-Resultados para R\$ 100.000 com rendimento de 6,5% por semestre e alíquota de 15%, em três anos: com imposto pago somente no resgate, R\$ 139.027,10 líquidos; com come-cotas semestral, R\$ 138.080,44. A diferença é de R\$ 946,65 (0,69%) a favor do diferimento.
-
-#atencao[
-  A tributação de fundos (inclusive fundos exclusivos e investimentos no exterior) foi alterada por legislação recente. O tratamento descrito vale como exposição do mecanismo; confira o regime em vigor para cada tipo de veículo.
+#exemplo("come-cotas e diferimento")[
+  Um investimento de R\$ 100.000 rende 6,5% por semestre durante três anos. Com imposto de 15% pago somente no resgate (como em um CDB), o valor líquido é de R\$ 139.027,10. Com come-cotas semestral de 15%, o valor é R\$ 138.080,44. A diferença de R\$ 946,65 (0,69%) é o custo da antecipação, que cresce com o prazo e com a taxa de retorno.
 ]
+
+#strong[Fundos de ações.] Têm tributação própria, sem come-cotas, com alíquota de 15% sobre o ganho no resgate. #strong[Fundos imobiliários] (FII): em geral, os rendimentos distribuídos são isentos para pessoa física, sob condições definidas em lei, e o ganho de capital na venda das cotas é tributado a 20%. #strong[Fundos fechados e exclusivos e investimentos no exterior] passaram por mudança relevante na Lei 14.754/2023, que, entre outros pontos, submeteu fundos fechados e exclusivos ao come-cotas e instituiu tributação anual (15%) de aplicações no exterior e de entidades controladas, com exceções por tipo de veículo. Confira o regime de cada tipo.
 
 === 20.4 Renda variável
 
-Em linhas gerais, o ganho de capital na venda de ações no mercado à vista é tributado a 15%, com regras de isenção para vendas mensais abaixo de um limite, e operações de #emph[day trade] têm alíquota maior (20%) e sem isenção, com retenção na fonte de pequena alíquota
-usada como antecipação. Prejuízos podem ser compensados com lucros futuros da mesma natureza. Fundos imobiliários têm regime próprio para rendimentos e ganho de capital. Todos esses parâmetros devem ser verificados.
+#strong[Ações à vista.] O ganho de capital é tributado a 15% em operações comuns (#emph[swing trade]) e a 20% em #emph[day trade] (compra e venda no mesmo dia). Há #strong[isenção] para o ganho de operações comuns de ações no mercado à vista se o total de vendas no mês não ultrapassar R\$ 20 mil; ultrapassado o limite, #emph[todo] o ganho do mês é tributado, e não apenas o excesso. A isenção não existe para day trade, e, segundo as fontes consultadas, não se aplica a ETFs, fundos imobiliários nem BDRs. O recolhimento é mensal, por meio de DARF, e há retenção na fonte de pequena alíquota como antecipação.
+
+#exemplo("apuração mensal")[
+  Vendas de R\$ 30.000 no mês, com ganho de R\$ 3.000: como as vendas superam R\$ 20.000, todo o ganho é tributável, e o imposto é de $"15%" times 3.000 = $ R\$ 450. Se houvesse prejuízo acumulado de R\$ 2.000 em operações comuns, a base seria R\$ 1.000 e o imposto, R\$ 150. Com vendas de R\$ 18.000 e ganho de R\$ 4.000, o ganho é isento.
+]
+
+Prejuízos podem ser compensados com ganhos futuros da #emph[mesma natureza] (operações comuns com comuns, day trade com day trade), o que exige controle rigoroso de prejuízos acumulados.
+
+#strong[Dividendos.] Historicamente isentos para a pessoa física, os dividendos passaram por reforma com a Lei 15.270/2025, em vigor a partir de 2026: (i) retenção de 10% sobre dividendos pagos por uma mesma empresa a uma mesma pessoa física, quando o total mensal ultrapassa R\$ 50 mil (segundo as fontes consultadas, a retenção incide sobre o valor total pago no mês, e não apenas sobre o excedente, e funciona como antecipação do imposto devido); (ii) imposto mínimo para rendas anuais elevadas, que cresce de forma linear a partir de R\$ 600 mil e chega a 10% em R\$ 1,2 milhão; (iii) ampliação da isenção do Imposto de Renda sobre salários para rendimentos mensais até R\$ 5 mil, com redução para faixas acima; e (iv) manutenção da isenção para lucros apurados até 2025 cuja distribuição tenha sido aprovada até 31 de dezembro de 2025. Questões de interpretação, como o tratamento de empresas do Simples Nacional, ainda eram debatidas.
+
+#strong[Juros sobre capital próprio (JCP).] São dedutíveis para a empresa (sob limite relacionado à taxa de longo prazo) e tributados na fonte do beneficiário. A Lei Complementar 224/2025 elevou a alíquota de 15% para 17,5% a partir de 2026, e a regra depende da data de crédito ou pagamento, e não da data de apuração. Para cada R\$ 100 de JCP bruto, o líquido é R\$ 82,50 (contra R\$ 85,00 antes). Dividendos e JCP têm tratamentos diferentes, e a escolha entre eles depende da carga tributária da empresa e do acionista; confirme a legislação vigente.
+
+#strong[Derivativos, BDRs e exterior.] Operações com opções e contratos futuros costumam ser tributadas a 15% (comuns) ou 20% (day trade), sem isenção de R\$ 20 mil. Ganhos em BDRs seguem 15%, sem a isenção de ações. Investimentos diretos no exterior seguem regras próprias (Lei 14.754/2023).
 
 === 20.5 Previdência complementar aberta: PGBL e VGBL
 
@@ -168,20 +316,50 @@ usada como antecipação. Prejuízos podem ser compensados com lucros futuros da
   [Perfil indicado], [Quem faz declaração completa e tem imposto a deduzir], [Declaração simplificada, aportes acima do limite ou sem imposto a recolher],
 )
 
-Em ambos, o resgate pode ser tributado pela #strong[tabela regressiva definitiva] (35% para até 2 anos, caindo 5 pontos a cada 2 anos até 10% após 10 anos) ou pela #strong[tabela progressiva] compensável, e a escolha é feita no início do regime
-(e em geral irrevogável). A vantagem do PGBL é o #strong[diferimento]: o imposto economizado hoje continua investido e rendendo.
+Em ambos os planos, não há come-cotas durante a acumulação, e o contribuinte escolhe entre duas tabelas de resgate:
 
-#exemplo("benefício de dedução no PGBL")[
-  Renda bruta anual tributável de R\$ 200.000, alíquota marginal de 27,5% e aporte de 12% (R\$ 24.000): a dedução reduz o imposto devido em $24.000 times "27,5%" = $ R\$ 6.600, que podem ser reinvestidos. O benefício só é real
-  se o resgate futuro for tributado a uma alíquota menor que a marginal atual (a tabela regressiva de longo prazo chega a 10%).
+- *Tabela regressiva definitiva*, que depende do prazo de cada aporte: 35% (até 2 anos), 30% (2 a 4), 25% (4 a 6), 20% (6 a 8), 15% (8 a 10) e 10% (acima de 10 anos).
+- *Tabela progressiva*, com retenção de 15% como antecipação e acerto na declaração anual, conforme a renda total do ano.
+
+A escolha é, em geral, feita até o momento do primeiro resgate ou da conversão em renda e é irreversível em muitos planos; confira as regras do produto. Em 2025, foi instituído IOF sobre aportes em VGBL acima de limites anuais, e as fontes consultadas divergem sobre sua vigência e seus limites em 2026; verifique antes de decidir sobre aportes grandes.
+
+#exemplo("valor do PGBL (hipotético)")[
+  Renda bruta anual tributável de R\$ 200.000 e aporte no limite de 12% (R\$ 24.000), com alíquota marginal de 27,5%, que gera economia de $24.000 times "27,5%" = $ R\$ 6.600 na declaração. Horizonte de 20 anos, retorno bruto de 8% ao ano, resgate pela tabela regressiva (10%). Em um fundo comum, sem PGBL, os mesmos R\$ 24.000 renderiam, após IR de 15% sobre o ganho, $24.000 times [1 + ("1,08"^20 - 1) times "0,85"] =$ R\$ 98.684.
+
+  Com PGBL: o valor acumulado é $24.000 times "1,08"^20 = $ R\$ 111.863, e o líquido após 10% de IR sobre o total é R\$ 100.677. A economia de R\$ 6.600, se reinvestida em fundo comum no mesmo prazo, vale R\$ 27.138 líquidos de imposto. O total da estratégia é $100.677 + 27.138 =$ R\$ 127.815, ou 29,5% a mais que os R\$ 98.684 do investimento fora do PGBL.
 ]
 
+O benefício do PGBL depende do #emph[diferencial entre a alíquota marginal na contribuição e a alíquota no resgate]. Se a renda na aposentadoria for tão alta que a alíquota marginal se aproxime da atual, o ganho encolhe a (apenas) o diferimento. A mudança nas faixas de isenção do imposto sobre salários (Lei 15.270/2025) altera as alíquotas marginais efetivas de contribuintes de renda mais baixa; faça a simulação com as regras vigentes.
+
+=== 20.6 Planejamento sucessório e patrimonial
+
+A transmissão de patrimônio por morte ou doação é tributada no Brasil pelo ITCMD, de competência estadual, com alíquotas máximas fixadas pelo Senado Federal e que variam por unidade da federação; a reforma tributária determina progressividade. As ferramentas usuais de planejamento incluem a doação em vida com reserva de usufruto, a holding patrimonial, o testamento e a previdência (em geral, os valores de previdência não entram no inventário, o que acelera a transmissão aos beneficiários, mas as regras tributárias variam e devem ser confirmadas). O planejamento deve respeitar a legislação sobre a legítima dos herdeiros necessários e a substância econômica das estruturas; estratégias artificiais podem ser desconsideradas pelo fisco.
+
+=== 20.7 Um quadro cronológico de mudanças recentes
+
+A tributação de investimentos no Brasil foi alterada de forma intensa recentemente, e esse histórico é por si uma lição: regras de investimento não devem ser tratadas como permanentes.
+
+#table(
+  columns: (auto, 1fr),
+  table.header([Ano], [Mudança (segundo as fontes consultadas)]),
+  [2023], [Lei 14.754: fundos fechados e exclusivos passam a ter come-cotas; tributação anual de aplicações no exterior e de entidades controladas.],
+  [2025], [Lei 15.270: tributação de dividendos acima de R\$ 50 mil por mês, imposto mínimo para altas rendas, isenção ampliada até R\$ 5 mil por mês, vigência a partir de 2026. Lei Complementar 224: JCP passa a 17,5% a partir de 2026. MP 1.303 (tributação ampla de aplicações financeiras), em sua versão original, não prosperou. Decreto sobre IOF em aportes de VGBL acima de limites.],
+  [2026], [Projeto de lei proposto em novembro para tributar a 7,5% títulos hoje isentos (LCI, LCA, CRI, CRA, debêntures de infraestrutura): em tramitação, sem aprovação até a data de referência.],
+)
+
 #resumo[
-  Compare produtos após impostos. Renda fixa usa tabela regressiva; o come-cotas antecipa imposto em fundos; ganho de capital em ações tem regras de isenção e alíquotas próprias; PGBL diferencia-se por dedutibilidade. Confirme sempre as regras vigentes.
+  O imposto reduz o retorno, e o diferimento e a inflação importam: com inflação de 5%, a alíquota nominal de 15% equivale a 30% de alíquota real. A renda fixa segue a tabela regressiva; as aplicações isentas, mantidas até a data de referência, exigem comparação com a taxa bruta equivalente e atenção ao risco de mudança. O come-cotas antecipa o imposto, e fundos fechados e exclusivos passaram a tê-lo. Ações têm isenção mensal para vendas até R\$ 20 mil, 15% e 20% (day trade); dividendos passaram a ter retenção acima de R\$ 50 mil por mês; JCP, 17,5%. O PGBL oferece diferimento e dedução, e o benefício depende do diferencial de alíquotas. Dada a instabilidade das normas, a verificação em fontes oficiais é parte do processo de decisão.
 ]
 
 #exercicios[
-  + Compare o líquido de um CDB de 100% do CDI (CDI = 14,65% a.a.) resgatado em 200 dias (alíquota de 20%) com o de uma LCI isenta a 92% do CDI. Resposta: 11,72% contra 13,48% (se a isenção valer).
-  + Por que o PGBL é vantajoso para quem faz declaração completa e o VGBL costuma ser para outros casos?
-  + Explique, em termos de valor do dinheiro no tempo, por que o come-cotas reduz o patrimônio final mesmo sem alterar a alíquota.
+  + Compare o líquido de um CDB de 100% do CDI (CDI = 14,65% a.a.) resgatado em 200 dias com o de uma LCI isenta a 92% do CDI. Qual o percentual do CDI de um CDB (resgate em 200 dias) que equivale a essa LCI?
+  + Um ativo rende 8% ao ano por 15 anos. Com tributação de 15% sobre o ganho, compare o capital final (por unidade) se o ganho é tributado todo ano ou apenas no fim.
+  + Com retorno nominal de 12%, inflação de 6% e alíquota de 15% sobre o ganho nominal, calcule o retorno real antes e depois do imposto e a alíquota efetiva real.
+  + Um investidor vende R\$ 25.000 em ações no mês, com ganho de R\$ 2.500, e não tem prejuízos acumulados. Qual o imposto devido? E se as vendas forem de R\$ 15.000 com o mesmo ganho?
+  + Um investidor tem prejuízo acumulado de R\$ 3.000 em operações comuns. No mês seguinte, vende R\$ 40.000 com ganho de R\$ 8.000. Calcule o imposto.
+  + Calcule o JCP líquido de R\$ 10.000 brutos com alíquota de 17,5% e compare com a de 15%.
+  + Um aporte de R\$ 30.000 em PGBL gera dedução com alíquota marginal de 27,5%. Qual a economia imediata? Em que situação o benefício líquido do PGBL desaparece?
+  + Qual a diferença de base de tributação no resgate entre PGBL e VGBL? Dê um exemplo de contribuinte para o qual o VGBL é mais indicado.
+  + Descreva em um parágrafo o efeito do come-cotas e por que ele não altera a alíquota nominal mas reduz o patrimônio final.
+  + Por que é arriscado construir uma estratégia de investimento cuja vantagem principal seja uma isenção tributária específica?
 ]

@@ -109,8 +109,21 @@
   [17], [5], [Individual: $"8%" - "3,125%" = "4,875%"$; carteira: $"8%" - "1,5625%" = "6,44%"$; bônus de $approx "1,56"$ p.p.],
   [17], [6], [$E_0 = 3 times 40 = 120$. Após $-"20%"$: risco $= 96$, $V = 176$, folga $16$, alvo $48$: vender $48$.],
   [17], [8], [Realizando todo ano: $"1,068"^15 = "2,68"$; pagando no fim: $1 + ("1,08"^15 - 1) times "0,85" = "2,85"$, cerca de 6,1% a mais.],
-  [18], [2], [Cota de R\$ 1,25; 40.000 cotas.],
-  [20], [1], [CDB: $"14,65%" times "0,80" = "11,72%"$; LCI: $"0,92" times "14,65%" = "13,48%"$.],
+  [18], [2], [Bruto $= 150$. Líquido: A recebe 10; B recebe 20; C paga 20; D paga 10. Liquidez necessária $= 30$, economia de 80%.],
+  [18], [3], [$"2,326" times "1,5%" times sqrt(3) times 2.000.000 approx$ R\$ 120.864.],
+  [18], [4], [Preço médio $= 32$. Grupamento 5 para 1: 60 ações a R\$ 160.],
+  [18], [5], [Cota $= "1,50"$; $90.000 / "1,50" = 60.000$ cotas.],
+  [19], [2], [R\$ 800 mil: varejo (abaixo de R\$ 1 milhão); R\$ 2 milhões: qualificado (abaixo de R\$ 10 milhões).],
+  [19], [3], [$("0,95" times "0,002") / ("0,95" times "0,002" + "0,03" times "0,998") approx "5,97%"$.],
+  [19], [4], [Spread $= mu times 20$: 2 (para $mu = "10%"$) e 10 (para $mu = "50%"$).],
+  [19], [5], [$3 + 3 + 1 = 7$: risco alto.],
+  [20], [1], [CDB: $"14,65%" times "0,80" = "11,72%"$; LCI: $"0,92" times "14,65%" = "13,48%"$. Equivalente: $"0,92" / "0,80" = "115%"$ do CDI.],
+  [20], [2], [Anual: $"1,068"^15 = "2,68"$; diferido: $1 + ("1,08"^15 - 1) times "0,85" = "2,85"$.],
+  [20], [3], [Real antes: $"1,12" / "1,06" - 1 = "5,66%"$; depois: $"1,102" / "1,06" - 1 = "3,96%"$; alíquota efetiva real de 30%.],
+  [20], [4], [Vendas de R\$ 25.000: imposto de $"15%" times 2.500 = $ R\$ 375. Vendas de R\$ 15.000: isento.],
+  [20], [5], [Base $= 8.000 - 3.000 = 5.000$; imposto $= $ R\$ 750.],
+  [20], [6], [R\$ 8.250 contra R\$ 8.500.],
+  [20], [7], [$30.000 times "27,5%" = $ R\$ 8.250 (se dentro do limite de 12%).],
 )
 
 == Apêndice D --- Referências
