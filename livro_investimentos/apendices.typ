@@ -1,0 +1,94 @@
+#import "estilo.typ": *
+
+= Apêndices
+
+== Apêndice A --- Notação
+
+#table(
+  columns: (auto, 1fr),
+  table.header([Símbolo], [Significado]),
+  [$bb(E)[dot]$, $"Var"$, $"Cov"$], [Esperança, variância e covariância],
+  [$mu$, $sigma$, $rho$], [Retorno esperado, volatilidade, correlação],
+  [$bold(w)$, $Sigma$], [Vetor de pesos, matriz de covariância],
+  [$r_f$, $R_M$, $beta$, $alpha$], [Taxa livre de risco, retorno de mercado, beta, alfa],
+  [$y$, $D$, $D_"mod"$, $C_x$], [#emph[Yield], duration de Macaulay, duration modificada, convexidade],
+  [$s_n$, $f_(n-1,n)$], [Taxa à vista e taxa a termo],
+  [$N(dot)$], [Distribuição normal padrão acumulada],
+  [VP, VF, TIR], [Valor presente, valor futuro, taxa interna de retorno],
+)
+
+== Apêndice B --- Glossário
+
+/ Alfa: Retorno acima do previsto por um modelo de risco.
+/ Beta: Sensibilidade do retorno de um ativo ao retorno do mercado.
+/ CDI: Taxa dos depósitos interbancários de um dia, referência da renda fixa privada.
+/ Convexidade: Curvatura da relação preço-#emph[yield] de um título.
+/ Duration: Prazo médio ponderado dos fluxos; medida de sensibilidade a juros.
+/ Custódia: Guarda e controle da titularidade de ativos, com processamento de eventos.
+/ FGC: Fundo Garantidor de Créditos, que cobre certos produtos bancários dentro de limites.
+/ Hedge: Operação para reduzir uma exposição a risco.
+/ Liquidez: Facilidade de converter um ativo em caixa sem perda relevante de preço.
+/ Selic: Taxa básica de juros da economia, referência da política monetária.
+/ Spread: Diferença entre duas taxas ou entre preços de compra e venda.
+/ Suitability: Dever de adequar produtos e serviços ao perfil do cliente.
+/ VaR: Perda máxima esperada em um horizonte, a um nível de confiança.
+/ Yield: Taxa de retorno exigida ou implícita no preço de um título.
+
+== Apêndice C --- Respostas dos exercícios numéricos
+
+#table(
+  columns: (auto, auto, 1fr),
+  table.header([Cap.], [Exercício], [Resposta]),
+  [3], [1], [Real exata: $"1,145"/"1,045" - 1 approx "9,57%"$; aproximação 10,0%.],
+  [4], [1], [Mensal: $"1,18"^(1/12) - 1 approx "1,39%"$; contínua: $ln "1,18" approx "16,55%"$.],
+  [4], [2], [TIR: $sqrt(1000/800) - 1 approx "11,80%"$ a.a.],
+  [5], [1], [R\$ 884,96.],
+  [6], [1], [$"1,13"^2 / "1,12" - 1 approx "14,01%"$.],
+  [6], [3], [$100.000 / "1,14" approx$ R\$ 87.719,30.],
+  [7], [1], [$"0,03" times "0,5" = "1,5%"$ ao ano.],
+  [8], [1], [$"0,8" times "1,25" - 1 = "0%"$ acumulado e retorno logarítmico 0.],
+  [8], [2], [$"1,2%" times sqrt(252) approx "19,05%"$.],
+  [9], [1], [$approx "17,3%"$.],
+  [10], [1], [$"6%" + "0,8" times "5,5%" = "10,4%"$.],
+  [10], [2], [Alfa de 1,4 ponto percentual.],
+  [12], [1], [R\$ 42,86.],
+  [13], [1], [R\$ 56,00.],
+  [13], [2], [$h^* = "0,9" times "0,20" / "0,18" = "1,0"$.],
+  [15], [1], [$"2,326" times "0,9%" times 5.000.000 approx$ R\$ 104.670.],
+  [15], [3], [5 a 9 violações.],
+  [16], [1], [Sharpe de 0,5.],
+  [16], [3], [Alfa de 1,4 ponto percentual.],
+  [18], [2], [Cota de R\$ 1,25; 40.000 cotas.],
+  [20], [1], [CDB: $"14,65%" times "0,80" = "11,72%"$; LCI: $"0,92" times "14,65%" = "13,48%"$.],
+)
+
+== Apêndice D --- Referências
+
+- Akerlof, G. (1970). The market for lemons. #emph[Quarterly Journal of Economics], 84(3).
+- Artzner, P.; Delbaen, F.; Eber, J.-M.; Heath, D. (1999). Coherent measures of risk. #emph[Mathematical Finance], 9(3).
+- Black, F.; Litterman, R. (1992). Global portfolio optimization. #emph[Financial Analysts Journal], 48(5).
+- Black, F.; Scholes, M. (1973). The pricing of options and corporate liabilities. #emph[Journal of Political Economy], 81(3).
+- Bodie, Z.; Kane, A.; Marcus, A. #emph[Investimentos]. Editora McGraw-Hill (edição em português).
+- Brealey, R.; Myers, S.; Allen, F. #emph[Principles of Corporate Finance]. McGraw-Hill.
+- Brinson, G.; Hood, L.; Beebower, G. (1986). Determinants of portfolio performance. #emph[Financial Analysts Journal], 42(4).
+- Cochrane, J.; Piazzesi, M. (2005). Bond risk premia. #emph[American Economic Review], 95(1).
+- Cox, J.; Ross, S.; Rubinstein, M. (1979). Option pricing: a simplified approach. #emph[Journal of Financial Economics], 7(3).
+- Damodaran, A. #emph[Investment Valuation]. Wiley.
+- Fama, E. (1970). Efficient capital markets: a review of theory and empirical work. #emph[Journal of Finance], 25(2).
+- Fama, E.; French, K. (1993). Common risk factors in the returns on stocks and bonds. #emph[Journal of Financial Economics], 33(1).
+- Fisher, I. (1930). #emph[The Theory of Interest]. Macmillan.
+- Grossman, S.; Stiglitz, J. (1980). On the impossibility of informationally efficient markets. #emph[American Economic Review], 70(3).
+- Hull, J. #emph[Options, Futures, and Other Derivatives]. Pearson.
+- Jegadeesh, N.; Titman, S. (1993). Returns to buying winners and selling losers. #emph[Journal of Finance], 48(1).
+- Kahneman, D.; Tversky, A. (1979). Prospect theory: an analysis of decision under risk. #emph[Econometrica], 47(2).
+- Litterman, R.; Scheinkman, J. (1991). Common factors affecting bond returns. #emph[Journal of Fixed Income], 1(1).
+- Markowitz, H. (1952). Portfolio selection. #emph[Journal of Finance], 7(1).
+- Merton, R. (1973). Theory of rational option pricing. #emph[Bell Journal of Economics], 4(1).
+- Merton, R. (1974). On the pricing of corporate debt. #emph[Journal of Finance], 29(2).
+- Modigliani, F.; Miller, M. (1958). The cost of capital, corporation finance and the theory of investment. #emph[American Economic Review], 48(3).
+- Ross, S. (1976). The arbitrage theory of capital asset pricing. #emph[Journal of Economic Theory], 13(3).
+- Sharpe, W. (1964). Capital asset prices: a theory of market equilibrium under conditions of risk. #emph[Journal of Finance], 19(3).
+- Shleifer, A.; Vishny, R. (1997). The limits of arbitrage. #emph[Journal of Finance], 52(1).
+- Stiglitz, J.; Weiss, A. (1981). Credit rationing in markets with imperfect information. #emph[American Economic Review], 71(3).
+- Taylor, J. (1993). Discretion versus policy rules in practice. #emph[Carnegie-Rochester Conference Series on Public Policy], 39.
+- Tobin, J. (1958). Liquidity preference as behavior toward risk. #emph[Review of Economic Studies], 25(2).

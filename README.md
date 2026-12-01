@@ -146,6 +146,7 @@ Fonte em Typst (`.typ`); o PDF correspondente é gerado com `typst compile arqui
 | `apostila_06_matematica_financeira` | Matemática Financeira (juros, amortização, VPL, TIR, aplicações no Brasil) |
 | `apostila_07_financas` | Finanças (CAPM, WACC, valuation, estudo de caso integrador) |
 | `livro_python_economia` | Livro completo: Python para Economia |
+| `livro_investimentos` | Livro acadêmico: Investimentos, Economia e Mercado Financeiro (6 partes, 20 capítulos) |
 
 > Lema: Programação é igual econometria — só se aprende fazendo.
 
