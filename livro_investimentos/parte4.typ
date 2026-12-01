@@ -4,62 +4,184 @@
 
 == Capítulo 12 --- Valuation de ações
 
-=== 12.1 O valor de uma ação como valor presente
+=== 12.1 Princípios e consistência
 
-O valor de um ativo é o valor presente dos fluxos que ele gera, descontados a uma taxa que reflete seu risco. Para uma ação, os fluxos são os dividendos futuros:
+O valor de um ativo é o valor presente dos fluxos de caixa que ele gera, descontados a uma taxa que reflita o risco desses fluxos. Há duas perguntas distintas: o valor da #emph[empresa] (o que pertence a todos os que financiam a operação) e o valor do #emph[capital próprio] (o que sobra para os acionistas). A tabela resume as combinações consistentes entre fluxo e taxa de desconto.
+
+#table(
+  columns: (auto, auto, auto, 1fr),
+  table.header([Método], [Fluxo], [Taxa], [Resultado]),
+  [Dividendos (DDM)], [Dividendos], [Custo do capital próprio $r_E$], [Valor do capital próprio],
+  [FCFE], [Fluxo de caixa livre para o acionista], [$r_E$], [Valor do capital próprio],
+  [FCFF], [Fluxo de caixa livre para a firma], [WACC], [Valor da firma (#emph[enterprise value]); subtrai-se a dívida líquida para chegar ao capital próprio],
+  [Lucro residual / EVA], [Lucro acima do custo do capital], [$r_E$ (ou WACC)], [Valor patrimonial mais valor presente do lucro econômico],
+)
+
+Três regras de consistência valem para qualquer método: (i) fluxos #emph[nominais] descontam-se a taxas nominais, e fluxos reais a taxas reais; (ii) a moeda dos fluxos é a da taxa de desconto; (iii) a taxa de desconto reflete o risco #emph[do fluxo descontado]: o fluxo ao acionista (alavancado) usa $r_E$; o fluxo à firma, o WACC.
+
+=== 12.2 Modelo de desconto de dividendos
+
+O preço de uma ação é o valor presente dos dividendos esperados,
 $ P_0 = sum_(t=1)^infinity D_t / (1 + r)^t. $
-Aqui $r$ é o custo do capital próprio, tipicamente estimado pelo CAPM (Capítulo 10). Se os dividendos crescem à taxa constante $g < r$, obtém-se o #strong[modelo de Gordon]:
-$ P_0 = D_1 / (r - g). $
+Se $D_t = D_1 (1 + g)^(t-1)$ com $g < r$, a soma é uma série geométrica:
+$ P_0 = sum_(t=1)^infinity (D_1 (1 + g)^(t-1)) / (1 + r)^t = D_1 / (1 + r) dot 1 / (1 - (1 + g) / (1 + r)) = D_1 / (r - g). $
+Este é o #strong[modelo de Gordon]. Ele exige $g < r$ (do contrário o valor é infinito) e é #emph[muito] sensível à diferença $r - g$.
 
-#exemplo("modelo de Gordon")[
-  Dividendo esperado de R\$ 2,00 no próximo ano, $r = "14%"$ e $g = "6%"$: $P_0 = "2,00" / ("0,14" - "0,06") = $ R\$ 25,00. Uma pequena revisão da taxa de crescimento altera muito o preço: com $g = "7%"$,
-  o valor sobe a R\$ 28,57 (+14%). A elevada sensibilidade a $(r - g)$ é uma fonte central de incerteza em avaliações.
+#strong[Crescimento sustentável.] Se a empresa retém a fração $b$ do lucro (a razão de retenção) e reinveste com retorno sobre o patrimônio $"ROE"$, o crescimento dos lucros e dividendos, a razão de pagamento constante, é
+$ g = b times "ROE". $
+Isso conecta crescimento a política de dividendos e rentabilidade: crescer sem reter lucros (ou sem captar) só é possível com ROE maior.
+
+#strong[Valor presente das oportunidades de crescimento.] O preço decompõe-se em
+$ P_0 = E_1 / r + "PVGO", $
+em que $E_1 slash r$ é o valor da empresa sem crescimento (distribui todo o lucro) e PVGO (#emph[present value of growth opportunities]) é o valor presente dos investimentos com retorno acima de $r$. Se a empresa reinveste a um retorno igual ao custo do capital, o crescimento #emph[não cria valor].
+
+#exemplo("Gordon e PVGO")[
+  $E_1 = "3,00"$, razão de pagamento de 50%, $"ROE" = "16%"$, $r = "12%"$. Então $D_1 = "1,50"$, $g = "0,5" times "16%" = "8%"$ e $P_0 = "1,50" / ("0,12" - "0,08") = "37,50"$. Sem crescimento, o valor seria $"3,00" / "0,12" = "25,00"$; logo, PVGO $= "12,50"$ (33% do preço). O P/L justo (preço sobre lucro esperado) é $"37,50" / "3,00" = "12,5"$. Se o ROE fosse igual a 12% (o custo do capital), $g = "6%"$ e $P_0 = "1,50" / "0,06" = "25,00"$: o crescimento não adicionaria nada.
 ]
 
-=== 12.2 Fluxo de caixa descontado (DCF)
+#strong[Dois estágios.] Empresas jovens crescem rápido por um tempo e depois convergem. Com $n$ anos de crescimento $g_1$ e perpetuidade a $g_2$,
+$ P_0 = sum_(t=1)^n (D_0 (1 + g_1)^t) / (1 + r)^t + (D_n (1 + g_2)) / ((r - g_2)(1 + r)^n). $
 
-Em vez de dividendos, o DCF avalia o fluxo de caixa livre para a firma (FCFF) a uma taxa que reflete o custo médio ponderado de capital (WACC):
-$ "WACC" = E / (E + D) r_E + D / (E + D) r_D (1 - tau), $
-em que $E$ e $D$ são valores de mercado do capital próprio e da dívida, $r_E$ e $r_D$ os custos respectivos e $tau$ a alíquota de imposto (o juro é dedutível). O valor da empresa é
-$ V = sum_(t=1)^N "FCFF"_t / (1 + "WACC")^t + "VT" / (1 + "WACC")^N, quad "VT" = ("FCFF"_N (1 + g)) / ("WACC" - g). $
-O valor das ações é $V$ menos a dívida líquida.
-
-Resultados: valor terminal $"VT" = 1.560$; valor presente do valor terminal de 1.110,4; valor da firma de 1.372,8; o valor terminal responde por 80,9% do total.
-
-#atencao[
-  Neste exemplo, 81% do valor vem da perpetuidade. Isso é típico: projeções explícitas de poucos anos pesam pouco, e o valor depende de $g$ e do WACC. Faça sempre uma análise de sensibilidade
-  da avaliação a ambos e verifique se $g$ é compatível com o crescimento de longo prazo da economia.
+#exemplo("dois estágios")[
+  $D_0 = "2,00"$; crescimento de 15% por 3 anos e depois de 5%; $r = "12%"$. Dividendos: 2,300, 2,645 e 3,042. Preço ao fim do ano 3: $P_3 = "3,042" times "1,05" / "0,07" = "45,63"$. $P_0 = "2,300" / "1,12" + "2,645" / "1,12"^2 + "3,042" / "1,12"^3 + "45,63" / "1,12"^3 = "38,80"$. O valor terminal responde por 83,7% do preço.
 ]
 
-=== 12.3 Valuation relativo: múltiplos
+O #strong[modelo H] aproxima um declínio linear do crescimento de $g_s$ a $g_l$ em $2H$ anos: $P_0 = D_0 [(1 + g_l) + H (g_s - g_l)] / (r - g_l)$. Com $D_0 = 2$, $g_s = "12%"$, $g_l = "5%"$, $H = 5$ e $r = "12%"$, $P_0 = "40,00"$.
 
-Os múltiplos comparam o preço a uma medida de desempenho: P/L (preço/lucro), EV/EBITDA, P/VPA (preço/valor patrimonial), #emph[dividend yield]. Eles são rápidos, mas mascaram hipóteses
-de crescimento, risco e retorno sobre o capital. Há relações teóricas: no modelo de Gordon, $P_0 / L_1 = ("payout") / (r - g)$, de modo que um P/L alto reflete crescimento alto, risco baixo ou payout alto.
+=== 12.3 Fluxo de caixa livre para a firma
 
-=== 12.4 O teorema de Modigliani-Miller
+O DDM tem limitações práticas: empresas que não pagam dividendos, dividendos que não refletem a capacidade de pagamento, e política de dividendos arbitrária. O FCFF é o fluxo disponível a todos os provedores de capital após o investimento necessário:
+$ "FCFF" = "EBIT" (1 - tau) + "D&A" - "CAPEX" - Delta "NWC". $
+$"EBIT"(1 - tau)$ é o #strong[NOPAT] (lucro operacional depois de impostos, sobre o caixa operacional). Os termos $"CAPEX" + Delta "NWC" - "D&A"$ formam o #strong[reinvestimento líquido]. O FCFE parte do FCFF e ajusta pelos credores: $"FCFE" = "FCFF" - "juros"(1 - tau) + Delta "dívida líquida"$.
 
-#proposicao("Modigliani-Miller (1958)")[
-  Em mercados perfeitos (sem impostos, custos de falência ou assimetria de informação), o valor da firma independe de sua estrutura de capital e de sua política de dividendos. A alavancagem eleva o custo do capital próprio
-  de modo a compensar o menor custo da dívida, mantendo o WACC constante.
+#strong[Crescimento e retorno do capital.] A taxa de crescimento do NOPAT é
+$ g = "taxa de reinvestimento" times "ROIC", quad "taxa de reinvestimento" = ("reinvestimento líquido") / "NOPAT". $
+Assim, $"FCFF" = "NOPAT" (1 - g slash "ROIC")$. Essa identidade impede a incoerência comum de projetar crescimento alto sem investimento correspondente, e dá ao valor terminal sua forma consistente.
+
+=== 12.4 O custo médio ponderado de capital
+
+$ "WACC" = E / (E + D) r_E + D / (E + D) r_D (1 - tau). $
+$E$ e $D$ são valores de #emph[mercado] (ou de uma estrutura-alvo), $r_E$ vem do CAPM (Capítulo 10) ou de um modelo de fatores, $r_D$ é o custo de dívida #emph[de longo prazo] da empresa (o #emph[yield] de seus títulos ou a taxa de novos financiamentos), e $tau$ é a alíquota marginal que torna os juros dedutíveis.
+
+#exemplo("WACC")[
+  $E = 600$, $D = 400$, $r_E = "16%"$, $r_D = "12%"$ e $tau = "34%"$. O custo da dívida após imposto é $"12%" times "0,66" = "7,92%"$. $"WACC" = "0,6" times "16%" + "0,4" times "7,92%" = "12,77%"$.
 ]
 
-Com impostos corporativos, o benefício fiscal da dívida aumenta o valor da firma, e com custos de falência e de agência surge a #emph[teoria do trade-off]: a estrutura ótima equilibra benefício fiscal e custos de dificuldades financeiras.
-Na vertente da #emph[pecking order] (Myers e Majluf, 1984), assimetrias de informação levam as empresas a preferirem lucros retidos, depois dívida, e por último emissão de ações.
+Pontos de atenção: (i) o WACC depende da estrutura de capital, que por sua vez depende do valor (circularidade, resolvida por iteração ou por estrutura-alvo); (ii) o beta do capital próprio deve ser coerente com o endividamento (Capítulo 10, fórmula de Hamada); (iii) usar o custo contábil da dívida (despesa financeira sobre dívida histórica) em vez do custo de mercado é erro frequente.
 
 #mercado[
-  No Brasil, a distribuição de lucros a acionistas pode ocorrer por dividendos e por juros sobre capital próprio (JCP), com tratamentos tributários distintos e sujeitos a alterações legislativas;
-  verifique a norma vigente antes de comparar o #emph[yield] líquido de empresas.
+  Em avaliações de empresas brasileiras, é preciso decidir se os fluxos são em reais nominais ou em dólares. Para converter uma taxa em dólares em reais, usa-se a paridade de inflações: $(1 + r_"BRL") = (1 + r_"USD") (1 + pi_"BR") / (1 + pi_"EUA")$. Com $r_"USD" = "11%"$, inflação brasileira de 4,5% e americana de 2%, $r_"BRL" = "13,72%"$. Muitos avaliadores acrescentam, ao custo do capital próprio em dólares, um prêmio de risco-país; essa prática é debatida, pois o risco-país afeta alguns fluxos mais que outros. Documente a escolha e aplique-a de forma consistente.
 ]
 
+=== 12.5 Um fluxo de caixa descontado completo
+
+#exemplo("avaliação por FCFF (valores hipotéticos)")[
+  Receita atual de 1.000, com crescimento de 10%, 10%, 8%, 6% e 5% nos próximos cinco anos; margem EBIT de 20%; alíquota de 34%; ROIC de 15% sobre o capital reinvestido; WACC de 12%; crescimento perpétuo de 4%; dívida líquida de 400; 100 ações.
+
+  #table(
+    columns: (auto, auto, auto, auto, auto, auto),
+    table.header([Ano], [1], [2], [3], [4], [5]),
+    [Receita], [1.100,0], [1.210,0], [1.306,8], [1.385,2], [1.454,5],
+    [NOPAT], [145,2], [159,7], [172,5], [182,9], [192,0],
+    [Reinvestimento ($g slash "ROIC"$)], [66,7%], [66,7%], [53,3%], [40,0%], [33,3%],
+    [FCFF], [48,4], [53,2], [80,5], [109,7], [128,0],
+  )
+
+  Valor presente dos fluxos explícitos: 285,3. Valor terminal no ano 5: $"NOPAT"_6 (1 - g slash "ROIC") / ("WACC" - g) = "199,7" times (1 - "0,04" / "0,15") / "0,08" = 1."830,3"$, cujo valor presente é 1.038,6. Valor da firma: $"285,3" + 1."038,6" = 1."323,9"$. Valor do capital próprio: $1."323,9" - 400 = "923,9"$, ou R\$ 9,24 por ação. O valor terminal é 78,4% do valor da firma.
+]
+
+#strong[O efeito do retorno terminal.] Se, no longo prazo, a empresa só ganha o custo do capital ($"ROIC" = "WACC" = "12%"$), a vantagem competitiva desaparece e o crescimento não cria valor: $"TV" = "NOPAT"_6 / "WACC" = 1."663,9"$ (e não 1.830,3), e o valor da firma cai para 1.229,5, uma redução de 7,1%. A hipótese sobre #emph[retorno incremental] na perpetuidade é tão relevante quanto a de crescimento.
+
+#strong[Sensibilidade.] O valor por ação varia muito com o WACC e com $g$:
+
+#table(
+  columns: (auto, auto, auto, auto),
+  table.header([WACC $backslash$ $g$], [3%], [4%], [5%]),
+  [10%], [13,06], [14,18], [15,72],
+  [12%], [8,83], [9,24], [9,75],
+  [14%], [6,16], [6,30], [6,45],
+)
+
+Uma variação de 2 pontos percentuais no WACC altera o valor por ação entre 30% e 50% (de 9,24 para 14,18 com WACC de 10%, ou para 6,30 com 14%), e a mesma variação em $g$ move-o em cerca de 5 a 10%. Por isso, a estimativa do custo de capital é a variável mais crítica. Resultados devem ser apresentados como #emph[faixas] e cenários, e não como um número único.
+
+=== 12.6 Da firma ao acionista
+
+Para passar do valor da firma ao valor por ação: subtrai-se a dívida líquida (dívida bruta menos caixa e equivalentes), as participações de acionistas minoritários e passivos semelhantes à dívida (obrigações de previdência, contingências relevantes); somam-se ativos não operacionais (participações em coligadas avaliadas à parte, imóveis ociosos); e divide-se pelas ações #emph[diluídas] (com opções e instrumentos conversíveis). Um desconto por falta de liquidez ou por falta de controle pode ser aplicado em empresas fechadas e em participações minoritárias; deve ser justificado, e não presumido.
+
+=== 12.7 Valuation relativo: o que os múltiplos significam
+
+Os múltiplos mais usados são P/L, EV/EBITDA, EV/NOPAT, P/VPA e dividend yield. Cada um é um valor do modelo de desconto, #emph[reescrito]. No modelo de Gordon:
+
+$ P / E_1 = ("payout") / (r - g) quad "e" quad P / "VPA" = ("ROE" - g) / (r - g). $
+
+A segunda decorre de $D_1 = E_1 (1 - g slash "ROE")$ e $E_1 = "ROE" times "VPA"_0$. Daí, P/VPA acima de 1 exige ROE acima de $r$; se $"ROE" = r$, o múltiplo é 1 para qualquer $g$.
+
+#exemplo("P/VPA justo")[
+  $"ROE" = "16%"$, $g = "6%"$ e $r = "12%"$: $"P/VPA" = ("0,16" - "0,06") / ("0,12" - "0,06") = "1,67"$. Uma empresa que negocie a 3,0 vezes o valor patrimonial está precificando um ROE maior, um crescimento maior, um custo de capital menor, ou está sobreavaliada. O múltiplo é uma "conclusão" do modelo, não uma premissa.
+]
+
+Para comparar empresas, os múltiplos devem ser ajustados por crescimento, risco e rentabilidade. O #emph[PEG] (P/L dividido pela taxa de crescimento em pontos percentuais) é uma tentativa, mas ignora risco e retorno sobre o capital. Armadilhas habituais: comparar P/L entre empresas de diferente alavancagem (use múltiplos de firma, como EV/EBITDA, para neutralizá-la); usar lucros não recorrentes; selecionar comparáveis de forma enviesada; usar média de múltiplos dominada por #emph[outliers] (prefira a mediana). Um múltiplo de mercado só compara o preço com o preço de outros ativos, e herda o erro de precificação do setor.
+
+=== 12.8 O modelo de lucro residual
+
+O valor do capital próprio pode ser escrito como valor patrimonial mais o valor presente do lucro que excede o custo do capital (o #strong[lucro residual] ou lucro econômico):
+$ P_0 = "VPA"_0 + sum_(t=1)^infinity ("ROE"_t - r) "VPA"_(t-1) / (1 + r)^t. $
+Se o ROE é constante e o crescimento é $g$, $P_0 = "VPA"_0 + ("ROE" - r) "VPA"_0 / (r - g)$. O modelo é equivalente ao DDM sob a hipótese de que a contabilidade respeita a #emph[relação de superávit limpo] ($"VPA"_t = "VPA"_(t-1) + L_t - D_t$), mas concentra grande parte do valor no balanço atual e menos no valor terminal, o que é uma vantagem prática.
+
+#exemplo("equivalência com o DDM")[
+  $"VPA"_0 = 100$, $"ROE" = "15%"$, $r = "12%"$, sem crescimento (distribui todo o lucro). Lucro residual de $("0,15" - "0,12") times 100 = 3$ por ano. $P_0 = 100 + 3 / "0,12" = 125$. Pelo DDM: dividendo de 15 por ano a $r = "12%"$ vale $15 / "0,12" = 125$. Com crescimento de 8% (ROE de 16%, payout de 50%, $"VPA"_0 = 100$): lucro residual $= 4$, $P_0 = 100 + 4 / "0,04" = 200$; DDM: $8 / "0,04" = 200$.
+]
+
+O EVA (#emph[economic value added]) é a versão operacional: $"EVA" = "NOPAT" - "WACC" times "capital investido" = ("ROIC" - "WACC") times "capital"$. O valor da firma é o capital investido mais o valor presente dos EVAs futuros.
+
+=== 12.9 Estrutura de capital: Modigliani e Miller
+
+#proposicao("Proposição I de Modigliani-Miller (sem impostos)")[
+  Em mercados perfeitos, $V_L = V_U$: o valor de uma firma alavancada é igual ao de uma firma idêntica sem dívida.
+]
+
+#strong[Demonstração por arbitragem.] Suponha $V_L > V_U$. Um investidor que detenha uma fração $alpha$ do capital próprio da firma alavancada, $alpha E_L$, vende-a e toma emprestado $alpha D$ à taxa $r_D$ (uma alavancagem caseira), comprando uma fração $alpha$ do capital próprio da firma sem dívida. Os fluxos são iguais aos que ele recebia antes, mas o custo é $alpha V_U < alpha V_L$: obtém lucro sem risco. Por arbitragem, $V_L = V_U$. $square$
+
+#proposicao("Proposição II (sem impostos)")[
+  O custo do capital próprio cresce linearmente com o endividamento: $r_E = r_0 + (r_0 - r_D) D / E$. O WACC é constante e igual a $r_0$.
+]
+
+O custo de capital próprio sobe porque o risco do acionista aumenta: a dívida é fixa, e o acionista absorve toda a variação. Com impostos corporativos, a dedutibilidade dos juros cria um benefício: para dívida perpétua, $V_L = V_U + tau D$, e $r_E = r_0 + (r_0 - r_D)(1 - tau) D / E$.
+
+#exemplo("MM com impostos")[
+  Fluxo livre perpétuo da firma sem dívida de 100 e $r_0 = "12%"$: $V_U = 100 / "0,12" = "833,3"$. A firma emite dívida perpétua $D = 300$ a $r_D = "8%"$, com $tau = "34%"$. Então $V_L = "833,3" + "0,34" times 300 = "935,3"$; $E = "635,3"$; $D / E = "0,472"$; $r_E = "12%" + ("12%" - "8%") times "0,66" times "0,472" = "13,25%"$. O WACC cai para $"12%" times (1 - "0,34" times 300 / "935,3") = "10,69%"$, e o valor da firma sobe 102 (12%). Sem impostos, $r_E = "12%" + "4%" times 300 / "533,3" = "14,25%"$ e o WACC seria 12%.
+]
+
+Dívida infinita não é ótima: ela aumenta os custos esperados de dificuldades financeiras (diretos, como honorários, e indiretos, como perda de clientes e de oportunidades), os custos de agência (risco moral: acionistas ganham com projetos arriscados, credores perdem, Capítulo 14) e reduz a flexibilidade. A #strong[teoria do trade-off] equilibra o benefício fiscal $tau D$ e esses custos, e prevê uma estrutura ótima interior. A teoria da #strong[hierarquia de financiamento] (Myers e Majluf, 1984) prediz que a empresa prefere lucros retidos, depois dívida, e por último ações, porque a emissão de ações sinaliza que os gestores acham o papel sobrevalorizado. Ambas têm apoio empírico parcial.
+
+#mercado[
+  A distribuição de resultados a acionistas no Brasil assume as formas de dividendos e de juros sobre capital próprio (JCP), com efeitos fiscais distintos para a empresa e o acionista, e sujeitos a alterações legislativas. O valor presente dos benefícios fiscais do JCP afeta o custo de capital efetivo; confirme a legislação vigente.
+]
+
+=== 12.10 Limites e boas práticas
+
+- *Incerteza dos insumos*: o valor é função de projeções distantes; use cenários (base, otimista, pessimista) e simulação para exibir a faixa, e não um número único.
+- *Consistência interna*: verifique que o crescimento terminal não excede o crescimento nominal da economia, que o ROIC terminal é plausível, e que a taxa de reinvestimento é coerente com o crescimento.
+- *Viés do avaliador*: o valor calculado tende a confirmar o preço de mercado se as hipóteses são ajustadas retroativamente. Parta de premissas defensáveis antes de comparar com o preço.
+- *Mercado versus valor*: preços de mercado podem se afastar do valor intrínseco por períodos longos (Capítulo 11); a avaliação não é uma previsão do preço no curto prazo.
+- *Valor terminal*: confira se o múltiplo implícito no valor terminal (valor terminal sobre EBITDA ou NOPAT) é compatível com os de empresas maduras do setor.
+
 #resumo[
-  O valor de uma ação é o valor presente dos fluxos futuros, descontados a uma taxa de risco. O DCF depende fortemente da perpetuidade; múltiplos são atalhos comparativos. Modigliani-Miller estabelece a irrelevância da estrutura de capital em mercado perfeito,
-  e as fricções reintroduzem o debate.
+  O valor de uma ação é o valor presente de dividendos, FCFE ou FCFF, com taxa e moeda consistentes. O modelo de Gordon liga valor a $(r - g)$, e $g = b times "ROE"$ mostra que crescimento só cria valor se o retorno superar o custo do capital (PVGO). O FCFF e o WACC permitem avaliar a firma, mas o valor terminal, sensível ao WACC e ao retorno incremental na perpetuidade, domina o resultado. Múltiplos são o modelo de desconto reescrito e devem ser ajustados por crescimento e retorno. O lucro residual é equivalente ao DDM com outra distribuição temporal. Modigliani-Miller mostra que, sem fricções, a estrutura de capital é irrelevante; impostos criam benefício fiscal e custos de dificuldades financeiras o limitam.
 ]
 
 #exercicios[
-  + Calcule o preço pelo modelo de Gordon com $D_1 = $ R\$ 3,00, $r = "12%"$ e $g = "5%"$. Resposta: R\$ 42,86.
-  + Explique por que um P/L alto não indica, por si só, que a ação está cara.
-  + Qual o efeito, em MM com imposto, de substituir capital próprio por dívida sobre o valor da firma?
+  + Calcule o preço pelo modelo de Gordon com $D_1 = "3,00"$, $r = "12%"$ e $g = "5%"$.
+  + Uma empresa tem ROE de 20% e distribui 40% do lucro. Qual a taxa de crescimento sustentável? Se $r = "14%"$ e $E_1 = "5,00"$, qual o preço e qual a parcela do preço que é PVGO?
+  + Uma ação com lucro esperado de 5,00 e $r = "10%"$ negocia a 70,00. Calcule o PVGO e a fração do preço que ele representa.
+  + Calcule o FCFF de uma empresa com EBIT de 300, alíquota de 34%, depreciação de 40, CAPEX de 90 e aumento de capital de giro de 20.
+  + Calcule o WACC com $E = 700$, $D = 300$, $r_E = "15%"$, $r_D = "10%"$ e $tau = "34%"$.
+  + Com NOPAT no ano $N + 1$ de 120, $g = "3%"$, ROIC terminal de 10% e WACC de 9%, calcule o valor terminal. Compare com o valor se o ROIC terminal for igual ao WACC.
+  + Qual o P/VPA justo para ROE de 18%, $g = "7%"$ e $r = "13%"$? O que acontece se ROE = $r$?
+  + Converta um custo do capital de 11% em dólares para reais, com inflação de 4,5% no Brasil e de 2% nos Estados Unidos.
+  + Uma firma sem dívida vale 1.000 e tem alíquota de 34%. Emite dívida perpétua de 400. Qual o novo valor da firma, segundo Modigliani-Miller com impostos?
+  + $"VPA"_0 = 80$, $"ROE" = "15%"$ perpétuo, $r = "10%"$, sem crescimento. Calcule o valor pelo lucro residual e confirme pelo DDM.
+  + Por que a hipótese de que o ROIC terminal é igual ao WACC é, em geral, mais prudente do que a de que o ROIC alto persiste?
 ]
 
 == Capítulo 13 --- Contratos a termo, futuros e swaps
