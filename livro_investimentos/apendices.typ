@@ -76,6 +76,12 @@
   [15], [3], [5 a 9 violações.],
   [16], [1], [Sharpe de 0,5.],
   [16], [3], [Alfa de 1,4 ponto percentual.],
+  [14], [1], [Equilíbrio em 84 e 116; perda máxima de 16 em $S = 100$.],
+  [14], [3], [$p = c - S + K e^(-r T) = 4 - 50 + 50 e^(-"0,03") approx "2,52"$.],
+  [14], [4], [$q = "0,4667"$; call $approx "4,49"$; delta $approx "0,667"$.],
+  [14], [5], [Igual à europeia: 15,59 (call sem dividendos não se exerce antes).],
+  [14], [7], [$"0,6368" times (-4) + "0,5" times "0,01876" times 16 approx -"2,40"$.],
+  [14], [8], [1.040 ações. Com a alta do ativo o delta das calls aumenta (gama positivo); o lançador precisa comprar mais ativo.],
   [18], [2], [Cota de R\$ 1,25; 40.000 cotas.],
   [20], [1], [CDB: $"14,65%" times "0,80" = "11,72%"$; LCI: $"0,92" times "14,65%" = "13,48%"$.],
 )
