@@ -1,6 +1,6 @@
 # Auditoria e revisão editorial: *Investimentos, Economia e Mercado Financeiro*
 
-Relatório da auditoria feita sobre os 20 capítulos e os 4 apêndices (139 páginas no PDF atual, com 32 figuras). Este documento separa
+Relatório da auditoria feita sobre os 20 capítulos e os 4 apêndices (140 páginas no PDF atual, com 32 figuras). Este documento separa
 (1) o que foi verificado e está consistente, (2) o que foi encontrado e corrigido, (3) o que **continua dependendo de
 conferência** e (4) recomendações para uma próxima edição.
 
@@ -116,3 +116,25 @@ ilustrações, e não dados de mercado. Não devem ser usados como parâmetros.
 - B3, futuro de dólar: <https://b3.com.br/en_us/products-and-services/trading/exchange-rates/u-s-dollar-futures.htm>
 - FGC, regulamento: <https://fgc.org.br/documents/d/asset-library-52554/regulamento-fgc>
 - Banco Central, Relatório de Política Monetária (setembro/2026): <https://www.bcb.gov.br/content/ri/relatorioinflacao/202609/rpm202609p.pdf>
+
+## 8. Acompanhamento: o que já melhorou desde a auditoria
+
+| Item da auditoria | Situação | Observação |
+|---|---|---|
+| Bibliografia incompleta (seção 3, item 1) | Resolvido | 134 entradas; todas as citações do texto têm entrada correspondente. Conteúdo das entradas ainda não conferido contra as obras (seção 4.3) |
+| Prefácio quebrado e desatualizado (itens 2 e 3) | Resolvido | Prefácio reescrito |
+| Tabelas desbalanceadas (item 4) | Resolvido | Larguras ajustadas nos Capítulos 1, 2, 6, 8, 12, 14, 16 e 18 |
+| Grafia (item 5) | Resolvido | Três correções |
+| Notação e glossário (item 6) | Resolvido | 18 linhas de notação e 64 termos |
+| Objetivos de aprendizagem (item 7) | Resolvido | Em todos os 20 capítulos |
+| Figuras (seção 6, item 1) | Resolvido | 32 figuras; sem dados reais de mercado |
+| Design e tipografia | Feito | Fontes livres embutidas, capa, caixas e tabelas redesenhadas |
+| Conferência de normas e tributação (seção 4.1) | **Pendente** | Nenhuma conferência nova desde a auditoria; depende de texto oficial ou de especialista |
+| Evidências e episódios de memória (seção 4.2) | **Pendente** | Idem |
+| Conferência da bibliografia (seção 4.3) | **Pendente** | Idem |
+| Revisão por especialistas (seção 6, item 2) | **Pendente** | Principalmente Capítulos 19 e 20 |
+| Índice remissivo (seção 6, item 4) | Pendente | Possível de gerar |
+| Estudos de caso brasileiros (seção 6, item 5) | Pendente | Possível de escrever |
+| Exercícios com dados reais (seção 6, item 7) | Adiado | Depende da etapa computacional, por decisão do autor |
+
+**Observação sobre a Selic.** O texto registra a Selic de 13,75% (Copom de 4/11/2026). A reunião de 8 e 9/12/2026 ainda não havia ocorrido na data de redação, e o Capítulo 3 deve ser revisado depois dela.
