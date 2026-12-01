@@ -119,7 +119,7 @@ O Sistema Financeiro Nacional (SFN) é o conjunto de instituições, normas e in
 #table(
   columns: (auto, 1.1fr, 2fr),
   table.header([Nível], [Entidade], [Papel resumido]),
-  [Normativo], [Conselho Monetário Nacional (CMN)], [Formula a política da moeda e do crédito, define diretrizes do sistema financeiro e a meta de inflação. Composto por autoridades da área econômica e pelo presidente do Banco Central (confira a composição vigente).],
+  [Normativo], [Conselho Monetário Nacional (CMN)], [Formula a política da moeda e do crédito, define diretrizes do sistema financeiro e a meta de inflação. Tem três membros: o Ministro da Fazenda (que o preside), o Ministro do Planejamento e Orçamento e o presidente do Banco Central (Lei 9.069/1995).],
   [Normativo], [CNSP; CNPC], [Normas de seguros privados e de previdência complementar fechada, respectivamente.],
   [Supervisor], [Banco Central do Brasil (BCB)], [Política monetária, supervisão prudencial de bancos, sistema de pagamentos, câmbio, estabilidade financeira.],
   [Supervisor], [Comissão de Valores Mobiliários (CVM)], [Mercado de valores mobiliários: companhias abertas, fundos, intermediários, ofertas, divulgação.],
@@ -128,7 +128,7 @@ O Sistema Financeiro Nacional (SFN) é o conjunto de instituições, normas e in
   [Infraestrutura], [B3; câmaras de compensação; depositária central; sistema de pagamentos], [Negociação, registro, depósito central, compensação e liquidação (Capítulo 18).],
 )
 
-#strong[A autonomia do Banco Central.] A Lei Complementar 179/2021 estabelece a autonomia do Banco Central: o presidente e os diretores têm mandatos fixos, o do presidente de quatro anos, que começa no terceiro ano do mandato do Presidente da República, e os dos diretores escalonados, com dois diretores iniciando mandato a cada ano; a exoneração só ocorre nas hipóteses previstas em lei. O objetivo fundamental é assegurar a estabilidade de preços, e, sem prejuízo dele, zelar pela estabilidade e a eficiência do sistema financeiro, suavizar as flutuações do nível de atividade e fomentar o pleno emprego. A razão econômica é a #emph[inconsistência temporal]: governos têm incentivo a inflar a economia no curto prazo, e uma autoridade monetária com horizonte e mandato independentes ancora as expectativas de inflação (Kydland e Prescott, 1977; Rogoff, 1985). A lei foi questionada no Supremo Tribunal Federal (ADI 6.696); confira o estado da ação.
+#strong[A autonomia do Banco Central.] A Lei Complementar 179/2021 estabelece a autonomia do Banco Central: o presidente e os diretores têm mandatos fixos, o do presidente de quatro anos, que começa no terceiro ano do mandato do Presidente da República, e os dos diretores escalonados, com dois diretores iniciando mandato a cada ano (a diretoria tem nove membros, e é admitida uma recondução); a exoneração só ocorre nas hipóteses previstas em lei. O objetivo fundamental é assegurar a estabilidade de preços, e, sem prejuízo dele, zelar pela estabilidade e a eficiência do sistema financeiro, suavizar as flutuações do nível de atividade e fomentar o pleno emprego. A razão econômica é a #emph[inconsistência temporal]: governos têm incentivo a inflar a economia no curto prazo, e uma autoridade monetária com horizonte e mandato independentes ancora as expectativas de inflação (Kydland e Prescott, 1977; Rogoff, 1985). A lei foi questionada no Supremo Tribunal Federal (ADI 6.696); confira o estado da ação.
 
 #fig("fig02_sfn", [Estrutura do Sistema Financeiro Nacional: órgãos normativos, entidades supervisoras, operadores e infraestrutura de mercado.])
 
@@ -136,7 +136,7 @@ O Sistema Financeiro Nacional (SFN) é o conjunto de instituições, normas e in
 
 #strong[Bancos.] Instituições que captam depósitos à vista e a prazo e concedem crédito. Abrangem bancos comerciais, múltiplos, de investimento, de desenvolvimento e cooperativas de crédito. Estão sujeitos à regulação prudencial baseada nos acordos de Basileia, cujos elementos centrais são:
 
-- *Capital regulatório sobre ativos ponderados pelo risco* (RWA): o banco deve manter capital (principal, nível 1 e total) mínimo em proporção do RWA, mais #emph[colchões] adicionais. Em Basileia III, o mínimo de capital total é de 8% do RWA, e o colchão de conservação é de 2,5%, de modo que a exigência efetiva é de 10,5% (os parâmetros brasileiros seguem a convenção e podem incluir adicionais; confira).
+- *Capital regulatório sobre ativos ponderados pelo risco* (RWA): o banco deve manter capital (principal, nível 1 e total) mínimo em proporção do RWA, mais #emph[colchões] adicionais. Em Basileia III, o mínimo de capital total é de 8% do RWA (no Brasil, o fator de 8% do Patrimônio de Referência consta da Resolução CMN 4.958/2021), e o colchão de conservação é de 2,5%, de modo que a exigência efetiva é de 10,5%; para o capital principal, o mínimo é de 4,5%, ou 7,0% com o adicional de conservação. Há ainda adicionais para instituições sistêmicas e o adicional contracíclico: confira os percentuais vigentes.
 - *Liquidez*: o índice de cobertura de liquidez (LCR) exige que o banco tenha ativos líquidos de alta qualidade para cobrir saídas de caixa por trinta dias de estresse, e o índice de financiamento estável (NSFR), que o financiamento de longo prazo seja compatível com os prazos dos ativos.
 - *Alavancagem*: limite não ponderado pelo risco, complementar ao capital.
 
@@ -146,7 +146,7 @@ O Sistema Financeiro Nacional (SFN) é o conjunto de instituições, normas e in
 
 #strong[Corretoras e distribuidoras.] Executam ordens de clientes e, em geral, distribuem produtos. #strong[Gestoras] administram carteiras e fundos, com dever fiduciário (Capítulo 19). #strong[Administradores fiduciários] respondem por obrigações regulatórias dos fundos. #strong[Custodiantes] guardam e controlam os ativos. A separação entre quem decide (gestor), quem guarda (custodiante) e quem controla (administrador) é um desenho institucional contra fraude e erro. #strong[Seguradoras e entidades de previdência] captam prêmios e contribuições e investem para pagar obrigações futuras, e são grandes investidores institucionais (Capítulo 17).
 
-#strong[Garantias.] O #strong[Fundo Garantidor de Créditos (FGC)] é uma entidade privada, mantida pelas instituições, que protege depósitos e alguns títulos bancários até limites por titular e por instituição (o limite, na data de redação, era de R\$ 250 mil por CPF e por instituição, com teto global em janela de tempo; confira). Não cobre ações, debêntures, fundos, CRI nem CRA.
+#strong[Garantias.] O #strong[Fundo Garantidor de Créditos (FGC)] é uma entidade privada, mantida pelas instituições, que protege depósitos e alguns títulos bancários até limites por titular e por instituição (R\$ 250 mil por CPF ou CNPJ e por instituição, com teto global de R\$ 1 milhão, renovável a cada quatro anos, segundo o portal do investidor do governo federal). Não cobre ações, debêntures, fundos, CRI nem CRA.
 
 === 2.3 Mercados, bolsa e infraestrutura
 

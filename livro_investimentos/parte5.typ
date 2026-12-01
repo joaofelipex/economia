@@ -304,7 +304,7 @@ Um bom #emph[benchmark] é (i) especificado antecipadamente, (ii) apropriado ao 
 
 === 17.1 A decisão de alocação
 
-Brinson, Hood e Beebower (1986) concluíram que a política de alocação explica cerca de 90% da variabilidade ao longo do tempo dos retornos de fundos de pensão americanos. Ibbotson e Kaplan (2000) esclarecem a interpretação: a alocação explica aproximadamente 90% da #emph[variabilidade ao longo do tempo] dos retornos de um fundo, cerca de 40% da #emph[diferença entre fundos] em um dado período e cerca de 100% do #emph[nível] do retorno (o retorno médio de longo prazo vem da exposição aos mercados). Não significa que a seleção e o #emph[timing] não importam; significa que, para a maioria dos investidores, a decisão de quanto manter em renda variável, renda fixa, caixa e outros ativos pesa mais do que escolher os títulos.
+Brinson, Hood e Beebower (1986) concluíram que a política de alocação explica cerca de 90% da variabilidade ao longo do tempo dos retornos de fundos de pensão americanos. Ibbotson e Kaplan (2000) esclarecem a interpretação: a alocação explica aproximadamente 90% da #emph[variabilidade ao longo do tempo] dos retornos de um fundo, cerca de 40% da #emph[diferença entre fundos] em um dado período (40% em fundos mútuos e 35% em fundos de pensão, na amostra do estudo) e cerca de 100% do #emph[nível] do retorno (o retorno médio de longo prazo vem da exposição aos mercados). Não significa que a seleção e o #emph[timing] não importam; significa que, para a maioria dos investidores, a decisão de quanto manter em renda variável, renda fixa, caixa e outros ativos pesa mais do que escolher os títulos.
 
 === 17.2 Perfil, objetivos e a política de investimento
 

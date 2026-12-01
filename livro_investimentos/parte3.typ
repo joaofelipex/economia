@@ -510,7 +510,7 @@ A função de valor estimada é $v(x) = x^alpha$ para $x >= 0$ e $v(x) = -lambda
 #table(
   columns: (auto, 1fr, 1fr),
   table.header([Viés], [Descrição], [Manifestação nos mercados]),
-  [Excesso de confiança], [Superestimar a precisão da própria informação e capacidade.], [Negociação excessiva: Barber e Odean (2000) encontram que os domicílios que mais negociavam obtiveram retorno anual de cerca de 11,4%, contra 17,9% do mercado.],
+  [Excesso de confiança], [Superestimar a precisão da própria informação e capacidade.], [Negociação excessiva: Barber e Odean (2000) encontram que os domicílios que mais negociavam obtiveram retorno anual de cerca de 11,4%, contra 17,9% do mercado (66.465 domicílios de uma corretora, 1991 a 1996; a média dos domicílios foi de 16,4%).],
   [Ancoragem], [Apoiar-se em valores de referência irrelevantes.], [Preço de compra como referência para venda; metas arbitrárias de preço.],
   [Representatividade], [Julgar por semelhança, ignorando a taxa-base.], [Extrapolar tendências recentes; falácia do apostador; crença em mãos quentes.],
   [Disponibilidade], [Superestimar eventos de fácil lembrança.], [Subestimar riscos raros em calmaria; exagerar após crises.],
@@ -532,7 +532,7 @@ A divisão não é estanque. Os fatos documentados admitem três leituras: (i) #
 
 - Se o mercado é aproximadamente eficiente, estratégias passivas, diversificadas e de baixo custo são a referência razoável.
 - Se há ineficiências, elas são limitadas, instáveis e disputadas; exigem capacidade de assumir risco e de resistir a períodos de desempenho ruim.
-- #strong[Arquitetura de escolha]: o comportamento dos investidores é sensível ao desenho das opções. Madrian e Shea (2001) mostram que a adesão automática a planos de poupança (a omissão é participar) elevou a participação de cerca de 37% para 86% dos funcionários. Padrões bem escolhidos (#emph[defaults]), poupança automática, rebalanceamento por regras e uma política de investimento escrita (Capítulo 17) ajudam a mitigar vieses.
+- #strong[Arquitetura de escolha]: o comportamento dos investidores é sensível ao desenho das opções. Madrian e Shea (2001) mostram que a adesão automática a planos de poupança (a omissão é participar) elevou em 48 pontos percentuais a participação entre os contratados recentes (de cerca de 37% para 86%, segundo o estudo). Padrões bem escolhidos (#emph[defaults]), poupança automática, rebalanceamento por regras e uma política de investimento escrita (Capítulo 17) ajudam a mitigar vieses.
 - #strong[Disciplina de processo]: listas de verificação, registro das teses de investimento com critérios de saída, revisão independente e limites de perda aumentam a consistência.
 
 #atencao[

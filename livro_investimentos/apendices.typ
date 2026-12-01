@@ -229,7 +229,7 @@
 
 == Apêndice D --- Referências
 
-A lista reúne as obras citadas no texto e algumas leituras de apoio, em ordem alfabética. Os dados bibliográficos foram compilados sem consulta direta às fontes originais; confira volume, ano e páginas antes de citar.
+A lista reúne as obras citadas no texto e algumas leituras de apoio, em ordem alfabética. Dos 134 registros, 100 artigos foram conferidos contra a base Crossref (título, periódico, ano, volume e número); os demais (livros, relatórios e clássicos antigos não indexados) foram compilados sem consulta direta às fontes originais. Confira volume, ano e páginas antes de citar.
 
 - Akerlof, G. (1970). The market for lemons: quality uncertainty and the market mechanism. #emph[Quarterly Journal of Economics], 84(3).
 - Amihud, Y.; Mendelson, H. (1986). Asset pricing and the bid-ask spread. #emph[Journal of Financial Economics], 17(2).
@@ -353,7 +353,7 @@ A lista reúne as obras citadas no texto e algumas leituras de apoio, em ordem a
 - Samuelson, P. (1965). Proof that properly anticipated prices fluctuate randomly. #emph[Industrial Management Review], 6(2).
 - Sargent, T.; Wallace, N. (1981). Some unpleasant monetarist arithmetic. #emph[Federal Reserve Bank of Minneapolis Quarterly Review], 5(3).
 - Sharpe, W. (1964). Capital asset prices: a theory of market equilibrium under conditions of risk. #emph[Journal of Finance], 19(3).
-- Sharpe, W. (1966). Mutual fund performance. #emph[Journal of Business], 39(1).
+- Sharpe, W. (1966). Mutual fund performance. #emph[Journal of Business], 39(1, parte 2, suplemento).
 - Sharpe, W. (1992). Asset allocation: management style and performance measurement. #emph[Journal of Portfolio Management], 18(2).
 - Shefrin, H.; Statman, M. (1985). The disposition to sell winners too early and ride losers too long: theory and evidence. #emph[Journal of Finance], 40(3).
 - Shiller, R. (1981). Do stock prices move too much to be justified by subsequent changes in dividends? #emph[American Economic Review], 71(3).
