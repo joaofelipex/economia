@@ -69,19 +69,14 @@ das volatilidades: esse é o efeito da diversificação, formalizado por Markowi
   Ativo 1: $mu_1 = "10%"$, $sigma_1 = "15%"$. Ativo 2: $mu_2 = "14%"$, $sigma_2 = "25%"$. Para correlações $rho = "0,3"$ e $rho = -"0,5"$:
 ]
 
-```python
-import numpy as np
-mu = np.array([.10, .14]); s = np.array([.15, .25]); one = np.ones(2)
-for rho in (.3, -.5):
-    C = np.array([[s[0]**2, rho*s[0]*s[1]], [rho*s[0]*s[1], s[1]**2]])
-    w = np.linalg.solve(C, one); w /= w.sum()
-    print(f"rho={rho:+.1f}  w={w.round(3)}  sigma={np.sqrt(w@C@w):.4f}  mu={w@mu:.4f}")
-```
+Resultados:
 
-```
-rho=+0.3  w=[0.82 0.18]  sigma=0.1431  mu=0.1072
-rho=-0.5  w=[0.663 0.337]  sigma=0.0928  mu=0.1135
-```
+#table(
+  columns: (auto, auto, auto, auto),
+  table.header([$rho$], [Pesos (1, 2)], [Volatilidade], [Retorno esperado]),
+  [0,3], [82,0% / 18,0%], [14,31%], [10,72%],
+  [−0,5], [66,3% / 33,7%], [9,28%], [11,35%],
+)
 
 #exemplo("leitura")[
   Com correlação de 0,3, a carteira de variância mínima tem volatilidade de 14,3%, abaixo da do ativo menos arriscado (15%). Com correlação de −0,5, ela cai para 9,3% e ainda alcança retorno esperado maior (11,35%).

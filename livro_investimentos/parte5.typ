@@ -27,20 +27,7 @@ Três abordagens de cálculo:
   Carteira de R\$ 1.000.000, volatilidade anual de 18% e média zero. A volatilidade diária é $"18%" / sqrt(252) = "1,134%"$.
 ]
 
-```python
-import numpy as np
-from scipy.stats import norm
-V, sd = 1_000_000, 0.18 / np.sqrt(252)
-print(f"sigma diario={sd:.4%}")
-print(f"VaR 95% 1d = R$ {norm.ppf(.95)*sd*V:,.0f} | VaR 99% 1d = R$ {norm.ppf(.99)*sd*V:,.0f}")
-print(f"ES 95% 1d  = R$ {sd*norm.pdf(norm.ppf(.95))/.05*V:,.0f} | VaR 95% 10d = R$ {norm.ppf(.95)*sd*np.sqrt(10)*V:,.0f}")
-```
-
-```
-sigma diario=1.1339%
-VaR 95% 1d = R$ 18,651 | VaR 99% 1d = R$ 26,378
-ES 95% 1d  = R$ 23,389 | VaR 95% 10d = R$ 58,979
-```
+Resultados: volatilidade diária de 1,134%; VaR de 95% em 1 dia de R\$ 18.651; VaR de 99% em 1 dia de R\$ 26.378; ES de 95% em 1 dia de R\$ 23.389; VaR de 95% em 10 dias (regra da raiz do tempo) de R\$ 58.979.
 
 === 15.3 Limitações e Expected Shortfall
 

@@ -36,7 +36,7 @@ regulação e tributação.
 
 *Pré-requisitos.* Cálculo diferencial básico, álgebra linear elementar (vetores e matrizes), probabilidade e estatística de nível introdutório. A
 matemática financeira operacional (juros, anuidades, sistemas de amortização) é tratada de forma resumida no Capítulo 4; o leitor que deseje
-o tratamento operacional completo e a prática em Python pode consultar as demais apostilas deste repositório.
+o livro é deliberadamente conceitual e não usa programação.
 
 *Sobre números e normas.* Os exemplos numéricos são ilustrativos e foram calculados para este texto; não representam cotações reais. Alíquotas,
 limites e normas citados refletem o entendimento na data de redação e #strong[mudam com frequência]: confirme sempre a regulamentação vigente

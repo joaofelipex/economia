@@ -32,19 +32,7 @@ A #strong[conciliação] compara duas fontes independentes, tipicamente a posiç
 + Classificar as quebras (timing, preço, quantidade, evento não registrado, erro de cadastro).
 + Corrigir na origem, registrar o motivo e acompanhar o prazo de resolução.
 
-```python
-import pandas as pd
-interno = pd.DataFrame({"ativo": ["PETR4", "VALE3", "LFT"], "qtd": [1000, 500, 20]})
-custodia = pd.DataFrame({"ativo": ["PETR4", "VALE3", "LFT"], "qtd": [1000, 480, 20]})
-m = interno.merge(custodia, on="ativo", suffixes=("_int", "_cust"))
-m["quebra"] = m["qtd_int"] - m["qtd_cust"]
-print(m[m["quebra"] != 0])
-```
-
-```
-   ativo  qtd_int  qtd_cust  quebra
-1  VALE3      500       480      20
-```
+Exemplo: o sistema interno registra 500 ações de VALE3 e o custodiante, 480; PETR4 e LFT conferem. A conciliação aponta uma #emph[quebra] de 20 ações em VALE3, a investigar (evento corporativo não registrado, operação em liquidação, erro de cadastro).
 
 === 18.5 Rentabilidade de fundos: cota e patrimônio
 
@@ -159,16 +147,7 @@ Há também IOF regressivo nos primeiros 30 dias. Alguns títulos de financiamen
 Fundos abertos de renda fixa e multimercado sofriam o #strong[come-cotas]: antecipação semestral (maio e novembro) do imposto, retida mediante a redução do número de cotas, com ajuste final no resgate. O efeito não eleva a alíquota nominal, mas
 #emph[antecipa] o recolhimento, e o capital que sai deixa de render juros sobre juros.
 
-```python
-c, rend, aliq, n = 100_000, 0.065, 0.15, 6          # rendimento de 6,5% por semestre, 3 anos
-sem = c * (1 + rend) ** n;  sem_liq = sem - (sem - c) * aliq
-com = c * (1 + rend * (1 - aliq)) ** n
-print(f"IR só no resgate: R$ {sem_liq:,.2f} | Com come-cotas: R$ {com:,.2f} | Diferença: R$ {sem_liq - com:,.2f} ({sem_liq / com - 1:.2%})")
-```
-
-```
-IR só no resgate: R$ 139,027.10 | Com come-cotas: R$ 138,080.44 | Diferença: R$ 946.65 (0.69%)
-```
+Resultados para R\$ 100.000 com rendimento de 6,5% por semestre e alíquota de 15%, em três anos: com imposto pago somente no resgate, R\$ 139.027,10 líquidos; com come-cotas semestral, R\$ 138.080,44. A diferença é de R\$ 946,65 (0,69%) a favor do diferimento.
 
 #atencao[
   A tributação de fundos (inclusive fundos exclusivos e investimentos no exterior) foi alterada por legislação recente. O tratamento descrito vale como exposição do mecanismo; confira o regime em vigor para cada tipo de veículo.

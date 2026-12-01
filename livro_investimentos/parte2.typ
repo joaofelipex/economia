@@ -86,23 +86,7 @@ $ (Delta P) / P approx - D_"mod" Delta y + 1/2 C_x (Delta y)^2, quad C_x = 1/P s
   Face R\$ 1.000, cupom anual de R\$ 100, #emph[yield] de 12% a.a. Fluxos: 100, 100 e 1.100.
 ]
 
-```python
-import numpy as np
-cf = np.array([100, 100, 1100.]); t = np.array([1, 2, 3.])
-P = lambda y: (cf / (1 + y) ** t).sum()
-y = 0.12; p = P(y)
-dmac = (t * cf / (1 + y) ** t).sum() / p
-dmod = dmac / (1 + y)
-conv = (cf * t * (t + 1) / (1 + y) ** (t + 2)).sum() / p
-print(f"P={p:.2f}  Dmac={dmac:.3f}  Dmod={dmod:.3f}  Conv={conv:.2f}")
-dy = 0.01
-print(f"Exato: {(P(y+dy)/p-1)*100:.3f}%  | 1a ordem: {-dmod*dy*100:.3f}%  | 2a ordem: {(-dmod*dy+.5*conv*dy**2)*100:.3f}%")
-```
-
-```
-P=951.96  Dmac=2.729  Dmod=2.436  Conv=8.42
-Exato: -2.395%  | 1a ordem: -2.436%  | 2a ordem: -2.394%
-```
+Resultados: preço $P = $ R\$ 951,96; duration de Macaulay $D = "2,729"$ anos; duration modificada $D_"mod" = "2,436"$; convexidade $C_x = "8,42"$. Para uma alta de 1 ponto percentual no #emph[yield]: variação exata de −2,395%; aproximação de primeira ordem (duration) de −2,436%; aproximação de segunda ordem (duration e convexidade) de −2,394%.
 
 #exemplo("leitura")[
   O preço é R\$ 951,96, abaixo da face porque o cupom (10%) é menor que o #emph[yield] (12%). Uma alta de 1 ponto percentual nos juros reduz o preço em cerca de 2,4%. A aproximação

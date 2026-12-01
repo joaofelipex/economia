@@ -158,8 +158,7 @@ A transmissão opera com #strong[defasagens longas e variáveis], o que justific
 Uma descrição estilizada da reação do banco central é a regra de Taylor (1993), que relaciona o juro de curto prazo ao desvio da inflação em relação à meta e ao hiato do produto:
 $ i_t = r^* + pi_t + alpha (pi_t - pi^*) + beta y_t. $
 Aqui $r^*$ é a taxa real neutra (inobservável), $pi^*$ a meta e $y_t$ o hiato do produto. O #strong[princípio de Taylor] exige que o coeficiente total
-sobre a inflação, $1 + alpha$, seja maior que 1, de modo que o juro real suba quando a inflação sobe. Uma estimação com dados do Brasil é desenvolvida no
-livro #emph[Python para Economia] deste repositório (Parte IV).
+sobre a inflação, $1 + alpha$, seja maior que 1, de modo que o juro real suba quando a inflação sobe.
 
 === 3.5 Curva de juros como resumo das expectativas
 

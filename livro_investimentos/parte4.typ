@@ -24,17 +24,7 @@ em que $E$ e $D$ são valores de mercado do capital próprio e da dívida, $r_E$
 $ V = sum_(t=1)^N "FCFF"_t / (1 + "WACC")^t + "VT" / (1 + "WACC")^N, quad "VT" = ("FCFF"_N (1 + g)) / ("WACC" - g). $
 O valor das ações é $V$ menos a dívida líquida.
 
-```python
-fcf = [100, 110, 120]; wacc = 0.12; g = 0.04
-vt = fcf[-1] * (1 + g) / (wacc - g)
-vp_fcf = sum(f / (1 + wacc) ** (i + 1) for i, f in enumerate(fcf))
-vp_vt = vt / (1 + wacc) ** len(fcf)
-print(f"VT={vt:.0f}  VP(VT)={vp_vt:.1f}  Valor da firma={vp_fcf + vp_vt:.1f}  Peso do VT={vp_vt / (vp_fcf + vp_vt):.1%}")
-```
-
-```
-VT=1560  VP(VT)=1110.4  Valor da firma=1372.8  Peso do VT=80.9%
-```
+Resultados: valor terminal $"VT" = 1.560$; valor presente do valor terminal de 1.110,4; valor da firma de 1.372,8; o valor terminal responde por 80,9% do total.
 
 #atencao[
   Neste exemplo, 81% do valor vem da perpetuidade. Isso é típico: projeções explícitas de poucos anos pesam pouco, e o valor depende de $g$ e do WACC. Faça sempre uma análise de sensibilidade
@@ -155,21 +145,7 @@ $ c = S_0 N(d_1) - K e^(-r T) N(d_2), $
 $ d_1 = (ln(S_0 slash K) + (r + sigma^2 slash 2) T) / (sigma sqrt(T)), quad d_2 = d_1 - sigma sqrt(T), $
 em que $N$ é a função de distribuição normal padrão. $N(d_2)$ é a probabilidade, sob a medida neutra ao risco, de exercício; $N(d_1)$ é o #emph[delta] da call.
 
-```python
-import numpy as np
-from scipy.stats import norm
-def bs(S, K, T, r, sg):
-    d1 = (np.log(S / K) + (r + sg**2 / 2) * T) / (sg * np.sqrt(T)); d2 = d1 - sg * np.sqrt(T)
-    c = S * norm.cdf(d1) - K * np.exp(-r * T) * norm.cdf(d2)
-    p = c - S + K * np.exp(-r * T)          # paridade put-call
-    return c, p, norm.cdf(d1)
-c, p, delta = bs(100, 100, 1, 0.05, 0.20)
-print(f"call={c:.3f}  put={p:.3f}  delta={delta:.3f}")
-```
-
-```
-call=10.451  put=5.574  delta=0.637
-```
+Para $S_0 = 100$, $K = 100$, $T = 1$ ano, $r = "5%"$ e $sigma = "20%"$: $d_1 = "0,35"$, $d_2 = "0,15"$, call de 10,451, put de 5,574 (pela paridade) e delta da call de 0,637.
 
 === 14.5 As gregas
 
