@@ -1,0 +1,15 @@
+# Livro: Investimentos, Economia e Mercado Financeiro
+
+Arquivos-fonte em Typst: `../livro_investimentos.typ` (arquivo principal, com capa, tipografia e design) e,
+nesta pasta, `estilo.typ` (paleta e caixas), `parte1.typ` a `parte6.typ` e `apendices.typ`.
+
+Para recompilar: `pip install typst` e `python livro_investimentos/compilar.py`.
+
+## Fontes (tipografia)
+
+As fontes ficam em `fontes/` e são livres, sob a licença SIL Open Font License 1.1 (licenças incluídas):
+
+- **Source Sans Pro** (Adobe): texto corrido.
+- **Hanken Grotesk**: títulos, tabelas e rodapé.
+
+O PDF é gerado com essas fontes embutidas, de modo que a aparência não depende das fontes instaladas na máquina.

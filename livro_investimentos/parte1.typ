@@ -103,7 +103,7 @@ A inovação reduz custos e amplia o acesso, mas também cria riscos novos. No B
 O Sistema Financeiro Nacional (SFN) é o conjunto de instituições, normas e infraestruturas que canalizam poupança para investimento e regulam o crédito, os pagamentos e os mercados. Organiza-se em três níveis: #strong[órgãos normativos], que editam as regras gerais; #strong[entidades supervisoras], que fiscalizam e fazem cumprir as normas; e #strong[operadores], que atuam no mercado. A lógica é a separação entre quem edita a regra, quem a fiscaliza e quem a pratica.
 
 #table(
-  columns: (auto, auto, 1fr),
+  columns: (auto, 1.1fr, 2fr),
   table.header([Nível], [Entidade], [Papel resumido]),
   [Normativo], [Conselho Monetário Nacional (CMN)], [Formula a política da moeda e do crédito, define diretrizes do sistema financeiro e a meta de inflação. Composto por autoridades da área econômica e pelo presidente do Banco Central (confira a composição vigente).],
   [Normativo], [CNSP; CNPC], [Normas de seguros privados e de previdência complementar fechada, respectivamente.],
