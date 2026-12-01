@@ -4,60 +4,154 @@
 
 == Capítulo 15 --- Medidas de risco
 
-=== 15.1 Tipologia de riscos
+=== 15.1 Tipologia e medidas elementares
 
-O risco financeiro divide-se em categorias que exigem tratamentos distintos: #strong[risco de mercado] (variação de preços, juros, câmbio), #strong[risco de crédito] (inadimplência da contraparte), #strong[risco de liquidez]
-(impossibilidade de desfazer posições sem perda relevante, ou de honrar resgates), #strong[risco operacional] (falhas de processos, pessoas, sistemas ou eventos externos) e #strong[risco legal e regulatório].
-A volatilidade captura apenas parte do risco de mercado e trata ganhos e perdas simetricamente.
+O risco financeiro divide-se em categorias que exigem tratamentos distintos:
 
-=== 15.2 Value at Risk (VaR)
+#table(
+  columns: (auto, 1fr),
+  table.header([Risco], [Definição e exemplo]),
+  [Mercado], [Perdas por variação de preços de ações, juros, câmbio, #emph[commodities] e volatilidades.],
+  [Crédito], [Perdas por inadimplência ou deterioração da qualidade de crédito da contraparte ou do emissor (Capítulo 7).],
+  [Liquidez], [De #emph[mercado]: não conseguir desfazer posições sem perda relevante; de #emph[financiamento]: não conseguir honrar saques ou chamadas de margem.],
+  [Operacional], [Perdas por falhas de processos, pessoas, sistemas ou eventos externos (Capítulo 18).],
+  [Legal e regulatório], [Perdas por descumprimento de normas ou invalidade de contratos.],
+  [Modelo], [Perdas por uso de um modelo inadequado ou mal calibrado.],
+)
 
-#definicao("Value at Risk")[
-  O VaR com nível de confiança $alpha$ e horizonte $h$ é a perda máxima que não deve ser excedida com probabilidade $alpha$ naquele horizonte, ou seja, o quantil da distribuição de perdas $L$:
-  $ "VaR"_alpha = inf { l : P(L <= l) >= alpha }. $
+#strong[Volatilidade e medidas assimétricas.] A volatilidade é o desvio-padrão dos retornos e trata ganhos e perdas simetricamente. Investidores, porém, preocupam-se com perdas. Duas medidas alternativas são a #strong[semivariância] (variância apenas dos retornos abaixo de um alvo) e o #strong[desvio de baixa] (#emph[downside deviation], sua raiz quadrada), usado no índice de Sortino (Capítulo 16). O #strong[#emph[drawdown]] mede a queda desde o último máximo, $"DD"_t = W_t / max_(s <= t) W_s - 1$, e o #strong[#emph[drawdown] máximo] é seu mínimo: capta a pior perda de quem investiu no pior momento.
+
+#exemplo("drawdown máximo")[
+  Retornos anuais de +10%, −20%, +15%, −25% e +30%. A riqueza, partindo de 1, evolui para 1,100; 0,880; 1,012; 0,759 e 0,987. O pico é 1,100 e o vale, 0,759, de modo que o #emph[drawdown] máximo é $"0,759" / "1,100" - 1 = -"31,0%"$, embora o retorno acumulado seja de apenas $-"1,3%"$. Uma série de perda pequena pode esconder uma queda profunda no caminho.
 ]
 
-Três abordagens de cálculo:
+=== 15.2 Estimação da volatilidade
 
-- *Paramétrico (variância-covariância)*: supõe retornos normais; $"VaR"_alpha = z_alpha sigma V sqrt(h)$, com $z_("95%") = "1,645"$ e $z_("99%") = "2,326"$. Rápido, mas subestima caudas gordas.
-- *Simulação histórica*: usa o quantil empírico dos retornos passados; sem hipótese de distribuição, mas depende da janela e assume que o passado representa o futuro.
-- *Monte Carlo*: simula cenários a partir de um modelo estocástico; flexível para instrumentos não lineares, ao custo de risco de modelo e de esforço computacional.
+A volatilidade não é constante: períodos calmos e turbulentos se agrupam (#emph[volatility clustering], Mandelbrot, 1963). Três estimadores:
 
-#exemplo("VaR paramétrico")[
-  Carteira de R\$ 1.000.000, volatilidade anual de 18% e média zero. A volatilidade diária é $"18%" / sqrt(252) = "1,134%"$.
+- *Amostral com janela fixa*: desvio-padrão dos últimos $n$ retornos. Simples, mas pesa igualmente observações antigas e novas e reage mal a choques.
+- *EWMA (RiskMetrics)*: $sigma_t^2 = lambda sigma_(t-1)^2 + (1 - lambda) r_(t-1)^2$, com $lambda approx "0,94"$ para dados diários. Os pesos decaem geometricamente.
+- *GARCH(1,1)* (Engle, 1982; Bollerslev, 1986): $sigma_t^2 = omega + alpha r_(t-1)^2 + beta sigma_(t-1)^2$. A variância de longo prazo é $omega / (1 - alpha - beta)$, e a #emph[persistência] é $alpha + beta < 1$. Capta a reversão à média da volatilidade.
+
+#exemplo("EWMA e GARCH")[
+  Volatilidade diária anterior de 1,0% e retorno de −3,0% no dia. Com $lambda = "0,94"$: $sigma^2 = "0,94" times "0,01"^2 + "0,06" times "0,03"^2 = "0,000148"$, ou seja, $sigma = "1,22%"$: um único choque eleva a estimativa em 22%. Para um GARCH com $omega = "0,000002"$, $alpha = "0,08"$ e $beta = "0,90"$, a variância de longo prazo é $"0,000002" / "0,02" = "0,0001"$, volatilidade diária de 1,0% (15,9% ao ano), e a persistência é 0,98: os choques têm efeito prolongado.
 ]
-
-Resultados: volatilidade diária de 1,134%; VaR de 95% em 1 dia de R\$ 18.651; VaR de 99% em 1 dia de R\$ 26.378; ES de 95% em 1 dia de R\$ 23.389; VaR de 95% em 10 dias (regra da raiz do tempo) de R\$ 58.979.
-
-=== 15.3 Limitações e Expected Shortfall
-
-O VaR não informa #emph[quanto] se perde quando o limite é excedido, e não é uma medida coerente porque pode violar a subaditividade: o VaR da carteira pode superar a soma dos VaRs individuais (Artzner et al., 1999).
-O #strong[Expected Shortfall] (ES, ou CVaR) é a perda esperada condicionada a exceder o VaR,
-$ "ES"_alpha = bb(E)[L | L >= "VaR"_alpha], $
-é coerente, e vem sendo adotado em regulação (Basileia). No exemplo, o ES de 95% (R\$ 23.389) supera o VaR (R\$ 18.651).
-
-=== 15.4 Backtesting
-
-Valida-se o modelo contando violações: com VaR de 99% e 250 dias, espera-se cerca de $250 times "1%" = "2,5"$ violações. O teste de Kupiec compara a frequência observada com a esperada. A regra do "semáforo" de Basileia
-classifica 0 a 4 violações em 250 dias como zona verde, 5 a 9 como amarela e 10 ou mais como vermelha.
-
-=== 15.5 Testes de estresse e risco de liquidez
-
-Como VaR e ES são estimados em condições "normais", complementam-se com #strong[testes de estresse] (cenários históricos, como crises passadas, e hipotéticos, como choques de juros e câmbio) e com análise de #strong[liquidez]
-(prazo para liquidar a posição a um custo aceitável, e descasamento entre prazo de resgate do fundo e liquidez dos ativos).
 
 #atencao[
-  Um VaR baixo não significa risco baixo. Em crises, correlações sobem, a liquidez some e a distribuição de perdas tem caudas mais gordas do que a normal. Use VaR como limite de gestão diária, não como retrato de pior caso.
+  A regra da raiz do tempo, $sigma_h = sigma_1 sqrt(h)$, supõe retornos independentes e de mesma distribuição. Com autocorrelação ou volatilidade que varia no tempo, ela é uma aproximação, e pode subestimar o risco em horizontes longos de ativos com reversão a tendência ou, ao contrário, superestimá-lo em ativos com reversão à média.
 ]
 
+=== 15.3 Value at Risk
+
+#definicao("Value at Risk")[
+  O VaR com confiança $alpha$ e horizonte $h$ é o menor valor $l$ tal que a probabilidade de a perda $L$ exceder $l$ no horizonte não supere $1 - alpha$:
+  $ "VaR"_alpha (L) = inf { l : P(L > l) <= 1 - alpha } = F_L^(-1)(alpha). $
+  É o #emph[quantil] $alpha$ da distribuição de perdas.
+]
+
+#strong[Abordagens.]
+
++ *Paramétrico (variância-covariância).* Com retornos normais de média $mu$ e desvio $sigma$ e valor da carteira $V$: $"VaR"_alpha = V (z_alpha sigma sqrt(h) - mu h)$, com $z_("95%") = "1,645"$ e $z_("99%") = "2,326"$. Para uma carteira de pesos $bold(w)$ e covariância $Sigma$, $sigma_p = sqrt(bold(w)^T Sigma bold(w))$. Rápido e decomponível, mas depende da normalidade e da linearidade.
++ *Simulação histórica.* Aplica à carteira atual os retornos de $n$ dias passados e toma o quantil empírico. Com 250 observações, o VaR de 95% é a perda situada entre a 12ª e a 13ª pior, e o de 99%, aproximadamente a 3ª pior. Não supõe distribuição, mas depende da janela, trata todo o passado como equiprovável e não gera cenários novos.
++ *Monte Carlo.* Simula milhares de cenários de fatores de risco a partir de um modelo estocástico e reavalia a carteira em cada um (#emph[full revaluation]). Adequado a instrumentos não lineares, ao custo de risco de modelo e de esforço computacional.
+
+#exemplo("VaR de dois ativos e diversificação")[
+  Carteira de R\$ 1.000.000, com 70% no ativo 1 (volatilidade anual 20%) e 30% no ativo 2 (30%), correlação de 0,4. A volatilidade da carteira é $sqrt("0,49" times "0,04" + "0,09" times "0,09" + 2 times "0,7" times "0,3" times "0,4" times "0,2" times "0,3") = "19,44%"$ ao ano, ou 1,224% ao dia. O VaR de 99% em 1 dia é $"2,326" times "1,224%" times 1.000.000 = $ R\$ 28.484. Os VaRs isolados de cada posição são R\$ 20.516 e R\$ 13.189, somando R\$ 33.706; o #strong[benefício de diversificação] é de R\$ 5.221 (15,5%).
+]
+
+#strong[Decomposição do risco.] Como $sigma_p$ é homogêneo de grau 1 nos pesos, o teorema de Euler dá $"VaR" = sum_i w_i dot partial "VaR" / partial w_i$. O #strong[VaR marginal] da posição $i$ é $z_alpha (Sigma bold(w))_i / sigma_p$, e o #strong[VaR componente] é $w_i$ vezes o marginal. Os VaRs componentes #emph[somam] o VaR total, ao contrário dos VaRs isolados. No exemplo, os componentes são R\$ 18.577 (65,2%) e R\$ 9.907 (34,8%): o ativo 1, com 70% do capital, responde por 65% do risco, e o ativo 2, com 30% do capital, por 35%. Os VaR marginais dizem onde reduzir risco com menor custo de retorno: a posição de maior marginal por unidade de retorno esperado.
+
+#strong[Não linearidade.] Para um portfólio com opções, o VaR paramétrico baseado em delta ($Delta$) ignora o gama. Uma posição #emph[long straddle] com delta zero teria VaR delta-normal nulo, mas tem perda possível se o ativo ficar parado e ganho se se mover muito; a posição vendida tem delta zero e perda potencialmente grande. A correção de segunda ordem usa $d V approx Delta d S + 1/2 Gamma (d S)^2$, ou a reavaliação completa por Monte Carlo.
+
+#mercado[
+  A regulação de risco de mercado para bancos (Basileia) migrou do VaR de 99% em 10 dias para o #emph[Expected Shortfall] de 97,5% sob a revisão fundamental da carteira de negociação, com horizontes de liquidez distintos por classe de risco. Em fundos de investimento, VaR e testes de estresse são medidas de controle de risco previstas em política e acompanhadas pelo administrador e pelo gestor; consulte a regulação e o regulamento do fundo.
+]
+
+=== 15.4 Coerência e Expected Shortfall
+
+Artzner, Delbaen, Eber e Heath (1999) propõem quatro axiomas para uma medida de risco $rho$ ser #strong[coerente]:
+
++ *Monotonicidade*: se $X <= Y$, então $rho(X) >= rho(Y)$ (mais perda, mais risco).
++ *Invariância a translação*: $rho(X + c) = rho(X) - c$ (adicionar caixa $c$ reduz o risco em $c$).
++ *Homogeneidade positiva*: $rho(lambda X) = lambda rho(X)$ para $lambda > 0$.
++ *Subaditividade*: $rho(X + Y) <= rho(X) + rho(Y)$ (diversificar não aumenta o risco).
+
+O VaR satisfaz os três primeiros, mas #strong[não] a subaditividade em geral.
+
+#exemplo("VaR que viola a subaditividade")[
+  Dois títulos independentes, cada um com perda de 100 com probabilidade de 4% e perda nula caso contrário. Para cada um, $P("perda" = 0) = "96%" >= "95%"$, logo $"VaR"_("95%") = 0$. Na carteira dos dois, a probabilidade de nenhuma perda é $"0,96"^2 = "92,16%" < "95%"$, e então $"VaR"_("95%")(X + Y) = 100 > 0 + 0$. O VaR sugere que diversificar #emph[aumentou] o risco, um resultado paradoxal que aponta o problema de ignorar a cauda além do quantil.
+]
+
+O #strong[Expected Shortfall] (ES, ou CVaR) é a perda média nos piores $(1 - alpha)$ casos:
+$ "ES"_alpha = 1 / (1 - alpha) integral_alpha^1 "VaR"_u d u = bb(E)[L | L >= "VaR"_alpha]. $
+O ES é coerente. Para perdas normais com média $0$ e desvio $sigma$, $"ES"_alpha = sigma phi(z_alpha) / (1 - alpha)$: 2,063$sigma$ a 95% e 2,665$sigma$ a 99%.
+
+#strong[Caudas gordas.] Retornos financeiros têm curtose maior que a da normal. Para uma $t$ de Student com 4 graus de liberdade, normalizada à variância 1:
+
+#table(
+  columns: (auto, auto, auto, auto, auto),
+  table.header([Nível], [VaR normal], [VaR $t_4$], [ES normal], [ES $t_4$]),
+  [95%], [1,645], [1,507], [2,063], [2,265],
+  [97,5%], [1,960], [1,963], [2,338], [2,824],
+  [99%], [2,326], [2,649], [2,665], [3,692],
+)
+
+Duas lições: (i) a normalidade pode #emph[superestimar] o VaR a 95% e #emph[subestimar] a 99%, pois a $t$ concentra mais massa no centro e nas caudas; (ii) o ES é muito mais sensível à cauda (no nível 99%, é 38% maior que o ES normal, enquanto o VaR é 14% maior), o que o torna mais informativo para risco extremo, ao custo de estimação mais difícil.
+
+=== 15.5 Backtesting
+
+Um modelo de VaR de 99% deve gerar, em $N$ dias, número de exceções $X tilde.op "Binomial"(N, "1%")$ se bem calibrado. Para $N = 250$, espera-se 2,5 exceções.
+
+#strong[Teste de Kupiec (cobertura incondicional).] Compara a frequência observada $hat(p) = x / N$ com $p = 1 - alpha$:
+$ "LR"_"POF" = -2 ln [(1 - p)^(N - x) p^x] + 2 ln [(1 - x slash N)^(N - x) (x slash N)^x] tilde.op chi^2_1. $
+Para $N = 250$ e $p = "1%"$: $x = 2$ dá $"LR" = "0,11"$ (p-valor de 0,74); $x = 5$, 1,96 (0,16); $x = 6$, 3,56 (0,059); $x = 10$, 12,96 (0,0003). Dez exceções rejeitam o modelo com folga, e seis já o colocam na fronteira de rejeição a 5%.
+
+#strong[Zonas de Basileia.] O comitê classifica o modelo, com 250 observações de VaR de 99%, em zona #emph[verde] (0 a 4 exceções), #emph[amarela] (5 a 9) e #emph[vermelha] (10 ou mais). Sob a hipótese de calibração correta, $P(X >= 5) = "10,8%"$ (um modelo correto pode cair na amarela) e $P(X >= 10) = "0,025%"$ (a vermelha é praticamente evidência de erro).
+
+#strong[Independência.] O teste de Christoffersen (1998) verifica se as exceções se agrupam: exceções consecutivas indicam que o modelo é lento para reagir a mudanças de volatilidade, mesmo com a frequência correta. Um modelo pode ter a frequência certa e ainda assim falhar em momentos de crise.
+
+=== 15.6 Testes de estresse, liquidez e o que o VaR não vê
+
+O VaR resume o que acontece em condições #emph[normais]. Complementam-no:
+
+- *Análise de sensibilidade*: efeito de um choque unitário em um fator (DV01, delta, vega, convexidade). Útil para limites e #emph[hedge], mas não capta correlações em crise.
+- *Cenários históricos*: reaplicar variações de crises passadas (por exemplo, a crise de 2008, a de 2015 no Brasil, o choque da pandemia em março de 2020).
+- *Cenários hipotéticos*: choques plausíveis, mas sem precedente (queda do câmbio em 20% e alta de 300 pontos-base nos juros).
+- *Teste de estresse reverso*: parte de um resultado inaceitável e identifica os cenários que o causam. Evita a "ilusão do conhecido".
+
+#strong[Risco de liquidez.] Uma perda de mercado só se realiza se a posição for vendida. Em crises, o #emph[spread] aumenta e a profundidade cai. O #strong[VaR ajustado à liquidez] soma ao VaR o custo de sair: $"LVaR" = "VaR" + 1/2 sum_i |P_i| s_i$, em que $s_i$ é o #emph[spread] relativo. Para uma posição de R\$ 1.000.000 com spread de 0,4%, o custo de saída é R\$ 2.000. O #emph[prazo de liquidação] é igual a $"posição" / ("participação" times "volume médio diário")$: uma posição de 5 milhões de ações, com volume médio de 2 milhões e participação máxima de 20% do volume, leva 12,5 dias para ser liquidada, durante os quais o preço pode se mover contra o gestor. O #strong[risco de financiamento] em fundos aparece no descasamento entre o prazo de resgate prometido e a liquidez dos ativos, e em chamadas de margem que forçam vendas em baixa.
+
+#atencao[
+  Um VaR baixo não significa risco baixo. Em crises, as correlações convergem para 1, a liquidez some e as caudas são mais pesadas do que a distribuição ajustada em tempos calmos. Use o VaR como limite de gestão diária, e o estresse como medida do que o VaR não enxerga.
+]
+
+=== 15.7 Governança de risco
+
+Um sistema de risco eficaz exige mais que um cálculo:
+
+- *Função de risco independente* da área que assume posições, com acesso à diretoria, para evitar que o gestor "meça o próprio risco".
+- *Limites*: de VaR, de perda máxima (#emph[stop loss]), de concentração por emissor e setor, de alavancagem, de liquidez e de exposição a fatores. Limites devem ser escalonados (alerta e corte).
+- *Orçamento de risco*: alocar um total de risco entre estratégias e gestores segundo a contribuição marginal ao risco e ao retorno esperado.
+- *Risco de modelo*: validação independente, #emph[backtesting] regular e documentação das hipóteses; modelos são aproximações e se degradam.
+- *Cultura*: mecanismos de incentivo que não premiem a assunção de risco de cauda sem compensação.
+
+No Brasil, a estrutura de gerenciamento de riscos e de capital de instituições financeiras é regulamentada pelo Conselho Monetário Nacional (por exemplo, a Resolução CMN 4.557), e as câmaras de compensação calculam margens de garantia por modelos baseados em risco. Para fundos, a política de risco e os limites constam do regulamento e das normas da CVM e da Anbima; confira a versão vigente.
+
 #resumo[
-  VaR é um quantil de perdas; ES é a média das perdas além dele. O cálculo paramétrico, histórico e Monte Carlo diferem em hipóteses. Backtesting valida o modelo, e testes de estresse tratam do que ele não captura.
+  O risco tem várias faces (mercado, crédito, liquidez, operacional, modelo). A volatilidade é variável no tempo, e EWMA e GARCH a estimam. O VaR é um quantil de perdas, calculado por métodos paramétrico, histórico e Monte Carlo; o VaR componente decompõe o risco da carteira, e a regra da raiz do tempo é uma aproximação. O VaR não é coerente (viola a subaditividade) e ignora a cauda, o que motiva o Expected Shortfall. O backtesting (Kupiec, zonas de Basileia, Christoffersen) valida o modelo; os testes de estresse e o risco de liquidez cobrem o que ele não vê. A governança dá efetividade à medição.
 ]
 
 #exercicios[
-  + Para uma carteira de R\$ 5.000.000 e volatilidade diária de 0,9%, calcule o VaR paramétrico de 99% em um dia. Resposta: cerca de R\$ 104.670.
-  + Por que o VaR pode violar a subaditividade?
-  + Quantas violações, em 250 dias, indicam o modelo na zona amarela segundo o semáforo de Basileia?
+  + Para uma carteira de R\$ 5.000.000 e volatilidade diária de 0,9%, calcule o VaR paramétrico de 99% em um dia e em dez dias.
+  + Com $lambda = "0,94"$, volatilidade diária anterior de 1,5% e retorno de +2,0%, calcule a volatilidade EWMA do dia seguinte.
+  + Mostre, com o exemplo de dois títulos independentes (perda de 100 com probabilidade de 4%), que o VaR de 95% não é subaditivo. O que acontece com o ES?
+  + Retornos anuais de +20%, −30%, +25%, −10%. Calcule o retorno acumulado e o #emph[drawdown] máximo.
+  + Carteira de R\$ 2.000.000 com 50% no ativo A (volatilidade anual de 24%), 50% no ativo B (36%) e correlação de 0,5. Calcule a volatilidade da carteira, o VaR de 95% em 1 dia, e o benefício de diversificação.
+  + Em 250 dias, um modelo de VaR de 99% tem 7 exceções. Em qual zona de Basileia ele se encontra? Qual a probabilidade de 7 ou mais exceções se o modelo estiver correto (calcule qualitativamente)?
+  + Por que a perda condicional (ES) é mais informativa que o VaR em distribuições de cauda gorda?
+  + Uma posição de 8 milhões de ações, com volume médio diário de 4 milhões e participação máxima de 25%, leva quantos dias para ser liquidada? Qual o custo de saída se o #emph[spread] for de 0,6% e a posição valer R\$ 40 milhões?
+  + Explique por que os VaRs componentes somam ao VaR total e os VaRs isolados não.
+  + Dê dois exemplos de cenário hipotético para um fundo de renda fixa brasileiro com NTN-B e prefixados.
 ]
 
 == Capítulo 16 --- Avaliação de desempenho
