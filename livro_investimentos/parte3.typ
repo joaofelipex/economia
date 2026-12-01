@@ -3,6 +3,12 @@
 = Parte III --- Teoria de Carteiras e Precificação de Ativos
 
 == Capítulo 8 --- Retorno, risco e utilidade
+#objetivos[
+  - Calcular e agregar retornos (simples, logarítmicos, reais, em moeda).
+  - Aplicar a utilidade esperada e as medidas de aversão ao risco de Arrow-Pratt.
+  - Reconhecer dominância estocástica e os limites da utilidade esperada.
+]
+
 
 === 8.1 Retornos: definições e agregação
 
@@ -59,7 +65,7 @@ $ pi_R approx 1/2 A(W) sigma^2. $
 #strong[Funções de utilidade usuais.]
 
 #table(
-  columns: (auto, auto, auto, auto),
+  columns: (1fr, 1.2fr, 1fr, 2.4fr),
   table.header([Classe], [$U(W)$], [Aversão], [Implicação]),
   [CARA (exponencial)], [$-e^(-a W)$], [$A = a$, constante], [Aversão absoluta constante: o valor monetário de risco aceito não depende da riqueza.],
   [CRRA (potência)], [$W^(1 - gamma) / (1 - gamma)$; $ln W$ se $gamma = 1$], [$R = gamma$, constante], [Fração da riqueza em risco constante; consistente com carteiras que crescem com a riqueza.],
@@ -118,6 +124,12 @@ Estimativas de aversão relativa ao risco a partir de escolhas de carteira e de 
 ]
 
 == Capítulo 9 --- Teoria moderna de carteiras
+#objetivos[
+  - Derivar a fronteira eficiente e a Linha do Mercado de Capitais.
+  - Calcular carteiras de variância mínima e tangente, e a alocação ótima.
+  - Avaliar os limites práticos da otimização média-variância.
+]
+
 
 === 9.1 O problema de Markowitz
 
@@ -258,6 +270,12 @@ Respostas práticas: restringir pesos; usar estimativas de equilíbrio como pont
 ]
 
 == Capítulo 10 --- CAPM e modelos de fatores
+#objetivos[
+  - Derivar o CAPM e estimar e ajustar betas.
+  - Distinguir CAPM, APT e modelos de fatores (Fama-French).
+  - Avaliar alfas com rigor estatístico.
+]
+
 
 === 10.1 Risco sistemático e idiossincrático
 
@@ -402,6 +420,12 @@ O alfa de um fundo é o intercepto da regressão sobre os fatores relevantes, e 
 ]
 
 == Capítulo 11 --- Eficiência de mercado e finanças comportamentais
+#objetivos[
+  - Distinguir as formas de eficiência e os testes empíricos.
+  - Explicar os limites à arbitragem.
+  - Aplicar a teoria do prospecto e identificar vieses de comportamento.
+]
+
 
 === 11.1 A hipótese dos mercados eficientes
 
@@ -433,7 +457,7 @@ Fama (1970) define um mercado #strong[eficiente] como aquele em que os preços r
 - *Deriva pós-anúncio de resultados* (Ball e Brown, 1968; Bernard e Thomas, 1989): o preço continua a se ajustar por meses após surpresas positivas ou negativas de lucro.
 - *Efeitos de calendário* (janeiro, dia da semana), em geral menos robustos.
 
-#strong[Volatilidade excessiva e previsibilidade dos retornos.] Shiller (1981) argumenta que preços de ações oscilam mais do que seria justificado pelas mudanças nos dividendos futuros (limite de variância). Campbell e Shiller (1988) e a literatura posterior mostram que razões como dividendo/preço e lucro/preço (ajustado ao ciclo) prevêem retornos de longo prazo; Cochrane (2008) interpreta o resultado como #emph[variação no tempo do prêmio de risco], em vez de ineficiência. Na prática, o poder preditivo é baixo no curto prazo e exige amostras longas.
+#strong[Volatilidade excessiva e previsibilidade dos retornos.] Shiller (1981) argumenta que preços de ações oscilam mais do que seria justificado pelas mudanças nos dividendos futuros (limite de variância). Campbell e Shiller (1988) e a literatura posterior mostram que razões como dividendo/preço e lucro/preço (ajustado ao ciclo) preveem retornos de longo prazo; Cochrane (2008) interpreta o resultado como #emph[variação no tempo do prêmio de risco], em vez de ineficiência. Na prática, o poder preditivo é baixo no curto prazo e exige amostras longas.
 
 #strong[Gestores profissionais.] A evidência indica que o gestor ativo médio não supera o #emph[benchmark] líquido de custos, o que é compatível com mercados razoavelmente eficientes (Capítulo 16). Em mercados emergentes e menos líquidos, os resultados são mistos e dependem do período, da liquidez e dos custos de transação; a eficiência pode ser menor para ativos pouco líquidos, mas a capacidade de explorar ineficiências é limitada por esses mesmos custos.
 
@@ -459,7 +483,7 @@ As finanças comportamentais substituem o agente racional por agentes com psicol
 + *Ponto de referência*: ganhos e perdas são avaliados em relação a um ponto de referência (em geral, o status quo), e não à riqueza total.
 + *Aversão à perda*: a perda pesa mais que o ganho de mesmo tamanho.
 + *Sensibilidade decrescente*: a função de valor é côncava para ganhos e convexa para perdas.
-+ *Ponderação de probabilidades*: pequenas probabilidades são superavaliadas e grandes são subavaliadas.
++ *Ponderação de probabilidades*: pequenas probabilidades são sobreavaliadas e grandes são subavaliadas.
 
 A função de valor estimada é $v(x) = x^alpha$ para $x >= 0$ e $v(x) = -lambda (-x)^beta$ para $x < 0$, com $alpha = beta approx "0,88"$ e $lambda approx "2,25"$. A função de ponderação é $w(p) = p^delta / (p^delta + (1 - p)^delta)^(1/delta)$, com $delta approx "0,61"$ para ganhos.
 

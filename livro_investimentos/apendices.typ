@@ -8,30 +8,90 @@
   columns: (auto, 1fr),
   table.header([Símbolo], [Significado]),
   [$bb(E)[dot]$, $"Var"$, $"Cov"$], [Esperança, variância e covariância],
-  [$mu$, $sigma$, $rho$], [Retorno esperado, volatilidade, correlação],
+  [$mu$, $sigma$, $rho$], [Retorno esperado, volatilidade (desvio-padrão), correlação],
   [$bold(w)$, $Sigma$], [Vetor de pesos, matriz de covariância],
+  [$R$, $r$], [Retorno simples; retorno logarítmico (ou taxa, conforme o capítulo)],
   [$r_f$, $R_M$, $beta$, $alpha$], [Taxa livre de risco, retorno de mercado, beta, alfa],
+  [$i$, $pi$, $r$], [Taxa nominal, inflação, taxa real (Capítulos 3 e 4)],
   [$y$, $D$, $D_"mod"$, $C_x$], [#emph[Yield], duration de Macaulay, duration modificada, convexidade],
-  [$s_n$, $f_(n-1,n)$], [Taxa à vista e taxa a termo],
-  [$N(dot)$], [Distribuição normal padrão acumulada],
-  [VP, VF, TIR], [Valor presente, valor futuro, taxa interna de retorno],
+  [$s_n$, $f_(n-1,n)$, $d_n$], [Taxa à vista, taxa a termo, fator de desconto],
+  [$N(dot)$, $phi(dot)$], [Distribuição normal padrão acumulada e densidade],
+  [$A$, $R(W)$, $gamma$], [Aversão absoluta ao risco, aversão relativa, coeficiente de aversão relativa (CRRA)],
+  [$S$, $K$, $T$, $sigma$], [Preço do ativo, preço de exercício, prazo, volatilidade (Capítulos 13 e 14)],
+  [$Delta$, $Gamma$, $nu$, $Theta$, $rho$], [Delta, gama, vega, teta e rô (gregas)],
+  [$F$], [Preço a termo ou futuro],
+  [$"PD"$, $"LGD"$, $"EAD"$], [Probabilidade de inadimplência, perda dado o inadimplemento, exposição no inadimplemento],
+  [$"VaR"$, $"ES"$], [Value at Risk e Expected Shortfall],
+  [$"WACC"$, $E$, $D$, $tau$], [Custo médio ponderado de capital, valor do capital próprio, da dívida, alíquota de imposto],
+  [VP, VF, VPL, TIR], [Valor presente, valor futuro, valor presente líquido, taxa interna de retorno],
+  [$square$], [Fim de demonstração],
 )
 
 == Apêndice B --- Glossário
 
+/ Alavancagem: Uso de capital de terceiros ou de derivativos para ampliar a exposição além do capital próprio.
 / Alfa: Retorno acima do previsto por um modelo de risco.
+/ Arbitragem: Operação sem risco e sem investimento líquido que gera lucro; sua ausência fundamenta a precificação.
+/ Assimetria de informação: Situação em que uma parte conhece algo que a outra desconhece.
+/ Backtesting: Teste de um modelo de risco contra os resultados realizados.
+/ Base de 252 dias: Convenção de dias úteis da renda fixa brasileira.
+/ Benchmark: Referência de comparação do desempenho de uma carteira.
 / Beta: Sensibilidade do retorno de um ativo ao retorno do mercado.
+/ Capital regulatório: Capital que as instituições devem manter em proporção aos ativos ponderados pelo risco.
 / CDI: Taxa dos depósitos interbancários de um dia, referência da renda fixa privada.
+/ CET: Custo Efetivo Total de um empréstimo, que inclui juros, tarifas e impostos.
+/ Come-cotas: Antecipação semestral do Imposto de Renda em certos fundos, por redução do número de cotas.
+/ Compensação: Apuração das obrigações líquidas de cada participante antes da liquidação.
+/ Contango: Situação em que o preço futuro excede o preço à vista.
+/ Contraparte central: Entidade que se interpõe entre comprador e vendedor, assumindo o risco de contraparte.
 / Convexidade: Curvatura da relação preço-#emph[yield] de um título.
-/ Duration: Prazo médio ponderado dos fluxos; medida de sensibilidade a juros.
+/ Cota: Fração do patrimônio de um fundo de investimento.
+/ Covenant: Cláusula contratual que limita ações do devedor ou exige indicadores mínimos.
 / Custódia: Guarda e controle da titularidade de ativos, com processamento de eventos.
+/ Delta: Sensibilidade do preço de uma opção ao preço do ativo-objeto.
+/ Diversificação: Redução do risco específico pela combinação de ativos de correlação imperfeita.
+/ Drawdown: Queda percentual desde o último máximo de uma série.
+/ Duration: Prazo médio ponderado dos fluxos; medida de sensibilidade a juros.
+/ DV01: Variação monetária do valor de uma posição para um ponto-base de variação da taxa.
+/ Equivalente certo: Valor certo que gera a mesma utilidade que uma loteria.
+/ Expected Shortfall: Perda média nos piores casos além do VaR.
 / FGC: Fundo Garantidor de Créditos, que cobre certos produtos bancários dentro de limites.
+/ Fronteira eficiente: Conjunto de carteiras de maior retorno esperado para cada nível de risco.
+/ Futuro: Contrato padronizado, negociado em bolsa, com ajuste diário e contraparte central.
 / Hedge: Operação para reduzir uma exposição a risco.
+/ IPCA: Índice Nacional de Preços ao Consumidor Amplo, medida oficial da inflação no Brasil.
+/ IPS: Declaração de política de investimento, com objetivos, restrições e regras.
+/ LGD: Perda dado o inadimplemento, igual a um menos a taxa de recuperação.
+/ Liquidação: Troca efetiva de ativo e dinheiro que conclui uma operação.
 / Liquidez: Facilidade de converter um ativo em caixa sem perda relevante de preço.
+/ Marcação a mercado: Avaliação de uma posição pelo preço corrente de mercado.
+/ Margem: Garantia exigida para manter uma posição em derivativos.
+/ Martingale: Processo cujo valor esperado futuro, dada a informação atual, é o valor atual.
+/ Momentum: Tendência de ativos vencedores continuarem superando os perdedores no curto e médio prazos.
+/ Neutralidade ao risco: Medida de probabilidade sob a qual os ativos rendem a taxa livre de risco em média.
+/ Nocional: Valor de referência sobre o qual se calculam os fluxos de um derivativo.
+/ Opção: Direito de comprar (call) ou vender (put) um ativo a um preço de exercício.
+/ PD: Probabilidade de inadimplência em um horizonte.
+/ Perda esperada: Média das perdas de crédito, igual a PD vezes LGD vezes EAD.
+/ Perpetuidade: Série de fluxos que se estende indefinidamente.
+/ PLD/FTP: Prevenção à lavagem de dinheiro e ao financiamento do terrorismo e da proliferação de armas.
+/ Prêmio de risco: Retorno esperado acima da taxa livre de risco, em compensação pelo risco.
+/ Rating: Classificação de risco de crédito atribuída por uma agência.
+/ Rebalanceamento: Restauração dos pesos-alvo de uma carteira.
+/ Risco de base: Risco de a diferença entre o preço à vista e o futuro variar.
+/ Risco moral: Mudança de comportamento de uma parte após a transação, quando não observável pela outra.
+/ Risco sistemático: Parcela do risco que não se elimina por diversificação.
+/ Seleção adversa: Problema em que preços médios afastam as contrapartes de melhor qualidade.
 / Selic: Taxa básica de juros da economia, referência da política monetária.
+/ Sharpe (índice de): Excesso de retorno por unidade de volatilidade.
 / Spread: Diferença entre duas taxas ou entre preços de compra e venda.
 / Suitability: Dever de adequar produtos e serviços ao perfil do cliente.
+/ Swap: Contrato de troca de fluxos de caixa entre duas partes sobre um nocional.
+/ Tracking error: Desvio-padrão do retorno ativo em relação ao #emph[benchmark].
+/ Valor terminal: Valor de um ativo após o período explícito de projeção.
 / VaR: Perda máxima esperada em um horizonte, a um nível de confiança.
+/ Volatilidade: Desvio-padrão dos retornos, medida de risco total.
+/ WACC: Custo médio ponderado de capital de uma empresa.
 / Yield: Taxa de retorno exigida ou implícita no preço de um título.
 
 == Apêndice C --- Respostas dos exercícios numéricos
@@ -169,31 +229,139 @@
 
 == Apêndice D --- Referências
 
-- Akerlof, G. (1970). The market for lemons. #emph[Quarterly Journal of Economics], 84(3).
+A lista reúne as obras citadas no texto e algumas leituras de apoio, em ordem alfabética. Os dados bibliográficos foram compilados sem consulta direta às fontes originais; confira volume, ano e páginas antes de citar.
+
+- Akerlof, G. (1970). The market for lemons: quality uncertainty and the market mechanism. #emph[Quarterly Journal of Economics], 84(3).
+- Amihud, Y.; Mendelson, H. (1986). Asset pricing and the bid-ask spread. #emph[Journal of Financial Economics], 17(2).
+- Arcand, J.-L.; Berkes, E.; Panizza, U. (2015). Too much finance? #emph[Journal of Economic Growth], 20(2).
+- Arrow, K. (1965). #emph[Aspects of the Theory of Risk-Bearing]. Helsinki: Yrjö Jahnsson Foundation.
 - Artzner, P.; Delbaen, F.; Eber, J.-M.; Heath, D. (1999). Coherent measures of risk. #emph[Mathematical Finance], 9(3).
+- Baker, M.; Wurgler, J. (2006). Investor sentiment and the cross-section of stock returns. #emph[Journal of Finance], 61(4).
+- Ball, R.; Brown, P. (1968). An empirical evaluation of accounting income numbers. #emph[Journal of Accounting Research], 6(2).
+- Barber, B.; Odean, T. (2000). Trading is hazardous to your wealth: the common stock investment performance of individual investors. #emph[Journal of Finance], 55(2).
+- Barberis, N.; Shleifer, A.; Vishny, R. (1998). A model of investor sentiment. #emph[Journal of Financial Economics], 49(3).
+- Barras, L.; Scaillet, O.; Wermers, R. (2010). False discoveries in mutual fund performance: measuring luck in estimated alphas. #emph[Journal of Finance], 65(1).
+- Benartzi, S.; Thaler, R. (1995). Myopic loss aversion and the equity premium puzzle. #emph[Quarterly Journal of Economics], 110(1).
+- Bengen, W. (1994). Determining withdrawal rates using historical data. #emph[Journal of Financial Planning], 7(4).
+- Bernard, V.; Thomas, J. (1989). Post-earnings-announcement drift: delayed price response or risk premium? #emph[Journal of Accounting Research], 27 (suplemento).
+- Black, F. (1972). Capital market equilibrium with restricted borrowing. #emph[Journal of Business], 45(3).
+- Black, F.; Jensen, M.; Scholes, M. (1972). The capital asset pricing model: some empirical tests. In: Jensen, M. (org.), #emph[Studies in the Theory of Capital Markets]. Nova York: Praeger.
 - Black, F.; Litterman, R. (1992). Global portfolio optimization. #emph[Financial Analysts Journal], 48(5).
 - Black, F.; Scholes, M. (1973). The pricing of options and corporate liabilities. #emph[Journal of Political Economy], 81(3).
-- Bodie, Z.; Kane, A.; Marcus, A. #emph[Investimentos]. Editora McGraw-Hill (edição em português).
-- Brealey, R.; Myers, S.; Allen, F. #emph[Principles of Corporate Finance]. McGraw-Hill.
+- Blume, M. (1971). On the assessment of risk. #emph[Journal of Finance], 26(1).
+- Bodie, Z.; Kane, A.; Marcus, A. #emph[Investimentos]. Edição em português.
+- Bodie, Z.; Merton, R.; Samuelson, W. (1992). Labor supply flexibility and portfolio choice in a life cycle model. #emph[Journal of Economic Dynamics and Control], 16(3-4).
+- Bollerslev, T. (1986). Generalized autoregressive conditional heteroskedasticity. #emph[Journal of Econometrics], 31(3).
+- Brealey, R.; Myers, S.; Allen, F. #emph[Principles of Corporate Finance]. Nova York: McGraw-Hill.
 - Brinson, G.; Hood, L.; Beebower, G. (1986). Determinants of portfolio performance. #emph[Financial Analysts Journal], 42(4).
+- Campbell, J.; Shiller, R. (1988). The dividend-price ratio and expectations of future dividends and discount factors. #emph[Review of Financial Studies], 1(3).
+- Campbell, J.; Shiller, R. (1991). Yield spreads and interest rate movements: a bird's eye view. #emph[Review of Economic Studies], 58(3).
+- Carhart, M. (1997). On persistence in mutual fund performance. #emph[Journal of Finance], 52(1).
+- Carr, P.; Wu, L. (2009). Variance risk premiums. #emph[Review of Financial Studies], 22(3).
+- Chopra, V.; Ziemba, W. (1993). The effect of errors in means, variances, and covariances on optimal portfolio choice. #emph[Journal of Portfolio Management], 19(2).
+- Christoffersen, P. (1998). Evaluating interval forecasts. #emph[International Economic Review], 39(4).
+- Cochrane, J. (2008). The dog that did not bark: a defense of return predictability. #emph[Review of Financial Studies], 21(4).
 - Cochrane, J.; Piazzesi, M. (2005). Bond risk premia. #emph[American Economic Review], 95(1).
+- Comitê de Pagamentos e Infraestruturas de Mercado (CPMI) e IOSCO (2012). #emph[Principles for Financial Market Infrastructures]. Basileia: Banco de Compensações Internacionais.
+- Cox, J.; Ingersoll, J.; Ross, S. (1981). The relation between forward prices and futures prices. #emph[Journal of Financial Economics], 9(4).
 - Cox, J.; Ross, S.; Rubinstein, M. (1979). Option pricing: a simplified approach. #emph[Journal of Financial Economics], 7(3).
-- Damodaran, A. #emph[Investment Valuation]. Wiley.
+- Damodaran, A. #emph[Investment Valuation]. Hoboken: Wiley.
+- Daniel, K.; Hirshleifer, D.; Subrahmanyam, A. (1998). Investor psychology and security market under- and overreactions. #emph[Journal of Finance], 53(6).
+- Das, S.; Markowitz, H.; Scheid, J.; Statman, M. (2010). Portfolio optimization with mental accounts. #emph[Journal of Financial and Quantitative Analysis], 45(2).
+- De Bondt, W.; Thaler, R. (1985). Does the stock market overreact? #emph[Journal of Finance], 40(3).
+- De Long, J. B.; Shleifer, A.; Summers, L.; Waldmann, R. (1990). Noise trader risk in financial markets. #emph[Journal of Political Economy], 98(4).
+- DeMiguel, V.; Garlappi, L.; Uppal, R. (2009). Optimal versus naive diversification: how inefficient is the 1/N portfolio strategy? #emph[Review of Financial Studies], 22(5).
+- Diamond, D. (1984). Financial intermediation and delegated monitoring. #emph[Review of Economic Studies], 51(3).
+- Diamond, D.; Dybvig, P. (1983). Bank runs, deposit insurance, and liquidity. #emph[Journal of Political Economy], 91(3).
+- Diebold, F.; Li, C. (2006). Forecasting the term structure of government bond yields. #emph[Journal of Econometrics], 130(2).
+- Dixit, A.; Pindyck, R. (1994). #emph[Investment under Uncertainty]. Princeton: Princeton University Press.
+- Dupire, B. (1994). Pricing with a smile. #emph[Risk], 7(1).
+- Elton, E.; Gruber, M. (1977). Risk reduction and portfolio size: an analytical solution. #emph[Journal of Business], 50(4).
+- Elton, E.; Gruber, M.; Agrawal, D.; Mann, C. (2001). Explaining the rate spread on corporate bonds. #emph[Journal of Finance], 56(1).
+- Engle, R. (1982). Autoregressive conditional heteroscedasticity with estimates of the variance of United Kingdom inflation. #emph[Econometrica], 50(4).
+- Evans, J.; Archer, S. (1968). Diversification and the reduction of dispersion: an empirical analysis. #emph[Journal of Finance], 23(5).
 - Fama, E. (1970). Efficient capital markets: a review of theory and empirical work. #emph[Journal of Finance], 25(2).
+- Fama, E. (1984). Forward and spot exchange rates. #emph[Journal of Monetary Economics], 14(3).
+- Fama, E.; Bliss, R. (1987). The information in long-maturity forward rates. #emph[American Economic Review], 77(4).
+- Fama, E.; Fisher, L.; Jensen, M.; Roll, R. (1969). The adjustment of stock prices to new information. #emph[International Economic Review], 10(1).
+- Fama, E.; French, K. (1992). The cross-section of expected stock returns. #emph[Journal of Finance], 47(2).
 - Fama, E.; French, K. (1993). Common risk factors in the returns on stocks and bonds. #emph[Journal of Financial Economics], 33(1).
-- Fisher, I. (1930). #emph[The Theory of Interest]. Macmillan.
+- Fama, E.; French, K. (2010). Luck versus skill in the cross-section of mutual fund returns. #emph[Journal of Finance], 65(5).
+- Fama, E.; French, K. (2015). A five-factor asset pricing model. #emph[Journal of Financial Economics], 116(1).
+- Fama, E.; MacBeth, J. (1973). Risk, return, and equilibrium: empirical tests. #emph[Journal of Political Economy], 81(3).
+- Fisher, I. (1930). #emph[The Theory of Interest]. Nova York: Macmillan.
+- Frazzini, A.; Pedersen, L. (2014). Betting against beta. #emph[Journal of Financial Economics], 111(1).
+- French, K.; Poterba, J. (1991). Investor diversification and international equity markets. #emph[American Economic Review], 81(2).
+- Friedman, M. (1968). The role of monetary policy. #emph[American Economic Review], 58(1).
+- Gibbons, M.; Ross, S.; Shanken, J. (1989). A test of the efficiency of a given portfolio. #emph[Econometrica], 57(5).
+- Glosten, L.; Milgrom, P. (1985). Bid, ask and transaction prices in a specialist market with heterogeneously informed traders. #emph[Journal of Financial Economics], 14(1).
+- Grinold, R. (1989). The fundamental law of active management. #emph[Journal of Portfolio Management], 15(3).
 - Grossman, S.; Stiglitz, J. (1980). On the impossibility of informationally efficient markets. #emph[American Economic Review], 70(3).
+- Hamada, R. (1972). The effect of the firm's capital structure on the systematic risk of common stocks. #emph[Journal of Finance], 27(2).
+- Harvey, C.; Liu, Y.; Zhu, H. (2016). ... and the cross-section of expected returns. #emph[Review of Financial Studies], 29(1).
+- Hayek, F. (1945). The use of knowledge in society. #emph[American Economic Review], 35(4).
+- Henriksson, R.; Merton, R. (1981). On market timing and investment performance II: statistical procedures for evaluating forecasting skills. #emph[Journal of Business], 54(4).
+- Heston, S. (1993). A closed-form solution for options with stochastic volatility with applications to bond and currency options. #emph[Review of Financial Studies], 6(2).
+- Hong, H.; Stein, J. (1999). A unified theory of underreaction, momentum trading, and overreaction in asset markets. #emph[Journal of Finance], 54(6).
 - Hull, J. #emph[Options, Futures, and Other Derivatives]. Pearson.
-- Jegadeesh, N.; Titman, S. (1993). Returns to buying winners and selling losers. #emph[Journal of Finance], 48(1).
+- Ibbotson, R.; Kaplan, P. (2000). Does asset allocation policy explain 40, 90, or 100 percent of performance? #emph[Financial Analysts Journal], 56(1).
+- Jegadeesh, N.; Titman, S. (1993). Returns to buying winners and selling losers: implications for stock market efficiency. #emph[Journal of Finance], 48(1).
+- Jensen, M. (1968). The performance of mutual funds in the period 1945-1964. #emph[Journal of Finance], 23(2).
+- Jensen, M.; Meckling, W. (1976). Theory of the firm: managerial behavior, agency costs and ownership structure. #emph[Journal of Financial Economics], 3(4).
 - Kahneman, D.; Tversky, A. (1979). Prospect theory: an analysis of decision under risk. #emph[Econometrica], 47(2).
+- Kindleberger, C. (1978). #emph[Manias, Panics, and Crashes]. Nova York: Basic Books.
+- King, R.; Levine, R. (1993). Finance and growth: Schumpeter might be right. #emph[Quarterly Journal of Economics], 108(3).
+- Kydland, F.; Prescott, E. (1977). Rules rather than discretion: the inconsistency of optimal plans. #emph[Journal of Political Economy], 85(3).
+- Kyle, A. (1985). Continuous auctions and insider trading. #emph[Econometrica], 53(6).
+- Laibson, D. (1997). Golden eggs and hyperbolic discounting. #emph[Quarterly Journal of Economics], 112(2).
+- Lamont, O.; Thaler, R. (2003). Can the market add and subtract? Mispricing in tech stock carve-outs. #emph[Journal of Political Economy], 111(2).
+- Ledoit, O.; Wolf, M. (2004). A well-conditioned estimator for large-dimensional covariance matrices. #emph[Journal of Multivariate Analysis], 88(2).
+- Lintner, J. (1965). The valuation of risk assets and the selection of risky investments in stock portfolios and capital budgets. #emph[Review of Economics and Statistics], 47(1).
 - Litterman, R.; Scheinkman, J. (1991). Common factors affecting bond returns. #emph[Journal of Fixed Income], 1(1).
+- Lo, A. (2002). The statistics of Sharpe ratios. #emph[Financial Analysts Journal], 58(4).
+- Lo, A. (2004). The adaptive markets hypothesis. #emph[Journal of Portfolio Management], 30(5).
+- Lo, A.; MacKinlay, A. C. (1988). Stock market prices do not follow random walks: evidence from a simple specification test. #emph[Review of Financial Studies], 1(1).
+- Madrian, B.; Shea, D. (2001). The power of suggestion: inertia in 401(k) participation and savings behavior. #emph[Quarterly Journal of Economics], 116(4).
+- Malkiel, B. (1962). Expectations, bond prices, and the term structure of interest rates. #emph[Quarterly Journal of Economics], 76(2).
+- Mandelbrot, B. (1963). The variation of certain speculative prices. #emph[Journal of Business], 36(4).
+- Manne, H. (1966). #emph[Insider Trading and the Stock Market]. Nova York: Free Press.
 - Markowitz, H. (1952). Portfolio selection. #emph[Journal of Finance], 7(1).
-- Merton, R. (1973). Theory of rational option pricing. #emph[Bell Journal of Economics], 4(1).
-- Merton, R. (1974). On the pricing of corporate debt. #emph[Journal of Finance], 29(2).
+- Mehra, R.; Prescott, E. (1985). The equity premium: a puzzle. #emph[Journal of Monetary Economics], 15(2).
+- Merton, R. (1971). Optimum consumption and portfolio rules in a continuous-time model. #emph[Journal of Economic Theory], 3(4).
+- Merton, R. (1973). Theory of rational option pricing. #emph[Bell Journal of Economics and Management Science], 4(1).
+- Merton, R. (1974). On the pricing of corporate debt: the risk structure of interest rates. #emph[Journal of Finance], 29(2).
+- Merton, R. (1976). Option pricing when underlying stock returns are discontinuous. #emph[Journal of Financial Economics], 3(1-2).
+- Michaud, R. (1989). The Markowitz optimization enigma: is "optimized" optimal? #emph[Financial Analysts Journal], 45(1).
 - Modigliani, F.; Miller, M. (1958). The cost of capital, corporation finance and the theory of investment. #emph[American Economic Review], 48(3).
+- Modigliani, F.; Sutch, R. (1966). Innovations in interest rate policy. #emph[American Economic Review], 56(1-2).
+- Mossin, J. (1966). Equilibrium in a capital asset market. #emph[Econometrica], 34(4).
+- Myers, S.; Majluf, N. (1984). Corporate financing and investment decisions when firms have information that investors do not have. #emph[Journal of Financial Economics], 13(2).
+- Nelson, C.; Siegel, A. (1987). Parsimonious modeling of yield curves. #emph[Journal of Business], 60(4).
+- von Neumann, J.; Morgenstern, O. (1944). #emph[Theory of Games and Economic Behavior]. Princeton: Princeton University Press.
+- Odean, T. (1998). Are investors reluctant to realize their losses? #emph[Journal of Finance], 53(5).
+- Pedersen, L. (2015). #emph[Efficiently Inefficient: How Smart Money Invests and Market Prices Are Determined]. Princeton: Princeton University Press.
+- Phelps, E. (1967). Phillips curves, expectations of inflation and optimal unemployment over time. #emph[Economica], 34(135).
+- Pratt, J. (1964). Risk aversion in the small and in the large. #emph[Econometrica], 32(1-2).
+- Rajan, R.; Zingales, L. (1998). Financial dependence and growth. #emph[American Economic Review], 88(3).
+- Redington, F. (1952). Review of the principles of life-office valuations. #emph[Journal of the Institute of Actuaries], 78(3).
+- Reinhart, C.; Rogoff, K. (2009). #emph[This Time Is Different: Eight Centuries of Financial Folly]. Princeton: Princeton University Press.
+- Rogoff, K. (1985). The optimal degree of commitment to an intermediate monetary target. #emph[Quarterly Journal of Economics], 100(4).
+- Roll, R. (1977). A critique of the asset pricing theory's tests. #emph[Journal of Financial Economics], 4(2).
 - Ross, S. (1976). The arbitrage theory of capital asset pricing. #emph[Journal of Economic Theory], 13(3).
+- Rothschild, M.; Stiglitz, J. (1970). Increasing risk: I. A definition. #emph[Journal of Economic Theory], 2(3).
+- Rubinstein, M. (1994). Implied binomial trees. #emph[Journal of Finance], 49(3).
+- Samuelson, P. (1965). Proof that properly anticipated prices fluctuate randomly. #emph[Industrial Management Review], 6(2).
+- Sargent, T.; Wallace, N. (1981). Some unpleasant monetarist arithmetic. #emph[Federal Reserve Bank of Minneapolis Quarterly Review], 5(3).
 - Sharpe, W. (1964). Capital asset prices: a theory of market equilibrium under conditions of risk. #emph[Journal of Finance], 19(3).
+- Sharpe, W. (1966). Mutual fund performance. #emph[Journal of Business], 39(1).
+- Sharpe, W. (1992). Asset allocation: management style and performance measurement. #emph[Journal of Portfolio Management], 18(2).
+- Shefrin, H.; Statman, M. (1985). The disposition to sell winners too early and ride losers too long: theory and evidence. #emph[Journal of Finance], 40(3).
+- Shiller, R. (1981). Do stock prices move too much to be justified by subsequent changes in dividends? #emph[American Economic Review], 71(3).
 - Shleifer, A.; Vishny, R. (1997). The limits of arbitrage. #emph[Journal of Finance], 52(1).
 - Stiglitz, J.; Weiss, A. (1981). Credit rationing in markets with imperfect information. #emph[American Economic Review], 71(3).
+- Svensson, L. (1994). Estimating and interpreting forward interest rates: Sweden 1992-1994. #emph[NBER Working Paper], 4871.
 - Taylor, J. (1993). Discretion versus policy rules in practice. #emph[Carnegie-Rochester Conference Series on Public Policy], 39.
 - Tobin, J. (1958). Liquidity preference as behavior toward risk. #emph[Review of Economic Studies], 25(2).
+- Treynor, J. (1965). How to rate management of investment funds. #emph[Harvard Business Review], 43(1).
+- Treynor, J.; Mazuy, K. (1966). Can mutual funds outguess the market? #emph[Harvard Business Review], 44(4).
+- Tversky, A.; Kahneman, D. (1992). Advances in prospect theory: cumulative representation of uncertainty. #emph[Journal of Risk and Uncertainty], 5(4).

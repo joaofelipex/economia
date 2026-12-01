@@ -7,13 +7,19 @@
 ]
 
 == Capítulo 18 --- Operações de investimento: custódia, liquidação e conciliação
+#objetivos[
+  - Descrever o ciclo de uma operação, a entrega contra pagamento e a compensação multilateral.
+  - Tratar eventos corporativos, cotas de fundos e conciliação.
+  - Identificar controles e riscos operacionais.
+]
+
 
 === 18.1 O ciclo de vida de uma operação
 
 Uma operação com valores mobiliários atravessa etapas encadeadas, e cada uma tem riscos distintos.
 
 #table(
-  columns: (auto, 1fr, 1fr),
+  columns: (1fr, 1.6fr, 1.4fr),
   table.header([Etapa], [O que acontece], [Risco principal]),
   [Pré-negociação], [Cadastro do cliente, limites, verificação de adequação e de saldo, roteamento de ordens.], [Operacional e regulatório (cadastro incompleto, ordem sem limite).],
   [Negociação], [A ordem é executada e casada com a contraparte no livro de ofertas.], [Mercado (preço de execução), erro de digitação (#emph[fat finger]).],
@@ -115,6 +121,12 @@ Uma #strong[falha de liquidação] ocorre quando uma das partes não entrega o a
 ]
 
 == Capítulo 19 --- Regulação, suitability e prevenção à lavagem de dinheiro
+#objetivos[
+  - Explicar a lógica da regulação e os deveres dos agentes do mercado.
+  - Aplicar suitability e os pilares de PLD/FTP, incluindo a taxa-base dos alertas.
+  - Reconhecer informação privilegiada, manipulação e a governança de compliance.
+]
+
 
 === 19.1 Por que regular o mercado financeiro
 
@@ -246,6 +258,12 @@ As sanções para infrações têm natureza administrativa (advertência, multa,
 ]
 
 == Capítulo 20 --- Tributação de investimentos e previdência
+#objetivos[
+  - Calcular retornos líquidos de imposto e o valor do diferimento.
+  - Comparar a tributação de renda fixa, fundos, renda variável e previdência.
+  - Reconhecer a instabilidade das normas tributárias.
+]
+
 
 === 20.1 Princípios e a matemática do imposto
 

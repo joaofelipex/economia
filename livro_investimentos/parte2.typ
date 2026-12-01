@@ -3,6 +3,12 @@
 = Parte II --- Valor no Tempo e Renda Fixa
 
 == Capítulo 4 --- Valor do dinheiro no tempo e taxas de juros
+#objetivos[
+  - Converter taxas entre bases (efetiva, nominal, contínua, 252 dias úteis).
+  - Calcular anuidades, perpetuidades e planos de amortização (Price e SAC).
+  - Avaliar projetos por VPL e TIR, reconhecendo as armadilhas da TIR.
+]
+
 
 === 4.1 Por que o dinheiro tem valor no tempo
 
@@ -113,6 +119,12 @@ O desconto exponencial, em que o fator por período é constante, implica #emph[
 ]
 
 == Capítulo 5 --- Precificação de títulos, duration e convexidade
+#objetivos[
+  - Precificar títulos e interpretar duration, DV01 e convexidade.
+  - Aplicar a imunização de Redington e conhecer suas limitações.
+  - Precificar os títulos públicos federais brasileiros (LTN, NTN-F, NTN-B, LFT).
+]
+
 
 === 5.1 Preço, #emph[yield] e as propriedades de Malkiel
 
@@ -242,6 +254,12 @@ Com prefixado de 13% e taxa real de 6,5%, a inflação implícita é $"1,13" / "
 ]
 
 == Capítulo 6 --- Estrutura a termo das taxas de juros
+#objetivos[
+  - Relacionar taxas à vista, a termo e de título ao par, e extrair a curva por bootstrapping.
+  - Descrever as teorias da estrutura a termo e o modelo de Nelson-Siegel.
+  - Usar o DI futuro, a inflação implícita, o carry e o roll-down.
+]
+
 
 === 6.1 Fatores de desconto, taxas à vista e taxas a termo
 
@@ -311,7 +329,7 @@ $ s_n = 1 / n sum_(k=0)^(n-1) bb(E)[r_k] + theta_n, $
 isto é, a média das taxas curtas esperadas mais um #strong[prêmio de prazo] $theta_n$. As teorias diferem no tratamento de $theta_n$.
 
 #table(
-  columns: (auto, 1fr, 1fr),
+  columns: (1fr, 2fr, 1.6fr),
   table.header([Teoria], [Implicação], [Crítica]),
   [Expectativas puras (Fisher, Lutz)], [$theta_n = 0$. A taxa a termo é a taxa curta esperada; a curva é crescente se se esperam juros maiores; invertida, se se esperam menores.], [Prevê que retornos esperados de títulos de qualquer prazo são iguais no curto prazo; a evidência rejeita.],
   [Preferência por liquidez (Hicks)], [$theta_n > 0$ e crescente com o prazo: investidores exigem prêmio por carregar títulos mais arriscados. Mesmo com juros esperados constantes, a curva é crescente.], [O prêmio varia no tempo e muda de sinal; não é só função do prazo.],
@@ -364,6 +382,12 @@ Por exemplo, com 14,0% para 126 du e 13,5% para 252 du, $f = "13,00%"$ ao ano pa
 ]
 
 == Capítulo 7 --- Risco de crédito e crédito privado
+#objetivos[
+  - Decompor perdas de crédito em esperada e inesperada e aplicar o modelo de Vasicek.
+  - Estimar probabilidades de inadimplência (migração, intensidade, Altman, Merton) e relacioná-las a spreads.
+  - Analisar instrumentos de crédito privado, garantias, subordinação e FGC.
+]
+
 
 #atencao[
   #strong[Data de referência.] Os fatos sobre o mercado de crédito privado brasileiro (volumes, spreads, regras do FGC) refletem fontes secundárias consultadas em dezembro de 2026 e mudam com rapidez. Os modelos e a lógica do capítulo são o conteúdo durável; confirme os dados e as normas nas fontes oficiais.

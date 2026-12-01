@@ -3,6 +3,12 @@
 = Parte V --- Risco, Desempenho e Alocação
 
 == Capítulo 15 --- Medidas de risco
+#objetivos[
+  - Estimar volatilidade (EWMA, GARCH) e calcular VaR e Expected Shortfall.
+  - Decompor o risco de uma carteira e fazer backtesting.
+  - Entender os limites do VaR, testes de estresse, liquidez e governança de risco.
+]
+
 
 === 15.1 Tipologia e medidas elementares
 
@@ -61,7 +67,7 @@ A volatilidade não é constante: períodos calmos e turbulentos se agrupam (#em
 
 #strong[Decomposição do risco.] Como $sigma_p$ é homogêneo de grau 1 nos pesos, o teorema de Euler dá $"VaR" = sum_i w_i dot partial "VaR" / partial w_i$. O #strong[VaR marginal] da posição $i$ é $z_alpha (Sigma bold(w))_i / sigma_p$, e o #strong[VaR componente] é $w_i$ vezes o marginal. Os VaRs componentes #emph[somam] o VaR total, ao contrário dos VaRs isolados. No exemplo, os componentes são R\$ 18.577 (65,2%) e R\$ 9.907 (34,8%): o ativo 1, com 70% do capital, responde por 65% do risco, e o ativo 2, com 30% do capital, por 35%. Os VaR marginais dizem onde reduzir risco com menor custo de retorno: a posição de maior marginal por unidade de retorno esperado.
 
-#strong[Não linearidade.] Para um portfólio com opções, o VaR paramétrico baseado em delta ($Delta$) ignora o gama. Uma posição #emph[long straddle] com delta zero teria VaR delta-normal nulo, mas tem perda possível se o ativo ficar parado e ganho se se mover muito; a posição vendida tem delta zero e perda potencialmente grande. A correção de segunda ordem usa $d V approx Delta d S + 1/2 Gamma (d S)^2$, ou a reavaliação completa por Monte Carlo.
+#strong[Não linearidade.] Para um portfólio com opções, o VaR paramétrico baseado em delta ($Delta$) ignora o gama. Uma posição #emph[long straddle] com delta zero teria VaR delta-normal nulo, mas tem perda possível se o ativo ficar parado e ganho caso se mova muito; a posição vendida tem delta zero e perda potencialmente grande. A correção de segunda ordem usa $d V approx Delta d S + 1/2 Gamma (d S)^2$, ou a reavaliação completa por Monte Carlo.
 
 #mercado[
   A regulação de risco de mercado para bancos (Basileia) migrou do VaR de 99% em 10 dias para o #emph[Expected Shortfall] de 97,5% sob a revisão fundamental da carteira de negociação, com horizontes de liquidez distintos por classe de risco. Em fundos de investimento, VaR e testes de estresse são medidas de controle de risco previstas em política e acompanhadas pelo administrador e pelo gestor; consulte a regulação e o regulamento do fundo.
@@ -155,6 +161,12 @@ No Brasil, a estrutura de gerenciamento de riscos e de capital de instituições
 ]
 
 == Capítulo 16 --- Avaliação de desempenho
+#objetivos[
+  - Calcular retornos ponderados pelo tempo e pelo dinheiro e medidas ajustadas ao risco.
+  - Aplicar a atribuição de Brinson e reconhecer vieses na avaliação de gestores.
+  - Avaliar benchmarks e custos.
+]
+
 
 === 16.1 Medindo o retorno
 
@@ -183,7 +195,7 @@ Para comparação entre gestores, o padrão da indústria é o TWR; os padrões 
 Comparar apenas retornos é insuficiente: um gestor pode ter retorno maior simplesmente por assumir mais risco. As medidas abaixo normalizam o retorno por risco, de modo diferente.
 
 #table(
-  columns: (auto, auto, 1fr),
+  columns: (1fr, 1.6fr, 2fr),
   table.header([Medida], [Fórmula], [Quando usar]),
   [Sharpe (1966)], [$(R_p - r_f) / sigma_p$], [Carteira que será a #emph[única] exposição do investidor; risco total.],
   [Treynor (1965)], [$(R_p - r_f) / beta_p$], [Fundo que é parte de uma carteira diversificada; risco sistemático.],
@@ -277,6 +289,12 @@ Um bom #emph[benchmark] é (i) especificado antecipadamente, (ii) apropriado ao 
 ]
 
 == Capítulo 17 --- Alocação de ativos e gestão patrimonial
+#objetivos[
+  - Montar uma política de investimento e aplicar a regra de Merton e o capital humano.
+  - Usar Black-Litterman, paridade de risco, rebalanceamento e CPPI.
+  - Aplicar gestão por metas e entender os componentes da gestão patrimonial.
+]
+
 
 === 17.1 A decisão de alocação
 

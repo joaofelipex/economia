@@ -3,13 +3,19 @@
 = Parte IV --- Renda Variável, Valuation e Derivativos
 
 == Capítulo 12 --- Valuation de ações
+#objetivos[
+  - Avaliar ações por dividendos, fluxo de caixa livre, múltiplos e lucro residual.
+  - Calcular WACC e valor terminal e analisar a sensibilidade do resultado.
+  - Aplicar os teoremas de Modigliani-Miller.
+]
+
 
 === 12.1 Princípios e consistência
 
 O valor de um ativo é o valor presente dos fluxos de caixa que ele gera, descontados a uma taxa que reflita o risco desses fluxos. Há duas perguntas distintas: o valor da #emph[empresa] (o que pertence a todos os que financiam a operação) e o valor do #emph[capital próprio] (o que sobra para os acionistas). A tabela resume as combinações consistentes entre fluxo e taxa de desconto.
 
 #table(
-  columns: (auto, auto, auto, 1fr),
+  columns: (1fr, 1.3fr, 1.2fr, 1.8fr),
   table.header([Método], [Fluxo], [Taxa], [Resultado]),
   [Dividendos (DDM)], [Dividendos], [Custo do capital próprio $r_E$], [Valor do capital próprio],
   [FCFE], [Fluxo de caixa livre para o acionista], [$r_E$], [Valor do capital próprio],
@@ -185,6 +191,12 @@ Dívida infinita não é ótima: ela aumenta os custos esperados de dificuldades
 ]
 
 == Capítulo 13 --- Contratos a termo, futuros e swaps
+#objetivos[
+  - Precificar contratos a termo e futuros pelo custo de carregamento.
+  - Dimensionar hedges (variância mínima, DV01) e entender o risco de base.
+  - Avaliar swaps e reconhecer riscos de alavancagem e de liquidez.
+]
+
 
 === 13.1 Derivativos: funções e instrumentos lineares
 
@@ -316,6 +328,12 @@ Os derivativos permitem transferir e dimensionar risco, mas expõem a riscos pr�
 ]
 
 == Capítulo 14 --- Opções
+#objetivos[
+  - Aplicar limites de arbitragem, paridade put-call e o modelo binomial.
+  - Usar o modelo de Black-Scholes-Merton e as gregas.
+  - Interpretar a volatilidade implícita e aplicar opções a finanças corporativas.
+]
+
 
 === 14.1 Contratos, terminologia e payoffs
 
@@ -364,7 +382,7 @@ Para a put americana, o argumento falha: o exercício antecipado pode ser ótimo
 Combinações de opções, do ativo e de renda fixa permitem construir perfis de resultado sob medida. Todos os valores abaixo são por unidade e hipotéticos, com o ativo a 100.
 
 #table(
-  columns: (auto, 1fr, auto, auto),
+  columns: (1.1fr, 1.8fr, 1.5fr, 0.8fr),
   table.header([Estratégia], [Composição], [Resultado máximo / mínimo], [Ponto de equilíbrio]),
   [Compra de call], [Call $K = 100$, prêmio 10], [Ganho ilimitado / perda de 10], [110],
   [Lançamento coberto], [Ativo + venda de call $K = 110$, prêmio 4], [Ganho de 14 / perda de até 96], [96],
@@ -439,7 +457,7 @@ Note que $mu$ desaparece: a taxa de retorno esperada do ativo não afeta o preç
 === 14.6 As gregas
 
 #table(
-  columns: (auto, auto, 1fr),
+  columns: (0.8fr, 1.8fr, 1.8fr),
   table.header([Grega], [Call europeia (com $q = 0$)], [Interpretação]),
   [Delta $Delta$], [$N(d_1)$; put: $N(d_1) - 1$], [Variação do preço da opção por variação de 1 no ativo; quantidade de ativo na réplica.],
   [Gama $Gamma$], [$phi(d_1) / (S sigma sqrt(T))$ (igual para put)], [Variação do delta; é a convexidade da opção em $S$.],

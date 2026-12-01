@@ -103,22 +103,49 @@
 ]
 
 = Prefácio e nota ao leitor
-Este livro apresenta, em registro acadêmico, a teoria que sustenta as decisões de investimento e o funcionamento do mercado financeiro, com ênfase
-no mercado brasileiro. O fio condutor é a pergunta central das finanças: #emph[como atribuir valor a fluxos de caixa incertos no tempo, e como
-organizar carteiras e instituições em torno desse valor]. A obra divide-se em seis partes: fundamentos econômicos e institucionais; valor no tempo
-e renda fixa; teoria de carteiras e precificação de ativos; renda variável, valuation e derivativos; risco, desempenho e alocação; e infraestrutura,
-regulação e tributação.
 
-*Pré-requisitos.* Cálculo diferencial básico, álgebra linear elementar (vetores e matrizes), probabilidade e estatística de nível introdutório. A
-matemática financeira operacional (juros, anuidades, sistemas de amortização) é tratada de forma resumida no Capítulo 4; o leitor que deseje
-o livro é deliberadamente conceitual e não usa programação.
+Este livro apresenta, em registro acadêmico, a teoria que sustenta as decisões de investimento e o funcionamento do mercado financeiro, com ênfase no mercado brasileiro. O fio condutor é a pergunta central das finanças: #emph[como atribuir valor a fluxos de caixa incertos no tempo, e como organizar carteiras e instituições em torno desse valor].
 
-*Sobre números e normas.* Os exemplos numéricos são ilustrativos e foram calculados para este texto; não representam cotações reais. Alíquotas,
-limites e normas citados refletem o entendimento na data de redação e #strong[mudam com frequência]: confirme sempre a regulamentação vigente
-(CMN, Banco Central, CVM, Receita Federal) antes de qualquer decisão. Este material tem finalidade educacional e não constitui recomendação de investimento.
+=== Como o livro está organizado
 
-*Convenções.* Retornos são expressos em decimais ou percentuais conforme o contexto; $bb(E)[dot]$ denota esperança, $"Var"$ variância e $"Cov"$ covariância.
-O símbolo $bold(w)$ denota vetor de pesos. O apêndice A reúne a notação.
+#table(
+  columns: (auto, auto, 1fr),
+  table.header([Parte], [Capítulos], [Tema]),
+  [I], [1 a 3], [Fundamentos econômicos e institucionais: função do sistema financeiro, estrutura do mercado brasileiro, moeda, juros e política monetária.],
+  [II], [4 a 7], [Valor no tempo e renda fixa: matemática financeira, títulos, estrutura a termo, risco de crédito.],
+  [III], [8 a 11], [Teoria de carteiras e precificação: retorno e utilidade, Markowitz, CAPM e fatores, eficiência e finanças comportamentais.],
+  [IV], [12 a 14], [Renda variável, valuation e derivativos: avaliação de ações, futuros e swaps, opções.],
+  [V], [15 a 17], [Risco, desempenho e alocação: VaR, avaliação de gestores, alocação de ativos e gestão patrimonial.],
+  [VI], [18 a 20], [Infraestrutura, regulação e tributação: operações, suitability e PLD, impostos e previdência.],
+)
+
+Cada capítulo traz, no início, os objetivos de aprendizagem e, no fim, uma síntese e uma lista de exercícios. As respostas dos exercícios numéricos estão no Apêndice C. Os destaques ao longo do texto seguem esta legenda:
+
+#definicao("conceito")[Definição formal de um conceito-chave.]
+#proposicao("resultado")[Resultado demonstrável, em geral acompanhado de demonstração.]
+#exemplo("aplicação")[Exemplo numérico resolvido; os valores marcados como hipotéticos são ilustrativos.]
+#atencao[Erro comum, limitação ou cautela de interpretação.]
+#mercado[Instituições, instrumentos e regras do mercado brasileiro.]
+
+=== Roteiros de leitura
+
+#table(
+  columns: (auto, 1fr),
+  table.header([Perfil], [Sugestão]),
+  [Curso semestral completo], [Partes I a VI, na ordem; os Capítulos 4 e 8 podem ser revisão para quem já tem base.],
+  [Renda fixa e crédito], [Capítulos 3 a 7 e 13, com o 15 para risco e o 20 para tributação.],
+  [Teoria de carteiras e gestão], [Capítulos 8 a 11, 15 a 17.],
+  [Derivativos], [Capítulos 4, 6, 13 e 14.],
+  [Operações e conformidade], [Capítulos 2, 18, 19 e 20.],
+)
+
+=== Pré-requisitos, normas e convenções
+
+#strong[Pré-requisitos.] Cálculo diferencial básico, álgebra linear elementar (vetores e matrizes), probabilidade e estatística de nível introdutório. O livro é deliberadamente conceitual e não usa programação: a ênfase está na lógica dos modelos, nas demonstrações e nos exemplos numéricos resolvidos à mão.
+
+#strong[Sobre números e normas.] Os exemplos numéricos são ilustrativos e foram calculados para este texto; não representam cotações reais. Alíquotas, limites e normas refletem informações consultadas em dezembro de 2026, em grande parte de fontes secundárias, e #strong[mudam com frequência]: confirme sempre a regulamentação vigente (CMN, Banco Central, CVM, Receita Federal) antes de qualquer decisão. As referências bibliográficas foram compiladas sem consulta direta às fontes originais, e o texto deve ser lido como material de estudo, e não como recomendação de investimento. A pasta do livro contém também um relatório de auditoria editorial com os pontos que mais merecem verificação.
+
+#strong[Convenções.] Usa-se a vírgula como separador decimal e o ponto para milhares (R\$ 1.000,50). Retornos são expressos em decimais ou em percentuais, conforme o contexto; $bb(E)[dot]$ denota esperança, $"Var"$ variância e $"Cov"$ covariância; vetores e matrizes aparecem em negrito e maiúsculas. O Apêndice A reúne a notação e o Apêndice B, o glossário. Termos em inglês de uso corrente no mercado (#emph[hedge], #emph[swap], #emph[spread], #emph[duration]) são mantidos; os demais aparecem em itálico na primeira ocorrência.
 
 #outline(title: "Sumário", depth: 2, indent: auto)
 

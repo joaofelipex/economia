@@ -7,13 +7,19 @@
 ]
 
 == Capítulo 1 --- O sistema financeiro e sua função econômica
+#objetivos[
+  - Descrever as seis funções do sistema financeiro e explicar por que existem intermediários.
+  - Analisar uma corrida bancária e calcular seu limiar.
+  - Aplicar seleção adversa e risco moral a mercados de crédito e de seguro.
+]
+
 
 === 1.1 Funções do sistema financeiro
 
 Uma economia sem sistema financeiro obrigaria cada agente a financiar seus projetos apenas com a própria poupança. Famílias com renda corrente superior ao consumo (unidades superavitárias) coexistiriam com empresas e governos cujas oportunidades de investimento excedem sua poupança (unidades deficitárias), sem meio de transferir recursos entre si. A perspectiva #emph[funcional] de Merton e Bodie organiza as atividades do sistema em seis funções, mais estáveis no tempo que as instituições que as desempenham:
 
 #table(
-  columns: (auto, 1fr, 1fr),
+  columns: (1.2fr, 1.6fr, 1.2fr),
   table.header([Função], [Descrição], [Exemplos]),
   [Sistema de pagamentos], [Compensar e liquidar transações de bens, serviços e ativos.], [Transferências eletrônicas, cartões, câmaras de liquidação.],
   [Agregação de recursos], [Reunir pequenos montantes para financiar projetos grandes e indivisíveis.], [Bancos, fundos, ofertas de ações e debêntures.],
@@ -97,6 +103,12 @@ A inovação reduz custos e amplia o acesso, mas também cria riscos novos. No B
 ]
 
 == Capítulo 2 --- Estrutura institucional do mercado financeiro brasileiro
+#objetivos[
+  - Mapear o SFN em órgãos normativos, supervisores e operadores, com as competências do CMN, do BCB e da CVM.
+  - Explicar o capital bancário, a autonomia do Banco Central e o papel do FGC.
+  - Descrever a infraestrutura de mercado: B3, Tesouro, sistema de pagamentos.
+]
+
 
 === 2.1 O Sistema Financeiro Nacional
 
@@ -177,6 +189,12 @@ A integração financeira exige coordenação. O Comitê de Basileia estabelece 
 ]
 
 == Capítulo 3 --- Moeda, juros e política monetária
+#objetivos[
+  - Distinguir juro nominal, real e ex ante (equação de Fisher) e aplicar a paridade coberta.
+  - Explicar o regime de metas contínuas e a transmissão da política monetária.
+  - Usar o modelo IS-Phillips-regra de Taylor e relacionar juros, câmbio e política fiscal.
+]
+
 
 === 3.1 Moeda, base monetária e a taxa de juros como instrumento
 

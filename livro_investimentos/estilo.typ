@@ -27,3 +27,4 @@
 #let mercado(corpo) = caixa("No mercado brasileiro", rgb("#b45309"), rgb("#fffbeb"), corpo)
 #let resumo(corpo) = caixa("Síntese do capítulo", cor-primaria, cor-suave, corpo)
 #let exercicios(corpo) = caixa("Exercícios", rgb("#475569"), rgb("#f8fafc"), corpo)
+#let objetivos(corpo) = caixa("O que você vai aprender", cor-primaria, cor-suave, corpo)
