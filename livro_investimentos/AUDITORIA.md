@@ -148,4 +148,4 @@ ilustrações, e não dados de mercado. Não devem ser usados como parâmetros.
 | Estudos de caso brasileiros (seção 6, item 5) | Resolvido | Apêndice E, com cinco casos |
 | Exercícios com dados reais (seção 6, item 7) | Adiado | Depende da etapa computacional, por decisão do autor |
 
-**Observação sobre a Selic.** O texto registra a Selic de 13,75% (Copom de 4/11/2026). A reunião de 8 e 9/12/2026 ainda não havia ocorrido na data de redação, e o Capítulo 3 deve ser revisado depois dela.
+**Observação sobre a Selic.** O Capítulo 3 trata o nível de 13,75% (Copom de 4/11/2026) como episódio ilustrativo, sem pretensão de atualidade; por decisão editorial, não será revisado a cada reunião do Copom.
