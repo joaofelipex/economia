@@ -229,7 +229,7 @@
 
 == Apêndice D --- Referências
 
-A lista reúne as obras citadas no texto e algumas leituras de apoio, em ordem alfabética. Dos 134 registros, 100 artigos foram conferidos contra a base Crossref (título, periódico, ano, volume e número); os demais (livros, relatórios e clássicos antigos não indexados) foram compilados sem consulta direta às fontes originais. Confira volume, ano e páginas antes de citar.
+A lista reúne as obras citadas no texto e algumas leituras de apoio, em ordem alfabética. Dos 134 registros, 100 artigos foram conferidos contra a base Crossref (título, periódico, ano, volume e número); os demais (livros, relatórios e clássicos antigos) tiveram o título e o ano localizados no Crossref, em geral por reedição, e sua paginação original não foi conferida. Confira volume, ano e páginas antes de citar.
 
 - Akerlof, G. (1970). The market for lemons: quality uncertainty and the market mechanism. #emph[Quarterly Journal of Economics], 84(3).
 - Amihud, Y.; Mendelson, H. (1986). Asset pricing and the bid-ask spread. #emph[Journal of Financial Economics], 17(2).
@@ -346,7 +346,7 @@ A lista reúne as obras citadas no texto e algumas leituras de apoio, em ordem a
 - Redington, F. (1952). Review of the principles of life-office valuations. #emph[Journal of the Institute of Actuaries], 78(3).
 - Reinhart, C.; Rogoff, K. (2009). #emph[This Time Is Different: Eight Centuries of Financial Folly]. Princeton: Princeton University Press.
 - Rogoff, K. (1985). The optimal degree of commitment to an intermediate monetary target. #emph[Quarterly Journal of Economics], 100(4).
-- Roll, R. (1977). A critique of the asset pricing theory's tests. #emph[Journal of Financial Economics], 4(2).
+- Roll, R. (1977). A critique of the asset pricing theory's tests, parte I: on past and potential testability of the theory. #emph[Journal of Financial Economics], 4(2).
 - Ross, S. (1976). The arbitrage theory of capital asset pricing. #emph[Journal of Economic Theory], 13(3).
 - Rothschild, M.; Stiglitz, J. (1970). Increasing risk: I. A definition. #emph[Journal of Economic Theory], 2(3).
 - Rubinstein, M. (1994). Implied binomial trees. #emph[Journal of Finance], 49(3).

@@ -60,7 +60,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[carry] #h(0.4em) 18, 33, 36, 77, 81, 100
 
-#strong[CDI] #h(0.4em) 24, 79, 80, 101, 122, 123, 126
+#strong[CDI] #h(0.4em) 24, 79, 80, 101, 123, 126
 
 #strong[CDS (credit default swap)] #h(0.4em) 41, 43, 80
 
@@ -93,7 +93,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[D]
 
-#strong[debêntures] #h(0.4em) 8, 11, 15, 16, 38, 41, 42, 43
+#strong[debêntures] #h(0.4em) 8, 11, 15, 16, 38, 41, 42, 122
 
 #strong[delta] #h(0.4em) 84, 85, 87, 88, 89, 92, 93, 94
 
@@ -127,7 +127,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[FGC] #h(0.4em) 9, 13, 15, 16, 38, 41, 42, 43
 
-#strong[FIDC] #h(0.4em) 15, 41, 43, 123
+#strong[FIDC] #h(0.4em) 15, 41, 43, 124
 
 #strong[finanças comportamentais] #h(0.4em) 62, 63, 107
 
@@ -226,7 +226,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[paridade put-call] #h(0.4em) 82, 89
 
-#strong[PGBL e VGBL] #h(0.4em) 106, 124, 125, 126
+#strong[PGBL e VGBL] #h(0.4em) 106, 125, 126
 
 #strong[Pix] #h(0.4em) 11, 15, 16
 
@@ -259,7 +259,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[risco de base] #h(0.4em) 76, 78, 81
 
-#strong[risco de crédito] #h(0.4em) 38, 41, 42, 80, 122
+#strong[risco de crédito] #h(0.4em) 38, 41, 42, 80, 123
 
 #strong[risco de liquidez] #h(0.4em) 94, 95, 114
 

@@ -73,15 +73,20 @@ Confirmados em fonte consultada: Barber e Odean (2000): 11,4%, 16,4% e 17,9%, 66
 
 ### 4.3 Bibliografia
 
-Das 134 entradas, **100 artigos foram conferidos contra o Crossref** (título, periódico, ano, volume e número). Correção feita: Sharpe (1966) é o suplemento (39(1), parte 2). As divergências restantes eram apenas de data de publicação on-line contra impressa ou de reedições. **Não conferidas** (34): livros, relatórios e clássicos antigos não indexados (por exemplo, Friedman 1968, Hayek 1945, Grossman e Stiglitz 1980, Modigliani e Miller 1958, Samuelson 1965, Treynor 1965).
+Das 134 entradas, **100 artigos foram conferidos contra o Crossref** (título, periódico, ano, volume e número). Correção feita: Sharpe (1966) é o suplemento (39(1), parte 2). As divergências restantes eram apenas de data de publicação on-line contra impressa ou de reedições. **Segunda rodada (34 restantes):** a busca por título e autor no Crossref localizou todos os títulos, em regra como reedição, relatório de trabalho ou capítulo (por exemplo, Friedman 1968, Hayek 1945, Grossman e Stiglitz 1980, Modigliani e Miller 1958, Samuelson 1965, Treynor 1965), o que confirma a existência da obra, mas não os dados do periódico original. Correção feita: título de Roll (1977) completado (parte I). Os dados de periódico, volume e páginas dessas entradas seguem de conhecimento próprio, sem conferência em fonte indexada (Pratt 1964 e Dupire 1994 não retornaram correspondência).
 
-### 4.4 Ainda pendente
+### 4.4 Conferido em texto consolidado da Câmara (dezembro de 2026)
+
+- **Ações:** isenção de vendas até R$ 20.000 por mês, restrita ao mercado à vista de ações (Lei 11.033/2004, art. 3º, I); alíquotas de 15% e de 20% (day trade). ETF, BDR e cotas de FII ficam fora do texto da isenção.
+- **PGBL:** dedução limitada a 12% do total dos rendimentos computados na base do imposto, condicionada à contribuição ao regime geral ou próprio (Lei 9.532/1997, art. 11, redação da Lei 10.887/2004; Lei 9.250/1995, art. 8º, II, e). A Lei 15.270/2025 não alterou esse artigo.
+- **Isenções:** LCI e CRI (art. 3º, II), LCA, CRA e outros do agronegócio (art. 3º, IV), FII/Fiagro com 100 cotistas e limites de participação (art. 3º, III e § 1º); debêntures incentivadas, 0% para pessoa física (Lei 12.431/2011, art. 2º, I), para emissões até 31/12/2030. Capítulo 20 corrigido.
+
+### 4.4.1 Ainda pendente
 
 | Tema | Por que continua pendente |
 |---|---|
-| Ações (isenção de R$ 20 mil/mês; 15% e 20%), ETF, BDR, FII | Apenas fontes secundárias; o texto oficial não foi lido |
-| PGBL (dedução de 12%) e tabelas regressiva e progressiva | Não verificado em fonte oficial |
-| LCI, LCA, CRI, CRA, debêntures incentivadas | A isenção em 2026 e o projeto de lei de novembro de 2026 (7,5%) constam só de imprensa |
+| PL de novembro de 2026 (7,5% sobre títulos isentos) | Não localizado em portais oficiais (Câmara, Senado); consta só de imprensa |
+| Alíquotas de FII (20% no ganho de capital) e tabelas regressiva/progressiva do PGBL | Não relidas em texto oficial nesta rodada |
 | Selic (13,75%) e a reunião de 8 e 9/12/2026 | A reunião ainda não havia ocorrido; revisar o Capítulo 3 depois |
 | Parâmetros de Basileia III (adicionais), especificações do DI1 e de margem da B3 | Não lidos no texto oficial |
 | Fundos: exceções por veículo (FIP, FIDC, ETF) e FII | Resumo baseado na Receita Federal e em fontes secundárias |
@@ -137,7 +142,7 @@ ilustrações, e não dados de mercado. Não devem ser usados como parâmetros.
 | Design e tipografia | Feito | Fontes livres embutidas, capa, caixas e tabelas redesenhadas |
 | Conferência de normas e tributação (seção 4.1) | **Em grande parte feito** | Dividendos, JCP, fundos, IOF/VGBL, CVM 30 e 50, falência, LC 179 e outros conferidos em texto oficial; ver seções 4.1 e 4.4 |
 | Evidências e episódios de memória (seção 4.2) | **Em grande parte feito** | Maioria confirmada; ver seção 4.2 |
-| Conferência da bibliografia (seção 4.3) | **Parcial** | 100 de 134 entradas conferidas no Crossref |
+| Conferência da bibliografia (seção 4.3) | **Parcial** | 100 de 134 entradas conferidas no Crossref; 34 só por título |
 | Revisão por especialistas (seção 6, item 2) | **Pendente** | Principalmente Capítulos 19 e 20 |
 | Índice remissivo (seção 6, item 4) | Resolvido | Apêndice F |
 | Estudos de caso brasileiros (seção 6, item 5) | Resolvido | Apêndice E, com cinco casos |
