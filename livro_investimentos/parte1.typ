@@ -3,7 +3,7 @@
 = Parte I --- Fundamentos Econômicos e Institucionais
 
 #atencao[
-  #strong[Data de referência.] Os dados institucionais e de política monetária do Capítulo 2 e do Capítulo 3 (nível da Selic, meta de inflação, composição de órgãos) refletem informações consultadas em dezembro de 2026, em fontes secundárias; ilustram o funcionamento das instituições e podem ter mudado. Confira sempre as páginas oficiais do Banco Central, do Conselho Monetário Nacional e da CVM.
+  #strong[Sobre os dados numéricos.] Os níveis de juros, inflação e demais indicadores usados nos capítulos e exemplos são ilustrativos ou datados, e servem para mostrar o funcionamento dos mecanismos; não pretendem refletir a situação corrente, que muda a cada reunião e divulgação. Para valores e normas vigentes, consulte as páginas oficiais do Banco Central, do Conselho Monetário Nacional e da CVM.
 ]
 
 == Capítulo 1 --- O sistema financeiro e sua função econômica
@@ -237,7 +237,7 @@ O Brasil adota, desde 1999, o regime de #strong[metas para a inflação], no qua
 #strong[Por que metas.] (i) Ancoram expectativas de inflação, o que reduz o custo de desinflação; (ii) disciplinam a política e permitem avaliação objetiva; (iii) resolvem em parte a inconsistência temporal. Há críticas: a inflação alvo é afetada por choques de oferta que o juro afeta pouco; a política tem defasagens longas; e metas podem ignorar estabilidade financeira.
 
 #mercado[
-  Segundo as fontes consultadas, a taxa Selic permaneceu em 15% ao ano até o fim de 2025 e foi reduzida em passos de 0,25 ponto a partir de março de 2026, até 13,75% na reunião do Copom de 4 de novembro de 2026, que encerrou o ciclo de cortes; a reunião seguinte estava marcada para 8 e 9 de dezembro. Nesse período, a inflação ficou acima do limite superior da faixa de tolerância em parte do ano. Esses dados ilustram uma política de juros reais elevados em um regime de metas; confirme o histórico no site do Banco Central.
+  #emph[Episódio ilustrativo, sem pretensão de atualidade.] Em 2025 a meta da Selic chegou a 15% ao ano, e em 2026 o Copom iniciou um ciclo de cortes de 0,25 ponto, com a meta em 13,75% ao ano ao fim de novembro de 2026. O episódio exemplifica uma política de juros reais elevados em um regime de metas, com a inflação acima da faixa de tolerância em parte do período. Os valores mudam a cada reunião do Copom; para o histórico, consulte a série oficial do Banco Central.
 ]
 
 === 3.4 Um modelo mínimo: IS, Phillips e regra de política

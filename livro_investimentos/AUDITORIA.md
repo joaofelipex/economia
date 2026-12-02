@@ -87,7 +87,7 @@ Das 134 entradas, **100 artigos foram conferidos contra o Crossref** (título, p
 |---|---|
 | PL de novembro de 2026 (7,5% sobre títulos isentos) | Não localizado em portais oficiais (Câmara, Senado); consta só de imprensa |
 | Alíquotas de FII (20% no ganho de capital) e tabelas regressiva/progressiva do PGBL | Não relidas em texto oficial nesta rodada |
-| Selic (13,75%) e a reunião de 8 e 9/12/2026 | A reunião ainda não havia ocorrido; revisar o Capítulo 3 depois |
+| Selic (13,75%) | Decisão editorial: tratada como episódio ilustrativo, sem atualização contínua; o livro é acadêmico |
 | Parâmetros de Basileia III (adicionais), especificações do DI1 e de margem da B3 | Não lidos no texto oficial |
 | Fundos: exceções por veículo (FIP, FIDC, ETF) e FII | Resumo baseado na Receita Federal e em fontes secundárias |
 | Regulamento do FGC e regras de captação endurecidas em 2026 | Site do FGC bloqueado; dados em fonte secundária |
