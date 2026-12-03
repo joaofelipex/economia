@@ -66,6 +66,9 @@ section::before{content:"";display:block;height:6px;border-radius:3px;background
 .sec-head{display:grid;gap:12px;margin-bottom:28px;max-width:64ch}
 .sec-head p{color:var(--muted);font-size:1.04rem}
 
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:0;border-top:1px solid var(--line)}
+.sum>div{padding:16px 18px 16px 0;border-bottom:1px solid var(--line);display:grid;gap:6px;align-content:start;min-width:0}
+.sum p{font-size:.95rem}
 .problem{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:start}
 @media(max-width:860px){.problem{grid-template-columns:minmax(0,1fr)}}
 .problem .txt{display:grid;gap:14px}.problem .txt p{max-width:58ch}
@@ -159,14 +162,14 @@ footer p+p{margin-top:8px}
 <div class="wrap">
   <header class="top">
     <div class="brand"><i></i>MiXCo Wealth<small>2035</small></div>
-    <nav aria-label="Seções"><a href="#problema">Problema</a><a href="#escada">Escada</a><a href="#simulador">Simulador</a><a href="#tecnologia">Tecnologia</a><a href="#mudou">O que mudou</a><a href="#negocio">Negócio</a><a href="#riscos">Riscos</a><a href="#ia">Uso de IA</a></nav>
+    <nav aria-label="Seções"><a href="#resumo">Resumo</a><a href="#problema">Problema</a><a href="#como">Como funciona</a><a href="#simulador">Simulador</a><a href="#negocio">Negócio</a><a href="#riscos">Riscos</a><a href="#ia">Uso de IA</a></nav>
   </header>
 
   <article class="hero">
     <div>
-      <div class="dateline">São Paulo · 14 de maio de 2035 · Marco</div>
+      <div class="dateline">São Paulo · 14 de maio de 2035</div>
       <h1>Sair do <em>vermelho</em> deixou de ser sorte.</h1>
-      <p class="lede">A MiXCo Wealth tirou 1,8 milhão de pessoas da renda endividada e as levou ao patrimônio. Um agente negocia a dívida com os credores, troca juros de 9% ao mês por 3%, move o dinheiro no dia do salário e só cobra uma parte do que a pessoa deixou de pagar de juros. A empresa fechou o último ano com R$ 1,5 bilhão de receita.</p>
+      <p class="lede">A MiXCo Wealth ajuda quem vive endividado a quitar a dívida e começar a acumular patrimônio. Em 2035, são 1,8 milhão de pessoas atendidas e R$ 1,5 bilhão de receita.</p>
     </div>
     <div class="stmt" aria-label="Extrato de patrimônio líquido de Maria">
       <div class="stmt-h"><b>Patrimônio líquido · Maria, 34 anos</b><span>técnica de enfermagem</span></div>
@@ -174,49 +177,76 @@ footer p+p{margin-top:8px}
       <div class="stmt-f"><span><i style="background:var(--red)"></i>com a MiXCo, abaixo de zero</span><span><i style="background:var(--green)"></i>com a MiXCo, acima de zero</span><span><i style="background:var(--muted);height:3px"></i>sem plano</span></div>
     </div>
   </article>
-  <p class="fiction">Peça de ficção para o case Norte Ventures. A MiXCo Wealth de 2035, a personagem e os números do futuro são inventados. O simulador é real, roda no seu navegador e usa premissas visíveis.</p>
+  <p class="fiction">Case de ficção para a Norte Ventures. O futuro, a personagem e os números de 2035 são inventados. O simulador é real e roda no navegador, com premissas visíveis.</p>
+
+  <section id="resumo">
+    <div class="sec-head"><span class="label">O case em 30 segundos</span><h2>Uma conta simples que quase ninguém consegue resolver sozinho.</h2></div>
+    <div class="sum">
+      <div><span class="label">Problema</span><p>Para muita gente, os juros da dívida são maiores que a sobra do mês. Quem paga só o mínimo nunca sai do vermelho.</p></div>
+      <div><span class="label">Solução</span><p>Um plano automático que renegocia a dívida, troca por um crédito mais barato e move o dinheiro no dia do salário.</p></div>
+      <div><span class="label">Quem paga</span><p>A pessoa paga 20% dos juros que deixou de pagar. Empregadores, credores e investidores pagam por outros serviços.</p></div>
+      <div><span class="label">Por que 2035</span><p>Dados abertos, Pix Automático e agentes de IA que negociam com os credores deixam o plano barato de operar.</p></div>
+      <div><span class="label">Tamanho</span><p>1,8 milhão de pessoas geram R$ 1,5 bilhão. O mercado são dezenas de milhões de adultos endividados.</p></div>
+    </div>
+  </section>
 
   <section id="problema">
     <div class="problem">
       <div class="txt">
         <span class="label">O problema</span>
         <h2>A dívida cara é um imposto que só os mais pobres pagam.</h2>
-        <p>Cerca de três em cada quatro famílias brasileiras tinham alguma dívida em 2024, segundo a pesquisa de endividamento da CNC. Para muita gente, o problema não é gastar demais. É que os juros do rotativo e do cheque especial são maiores do que a sobra do mês.</p>
-        <p>Nessa conta, quem paga o mínimo nunca sai. A dívida não cai, porque os juros repõem o que foi pago. Sem renegociar, sem trocar por crédito mais barato e sem uma reserva para o imprevisto, o patrimônio fica fora de alcance.</p>
+        <p>Cerca de três em cada quatro famílias brasileiras tinham alguma dívida em 2024, segundo a pesquisa de endividamento da CNC. O problema, muitas vezes, não é gastar demais. É que os juros do rotativo e do cheque especial são maiores que a sobra do mês.</p>
         <p>A MiXCo Wealth existe para mudar essa conta: tirar as pessoas da renda endividada e ajudá-las a acumular patrimônio.</p>
       </div>
       <div class="trap" aria-label="Exemplo da armadilha da dívida">
         <div class="label">Exemplo: renda de R$ 3.500, dívida de R$ 9.000</div>
         <div class="eq"><span>Sobra do mês</span><b>+ R$ 525</b></div>
-        <div class="eq"><span>Juros do mês a 9%</span><b class="neg">− R$ 810</b></div>
-        <div class="eq"><span>Dívida depois de pagar</span><b class="neg">cresce</b></div>
+        <div class="eq"><span>Juros do mês, a 9%</span><b class="neg">− R$ 810</b></div>
         <div class="big neg">A sobra não cobre os juros.</div>
-        <small>Com o plano: desconto na dívida, juros de 3% e uma esteira automática. A mesma sobra passa a reduzir a dívida todo mês.</small>
+        <small>Com o plano, a dívida cai com desconto, os juros caem para 3% e a mesma sobra passa a reduzir o saldo todo mês.</small>
       </div>
     </div>
   </section>
 
-  <section id="escada">
+  <section id="como">
     <div class="sec-head">
-      <span class="label">A escada do patrimônio</span>
-      <h2>Seis degraus, do vermelho ao patrimônio.</h2>
-      <p>A MiXCo não promete riqueza rápida. Ela organiza uma subida que cada pessoa consegue ver e medir: o primeiro degrau é sair do negativo, e o último é viver de uma renda que não depende só do salário.</p>
+      <span class="label">Como funciona</span>
+      <h2>Quatro passos, quase todos automáticos.</h2>
     </div>
-    <div class="steps">
-      <div class="step"><span class="n">Degrau 1</span><b>No vermelho</b><span>Patrimônio líquido negativo. O plano nasce do mapa de todas as dívidas.</span></div>
-      <div class="step"><span class="n">Degrau 2</span><b>Linha do zero</b><span>A dívida cara está paga. O saldo líquido encosta no zero.</span></div>
-      <div class="step"><span class="n">Degrau 3</span><b>Colchão</b><span>Reserva de três meses de despesa. O imprevisto não vira dívida.</span></div>
-      <div class="step"><span class="n">Degrau 4</span><b>Primeiro ativo</b><span>R$ 10 mil investidos, com disciplina automática no dia do salário.</span></div>
-      <div class="step"><span class="n">Degrau 5</span><b>Renda que paga uma conta</b><span>O rendimento cobre uma conta fixa, como a de luz ou internet.</span></div>
-      <div class="step"><span class="n">Degrau 6</span><b>Patrimônio que sustenta</b><span>Seis meses de vida sem renda. A pessoa escolhe quando e como trabalhar.</span></div>
+    <div class="who">
+      <div><span class="role">Passo 1</span><h3>Mapear</h3><p>O agente reúne todas as dívidas pelo Open Finance e ordena pelo custo de cada uma.</p></div>
+      <div><span class="role">Passo 2</span><h3>Renegociar</h3><p>Agentes da MiXCo negociam com os credores. O credor aceita porque recebe mais do que receberia por cobrança.</p></div>
+      <div><span class="role">Passo 3</span><h3>Trocar o crédito</h3><p>O saldo renegociado passa para um crédito de juros menores, como de 9% para 3% ao mês.</p></div>
+      <div><span class="role">Passo 4</span><h3>Automatizar</h3><p>No dia do salário, o Pix Automático separa uma reserva, paga a dívida e depois começa a investir.</p></div>
     </div>
+    <div class="two">
+      <div><span class="label">Exemplo de plano</span>
+<pre><span class="c"># plano · Maria, técnica de enfermagem</span>
+dívida      R$ 9.000 em 4 credores · 9% ao mês
+passo 1     renegociar: alvo <span class="g">−35%</span> sobre o valor de face
+passo 2     portar o saldo para <span class="g">3% ao mês</span>
+passo 3     reserva de R$ 1.050 antes de amortizar
+passo 4     <span class="g">92%</span> da sobra vai por Pix Automático
+cobrança    20% dos juros que você deixou de pagar
+previsão    saída do vermelho no <span class="g">mês 27</span></pre></div>
+      <div><span class="label">Por que o credor aceita</span>
+<pre><span class="c"># dívida antiga vale pouco para quem cobra</span>
+credor recupera por cobrança  <span class="r">R$ 1.200</span>
+Maria consegue pagar à vista  <span class="g">R$ 5.850</span>
+acordo no meio do caminho     R$ 3.525
+
+<span class="c"># os dois lados ganham</span>
+credor recebe 3.525 &gt; 1.200
+Maria  paga   3.525 &lt; 5.850</pre></div>
+    </div>
+    <p class="note" style="margin-top:12px">Valores ilustrativos. O desconto de 35% é um alvo, e o simulador abaixo permite testar outros.</p>
   </section>
 
   <section id="simulador">
     <div class="sec-head">
       <span class="label">Simulador ao vivo</span>
       <h2>Veja uma saída do vermelho, mês a mês.</h2>
-      <p>O simulador gera 2.000 vidas por 10 anos. Cada uma tem renda que oscila e imprevistos que viram gasto. As duas linhas usam a mesma sorte, uma sem plano e outra com a MiXCo. Mude as premissas e veja quando o saldo cruza o zero.</p>
+      <p>O simulador gera 2.000 vidas por 10 anos, com renda que oscila e imprevistos. As duas linhas usam a mesma sorte: uma sem plano e outra com a MiXCo. Mude as premissas e veja quando o saldo cruza o zero.</p>
     </div>
     <div class="lab">
       <div class="ctrl">
@@ -225,72 +255,18 @@ footer p+p{margin-top:8px}
         <div class="field"><label for="sobra">Sobra depois das despesas <output id="sobraO"></output></label><input id="sobra" type="range" min="2" max="35" step="1" value="15"></div>
         <div class="field"><label for="debt">Dívida cara <output id="debtO"></output></label><input id="debt" type="range" min="1000" max="40000" step="500" value="9000"></div>
         <div class="field"><label for="r">Juros da dívida atual, ao mês <output id="rO"></output></label><input id="r" type="range" min="2" max="15" step="0.5" value="9"></div>
-        <div class="field"><label for="hair">Desconto obtido na renegociação <output id="hairO"></output></label><input id="hair" type="range" min="0" max="70" step="5" value="35"></div>
-        <div class="field"><label for="r2">Juros depois da portabilidade, ao mês <output id="r2O"></output></label><input id="r2" type="range" min="1" max="8" step="0.25" value="3"></div>
-        <div class="field"><label for="ps">Chance de imprevisto por mês <output id="psO"></output></label><input id="ps" type="range" min="0" max="15" step="1" value="5"></div>
-        <div class="field"><label for="vol">Oscilação da renda <output id="volO"></output></label><input id="vol" type="range" min="0" max="20" step="1" value="6"></div>
-        <div class="field"><label for="fee">Cobrança sobre os juros evitados <output id="feeO"></output></label><input id="fee" type="range" min="0" max="40" step="5" value="20"></div>
+        <div class="field"><label for="hair">Desconto na renegociação <output id="hairO"></output></label><input id="hair" type="range" min="0" max="70" step="5" value="35"></div>
+        <div class="field"><label for="r2">Juros depois da troca, ao mês <output id="r2O"></output></label><input id="r2" type="range" min="1" max="8" step="0.25" value="3"></div>
         <button class="btn" id="rerun" type="button">Sortear novas vidas</button>
       </div>
       <div class="result">
-        <div class="label">Patrimônio líquido ao longo de 10 anos · faixa de 10% a 90% e mediana</div>
+        <div class="label">Patrimônio líquido em 10 anos · faixa de 10% a 90% e mediana</div>
         <canvas id="cv" role="img" aria-label="Gráfico do patrimônio líquido com e sem plano"></canvas>
-        <div class="legend"><span><i style="background:var(--muted);opacity:.6"></i>Sem plano</span><span><i style="background:var(--green)"></i>Com a MiXCo</span><span><i style="background:var(--red-soft);border:1px solid var(--red)"></i>Região vermelha, abaixo de zero</span></div>
+        <div class="legend"><span><i style="background:var(--muted);opacity:.6"></i>Sem plano</span><span><i style="background:var(--green)"></i>Com a MiXCo</span><span><i style="background:var(--red-soft);border:1px solid var(--red)"></i>Abaixo de zero</span></div>
         <div class="stats" id="stats" aria-live="polite"></div>
         <div id="cmp"></div>
-        <p class="note">Valores em reais correntes, sem inflação. A cobrança da MiXCo está incluída no cenário com plano. Resultados dependem das premissas ao lado.</p>
+        <p class="note">Fixos no modelo: imprevisto com chance de 5% ao mês, oscilação de renda de 6% e cobrança da MiXCo de 20% dos juros evitados, já descontada no cenário com plano. Valores em reais correntes.</p>
       </div>
-    </div>
-  </section>
-
-  <section id="tecnologia">
-    <div class="sec-head">
-      <span class="label">Como funciona por dentro</span>
-      <h2>Cinco peças tiram a pessoa do vermelho e a mantêm fora.</h2>
-      <p>Cada peça resolve uma parte da armadilha: o que se deve, quanto custa, o que o credor aceita, onde o dinheiro vai e quanto falta para a próxima etapa.</p>
-    </div>
-    <div class="stack">
-      <div class="layer"><span class="n">1</span><div><h3>Mapa da dívida</h3><p>Open Finance e bureaus reúnem todas as dívidas, com custo efetivo, prazo e situação. O agente ordena por quanto cada uma custa por mês.</p></div><div class="det"><b>entrada:</b> saldo, juros, atraso, garantias<br><b>saída:</b> custo mensal por dívida e teto legal aplicável</div></div>
-      <div class="layer"><span class="n">2</span><div><h3>Agente negociador</h3><p>Agentes da MiXCo negociam com agentes dos credores. Dívida antiga vale pouco para o credor, e uma oferta à vista que supera o que ele recuperaria por cobrança fecha acordo.</p></div><div class="det"><b>acordo:</b> x* = (R + V) / 2<br>R = recuperação esperada do credor<br>V = o que a pessoa consegue pagar</div></div>
-      <div class="layer"><span class="n">3</span><div><h3>Crédito de saída</h3><p>O saldo renegociado migra para crédito de custo menor, financiado por fundo de recebíveis. O preço depende do Índice de Capacidade de Saída, calculado com o mesmo motor do simulador desta página.</p></div><div class="det"><b>de:</b> 9% ao mês · <b>para:</b> 3% ao mês<br><b>funding:</b> FIDC de crédito de saída</div></div>
-      <div class="layer"><span class="n">4</span><div><h3>Esteira automática</h3><p>No dia do salário, o Pix Automático move o dinheiro por uma ordem fixa: reserva inicial, dívida, colchão e primeiro ativo. A pessoa pode pausar a qualquer momento.</p></div><div class="det"><b>ordem:</b> reserva → dívida → colchão → ativo<br><b>padrão:</b> 92% da sobra vai para o plano</div></div>
-      <div class="layer"><span class="n">5</span><div><h3>Incentivo alinhado</h3><p>A MiXCo cobra uma parte dos juros que a pessoa deixou de pagar, e nada quando não há economia. A empresa só ganha quando o cliente sai do vermelho.</p></div><div class="det"><b>cobrança</b> = 20% × (juros sem plano − juros com plano)<br><b>vedado:</b> vender crédito mais caro</div></div>
-    </div>
-    <div class="two">
-      <div><span class="label">Exemplo de plano de saída</span>
-<pre><span class="c"># plano MXC · Maria, técnica de enfermagem</span>
-dívida      R$ 9.000 em 4 credores · 9,0% ao mês
-etapa 1     renegociar: alvo <span class="g">−35%</span> sobre o valor de face
-etapa 2     portar o saldo para <span class="g">3,0% ao mês</span>
-etapa 3     reserva de R$ 1.050 antes de amortizar
-etapa 4     <span class="g">92%</span> da sobra vai por Pix Automático
-cobrança    20% dos juros que você deixou de pagar
-previsão    saída do vermelho no <span class="g">mês 27</span> (mediana)</pre></div>
-      <div><span class="label">Por que o credor aceita</span>
-<pre><span class="c"># a divida antiga vale pouco para quem cobra</span>
-recuperação esperada R   =  <span class="r">R$ 1.200</span>
-capacidade de pagar V    =  <span class="g">R$ 5.850</span>
-acordo à vista x*        =  (R + V) / 2  =  R$ 3.525
-
-<span class="c"># os dois lados ganham em relação a não acordar</span>
-credor   recebe 3.525 &gt; 1.200
-pessoa   paga   3.525 &lt; 5.850</pre></div>
-    </div>
-    <p class="note" style="margin-top:12px">Os valores de recuperação, desconto e juros são hipóteses do autor para ilustrar a lógica. O desconto de 35% é um alvo, e o simulador permite testar outros.</p>
-  </section>
-
-  <section id="mudou">
-    <div class="sec-head">
-      <span class="label">O que mudou entre 2026 e 2035</span>
-      <h2>O que faltava era uma negociação barata, uma esteira automática e crédito de saída.</h2>
-      <p>Os marcos marcados como “base real” já existem em 2026. Os demais são a projeção em que o case se apoia.</p>
-    </div>
-    <div class="tl">
-      <div class="tl-item key"><div class="yr">2026</div><div><h3>A MiXCo Wealth existe e tem uma missão <span class="tag">base real</span></h3><p>Tirar as pessoas da renda endividada e ajudá-las a acumular patrimônio. As peças já existiam em separado: a Lei do Superendividamento (2021), o Desenrola (2023), o teto de juros do rotativo (2024), o Open Finance e o Pix Automático.</p></div></div>
-      <div class="tl-item"><div class="yr">2028</div><div><h3>Agentes passam a negociar entre si</h3><p>Bancos e fintechs abrem canais para agentes negociarem dívidas dentro de limites de risco. A renegociação deixa de ser uma fila de atendimento e vira um protocolo.</p></div></div>
-      <div class="tl-item"><div class="yr">2030</div><div><h3>Lançamento do Plano de Saída</h3><p>A MiXCo junta o mapa da dívida, a negociação e a esteira automática em um único plano. A primeira turma tem 8 mil pessoas e sai do vermelho em um tempo mediano de 30 meses.</p></div></div>
-      <div class="tl-item"><div class="yr">2032</div><div><h3>Primeiro fundo de crédito de saída</h3><p>Investidores financiam o crédito de custo menor. O preço cai porque a MiXCo prevê quem sai do vermelho com um modelo treinado nas turmas anteriores.</p></div></div>
-      <div class="tl-item key"><div class="yr">2035</div><div><h3>1,8 milhão de pessoas e R$ 1,5 bilhão de receita</h3><p>Empregadores oferecem o plano como benefício. O número de pessoas que chegam ao primeiro ativo supera o de quem sai do vermelho sem ajuda.</p></div></div>
     </div>
   </section>
 
@@ -300,36 +276,30 @@ pessoa   paga   3.525 &lt; 5.850</pre></div>
       <h2>Quatro lados pagam, e todos ganham quando a pessoa sai do vermelho.</h2>
     </div>
     <div class="who">
-      <div><span class="role">Pessoas</span><h3>Pagam uma parte da economia</h3><p>20% dos juros que deixaram de pagar. Se não há economia, não há cobrança.</p></div>
-      <div><span class="role">Empregadores</span><h3>Oferecem como benefício</h3><p>Funcionário endurecido por dívida falta mais, rende menos e sai mais. O benefício custa pouco por pessoa.</p></div>
-      <div><span class="role">Credores</span><h3>Pagam pela recuperação</h3><p>Recebem mais do que pela cobrança tradicional e pagam uma comissão sobre o valor recuperado.</p></div>
-      <div><span class="role">Investidores</span><h3>Financiam o crédito de saída</h3><p>Compram recebíveis de pessoas que a MiXCo acompanha mês a mês e recebem o retorno do spread.</p></div>
+      <div><span class="role">Pessoas</span><h3>Uma parte da economia</h3><p>20% dos juros que deixaram de pagar. Sem economia, sem cobrança.</p></div>
+      <div><span class="role">Empregadores</span><h3>Benefício por pessoa</h3><p>Dívida faz faltar, render menos e sair. O benefício custa pouco por pessoa.</p></div>
+      <div><span class="role">Credores</span><h3>Comissão sobre o recuperado</h3><p>Recebem mais do que pela cobrança tradicional.</p></div>
+      <div><span class="role">Investidores</span><h3>Crédito de saída</h3><p>Financiam o crédito mais barato e recebem o spread.</p></div>
     </div>
     <div class="lab">
       <div class="ctrl">
         <h3>Economia da MiXCo</h3>
         <div class="field"><label for="pes">Pessoas atendidas <output id="pesO"></output></label><input id="pes" type="range" min="100" max="4000" step="50" value="1800"></div>
         <div class="field"><label for="eco">Juros evitados por pessoa ao ano <output id="ecoO"></output></label><input id="eco" type="range" min="500" max="6000" step="100" value="2400"></div>
-        <div class="field"><label for="fee2">Cobrança sobre juros evitados <output id="fee2O"></output></label><input id="fee2" type="range" min="5" max="40" step="1" value="20"></div>
         <div class="field"><label for="col">Pessoas cobertas por empregadores <output id="colO"></output></label><input id="col" type="range" min="0" max="3000" step="50" value="1200"></div>
         <div class="field"><label for="ben">Benefício por pessoa ao mês <output id="benO"></output></label><input id="ben" type="range" min="5" max="40" step="1" value="15"></div>
-        <div class="field"><label for="db">Dívida média atendida <output id="dbO"></output></label><input id="db" type="range" min="3000" max="20000" step="500" value="9000"></div>
-        <div class="field"><label for="hr">Desconto médio obtido <output id="hrO"></output></label><input id="hr" type="range" min="10" max="60" step="5" value="35"></div>
-        <div class="field"><label for="adv">Adultos endividados no Brasil <output id="advO"></output></label><input id="adv" type="range" min="40" max="100" step="5" value="75"></div>
       </div>
       <div class="out" id="biz" aria-live="polite"></div>
     </div>
-    <p class="note" style="margin-top:12px">Premissas ilustrativas do autor. Comissão de recuperação de 6% sobre o valor pago em 3 anos, 60% do saldo portado para crédito de saída a 4% de spread líquido, margem EBITDA de 25%. A validação exigiria dados da MiXCo, de credores e do Banco Central.</p>
+    <p class="note" style="margin-top:12px">Premissas ilustrativas: dívida média de R$ 9.000, desconto de 35%, cobrança de 20%, comissão de 6% sobre o valor recuperado em 3 anos, 60% do saldo portado a 4% de spread, margem EBITDA de 25% e 75 milhões de adultos endividados. A validação exigiria dados da MiXCo, de credores e do Banco Central.</p>
   </section>
 
   <section id="riscos">
-    <div class="sec-head"><span class="label">O que pode dar errado</span><h2>Os riscos fazem parte do desenho.</h2></div>
+    <div class="sec-head"><span class="label">O que pode dar errado</span><h2>Três riscos que fazem parte do desenho.</h2></div>
     <div class="risks">
-      <div class="risk"><b>Conflito de interesse</b><p>Uma empresa de dívida pode lucrar com a dívida. Por isso a cobrança é sobre juros evitados, e vender crédito mais caro é vedado por contrato e por auditoria.</p></div>
-      <div class="risk"><b>Superendividamento</b><p>Um crédito de saída mal desenhado poderia piorar a situação. Cada oferta passa pelo Índice de Capacidade de Saída, e a Lei do Superendividamento define os limites.</p></div>
-      <div class="risk"><b>Autonomia da pessoa</b><p>A esteira é automática, mas a pessoa pode pausar, mudar a ordem ou sair do plano sem custo. A decisão final é sempre dela.</p></div>
-      <div class="risk"><b>Credores que não aceitam</b><p>Nem todo credor negocia. O plano mostra as alternativas e o custo de cada uma, e o simulador deixa claro o que muda sem o desconto.</p></div>
-      <div class="risk"><b>Privacidade</b><p>Dados de dívida são sensíveis. O acesso é por consentimento, em conformidade com a LGPD, e os modelos usam apenas informações necessárias ao plano.</p></div>
+      <div class="risk"><b>Conflito de interesse</b><p>Uma empresa de dívida poderia lucrar com a dívida. Por isso a cobrança é sobre juros evitados, e vender crédito mais caro é vedado.</p></div>
+      <div class="risk"><b>Crédito que piora a situação</b><p>Cada oferta passa por uma checagem de capacidade de pagamento e respeita a Lei do Superendividamento.</p></div>
+      <div class="risk"><b>Autonomia e privacidade</b><p>A pessoa pode pausar ou sair do plano sem custo. Os dados são usados só com consentimento, conforme a LGPD.</p></div>
     </div>
   </section>
 
@@ -337,16 +307,16 @@ pessoa   paga   3.525 &lt; 5.850</pre></div>
     <div class="ia">
       <div class="sec-head" style="margin:0"><span class="label">Uso de IA neste case</span><h2>Como a IA entrou na construção.</h2></div>
       <ol>
-        <li><div><b>Ponto de partida</b><span>A missão da MiXCo Wealth, tirar as pessoas da renda endividada e levá-las ao patrimônio, veio do autor. A IA ajudou a transformar essa missão em uma tese de 2035 com público, problema e mecanismo claros.</span></div></li>
-        <li><div><b>Modelo da armadilha da dívida</b><span>O simulador foi escrito com Claude: renda que oscila, imprevistos, juros com teto legal e uma esteira que prioriza reserva, dívida e ativo. As duas linhas usam a mesma sorte e as mesmas regras, para a comparação ser justa.</span></div></li>
-        <li><div><b>Calibração e correção</b><span>A primeira versão favorecia um dos lados por causa do teto de juros e por uma oscilação de renda alta demais. A IA ajudou a achar e corrigir essas falhas antes de publicar.</span></div></li>
-        <li><div><b>Dentro da MiXCo de 2035</b><span>A IA lê extratos, negocia dívidas com agentes de credores, monta o plano e explica cada passo em linguagem simples.</span></div></li>
+        <li><div><b>Tese</b><span>A missão da MiXCo, tirar as pessoas da renda endividada e levá-las ao patrimônio, veio do autor. A IA ajudou a comparar ideias e a transformá-la em uma tese de 2035 com problema, mecanismo e modelo de negócio.</span></div></li>
+        <li><div><b>Simulador</b><span>O modelo foi escrito com Claude e testado em código antes de publicar. As duas linhas usam a mesma sorte e as mesmas regras, para a comparação ser justa.</span></div></li>
+        <li><div><b>Revisão</b><span>A primeira versão favorecia um dos cenários, por causa do teto de juros e de uma oscilação de renda alta demais. As duas falhas foram encontradas e corrigidas.</span></div></li>
+        <li><div><b>Na MiXCo de 2035</b><span>A IA lê extratos, negocia com agentes dos credores, monta o plano e explica cada passo em linguagem simples.</span></div></li>
       </ol>
     </div>
   </section>
 
   <footer>
-    <p>Case desenvolvido para a Norte Ventures a partir da missão da MiXCo Wealth. Números de 2035, personagem e resultados são fictícios. Os dados citados como reais são aproximados e devem ser conferidos nas fontes oficiais.</p>
+    <p>Case desenvolvido para a Norte Ventures a partir da missão da MiXCo Wealth. Resultados, personagem e números de 2035 são fictícios. Os dados citados como reais são aproximados e devem ser conferidos nas fontes oficiais.</p>
     <p>Referências: Lei 14.181/2021 (superendividamento), Lei 14.690/2023 (teto de juros do rotativo), pesquisa de endividamento da CNC (PEIC) e Banco Central (Open Finance e Pix Automático).</p>
   </footer>
 </div>
@@ -401,11 +371,11 @@ pessoa   paga   3.525 &lt; 5.850</pre></div>
 
   var seed=7,last=null;
   function params(){return{inc:+$('inc').value,sobra:+$('sobra').value/100,debt:+$('debt').value,r:+$('r').value/100,hair:+$('hair').value/100,r2:+$('r2').value/100,
-    ps:+$('ps').value/100,vol:+$('vol').value/100,fee:+$('fee').value/100,payS:.5,saveS:.3,auto:.92,reserve:.3,shock:.3,rt:.008}}
+    ps:.05,vol:.06,fee:.2,payS:.5,saveS:.3,auto:.92,reserve:.3,shock:.3,rt:.008}}
   function labels(){
     $('incO').textContent=brl.format(+$('inc').value);$('sobraO').textContent=$('sobra').value+'% da renda';$('debtO').textContent=brl.format(+$('debt').value);
     $('rO').textContent=(+$('r').value).toLocaleString('pt-BR')+'%';$('hairO').textContent=$('hair').value+'%';$('r2O').textContent=(+$('r2').value).toLocaleString('pt-BR')+'%';
-    $('psO').textContent=$('ps').value+'%';$('volO').textContent=$('vol').value+'%';$('feeO').textContent=$('fee').value+'%';
+    
   }
   function color(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()||'#888'}
 
@@ -445,7 +415,7 @@ pessoa   paga   3.525 &lt; 5.850</pre></div>
       cr('Em 10 anos · mediana',money(s120[1]),money(m120[1]),cls(s120[1]),cls(m120[1]))+
       cr('Em 10 anos · melhor caso (90%)',money(s120[2]),money(m120[2]),cls(s120[2]),cls(m120[2]));
   }
-  ['inc','sobra','debt','r','hair','r2','ps','vol','fee'].forEach(function(id){$(id).addEventListener('input',render)});
+  ['inc','sobra','debt','r','hair','r2'].forEach(function(id){$(id).addEventListener('input',render)});
   $('rerun').addEventListener('click',function(){seed=Math.floor(Math.random()*1e9);render()});
   window.addEventListener('resize',function(){if(last)draw(last)});
   if(window.matchMedia){var mq=window.matchMedia('(prefers-color-scheme: dark)');if(mq.addEventListener)mq.addEventListener('change',function(){if(last)draw(last)})}
@@ -466,21 +436,20 @@ pessoa   paga   3.525 &lt; 5.850</pre></div>
 
   /* economia do negócio */
   function biz(){
-    var pes=+$('pes').value*1000,eco=+$('eco').value,fee=+$('fee2').value/100,col=+$('col').value*1000,ben=+$('ben').value,db=+$('db').value,hr=+$('hr').value/100,adv=+$('adv').value*1e6;
-    $('pesO').textContent=num.format(pes/1000)+' mil';$('ecoO').textContent=brl.format(eco);$('fee2O').textContent=(fee*100)+'%';$('colO').textContent=num.format(col/1000)+' mil';
-    $('benO').textContent=brl.format(ben);$('dbO').textContent=brl.format(db);$('hrO').textContent=(hr*100)+'%';$('advO').textContent=num.format(adv/1e6)+' mi';
+    var pes=+$('pes').value*1000,eco=+$('eco').value,col=+$('col').value*1000,ben=+$('ben').value,fee=.2,db=9000,hr=.35,adv=75e6;
+    $('pesO').textContent=num.format(pes/1000)+' mil';$('ecoO').textContent=brl.format(eco);$('colO').textContent=num.format(col/1000)+' mil';$('benO').textContent=brl.format(ben);
     var rPes=pes*eco*fee,rEmp=Math.min(col,pes)*ben*12,rec=pes*db*(1-hr)/3,rRec=rec*0.06,cart=pes*db*(1-hr)*0.6,rCred=cart*0.04,tot=rPes+rEmp+rRec+rCred;
     $('biz').innerHTML=
       r('Pessoas · cobrança sobre juros evitados',money(rPes))+
       r('Empregadores · benefício',money(rEmp))+
-      r('Credores · comissão (recuperado: '+mny(rec)+'/ano)',money(rRec))+
-      r('Crédito de saída · spread (carteira: '+mny(cart)+')',money(rCred))+
+      r('Credores · comissão',money(rRec))+
+      r('Crédito de saída · spread',money(rCred))+
       r('Receita por pessoa ao ano',brl.format(tot/pes))+
       r('EBITDA (margem de 25%)',money(tot*.25))+
-      r('Pool de receita do mercado brasileiro',money(adv*(tot/pes))+'/ano')+
+      r('Receita se atendesse os 75 mi de endividados',money(adv*(tot/pes))+'/ano')+
       '<div class="row total"><span>Receita total</span><b>'+mny(tot)+'</b></div>';
   }
-  ['pes','eco','fee2','col','ben','db','hr','adv'].forEach(function(id){$(id).addEventListener('input',biz)});
+  ['pes','eco','col','ben'].forEach(function(id){$(id).addEventListener('input',biz)});
   biz();render();
 })();
 </script>
