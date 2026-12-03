@@ -2,157 +2,162 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-/* Direção: fintech amigável e confiante. Cobalto é a marca e o patrimônio; amarelo-sol é o amanhecer (o momento de sair do negativo);
-   coral suave é a dívida. Nada de vermelho contra verde. A linha do zero continua sendo o eixo do gráfico. */
+/* Direção: private bank acessível. Meia-noite e ouro champanhe, serifa leve nos títulos, linhas finas no lugar de cartões.
+   Hero, simulador e calculadora são painéis escuros (instrumentos) sobre uma página clara. A dívida é ferrugem, nunca vermelho vivo. */
 :root{
-  --bg:#F3F5FB; --surface:#FFFFFF; --ink:#0B1230; --muted:#59627F; --line:#DCE1F0; --soft:#E9EDF9;
-  --brand:#2335E8; --brand-soft:#DFE4FF; --on-brand:#FFFFFF; --hero:#2335E8;
-  --sun:#FFD23F; --on-sun:#1A1400;
-  --debt:#D5401F; --debt-soft:#FFE6DF;
-  --code:#0B1230; --code-ink:#E8ECFF; --code-muted:#8F9ACB;
-  --f-display:'Manrope','Helvetica Neue',Arial,sans-serif;
-  --f-body:'Figtree','Helvetica Neue',Arial,sans-serif;
-  --f-mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --bg:#F2F3F3; --surface:#FFFFFF; --ink:#0B1A2C; --muted:#5B6879; --line:#D9DDE1; --soft:#ECEEEF;
+  --gold:#8F6D2F; --gold-fill:#C9A25F; --rust:#A8452F;
+  --f-display:'Newsreader',Georgia,'Times New Roman',serif;
+  --f-body:'Hanken Grotesk','Helvetica Neue',Arial,sans-serif;
+  --f-mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#080C20; --surface:#111737; --ink:#EEF1FF; --muted:#9AA3C7; --line:#232B55; --soft:#171E45;
-  --brand:#8E9CFF; --brand-soft:#1E2760; --on-brand:#0B1230; --hero:#2335E8;
-  --debt:#FF8570; --debt-soft:#3A1D1B; color-scheme:dark}}
+  --bg:#07101C; --surface:#0D1A2C; --ink:#ECE8DF; --muted:#97A3B4; --line:#1C2D44; --soft:#0F1F33;
+  --gold:#D4B06C; --gold-fill:#D4B06C; --rust:#E58A72; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#080C20; --surface:#111737; --ink:#EEF1FF; --muted:#9AA3C7; --line:#232B55; --soft:#171E45;
-  --brand:#8E9CFF; --brand-soft:#1E2760; --on-brand:#0B1230; --hero:#2335E8;
-  --debt:#FF8570; --debt-soft:#3A1D1B; color-scheme:dark}
+  --bg:#07101C; --surface:#0D1A2C; --ink:#ECE8DF; --muted:#97A3B4; --line:#1C2D44; --soft:#0F1F33;
+  --gold:#D4B06C; --gold-fill:#D4B06C; --rust:#E58A72; color-scheme:dark}
+/* escopo escuro: hero, simulador, calculadora e bloco de IA */
+.night{--bg:#0A1727;--surface:#0E2036;--ink:#ECE8DF;--muted:#9FAABB;--line:#223652;--soft:#12263E;
+  --brand:#D4B06C;--brand-soft:rgba(212,176,108,.10);--debt:#E58A72;--debt-soft:rgba(229,138,114,.12);--on-brand:#0A1727;
+  --gold:#D4B06C;--rust:#E58A72;color:var(--ink);color-scheme:dark}
 
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--f-body);padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1100px;margin:0 auto}
-h1,h2,h3{font-family:var(--f-display);line-height:1.08;margin:0;text-wrap:balance}
-h2{font-size:clamp(1.8rem,4.2vw,2.7rem);font-weight:800;letter-spacing:-.035em}
-h3{font-size:1.12rem;font-weight:700;letter-spacing:-.015em}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--f-body);padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px));font-variant-numeric:lining-nums}
+.wrap{max-width:1120px;margin:0 auto}
+h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance}
+h2{font-size:clamp(2rem,4.6vw,3.3rem);font-weight:400;letter-spacing:-.025em;line-height:1.04}
+h3{font-size:1.35rem;font-weight:500;letter-spacing:-.01em;line-height:1.15}
+h2 em,h3 em{font-style:italic;color:var(--gold)}
 p{margin:0}
-.label{display:inline-flex;align-items:center;gap:8px;font:600 .72rem/1.2 var(--f-body);letter-spacing:.1em;text-transform:uppercase;color:var(--brand)}
-.label::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--sun);display:inline-block;flex:none}
-.neg{color:var(--debt)}.pos{color:var(--brand)}
-:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+a{color:inherit}
+.label{display:inline-flex;align-items:center;gap:12px;font:600 .7rem/1.2 var(--f-body);letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.label::before{content:"";width:28px;height:1px;background:currentColor;flex:none}
+.neg{color:var(--rust)}.pos{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold-fill);outline-offset:3px}
 
-.top{display:flex;gap:16px;align-items:center;justify-content:space-between;padding-block:18px;flex-wrap:wrap}
-.brand-logo{font:800 1.4rem var(--f-display);letter-spacing:-.05em;display:flex;align-items:center;gap:8px}
-.brand-logo i{width:28px;height:28px;border-radius:9px;background:var(--brand);display:inline-grid;place-items:center;position:relative}
-.brand-logo i::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--sun)}
-.brand-logo small{font:600 .72rem var(--f-body);color:var(--muted);letter-spacing:.06em;margin-left:2px;padding:2px 8px;border:1px solid var(--line);border-radius:999px}
-.top nav{display:flex;gap:2px 18px;flex-wrap:wrap;font-size:.9rem;color:var(--muted);align-items:center}
-.top nav a{text-decoration:none;padding:4px 0}.top nav a:hover{color:var(--ink)}
-.top nav a.cta{background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:999px;font-weight:600}
+.top{display:flex;gap:16px;align-items:center;justify-content:space-between;padding-block:22px;flex-wrap:wrap}
+.brand-logo{display:flex;align-items:baseline;gap:12px}
+.wm{font:400 1.7rem/1 var(--f-display);letter-spacing:-.03em}
+.wm b{font-style:italic;font-weight:400;color:var(--gold)}
+.wl{font:600 .66rem var(--f-body);letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.top nav{display:flex;gap:4px 22px;flex-wrap:wrap;font:500 .74rem var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);align-items:center}
+.top nav a{text-decoration:none;padding:6px 0}.top nav a:hover{color:var(--ink)}
+.top nav a.cta{border:1px solid var(--ink);color:var(--ink);padding:9px 18px;border-radius:2px}
+.top nav a.cta:hover{background:var(--ink);color:var(--bg)}
 
 /* hero */
-.hero{position:relative;overflow:hidden;background:var(--hero);color:#fff;border-radius:28px;padding:clamp(24px,5vw,56px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:center;isolation:isolate}
-.hero::after{content:"";position:absolute;right:-90px;bottom:-190px;width:420px;height:420px;border-radius:50%;background:var(--sun);z-index:-1}
-@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.hero::after{width:260px;height:260px;right:-70px;bottom:-130px}}
-.dateline{font:600 .76rem var(--f-body);letter-spacing:.1em;text-transform:uppercase;color:#C9D1FF;margin-bottom:16px}
-.hero h1{font-size:clamp(2.5rem,6.4vw,4.8rem);font-weight:800;letter-spacing:-.05em;line-height:.98}
-.hero h1 em{font-style:normal;background:var(--sun);color:var(--on-sun);padding:0 .14em;border-radius:.14em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.lede{margin-top:22px;font-size:clamp(1.02rem,1.8vw,1.2rem);max-width:48ch;line-height:1.55;color:#E4E8FF}
+.hero{position:relative;overflow:hidden;background:radial-gradient(900px 420px at 88% -12%,rgba(212,176,108,.11),transparent 62%),#0A1727;border:1px solid #1A2D45;border-radius:10px;padding:clamp(28px,6vw,72px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+.dateline{font:600 .7rem var(--f-body);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:22px}
+.hero h1{font-size:clamp(2.8rem,6.8vw,5.6rem);font-weight:300;letter-spacing:-.035em;line-height:.98;color:var(--ink)}
+.hero h1 em{font-style:italic;font-weight:300;color:var(--gold)}
+.lede{margin-top:26px;font-size:clamp(1rem,1.6vw,1.12rem);max-width:46ch;line-height:1.65;color:#B9C3D0}
 
-.stmt{background:var(--surface);color:var(--ink);border-radius:20px;padding:22px;display:grid;gap:16px;min-width:0;box-shadow:0 24px 60px -24px rgba(5,10,80,.6)}
-.stmt-h{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
-.stmt-h b{font:800 1.02rem var(--f-display);letter-spacing:-.02em}
-.stmt-h span{font:500 .78rem var(--f-body);color:var(--muted)}
-.srow{display:grid;grid-template-columns:58px minmax(0,1fr) 92px;gap:10px;align-items:center}
-.srow .m{font:500 .76rem var(--f-body);color:var(--muted)}
-.srow .v{font:500 .84rem var(--f-mono);text-align:right;white-space:nowrap}
-.trk{position:relative;height:28px;border-radius:8px;background:linear-gradient(90deg,var(--debt-soft) 0 50%,var(--brand-soft) 50% 100%)}
-.trk::before{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;width:2px;background:var(--ink);transform:translateX(-1px);z-index:2;border-radius:2px}
-.trk .b{position:absolute;top:5px;height:18px;border-radius:5px}
+.stmt{background:rgba(255,255,255,.025);border:1px solid var(--line);border-radius:8px;padding:24px;display:grid;gap:18px;min-width:0;backdrop-filter:blur(4px)}
+.stmt-h{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.stmt-h b{font:400 1.15rem var(--f-display);letter-spacing:-.01em}
+.stmt-h span{font:500 .7rem var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.srow{display:grid;grid-template-columns:56px minmax(0,1fr) 96px;gap:12px;align-items:center}
+.srow .m{font:500 .72rem var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.srow .v{font:500 .86rem var(--f-mono);text-align:right;white-space:nowrap}
+.trk{position:relative;height:24px;background:linear-gradient(90deg,var(--debt-soft) 0 50%,var(--brand-soft) 50% 100%);border-radius:2px}
+.trk::before{content:"";position:absolute;left:50%;top:-5px;bottom:-5px;width:1px;background:var(--ink);opacity:.8;z-index:2}
+.trk .b{position:absolute;top:7px;height:10px;border-radius:1px}
 .trk .b.neg{background:var(--debt)}.trk .b.pos{background:var(--brand)}
-.trk .g{position:absolute;bottom:2px;height:3px;background:var(--muted);opacity:.8;border-radius:2px}
-.stmt-f{display:flex;gap:6px 16px;flex-wrap:wrap;font:500 .72rem var(--f-body);color:var(--muted)}
-.stmt-f i{display:inline-block;width:14px;height:8px;border-radius:3px;margin-right:6px;vertical-align:middle}
-.fiction{font-size:.8rem;color:var(--muted);margin-top:16px}
+.trk .g{position:absolute;bottom:0;height:2px;background:var(--muted);opacity:.9}
+.stmt-f{display:flex;gap:6px 18px;flex-wrap:wrap;font:500 .7rem var(--f-body);color:var(--muted);padding-top:12px;border-top:1px solid var(--line)}
+.stmt-f i{display:inline-block;width:14px;height:6px;margin-right:6px;vertical-align:middle}
+.fiction{font-size:.78rem;color:var(--muted);margin-top:18px}
 
-section{padding-block:clamp(44px,7vw,84px)}
-.sec-head{display:grid;gap:14px;margin-bottom:30px;max-width:64ch;justify-items:start}
+section{padding-block:clamp(56px,9vw,112px)}
+section+section{border-top:1px solid var(--line)}
+.sec-head{display:grid;gap:18px;margin-bottom:40px;max-width:60ch;justify-items:start}
 .sec-head p{color:var(--muted);font-size:1.05rem}
 
-.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.sum>div{background:var(--surface);border-radius:18px;padding:20px;display:grid;gap:8px;align-content:start;min-width:0;border:1px solid var(--line)}
-.sum p{font-size:.95rem}
-.sum>div:first-child{background:var(--sun);color:var(--on-sun);border-color:transparent}
-.sum>div:first-child .label{color:var(--on-sun)}.sum>div:first-child .label::before{background:var(--on-sun)}
+.sum{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
+@media(max-width:1000px){.sum{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}}
+@media(max-width:560px){.sum{grid-template-columns:minmax(0,1fr)}}
+.sum>div{padding:0 22px;border-left:1px solid var(--line);display:grid;gap:12px;align-content:start;min-width:0}
+.sum>div:first-child{padding-left:0;border-left:0}
+@media(max-width:1000px){.sum>div:nth-child(odd){padding-left:0;border-left:0}}
+@media(max-width:560px){.sum>div{padding:0;border-left:0}}
+.sum p{font-size:.96rem;color:var(--muted)}
 
-.problem{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:center}
+.problem{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
 @media(max-width:860px){.problem{grid-template-columns:minmax(0,1fr)}}
-.problem .txt{display:grid;gap:16px;justify-items:start}.problem .txt p{max-width:56ch;color:var(--muted)}
-.trap{background:var(--surface);border-radius:22px;padding:24px;display:grid;gap:12px;box-shadow:0 20px 50px -28px rgba(20,30,120,.45);border:1px solid var(--line)}
-.trap .eq{display:flex;justify-content:space-between;gap:12px;font:500 .95rem var(--f-mono);padding-bottom:10px;border-bottom:1px dashed var(--line)}
-.trap .big{font:800 clamp(1.6rem,4vw,2.2rem)/1.05 var(--f-display);letter-spacing:-.04em;margin-top:4px}
-.trap small{color:var(--muted);font-size:.88rem}
+.problem .txt{display:grid;gap:20px;justify-items:start}.problem .txt p{max-width:54ch;color:var(--muted)}
+.trap{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:30px;display:grid;gap:14px}
+.trap .eq{display:flex;justify-content:space-between;gap:12px;font:500 .95rem var(--f-mono);padding-bottom:12px;border-bottom:1px solid var(--line)}
+.trap .big{font:300 clamp(1.8rem,4vw,2.6rem)/1.05 var(--f-display);letter-spacing:-.025em;margin-top:6px}
+.trap small{color:var(--muted);font-size:.9rem}
 
-.lab{background:var(--surface);border:1px solid var(--line);border-radius:24px;display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);overflow:hidden;box-shadow:0 20px 50px -34px rgba(20,30,120,.5)}
+.lab{border:1px solid #1A2D45;border-radius:10px;display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);overflow:hidden;background:var(--surface)}
 @media(max-width:860px){.lab{grid-template-columns:minmax(0,1fr)}}
-.ctrl{padding:22px;background:var(--soft);display:grid;gap:14px;align-content:start}
-.ctrl h3{margin-bottom:2px;font-size:1.2rem}
-.field{display:grid;gap:6px;font-size:.88rem}
-.field label{display:flex;justify-content:space-between;gap:8px;font-weight:500}
-.field output{font:500 .8rem var(--f-mono);color:var(--brand)}
-input[type=range]{width:100%;accent-color:var(--brand)}
-.btn{font:700 .92rem var(--f-display);padding:12px 18px;border-radius:999px;border:0;background:var(--brand);color:var(--on-brand);cursor:pointer}
-.btn:hover{filter:brightness(1.08)}
-.result{padding:22px;display:grid;gap:16px;min-width:0}
+.ctrl{padding:28px 24px;background:var(--soft);display:grid;gap:16px;align-content:start;border-right:1px solid var(--line)}
+@media(max-width:860px){.ctrl{border-right:0;border-bottom:1px solid var(--line)}}
+.ctrl h3{margin-bottom:4px;font-size:1.5rem;font-weight:400}
+.field{display:grid;gap:7px;font-size:.86rem}
+.field label{display:flex;justify-content:space-between;gap:8px;color:var(--muted)}
+.field output{font:500 .8rem var(--f-mono);color:var(--gold)}
+input[type=range]{width:100%;accent-color:#D4B06C}
+.btn{font:600 .74rem var(--f-body);letter-spacing:.16em;text-transform:uppercase;padding:13px 20px;border-radius:2px;border:0;background:var(--brand);color:var(--on-brand);cursor:pointer}
+.btn:hover{filter:brightness(1.1)}
+.result{padding:28px;display:grid;gap:20px;min-width:0}
 .result .label{color:var(--muted)}
 canvas{width:100%;height:340px;display:block}
-.legend{display:flex;gap:6px 16px;flex-wrap:wrap;font:500 .76rem var(--f-body);color:var(--muted)}
-.legend span{display:inline-flex;align-items:center;gap:6px}.legend i{width:14px;height:10px;border-radius:3px;display:inline-block}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
-.stat{padding:14px;background:var(--bg);border-radius:14px;min-width:0}
-.stat span{display:block;font:600 .68rem var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
-.stat b{font:800 1.55rem/1.1 var(--f-display);letter-spacing:-.04em}
-.stat small{display:block;font-size:.78rem;color:var(--muted);margin-top:2px}
-.cmp-row{display:grid;grid-template-columns:minmax(0,1fr) 1fr 1fr;gap:6px 12px;font-size:.9rem;align-items:baseline;padding:7px 0;border-bottom:1px solid var(--line)}
-.cmp-row.head{font:600 .68rem var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.cmp-row b{font:500 .9rem var(--f-mono)}
-.note{font-size:.82rem;color:var(--muted)}
+.legend{display:flex;gap:6px 18px;flex-wrap:wrap;font:500 .74rem var(--f-body);color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:8px}.legend i{width:16px;height:4px;display:inline-block}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:0 28px}
+.stat{padding:16px 0;border-top:1px solid var(--line);min-width:0}
+.stat span{display:block;font:600 .64rem var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.stat b{font:400 2rem/1.05 var(--f-display);letter-spacing:-.025em}
+.stat small{display:block;font-size:.78rem;color:var(--muted);margin-top:4px}
+.cmp-row{display:grid;grid-template-columns:minmax(0,1fr) 1fr 1fr;gap:6px 12px;font-size:.88rem;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--line)}
+.cmp-row.head{font:600 .64rem var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.cmp-row b{font:500 .88rem var(--f-mono)}
+.note{font-size:.8rem;color:var(--muted)}
 
-.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-bottom:30px}
-.who>div{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px;display:grid;gap:8px;align-content:start;min-width:0}
-.who .role{font:700 .7rem var(--f-body);letter-spacing:.1em;text-transform:uppercase;color:var(--brand);display:inline-flex;align-items:center;gap:8px}
-.who .role::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--sun)}
-.who p{color:var(--muted);font-size:.93rem}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:36px 32px;margin-bottom:44px}
+.who>div{border-top:1px solid var(--ink);padding-top:18px;display:grid;gap:10px;align-content:start;min-width:0}
+.who .role{font:600 .66rem var(--f-body);letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.who p{color:var(--muted);font-size:.95rem}
 
-pre{margin:0;background:var(--code);border-radius:18px;color:var(--code-ink);padding:20px 22px;font:400 .82rem/1.75 var(--f-mono);overflow-x:auto}
-pre .c{color:var(--code-muted)}pre .r{color:#FF9B88}pre .g{color:var(--sun)}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
-.two>div{min-width:0;display:grid;gap:10px;align-content:start}
+pre{margin:0;background:#0A1727;border:1px solid #1A2D45;border-radius:8px;color:#E4E0D6;padding:22px 24px;font:400 .82rem/1.8 var(--f-mono);overflow-x:auto}
+pre .c{color:#7F8DA2}pre .r{color:#E58A72}pre .g{color:#D4B06C}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.two>div{min-width:0;display:grid;gap:12px;align-content:start}
 
-.out{padding:22px;display:grid;gap:10px;align-content:start;min-width:0}
-.out .row{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding-bottom:10px;border-bottom:1px solid var(--line);font-size:.92rem}
-.out .row b{font:500 .95rem var(--f-mono);white-space:nowrap}
-.out .row.total{border-bottom:0;padding:14px;background:var(--sun);color:var(--on-sun);border-radius:14px;margin-top:4px}
-.out .row.total b{font:800 1.9rem/1 var(--f-display);letter-spacing:-.04em}
+.out{padding:28px;display:grid;gap:12px;align-content:start;min-width:0}
+.out .row{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding-bottom:12px;border-bottom:1px solid var(--line);font-size:.92rem;color:var(--muted)}
+.out .row b{font:500 .92rem var(--f-mono);white-space:nowrap;color:var(--ink)}
+.out .row.total{border-bottom:0;padding:18px 0 0;margin-top:6px;border-top:1px solid var(--gold);color:var(--ink);align-items:end}
+.out .row.total b{font:300 3rem/1 var(--f-display);letter-spacing:-.03em;color:var(--gold)}
 
-.risks{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
-.risk{padding:22px;background:var(--surface);border:1px solid var(--line);border-radius:18px;min-width:0}
-.risk b{display:block;margin-bottom:6px;font:800 1.08rem var(--f-display);letter-spacing:-.02em}
-.risk p{color:var(--muted);font-size:.93rem}
+.risks{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:36px 32px}
+.risk{border-top:1px solid var(--ink);padding-top:18px;min-width:0}
+.risk b{display:block;margin-bottom:8px;font:500 1.35rem var(--f-display);letter-spacing:-.01em}
+.risk p{color:var(--muted);font-size:.95rem}
 
-.ia{background:var(--ink);color:var(--bg);border-radius:28px;padding:clamp(24px,5vw,48px);display:grid;gap:24px}
-.ia h2{color:var(--bg)}.ia .label{color:var(--sun)}
-.ia ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;counter-reset:s}
-.ia li{counter-increment:s;display:grid;gap:8px;align-content:start}
-.ia li::before{content:counter(s);font:800 .9rem var(--f-display);width:30px;height:30px;border-radius:50%;background:var(--sun);color:var(--on-sun);display:grid;place-items:center}
-.ia li b{font:700 1.02rem var(--f-display)}.ia li span{opacity:.75;font-size:.92rem}
-footer{padding-block:36px 56px;color:var(--muted);font-size:.84rem;border-top:1px solid var(--line);margin-top:24px}
+.ia{border:1px solid #1A2D45;border-radius:10px;background:radial-gradient(700px 300px at 0% 110%,rgba(212,176,108,.14),transparent 60%),#0A1727;padding:clamp(28px,6vw,64px);display:grid;gap:36px}
+.ia .sec-head{margin:0}
+.ia ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;counter-reset:s}
+.ia li{counter-increment:s;display:grid;gap:10px;align-content:start;border-top:1px solid var(--line);padding-top:16px}
+.ia li::before{content:"0" counter(s);font:400 1.1rem var(--f-display);font-style:italic;color:var(--gold)}
+.ia li b{font:500 1.25rem var(--f-display)}.ia li span{color:#B3BDCA;font-size:.93rem}
+footer{padding-block:40px 64px;color:var(--muted);font-size:.84rem;border-top:1px solid var(--line)}
 footer p+p{margin-top:8px}
 </style>
 
 <div class="wrap">
   <header class="top">
-    <div class="brand-logo"><i></i>MiXCo Wealth<small>2035</small></div>
+    <div class="brand-logo"><span class="wm">Mi<b>X</b>Co</span><span class="wl">Wealth · 2035</span></div>
     <nav aria-label="Seções"><a href="#resumo">Resumo</a><a href="#como">Como funciona</a><a href="#negocio">Negócio</a><a href="#riscos">Riscos</a><a href="#ia">Uso de IA</a><a class="cta" href="#simulador">Rodar o simulador</a></nav>
   </header>
 
-  <article class="hero">
+  <article class="hero night">
     <div>
       <div class="dateline">São Paulo · 14 de maio de 2035</div>
       <h1>Sair do <em>vermelho</em> deixou de ser sorte.</h1>
@@ -167,7 +172,7 @@ footer p+p{margin-top:8px}
   <p class="fiction">Case de ficção para a Norte Ventures. O futuro, a personagem e os números de 2035 são inventados. O simulador é real e roda no navegador, com premissas visíveis.</p>
 
   <section id="resumo">
-    <div class="sec-head"><span class="label">O case em 30 segundos</span><h2>Uma conta simples que quase ninguém consegue resolver sozinho.</h2></div>
+    <div class="sec-head"><span class="label">O case em 30 segundos</span><h2>Uma conta simples que quase ninguém consegue <em>resolver sozinho</em>.</h2></div>
     <div class="sum">
       <div><span class="label">Problema</span><p>Para muita gente, os juros da dívida são maiores que a sobra do mês. Quem paga só o mínimo nunca sai do vermelho.</p></div>
       <div><span class="label">Solução</span><p>Um plano automático que renegocia a dívida, troca por um crédito mais barato e move o dinheiro no dia do salário.</p></div>
@@ -181,7 +186,7 @@ footer p+p{margin-top:8px}
     <div class="problem">
       <div class="txt">
         <span class="label">O problema</span>
-        <h2>A dívida cara é um imposto que só os mais pobres pagam.</h2>
+        <h2>A dívida cara é um <em>imposto</em> que só os mais pobres pagam.</h2>
         <p>Cerca de três em cada quatro famílias brasileiras tinham alguma dívida em 2024, segundo a pesquisa de endividamento da CNC. O problema, muitas vezes, não é gastar demais. É que os juros do rotativo e do cheque especial são maiores que a sobra do mês.</p>
         <p>A MiXCo Wealth existe para mudar essa conta: tirar as pessoas da renda endividada e ajudá-las a acumular patrimônio.</p>
       </div>
@@ -198,13 +203,13 @@ footer p+p{margin-top:8px}
   <section id="como">
     <div class="sec-head">
       <span class="label">Como funciona</span>
-      <h2>Quatro passos, quase todos automáticos.</h2>
+      <h2>Quatro passos, quase todos <em>automáticos</em>.</h2>
     </div>
     <div class="who">
-      <div><span class="role">Passo 1</span><h3>Mapear</h3><p>O agente reúne todas as dívidas pelo Open Finance e ordena pelo custo de cada uma.</p></div>
-      <div><span class="role">Passo 2</span><h3>Renegociar</h3><p>Agentes da MiXCo negociam com os credores. O credor aceita porque recebe mais do que receberia por cobrança.</p></div>
-      <div><span class="role">Passo 3</span><h3>Trocar o crédito</h3><p>O saldo renegociado passa para um crédito de juros menores, como de 9% para 3% ao mês.</p></div>
-      <div><span class="role">Passo 4</span><h3>Automatizar</h3><p>No dia do salário, o Pix Automático separa uma reserva, paga a dívida e depois começa a investir.</p></div>
+      <div><span class="role">01</span><h3>Mapear</h3><p>O agente reúne todas as dívidas pelo Open Finance e ordena pelo custo de cada uma.</p></div>
+      <div><span class="role">02</span><h3>Renegociar</h3><p>Agentes da MiXCo negociam com os credores. O credor aceita porque recebe mais do que receberia por cobrança.</p></div>
+      <div><span class="role">03</span><h3>Trocar o crédito</h3><p>O saldo renegociado passa para um crédito de juros menores, como de 9% para 3% ao mês.</p></div>
+      <div><span class="role">04</span><h3>Automatizar</h3><p>No dia do salário, o Pix Automático separa uma reserva, paga a dívida e depois começa a investir.</p></div>
     </div>
     <div class="two">
       <div><span class="label">Exemplo de plano</span>
@@ -232,10 +237,10 @@ Maria  paga   3.525 &lt; 5.850</pre></div>
   <section id="simulador">
     <div class="sec-head">
       <span class="label">Simulador ao vivo</span>
-      <h2>Veja uma saída do vermelho, mês a mês.</h2>
+      <h2>Veja uma saída do <em>vermelho</em>, mês a mês.</h2>
       <p>O simulador gera 2.000 vidas por 10 anos, com renda que oscila e imprevistos. As duas linhas usam a mesma sorte: uma sem plano e outra com a MiXCo. Mude as premissas e veja quando o saldo cruza o zero.</p>
     </div>
-    <div class="lab">
+    <div class="lab night">
       <div class="ctrl">
         <h3>Premissas</h3>
         <div class="field"><label for="inc">Renda mensal <output id="incO"></output></label><input id="inc" type="range" min="1500" max="12000" step="100" value="3500"></div>
@@ -260,7 +265,7 @@ Maria  paga   3.525 &lt; 5.850</pre></div>
   <section id="negocio">
     <div class="sec-head">
       <span class="label">Modelo de negócio</span>
-      <h2>Quatro lados pagam, e todos ganham quando a pessoa sai do vermelho.</h2>
+      <h2>Quatro lados pagam, e todos ganham quando a pessoa <em>sai do vermelho</em>.</h2>
     </div>
     <div class="who">
       <div><span class="role">Pessoas</span><h3>Uma parte da economia</h3><p>20% dos juros que deixaram de pagar. Sem economia, sem cobrança.</p></div>
@@ -268,7 +273,7 @@ Maria  paga   3.525 &lt; 5.850</pre></div>
       <div><span class="role">Credores</span><h3>Comissão sobre o recuperado</h3><p>Recebem mais do que pela cobrança tradicional.</p></div>
       <div><span class="role">Investidores</span><h3>Crédito de saída</h3><p>Financiam o crédito mais barato e recebem o spread.</p></div>
     </div>
-    <div class="lab">
+    <div class="lab night">
       <div class="ctrl">
         <h3>Economia da MiXCo</h3>
         <div class="field"><label for="pes">Pessoas atendidas <output id="pesO"></output></label><input id="pes" type="range" min="100" max="4000" step="50" value="1800"></div>
@@ -282,7 +287,7 @@ Maria  paga   3.525 &lt; 5.850</pre></div>
   </section>
 
   <section id="riscos">
-    <div class="sec-head"><span class="label">O que pode dar errado</span><h2>Três riscos que fazem parte do desenho.</h2></div>
+    <div class="sec-head"><span class="label">O que pode dar errado</span><h2>Três riscos que fazem parte do <em>desenho</em>.</h2></div>
     <div class="risks">
       <div class="risk"><b>Conflito de interesse</b><p>Uma empresa de dívida poderia lucrar com a dívida. Por isso a cobrança é sobre juros evitados, e vender crédito mais caro é vedado.</p></div>
       <div class="risk"><b>Crédito que piora a situação</b><p>Cada oferta passa por uma checagem de capacidade de pagamento e respeita a Lei do Superendividamento.</p></div>
@@ -291,7 +296,7 @@ Maria  paga   3.525 &lt; 5.850</pre></div>
   </section>
 
   <section id="ia">
-    <div class="ia">
+    <div class="ia night">
       <div class="sec-head" style="margin:0"><span class="label">Uso de IA neste case</span><h2>Como a IA entrou na construção.</h2></div>
       <ol>
         <li><div><b>Tese</b><span>A missão da MiXCo, tirar as pessoas da renda endividada e levá-las ao patrimônio, veio do autor. A IA ajudou a comparar ideias e a transformá-la em uma tese de 2035 com problema, mecanismo e modelo de negócio.</span></div></li>
@@ -364,7 +369,7 @@ Maria  paga   3.525 &lt; 5.850</pre></div>
     $('rO').textContent=(+$('r').value).toLocaleString('pt-BR')+'%';$('hairO').textContent=$('hair').value+'%';$('r2O').textContent=(+$('r2').value).toLocaleString('pt-BR')+'%';
     
   }
-  function color(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()||'#888'}
+  function color(n){return getComputedStyle($('cv')).getPropertyValue(n).trim()||'#888'}
 
   function draw(res){
     var cv=$('cv'),dpr=Math.min(window.devicePixelRatio||1,2),W=cv.clientWidth,H=340;
@@ -380,7 +385,7 @@ Maria  paga   3.525 &lt; 5.850</pre></div>
     for(var y=0;y<=10;y+=2){g.textAlign=y===0?'left':(y===10?'right':'center');g.fillText(y===0?'hoje':y+' anos',X(y*12),H-8);}
     function band(q,col,al){g.beginPath();for(var t=0;t<=T;t++)g[t?'lineTo':'moveTo'](X(t),Y(q[t][2]));for(var t=T;t>=0;t--)g.lineTo(X(t),Y(q[t][0]));g.closePath();g.fillStyle=col;g.globalAlpha=al;g.fill();g.globalAlpha=1}
     function med(q,col,w){g.beginPath();for(var t=0;t<=T;t++)g[t?'lineTo':'moveTo'](X(t),Y(q[t][1]));g.strokeStyle=col;g.lineWidth=w;g.stroke()}
-    band(res.qs,mut,.3);med(res.qs,mut,2);band(res.qm,green,.3);med(res.qm,green,3);
+    band(res.qs,mut,.28);med(res.qs,mut,1.8);band(res.qm,green,.22);med(res.qm,green,2.6);
     g.strokeStyle=ink;g.lineWidth=2;g.beginPath();g.moveTo(L,Y(0));g.lineTo(W-R,Y(0));g.stroke();
     g.fillStyle=ink;g.textAlign='left';g.font='500 11px "JetBrains Mono",monospace';g.fillText('ZERO',L+6,Y(0)-6);
   }
