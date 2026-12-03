@@ -93,7 +93,7 @@ Das 134 entradas, **100 artigos foram conferidos contra o Crossref** (título, p
 |---|---|
 | PL de novembro de 2026 (7,5% sobre títulos isentos) | Não localizado em portais oficiais (Câmara, Senado); consta só de imprensa |
 | Selic (13,75%) | Decisão editorial: tratada como episódio ilustrativo, sem atualização contínua; o livro é acadêmico |
-| Parâmetros de Basileia III (mínimos de 4,5%, 6%, 8% e colchão de 2,5%) | Sem texto oficial: o site do BIS está bloqueado e a busca no BCB não trouxe os percentuais da Resolução CMN 4.958/2021; seguem de conhecimento próprio |
+| ACP Contracíclico e Sistêmico (Basileia III) | Os mínimos de 8% (PR), 6% (Nível I) e 4,5% (Capital Principal) e o ACP Conservação de 2,5% foram confirmados em páginas do BCB (tradução inglesa da Resolução CMN 4.958/2021 e Resolução BCB 200/2022); os valores vigentes dos demais adicionais não foram verificados |
 | Fundos: exceções por veículo (FIP, FIDC, ETF) | Resumo baseado na Receita Federal e em fontes secundárias |
 | Regulamento do FGC e regras de captação de 2026 | Limites de R$ 250 mil e R$ 1 milhão em quatro anos confirmados em páginas do próprio FGC (sem alteração); a regra de 2026 sobre limite de captação (10 vezes o patrimônio líquido) consta só de coluna da B3 e não está no texto |
 | **Revisão por especialista humano** | Direito tributário (Cap. 20), regulação (Cap. 19) e matemática financeira (Caps. 4 a 6) |
