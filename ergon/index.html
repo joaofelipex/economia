@@ -1,0 +1,476 @@
+<title>Ergon</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Layout: matéria de 2035 → ideia (balanço invisível) → simulador ao vivo → arquitetura técnica → economia do negócio.
+   Identidade: instrumento científico. Ultravioleta para o risco, âmbar para o pagamento. */
+:root{
+  --bg:#EDEFF6; --surface:#FFFFFF; --ink:#0B1024; --muted:#55607E; --line:#D3D8E8; --soft:#E3E7F4;
+  --uv:#4B3FD6; --amber:#B86E00; --bad:#C23B4E; --good:#1D7F5A;
+  --hero-bg:#0A0F26; --hero-ink:#E9ECFA; --hero-muted:#9AA6CE; --hero-line:#26305C; --hero-uv:#9A8FFF; --hero-amber:#FFB547;
+  --f-display:'Unbounded','Arial Black',Arial,sans-serif;
+  --f-body:'IBM Plex Sans','Helvetica Neue',Arial,sans-serif;
+  --f-mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#070B1A; --surface:#0F1630; --ink:#E7EAF7; --muted:#8E9AC0; --line:#222C52; --soft:#131B3A;
+  --uv:#9A8FFF; --amber:#FFB547; --bad:#FF7A8A; --good:#4FD1A0; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#070B1A; --surface:#0F1630; --ink:#E7EAF7; --muted:#8E9AC0; --line:#222C52; --soft:#131B3A;
+  --uv:#9A8FFF; --amber:#FFB547; --bad:#FF7A8A; --good:#4FD1A0; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--f-body);padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1080px;margin:0 auto}
+h1,h2,h3{font-family:var(--f-display);line-height:1.12;margin:0;text-wrap:balance}
+h2{font-size:clamp(1.45rem,3.6vw,2.15rem);font-weight:700;letter-spacing:-.03em}
+h3{font-size:1.02rem;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+.label{font:500 .72rem/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+
+.top{display:flex;gap:16px;align-items:center;justify-content:space-between;padding-block:18px;flex-wrap:wrap}
+.brand{font:800 1.3rem var(--f-display);letter-spacing:-.04em;display:flex;align-items:center;gap:10px}
+.brand i{width:14px;height:14px;border:3px solid var(--uv);border-radius:50%;display:inline-block;position:relative}
+.brand i::after{content:"";position:absolute;inset:2px;background:var(--amber);border-radius:50%}
+nav{display:flex;gap:4px 16px;flex-wrap:wrap;font-size:.86rem;color:var(--muted)}
+nav a{text-decoration:none;padding:4px 0}
+nav a:hover{color:var(--ink)}
+
+.hero{background:var(--hero-bg);color:var(--hero-ink);border-radius:20px;padding:clamp(22px,5vw,56px);display:grid;gap:28px;overflow:hidden}
+.dateline{font:500 .76rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--hero-amber)}
+.hero h1{font-size:clamp(1.9rem,5.4vw,3.7rem);font-weight:800;letter-spacing:-.045em;max-width:20ch}
+.hero .lede{font-size:clamp(1rem,1.9vw,1.2rem);max-width:62ch;color:#C9D1EE;line-height:1.55}
+.tickerlab{font:500 .7rem var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--hero-muted);margin-bottom:8px}
+.ticker{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--hero-line);border:1px solid var(--hero-line);border-radius:10px;overflow:hidden}
+.tick{background:var(--hero-bg);padding:10px 12px;font:500 .78rem var(--f-mono);display:grid;gap:2px;min-width:0}
+.tick span{color:var(--hero-muted);font-size:.7rem;overflow-wrap:anywhere}
+.tick b{font-weight:500;font-size:.95rem}
+.tick .dn{color:#FF8B9A}.tick .up{color:#5FD8A6}
+
+section{padding-block:clamp(40px,7vw,84px)}
+.sec-head{display:grid;gap:12px;margin-bottom:28px;max-width:66ch}
+.sec-head p{color:var(--muted);font-size:1.04rem}
+.fiction{font-size:.78rem;color:var(--muted);margin-top:14px}
+
+/* balanço invisível */
+.idea{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:center}
+@media(max-width:820px){.idea{grid-template-columns:minmax(0,1fr)}}
+.idea .txt{display:grid;gap:14px;color:var(--muted)}
+.idea .txt b{color:var(--ink)}
+.bs{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;display:grid;gap:14px}
+.bs-row{display:grid;gap:6px}
+.bs-row .cap{display:flex;justify-content:space-between;gap:10px;font:500 .78rem var(--f-mono);color:var(--muted);flex-wrap:wrap}
+.bs-row .cap b{color:var(--ink);font-weight:500}
+.bs-bar{height:34px;border-radius:6px;background:var(--soft);overflow:hidden;display:flex}
+.bs-bar .vis{background:var(--ink);min-width:3px}
+.bs-bar .hid{flex:1;background:repeating-linear-gradient(135deg,var(--uv) 0 6px,transparent 6px 12px);opacity:.85}
+.bs .big{font:800 clamp(2rem,6vw,3rem)/1 var(--f-display);letter-spacing:-.05em;color:var(--uv)}
+.bs small{color:var(--muted);font-size:.85rem}
+.theory{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+
+/* demo */
+.lab{background:var(--surface);border:1px solid var(--line);border-radius:18px;display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);overflow:hidden}
+@media(max-width:860px){.lab{grid-template-columns:minmax(0,1fr)}}
+.ctrl{padding:20px;background:var(--soft);display:grid;gap:14px;align-content:start}
+.ctrl h3{margin-bottom:2px}
+.field{display:grid;gap:5px;font-size:.86rem}
+.field label{display:flex;justify-content:space-between;gap:8px}
+.field output{font:500 .8rem var(--f-mono)}
+select,input[type=range]{width:100%}
+select{padding:9px 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit}
+input[type=range]{accent-color:var(--uv)}
+.btn{font:600 .85rem var(--f-body);padding:10px 14px;border-radius:8px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
+.result{padding:20px;display:grid;gap:16px;min-width:0}
+.cv-wrap{position:relative}
+canvas{width:100%;height:320px;display:block}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font:500 .74rem var(--f-mono);color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:14px;height:10px;display:inline-block;border-radius:2px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;border-top:1px solid var(--line)}
+.stat{padding:12px 14px 12px 0;border-bottom:1px solid var(--line);min-width:0}
+.stat span{display:block;font:500 .68rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.stat b{font:700 1.2rem var(--f-display);letter-spacing:-.03em}
+.stat b.bad{color:var(--bad)}.stat b.good{color:var(--good)}.stat small{display:block;font-size:.78rem;color:var(--muted)}
+.cmp-row{display:grid;grid-template-columns:minmax(0,1fr) 1fr 1fr;gap:8px 12px;font-size:.88rem;align-items:baseline}
+.cmp-row.head{font:500 .68rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.cmp-row b{font:500 .92rem var(--f-mono)}
+.note{font-size:.8rem;color:var(--muted)}
+
+/* tecnologia */
+.stack{display:grid;gap:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface)}
+.layer{display:grid;grid-template-columns:48px minmax(0,1fr) minmax(0,1.1fr);gap:8px 20px;padding:18px 20px;border-bottom:1px solid var(--line);align-items:start}
+.layer:last-child{border-bottom:0}
+@media(max-width:760px){.layer{grid-template-columns:36px minmax(0,1fr)}.layer .det{grid-column:2}}
+.layer .n{font:500 .8rem var(--f-mono);color:var(--bg);background:var(--uv);width:30px;height:30px;border-radius:50%;display:grid;place-items:center}
+.layer h3{margin-bottom:4px}
+.layer p{color:var(--muted);font-size:.92rem}
+.layer .det{font:400 .8rem/1.55 var(--f-mono);color:var(--muted);min-width:0;overflow-wrap:anywhere}
+.layer .det b{color:var(--ink);font-weight:500}
+pre{margin:0;background:var(--hero-bg);color:var(--hero-ink);border-radius:12px;padding:18px 20px;font:400 .82rem/1.7 var(--f-mono);overflow-x:auto}
+pre .c{color:var(--hero-muted)}pre .k{color:var(--hero-amber)}pre .v{color:var(--hero-uv)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin-top:24px}
+.two>div{min-width:0}
+.two .label{display:block;margin-bottom:8px}
+
+/* timeline */
+.tl{border-left:2px solid var(--line);margin-left:6px;display:grid}
+.tl-item{display:grid;grid-template-columns:80px minmax(0,1fr);gap:16px;padding:0 0 26px 20px;position:relative}
+.tl-item::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--muted)}
+.tl-item.key::before{background:var(--amber);border-color:var(--amber)}
+.tl-item .yr{font:500 .85rem var(--f-mono);color:var(--muted);padding-top:2px}
+.tl-item h3{font-size:.95rem;margin-bottom:4px}
+.tl-item p{color:var(--muted);font-size:.93rem}
+.tag{font:500 .64rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase;padding:2px 6px;border-radius:4px;background:var(--soft);color:var(--muted);margin-left:6px;vertical-align:middle;white-space:nowrap}
+
+/* negócio */
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-bottom:32px}
+.who>div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:8px;align-content:start;min-width:0}
+.who .role{font:500 .7rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--uv)}
+.who p{color:var(--muted);font-size:.92rem}
+.out{padding:20px;display:grid;gap:10px;align-content:start;min-width:0}
+.out .row{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding-bottom:9px;border-bottom:1px solid var(--line);font-size:.9rem}
+.out .row b{font:500 .95rem var(--f-mono);white-space:nowrap}
+.out .row.total{border-bottom:0}
+.out .row.total b{font:800 1.5rem var(--f-display);letter-spacing:-.04em;color:var(--uv)}
+
+.risks{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 40px}
+.risk{padding:16px 0;border-top:1px solid var(--line);min-width:0}
+.risk b{display:block;margin-bottom:4px;font-family:var(--f-display);font-size:.9rem;letter-spacing:-.01em}
+.risk p{color:var(--muted);font-size:.92rem}
+
+.ia{background:var(--soft);border-radius:18px;padding:clamp(20px,4vw,40px);display:grid;gap:20px}
+.ia ol{margin:0;padding:0;list-style:none;display:grid;gap:14px;counter-reset:s}
+.ia li{counter-increment:s;display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px}
+.ia li::before{content:counter(s);font:500 .85rem var(--f-mono);width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center}
+.ia li b{display:block}.ia li span{color:var(--muted);font-size:.93rem}
+footer{padding-block:40px 60px;color:var(--muted);font-size:.84rem;border-top:1px solid var(--line)}
+footer p+p{margin-top:8px}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><i></i>Ergon</div>
+    <nav aria-label="Seções"><a href="#ideia">Ideia</a><a href="#demo">Simulador</a><a href="#tecnologia">Tecnologia</a><a href="#mudou">O que mudou</a><a href="#negocio">Negócio</a><a href="#riscos">Riscos</a><a href="#ia">Uso de IA</a></nav>
+  </header>
+
+  <article class="hero">
+    <div class="dateline">São Paulo · 2 de outubro de 2035 · Marco</div>
+    <h1>O ativo mais valioso da sua vida agora tem preço, índice e seguro.</h1>
+    <p class="lede">A Ergon mede o risco que a IA representa para cada ofício e protege a renda futura das pessoas. Um modelo calcula a chance de cada profissão sofrer um choque. Um contrato paramétrico paga quando o índice do ofício cai. Investidores compram esse risco como uma nova classe de ativo. A empresa acaba de passar de 600 mil pessoas protegidas.</p>
+    <div>
+      <div class="tickerlab">Índice Ergon de Renda por Ofício · variação em 12 meses · valores fictícios</div>
+      <div class="ticker">
+        <div class="tick"><span>Contabilidade</span><b class="dn">−11,4%</b></div>
+        <div class="tick"><span>Desenvolvimento júnior</span><b class="dn">−8,2%</b></div>
+        <div class="tick"><span>Design gráfico</span><b class="dn">−14,9%</b></div>
+        <div class="tick"><span>Advocacia contenciosa</span><b class="dn">−3,1%</b></div>
+        <div class="tick"><span>Medicina</span><b class="up">+1,8%</b></div>
+        <div class="tick"><span>Eletricista</span><b class="up">+2,4%</b></div>
+      </div>
+    </div>
+  </article>
+  <p class="fiction">Peça de ficção para o case Norte Ventures. A Ergon, o índice e os números de 2035 são inventados. O simulador abaixo é real e roda no seu navegador, com premissas explícitas e editáveis.</p>
+
+  <section id="ideia">
+    <div class="idea">
+      <div class="txt">
+        <span class="label">A ideia</span>
+        <h2>O maior ativo do seu balanço nunca entrou no portfólio.</h2>
+        <p>Uma pessoa de 32 anos que ganha R$ 12 mil por mês tem cerca de <b>R$ 120 mil investidos</b> e cerca de <b id="pvTxt">R$ 3,6 milhões</b> em renda futura trazida a valor presente. Essa renda futura é o <b>capital humano</b>. Ela é quase todo o patrimônio da pessoa, e nenhuma carteira, assessor ou seguro a enxerga.</p>
+        <p>Quando a IA passa a fazer 40% das tarefas do ofício dessa pessoa, o portfólio não sofre. O balanço perde milhões. É um risco enorme, correlacionado entre milhões de pessoas e que nenhuma seguradora tradicional consegue precificar. A Ergon existe para isso.</p>
+        <div class="theory">Base teórica: Merton (1971) e Bodie, Merton e Samuelson (1992) tratam o capital humano como ativo do balanço. Ibbotson et al. (2007) levam a ideia para a alocação de carteira. Shiller (2003) propôs seguros de meios de vida, mas faltavam dados verificáveis e modelos para precificar o risco.</div>
+      </div>
+      <div class="bs" aria-label="Balanço de uma pessoa de 32 anos">
+        <div class="label">Balanço de uma analista contábil, 32 anos</div>
+        <div class="bs-row"><div class="cap"><span>Patrimônio financeiro (visível ao assessor)</span><b id="bsF">R$ 120 mil</b></div><div class="bs-bar"><span class="vis" id="bsVis" style="width:3%"></span><span class="hid" style="opacity:0"></span></div></div>
+        <div class="bs-row"><div class="cap"><span>Capital humano (invisível)</span><b id="bsH">R$ 3,6 mi</b></div><div class="bs-bar"><span class="hid"></span></div></div>
+        <div class="big" id="bsPct">97%</div>
+        <small>do balanço dessa pessoa está fora de qualquer carteira, plano ou seguro.</small>
+      </div>
+    </div>
+  </section>
+
+  <section id="demo">
+    <div class="sec-head">
+      <span class="label">Simulador ao vivo</span>
+      <h2>Rode o seu gêmeo de carreira.</h2>
+      <p>O simulador gera 3.000 vidas profissionais até os 65 anos. Cada uma tem choques de IA sobre o ofício, retornos de mercado e gastos. As duas linhas do gráfico usam exatamente a mesma sorte, uma com a proteção da Ergon e outra sem. Mude as premissas e veja a diferença.</p>
+    </div>
+    <div class="lab">
+      <div class="ctrl">
+        <h3>Premissas</h3>
+        <div class="field"><label for="occ">Ofício</label><select id="occ"></select></div>
+        <div class="field"><label for="age">Idade <output id="ageO"></output></label><input id="age" type="range" min="22" max="58" step="1" value="32"></div>
+        <div class="field"><label for="inc">Renda mensal <output id="incO"></output></label><input id="inc" type="range" min="3000" max="40000" step="500" value="12000"></div>
+        <div class="field"><label for="sr">Poupança sobre a renda <output id="srO"></output></label><input id="sr" type="range" min="0" max="40" step="1" value="15"></div>
+        <div class="field"><label for="pat">Patrimônio financeiro hoje <output id="patO"></output></label><input id="pat" type="range" min="0" max="1500000" step="10000" value="120000"></div>
+        <div class="field"><label for="spd">Velocidade da IA <output id="spdO"></output></label><input id="spd" type="range" min="0.4" max="2.5" step="0.1" value="1"></div>
+        <div class="field"><label for="cov">Cobertura da renda <output id="covO"></output></label><input id="cov" type="range" min="0" max="80" step="5" value="50"></div>
+        <div class="field"><label for="ben">Prazo do benefício <output id="benO"></output></label><input id="ben" type="range" min="1" max="3" step="1" value="2"></div>
+        <button class="btn" id="rerun" type="button">Sortear novas vidas</button>
+      </div>
+      <div class="result">
+        <div class="label">Patrimônio financeiro por idade, em R$ de hoje · faixa de 5% a 95% e mediana</div>
+        <div class="cv-wrap"><canvas id="cv" role="img" aria-label="Gráfico da evolução do patrimônio com e sem proteção"></canvas></div>
+        <div class="legend"><span><i style="background:var(--muted);opacity:.45"></i>Sem proteção</span><span><i style="background:var(--uv)"></i>Com proteção Ergon</span></div>
+        <div class="stats" id="stats" aria-live="polite"></div>
+        <div id="cmp"></div>
+        <p class="note" id="foot"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="tecnologia">
+    <div class="sec-head">
+      <span class="label">Como funciona por dentro</span>
+      <h2>Cinco camadas transformam risco individual em índice negociável.</h2>
+      <p>O contrato paga com base em um índice do ofício e em uma prova individual. A pessoa não pode causar o sinistro, e a Ergon não precisa ver o contracheque.</p>
+    </div>
+    <div class="stack">
+      <div class="layer"><span class="n">1</span><div><h3>Dados verificados</h3><p>Renda e vínculo chegam por Open Finance e folha de pagamento digital, com consentimento. Uma prova de conhecimento zero atesta a queda de renda sem revelar empregador ou valores.</p></div><div class="det"><b>prova:</b> renda_12m ≤ 0,80 × renda_ref<br><b>revela:</b> apenas verdadeiro ou falso</div></div>
+      <div class="layer"><span class="n">2</span><div><h3>Índice de capacidade da IA</h3><p>Todo mês, modelos de fronteira executam uma bateria de tarefas reais de cada ofício. O índice mede quanto do trabalho a IA faz em nível profissional por um custo abaixo do salário-hora.</p></div><div class="det"><b>C<sub>i</sub>(t)</b> = fração das tarefas do ofício i entregues em nível profissional a custo &lt; salário-hora<br><b>auditoria:</b> tarefas e juízes publicados</div></div>
+      <div class="layer"><span class="n">3</span><div><h3>Gêmeo de carreira</h3><p>Um modelo bayesiano hierárquico estima, por ofício e região, a chance de um choque estrutural e a severidade esperada. Ele aprende com os dados dos próprios clientes sem expô-los.</p></div><div class="det"><b>λ<sub>i</sub>(t)</b> = σ(β₀ + β·x<sub>i</sub> + γ·C<sub>i</sub>(t))<br><b>severidade:</b> Beta(a, b) por ofício<br><b>treino:</b> aprendizado federado + privacidade diferencial</div></div>
+      <div class="layer"><span class="n">4</span><div><h3>Contrato paramétrico de gatilho duplo</h3><p>O pagamento exige que o índice do ofício caia e que a renda individual caia. O primeiro impede que a pessoa provoque o sinistro. O segundo impede pagar quem não foi afetado.</p></div><div class="det"><b>pagamento</b> = cobertura × renda_ref × prazo<br><b>prêmio</b> = 1,35 × λ(t) × cobertura × prazo × renda</div></div>
+      <div class="layer"><span class="n">5</span><div><h3>Capital e resseguro</h3><p>Os riscos de milhares de ofícios e vários países são empacotados em notas vinculadas ao índice. Fundos de pensão e resseguradores compram a diversificação, com retorno pouco correlacionado ao mercado.</p></div><div class="det"><b>nota:</b> Ergon Série 10<br><b>tranches:</b> 0–6% · 6–14% · 14–30%<br><b>retorno:</b> CDI + prêmio de risco</div></div>
+    </div>
+    <div class="two">
+      <div><span class="label">Exemplo de contrato</span>
+<pre><span class="c"># apólice ERGON-PAR · ofício: contabilidade</span>
+<span class="k">gatilho_1</span>   IRO(contabilidade, 12m) <span class="v">≤ −25%</span>
+<span class="k">gatilho_2</span>   renda_individual_12m  <span class="v">≤ −20%</span>   <span class="c"># prova ZK</span>
+<span class="k">benefício</span>   <span class="v">50%</span> × renda_ref × <span class="v">24 meses</span>
+<span class="k">prêmio</span>      1,35 × λ(t) × 50% × 2 × renda
+<span class="k">liquidação</span>  automática em até 5 dias úteis
+<span class="k">capital</span>     Notas Ergon Série 10, tranche 0–6%</pre></div>
+      <div><span class="label">Por que o gatilho duplo funciona</span>
+<pre><span class="c"># moral hazard: a pessoa não controla o índice</span>
+P(sinistro | pedir demissão) <span class="v">≈ 0</span>
+
+<span class="c"># risco de base: índice sem queda individual</span>
+P(pagar | índice cai, renda estável) <span class="v">= 0</span>
+
+<span class="c"># antisseleção: preço usa λ_i(t) do ofício</span>
+prêmio sobe com C_i(t), não com a doença do cliente</pre></div>
+    </div>
+  </section>
+
+  <section id="mudou">
+    <div class="sec-head">
+      <span class="label">O que mudou entre 2026 e 2035</span>
+      <h2>Faltavam dados verificáveis, uma medida de capacidade da IA e capital paciente.</h2>
+      <p>Os marcos marcados como “base real” já existem em 2026. Os demais são a projeção em que o case se apoia.</p>
+    </div>
+    <div class="tl">
+      <div class="tl-item"><div class="yr">2003–26</div><div><h3>As peças existem, mas separadas <span class="tag">base real</span></h3><p>Shiller propõe seguro de meios de vida. O Open Finance compartilha dados com consentimento. Benchmarks de tarefas econômicas, como o GDPval, comparam modelos de IA com profissionais. A Susep mantém ambiente regulatório experimental para seguros.</p></div></div>
+      <div class="tl-item"><div class="yr">2028</div><div><h3>Medidas públicas de exposição ao trabalho de IA</h3><p>Bancos centrais e institutos de estatística passam a publicar séries de renda por ofício. Surge a demanda por um índice que acompanhe a capacidade da IA todo mês.</p></div></div>
+      <div class="tl-item key"><div class="yr">2030</div><div><h3>Fundação da Ergon</h3><p>Um assessor de patrimônio e uma pesquisadora de aprendizado de máquina se conhecem num cliente de R$ 120 mil e R$ 12 mil de salário. Em duas horas de conversa, percebem que 97% do balanço dele não aparece em lugar nenhum. Resolvem construir o mercado que falta.</p></div></div>
+      <div class="tl-item"><div class="yr">2032</div><div><h3>Piloto com assessorias de patrimônio</h3><p>Assessorias de wealth, entre elas a MiXCo Wealth, passam a incluir capital humano no balanço de 2 mil clientes e a oferecer a proteção piloto.</p></div></div>
+      <div class="tl-item"><div class="yr">2033</div><div><h3>Primeira série de notas e autorização da Susep</h3><p>Fundos de pensão compram a primeira série, de R$ 400 milhões, atraídos pelo retorno pouco correlacionado ao mercado.</p></div></div>
+      <div class="tl-item key"><div class="yr">2035</div><div><h3>600 mil pessoas protegidas e a décima série de notas</h3><p>O Índice Ergon de Renda por Ofício vira referência para contratos de trabalho, planos de carreira e políticas públicas de requalificação.</p></div></div>
+    </div>
+  </section>
+
+  <section id="negocio">
+    <div class="sec-head">
+      <span class="label">Modelo de negócio</span>
+      <h2>Quatro lados pagam, e cada um recebe algo diferente.</h2>
+    </div>
+    <div class="who">
+      <div><span class="role">Pessoas</span><h3>Pagam o prêmio</h3><p>Entre 1% e 4% da renda ao ano, conforme ofício, cobertura e prazo. Compram diretamente ou por assessoria.</p></div>
+      <div><span class="role">Empresas</span><h3>Oferecem como benefício</h3><p>Uma proteção de transição vira benefício de retenção, no lugar de parte da rescisão.</p></div>
+      <div><span class="role">Investidores</span><h3>Compram o risco</h3><p>Fundos de pensão e resseguradores recebem retorno sobre o capital em risco, com baixa correlação com ações e juros.</p></div>
+      <div><span class="role">Assessorias</span><h3>Ganham um novo serviço</h3><p>Passam a mostrar o capital humano no balanço do cliente e recebem comissão pela proteção e pela alocação.</p></div>
+    </div>
+    <div class="lab">
+      <div class="ctrl">
+        <h3>Economia da carteira</h3>
+        <div class="field"><label for="pol">Pessoas protegidas <output id="polO"></output></label><input id="pol" type="range" min="50" max="2000" step="10" value="600"></div>
+        <div class="field"><label for="ry">Renda média anual <output id="ryO"></output></label><input id="ry" type="range" min="50000" max="300000" step="5000" value="110000"></div>
+        <div class="field"><label for="lm">Probabilidade anual média de choque <output id="lmO"></output></label><input id="lm" type="range" min="0.2" max="4" step="0.1" value="1.4"></div>
+        <div class="field"><label for="cv2">Cobertura <output id="cv2O"></output></label><input id="cv2" type="range" min="20" max="80" step="5" value="50"></div>
+        <div class="field"><label for="kc">Capital por real de sinistro esperado <output id="kcO"></output></label><input id="kc" type="range" min="1.5" max="6" step="0.5" value="3"></div>
+        <div class="field"><label for="fee">Parte do prêmio que fica com a Ergon <output id="feeO"></output></label><input id="fee" type="range" min="4" max="20" step="1" value="12"></div>
+        <div class="field"><label for="tam">Renda de ofícios expostos no Brasil <output id="tamO"></output></label><input id="tam" type="range" min="0.4" max="3" step="0.1" value="1.2"></div>
+      </div>
+      <div class="out" id="biz" aria-live="polite"></div>
+    </div>
+    <p class="note" style="margin-top:12px">Premissas ilustrativas do autor. O prêmio usa carregamento de 1,35 sobre o sinistro esperado, benefício de 2 anos e resseguro de cauda em múltiplo do sinistro esperado. A validação exigiria dados de renda por ofício, da Susep e de resseguradores.</p>
+  </section>
+
+  <section id="riscos">
+    <div class="sec-head"><span class="label">O que pode dar errado</span><h2>Os riscos fazem parte do desenho.</h2></div>
+    <div class="risks">
+      <div class="risk"><b>Salto de capacidade da IA</b><p>Se a capacidade subir de repente, os choques ficam mais frequentes que o previsto. As notas têm tranches e resseguro de cauda, e o preço reage ao índice todo mês.</p></div>
+      <div class="risk"><b>Discriminação e privacidade</b><p>O preço depende do ofício, nunca de atributos protegidos. Os dados individuais ficam sob prova de conhecimento zero e privacidade diferencial, conforme a LGPD.</p></div>
+      <div class="risk"><b>Apostar na vida de pessoas</b><p>Não existe contrato sobre uma pessoa, só sobre o índice do ofício e a renda de quem contrata. Ninguém ganha com a perda de emprego de outra pessoa.</p></div>
+      <div class="risk"><b>Manipulação do índice</b><p>O benchmark é público, com tarefas, juízes e resultados auditáveis por terceiros. Mudanças passam por comitê independente e carência de 90 dias.</p></div>
+      <div class="risk"><b>Regulação</b><p>A Ergon opera como seguradora autorizada pela Susep, com gestora de ativos na CVM para as notas. Cada produto nasce em ambiente regulatório experimental.</p></div>
+    </div>
+  </section>
+
+  <section id="ia">
+    <div class="ia">
+      <div class="sec-head" style="margin:0"><span class="label">Uso de IA neste case</span><h2>Como a IA entrou na construção.</h2></div>
+      <ol>
+        <li><div><b>Escolha da ideia</b><span>O autor queria uma empresa de wealth e IA que parecesse de outro mundo. A IA ajudou a explorar alternativas e a identificar uma lacuna teórica conhecida (o capital humano fora da carteira) que só agora tem dados e modelos para ser resolvida.</span></div></li>
+        <li><div><b>Modelo estocástico</b><span>O simulador foi escrito com Claude: processo de choques com intensidade crescente, severidade aleatória, recuperação parcial por requalificação e preço do contrato. Tudo roda no navegador com semente fixa, e as premissas estão visíveis.</span></div></li>
+        <li><div><b>Arquitetura e contrato</b><span>As camadas, o gatilho duplo e o argumento contra risco moral foram desenhados em conversa com a IA e revisados pelo autor.</span></div></li>
+        <li><div><b>Dentro da própria Ergon</b><span>A IA é ao mesmo tempo o risco e a ferramenta: ela mede o que a IA consegue fazer, estima o preço do seguro e audita a própria trilha de decisão.</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <footer>
+    <p>Case desenvolvido para a Norte Ventures. Empresa, personagens, índices e números de 2035 são fictícios. O nome Ergon não foi verificado quanto a marca ou domínio.</p>
+    <p>Referências: Merton (1971), Bodie, Merton e Samuelson (1992), Ibbotson et al. (2007) e Shiller, The New Financial Order (2003).</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var brl=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
+  var num=new Intl.NumberFormat('pt-BR',{maximumFractionDigits:0});
+  function $(id){return document.getElementById(id)}
+  function pct(v,d){return (v*100).toLocaleString('pt-BR',{maximumFractionDigits:d==null?0:d})+'%'}
+  function money(v){var a=Math.abs(v),s=v<0?'−':'';
+    if(a>=1e9)return s+'R$ '+(a/1e9).toLocaleString('pt-BR',{maximumFractionDigits:1})+' bi';
+    if(a>=1e6)return s+'R$ '+(a/1e6).toLocaleString('pt-BR',{maximumFractionDigits:1})+' mi';
+    if(a>=1e3)return s+'R$ '+(a/1e3).toLocaleString('pt-BR',{maximumFractionDigits:0})+' mil';
+    return s+'R$ '+num.format(a);}
+  function r(a,b){return '<div class="row"><span>'+a+'</span><b>'+b+'</b></div>';}
+
+  var LOAD=1.35,MUP=0.04,SDP=0.11,DISC=0.03,N=3000;
+  var OCC={
+    cont:{n:'Analista contábil',lam:0.015,mu:0.012,sig:0.06},
+    dev:{n:'Desenvolvedor júnior',lam:0.013,mu:0.02,sig:0.08},
+    des:{n:'Designer gráfico',lam:0.019,mu:0.008,sig:0.09},
+    adv:{n:'Advogado contencioso',lam:0.009,mu:0.015,sig:0.08},
+    mot:{n:'Motorista de aplicativo',lam:0.012,mu:0.0,sig:0.10},
+    pro:{n:'Professor',lam:0.005,mu:0.006,sig:0.04},
+    eng:{n:'Engenheiro civil',lam:0.004,mu:0.014,sig:0.07},
+    med:{n:'Médico',lam:0.003,mu:0.018,sig:0.07},
+    ele:{n:'Eletricista',lam:0.002,mu:0.008,sig:0.05}
+  };
+  var sel=$('occ');
+  Object.keys(OCC).forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=OCC[k].n;sel.appendChild(o);});
+
+  function rng32(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+  function gauss(f){var u=0;while(u===0)u=f();var v=f();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v)}
+
+  function pvDet(Y0,mu,T){var s=0;for(var t=0;t<T;t++)s+=Y0*Math.exp(mu*t)/Math.pow(1+DISC,t);return s}
+
+  function simulate(p){
+    var T=Math.max(1,Math.min(40,65-p.age)),f=rng32(p.seed),Y0=p.inc*12,C=(1-p.sr)*Y0,o=p.occ;
+    var A=new Float32Array((T+1)*N),B=new Float32Array((T+1)*N);
+    var ruinA=0,ruinB=0,shockN=0,premSum=0,incSum=0,pvSum=0;
+    for(var i=0;i<N;i++){
+      var wA=p.pat,wB=p.pat,yb=Y0,fp=1,ft=1,yprev=Y0,pend=0,amt=0,rA=false,rB=false,had=false;
+      A[i]=wA;B[i]=wB;
+      for(var t=0;t<T;t++){
+        var lam=Math.min(0.4,o.lam*p.spd*(1+0.02*t));
+        yb*=Math.exp(o.mu+o.sig*gauss(f));
+        var shock=f()<lam;
+        ft=1-(1-ft)*0.5;
+        if(shock){var sev=0.25+0.35*f();fp=Math.max(0.3,fp*(1-0.65*sev));ft=Math.min(ft,1-0.35*sev);had=true;pend=p.ben;amt=p.cov*yprev;}
+        var y=yb*fp*ft,prem=LOAD*lam*p.cov*p.ben*yprev,pay=0;
+        if(pend>0){pay=amt;pend--;}
+        var rr=MUP+SDP*gauss(f);
+        var fa=wA+y-C;wA=fa<0?fa*1.08:fa*(1+rr);
+        var fb=wB+y-C-prem+pay;wB=fb<0?fb*1.08:fb*(1+rr);
+        if(wA<0)rA=true;if(wB<0)rB=true;
+        pvSum+=y/Math.pow(1+DISC,t);premSum+=prem;incSum+=y;yprev=y;
+        A[(t+1)*N+i]=wA;B[(t+1)*N+i]=wB;
+      }
+      if(rA)ruinA++;if(rB)ruinB++;if(had)shockN++;
+    }
+    function q(arr){var out=[];for(var t=0;t<=T;t++){var c=arr.slice(t*N,(t+1)*N).sort();out.push([c[Math.floor(N*0.05)],c[Math.floor(N*0.5)],c[Math.floor(N*0.95)]]);}return out}
+    return{T:T,qa:q(A),qb:q(B),ruinA:ruinA/N,ruinB:ruinB/N,shock:shockN/N,premMonth:premSum/N/(T*12),premPct:premSum/incSum,pv:pvSum/N,pvDet:pvDet(Y0,o.mu,T),Y0:Y0};
+  }
+
+  var seed=7,last=null;
+  function params(){
+    return{occ:OCC[sel.value],age:+$('age').value,inc:+$('inc').value,sr:+$('sr').value/100,pat:+$('pat').value,spd:+$('spd').value,cov:+$('cov').value/100,ben:+$('ben').value,seed:seed};
+  }
+  function labels(){
+    $('ageO').textContent=$('age').value+' anos';$('incO').textContent=brl.format(+$('inc').value);$('srO').textContent=$('sr').value+'%';
+    $('patO').textContent=money(+$('pat').value);$('spdO').textContent=(+$('spd').value).toLocaleString('pt-BR')+'x';
+    $('covO').textContent=$('cov').value+'%';$('benO').textContent=$('ben').value+(+$('ben').value>1?' anos':' ano');
+  }
+  function color(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()||'#888'}
+
+  function draw(res){
+    var cv=$('cv'),dpr=Math.min(window.devicePixelRatio||1,2),W=cv.clientWidth,H=320;
+    cv.width=W*dpr;cv.height=H*dpr;var g=cv.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
+    var T=res.T,age0=+$('age').value,L=58,R=10,Tp=10,Bt=28,pw=W-L-R,ph=H-Tp-Bt;
+    var mn=0,mx=1;
+    for(var t=0;t<=T;t++){mx=Math.max(mx,res.qa[t][2],res.qb[t][2]);mn=Math.min(mn,res.qa[t][0],res.qb[t][0]);}
+    mx*=1.05;
+    function X(t){return L+pw*t/T}function Y(v){return Tp+ph*(1-(v-mn)/(mx-mn))}
+    var ink=color('--muted'),line=color('--line'),uv=color('--uv'),tx=color('--ink');
+    g.font='11px "IBM Plex Mono",monospace';g.fillStyle=ink;g.strokeStyle=line;g.lineWidth=1;
+    var ticks=4;
+    for(var k=0;k<=ticks;k++){var v=mn+(mx-mn)*k/ticks,yy=Y(v);g.beginPath();g.moveTo(L,yy);g.lineTo(W-R,yy);g.stroke();g.textAlign='right';g.fillText(money(v),L-6,yy+4);}
+    if(mn<0){g.strokeStyle=tx;g.globalAlpha=.5;g.beginPath();g.moveTo(L,Y(0));g.lineTo(W-R,Y(0));g.stroke();g.globalAlpha=1;}
+    g.textAlign='center';g.fillStyle=ink;
+    var step=Math.max(1,Math.round(T/6));
+    for(var t2=0;t2<=T;t2+=step)g.fillText(age0+t2,X(t2),H-8);
+    function band(q,col,alpha){g.beginPath();for(var t=0;t<=T;t++){g[t?'lineTo':'moveTo'](X(t),Y(q[t][2]));}for(var t=T;t>=0;t--){g.lineTo(X(t),Y(q[t][0]));}g.closePath();g.fillStyle=col;g.globalAlpha=alpha;g.fill();g.globalAlpha=1;}
+    function med(q,col,w){g.beginPath();for(var t=0;t<=T;t++){g[t?'lineTo':'moveTo'](X(t),Y(q[t][1]));}g.strokeStyle=col;g.lineWidth=w;g.stroke();}
+    band(res.qa,ink,.22);med(res.qa,ink,2);
+    if(+$('cov').value>0){band(res.qb,uv,.22);med(res.qb,uv,2.5);}
+  }
+
+  function render(){
+    labels();
+    var p=params(),res=simulate(p);last=res;draw(res);
+    var hedged=p.cov>0;
+    var fin=res.qa[res.T],fb=res.qb[res.T];
+    $('stats').innerHTML=
+     st('Capital humano hoje',money(res.pvDet),'valor presente da renda até os 65 anos')+
+     st('Perda esperada por IA',money(res.pvDet-res.pv),'em valor presente, sem proteção')+
+     st('Chance de ≥ 1 choque',pct(res.shock),'até os 65 anos')+
+     st('Prêmio estimado',hedged?brl.format(res.premMonth)+'/mês':'—',hedged?pct(res.premPct,1)+' da renda':'sem cobertura');
+    var h='<div class="cmp-row head"><span>Aos 65 anos</span><span>Sem proteção</span><span>Com Ergon</span></div>'+
+     cr('Patrimônio no pior caso (P5)',money(fin[0]),hedged?money(fb[0]):'—')+
+     cr('Patrimônio mediano',money(fin[1]),hedged?money(fb[1]):'—')+
+     cr('Patrimônio no melhor caso (P95)',money(fin[2]),hedged?money(fb[2]):'—')+
+     cr('Chance de ficar sem liquidez',pct(res.ruinA,1),hedged?pct(res.ruinB,1):'—');
+    $('cmp').innerHTML=h;
+    $('foot').textContent='3.000 vidas, mesma sorte nas duas linhas, valores reais de hoje. A mediana com proteção pode ficar abaixo da sem proteção porque a pessoa paga o prêmio todos os anos. O valor está na cauda: o pior caso e a chance de ficar sem liquidez.';
+  }
+  function st(a,b,c){return '<div class="stat"><span>'+a+'</span><b>'+b+'</b><small>'+c+'</small></div>'}
+  function cr(a,b,c){return '<div class="cmp-row"><span>'+a+'</span><b>'+b+'</b><b>'+c+'</b></div>'}
+  ['occ','age','inc','sr','pat','spd','cov','ben'].forEach(function(id){$(id).addEventListener('input',render)});
+  $('rerun').addEventListener('click',function(){seed=Math.floor(Math.random()*1e9);render()});
+  window.addEventListener('resize',function(){if(last)draw(last)});
+  if(window.matchMedia){var mq=window.matchMedia('(prefers-color-scheme: dark)');(mq.addEventListener?mq.addEventListener('change',function(){if(last)draw(last)}):0)}
+  new MutationObserver(function(){if(last)draw(last)}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+
+  /* hero: balanço */
+  (function(){var pv=pvDet(144000,0.012,33),fin=120000,tot=pv+fin;
+    $('pvTxt').textContent=money(pv);$('bsH').textContent=money(pv);$('bsF').textContent=money(fin);
+    $('bsPct').textContent=pct(pv/tot);$('bsVis').style.width=Math.max(2,fin/tot*100)+'%';})();
+
+  /* economia da carteira */
+  function biz(){
+    var pol=+$('pol').value*1000,ry=+$('ry').value,lm=+$('lm').value/100,cov=+$('cv2').value/100,kc=+$('kc').value,fee=+$('fee').value/100,tam=+$('tam').value*1e12;
+    $('polO').textContent=num.format(pol/1000)+' mil';$('ryO').textContent=brl.format(ry);$('lmO').textContent=(lm*100).toLocaleString('pt-BR')+'%';
+    $('cv2O').textContent=(cov*100)+'%';$('kcO').textContent=kc.toLocaleString('pt-BR')+'x';$('feeO').textContent=(fee*100)+'%';$('tamO').textContent='R$ '+(tam/1e12).toLocaleString('pt-BR')+' tri';
+    var prem1=LOAD*lm*cov*2*ry,P=pol*prem1,claims=P/LOAD,margin=P-claims,ergon=P*fee,investors=margin-ergon,capital=kc*claims;
+    var retInv=capital>0?investors/capital:0,tamP=tam*(prem1/ry);
+    $('biz').innerHTML=
+     r('Prêmio por pessoa ao ano',brl.format(prem1)+' ('+pct(prem1/ry,1)+' da renda)')+
+     r('Prêmios totais',money(P))+
+     r('Sinistros esperados',money(claims))+
+     r('Capital em risco (notas)',money(capital))+
+     r('Retorno dos investidores acima do CDI',pct(retInv,1))+
+     r('Pool de prêmio do mercado brasileiro',money(tamP)+'/ano')+
+     '<div class="row total"><span>Receita da Ergon</span><b>'+money(ergon)+'</b></div>';
+  }
+  ['pol','ry','lm','cv2','kc','fee','tam'].forEach(function(id){$(id).addEventListener('input',biz)});
+  biz();render();
+})();
+</script>
