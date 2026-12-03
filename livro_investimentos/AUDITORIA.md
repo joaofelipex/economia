@@ -73,7 +73,7 @@ Confirmados em fonte consultada: Barber e Odean (2000): 11,4%, 16,4% e 17,9%, 66
 
 ### 4.3 Bibliografia
 
-Das 134 entradas, **100 artigos foram conferidos contra o Crossref** (título, periódico, ano, volume e número). Correção feita: Sharpe (1966) é o suplemento (39(1), parte 2). As divergências restantes eram apenas de data de publicação on-line contra impressa ou de reedições. **Segunda rodada (34 restantes):** a busca por título e autor no Crossref localizou todos os títulos, em regra como reedição, relatório de trabalho ou capítulo (por exemplo, Friedman 1968, Hayek 1945, Grossman e Stiglitz 1980, Modigliani e Miller 1958, Samuelson 1965, Treynor 1965), o que confirma a existência da obra, mas não os dados do periódico original. Correção feita: título de Roll (1977) completado (parte I). Os dados de periódico, volume e páginas dessas entradas seguem de conhecimento próprio, sem conferência em fonte indexada (Pratt 1964 e Dupire 1994 não retornaram correspondência).
+Das 134 entradas, **100 artigos foram conferidos contra o Crossref** (título, periódico, ano, volume e número). Correção feita: Sharpe (1966) é o suplemento (39(1), parte 2). As divergências restantes eram apenas de data de publicação on-line contra impressa ou de reedições. **Segunda rodada (34 restantes):** a busca por título e autor no Crossref localizou todos os títulos, em regra como reedição, relatório de trabalho ou capítulo (por exemplo, Friedman 1968, Hayek 1945, Grossman e Stiglitz 1980, Modigliani e Miller 1958, Samuelson 1965, Treynor 1965), o que confirma a existência da obra, mas não os dados do periódico original. Correção feita: título de Roll (1977) completado (parte I). Na terceira rodada, a busca por ISSN e ano confirmou no Crossref Carr e Wu (22(3), 1311–1341), Cochrane (21(4)), DeMiguel et al. (22(5)) e Harvey et al. (29(1)). Páginas oficiais confirmaram Pratt (Econometrica, 32(1), 1964, pp. 122–136, na Econometric Society), Bengen (Journal of Financial Planning, outubro de 1994) e Dupire (Risk, janeiro de 1994, compatível com 7(1)). Sem confirmação em fonte indexada ficam as entradas antigas de AER, HBR, JPM, FAJ (1986), Minneapolis Fed e os livros, cujos dados seguem de conhecimento próprio.
 
 ### 4.4 Conferido em texto consolidado da Câmara (dezembro de 2026)
 
@@ -81,15 +81,18 @@ Das 134 entradas, **100 artigos foram conferidos contra o Crossref** (título, p
 - **PGBL:** dedução limitada a 12% do total dos rendimentos computados na base do imposto, condicionada à contribuição ao regime geral ou próprio (Lei 9.532/1997, art. 11, redação da Lei 10.887/2004; Lei 9.250/1995, art. 8º, II, e). A Lei 15.270/2025 não alterou esse artigo.
 - **Isenções:** LCI e CRI (art. 3º, II), LCA, CRA e outros do agronegócio (art. 3º, IV), FII/Fiagro com 100 cotistas e limites de participação (art. 3º, III e § 1º); debêntures incentivadas, 0% para pessoa física (Lei 12.431/2011, art. 2º, I), para emissões até 31/12/2030. Capítulo 20 corrigido.
 
+- **Fundos e previdência (Lei 11.053/2004, art. 1º):** tabela regressiva de 35%, 30%, 25%, 20%, 15% e 10%, por prazo de acumulação de 2, 4, 6, 8 e 10 anos, com retenção definitiva. A resposta de pesquisa indica que a Lei 14.803/2024 permite escolher o regime no primeiro resgate ou na concessão do benefício; o texto consolidado dessa lei não foi lido.
+- **FII:** ganho de capital na alienação ou resgate de cotas a 20% (Lei 8.668/1993, art. 18, redação da Lei 9.779/1999).
+- **Debêntures de infraestrutura (Lei 14.801/2024, art. 2º):** rendimentos sujeitos às alíquotas da renda fixa, sem isenção; regime paralelo ao da Lei 12.431. Capítulo 20 corrigido, que agrupava os dois regimes.
+
 ### 4.4.1 Ainda pendente
 
 | Tema | Por que continua pendente |
 |---|---|
 | PL de novembro de 2026 (7,5% sobre títulos isentos) | Não localizado em portais oficiais (Câmara, Senado); consta só de imprensa |
-| Alíquotas de FII (20% no ganho de capital) e tabelas regressiva/progressiva do PGBL | Não relidas em texto oficial nesta rodada |
 | Selic (13,75%) | Decisão editorial: tratada como episódio ilustrativo, sem atualização contínua; o livro é acadêmico |
 | Parâmetros de Basileia III (adicionais), especificações do DI1 e de margem da B3 | Não lidos no texto oficial |
-| Fundos: exceções por veículo (FIP, FIDC, ETF) e FII | Resumo baseado na Receita Federal e em fontes secundárias |
+| Fundos: exceções por veículo (FIP, FIDC, ETF) | Resumo baseado na Receita Federal e em fontes secundárias |
 | Regulamento do FGC e regras de captação endurecidas em 2026 | Site do FGC bloqueado; dados em fonte secundária |
 | **Revisão por especialista humano** | Direito tributário (Cap. 20), regulação (Cap. 19) e matemática financeira (Caps. 4 a 6) |
 
