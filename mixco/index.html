@@ -1,0 +1,486 @@
+<title>MiXCo Wealth 2035</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Conceito: "sair do vermelho". O saldo negativo é vermelho, o positivo é verde, e a linha do zero atravessa a página.
+   Cada seção abre com uma faixa que vai do vermelho ao verde. Números sempre com sinal, para não depender só da cor. */
+:root{
+  --bg:#F5F7F6; --surface:#FFFFFF; --ink:#0E1512; --muted:#59645F; --line:#D8DFDB; --soft:#E9EEEB;
+  --red:#D3271E; --red-soft:#FBE4E2; --green:#0B8A45; --green-soft:#D9F1E3; --amber:#B7791F;
+  --f-display:'Bricolage Grotesque','Helvetica Neue',Arial,sans-serif;
+  --f-body:'Instrument Sans','Helvetica Neue',Arial,sans-serif;
+  --f-mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0B100E; --surface:#141B18; --ink:#EDF2EF; --muted:#9AA6A0; --line:#27312C; --soft:#1B2420;
+  --red:#FF6B61; --red-soft:#3A1816; --green:#3DD28A; --green-soft:#12301F; --amber:#E7B25A; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0B100E; --surface:#141B18; --ink:#EDF2EF; --muted:#9AA6A0; --line:#27312C; --soft:#1B2420;
+  --red:#FF6B61; --red-soft:#3A1816; --green:#3DD28A; --green-soft:#12301F; --amber:#E7B25A; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--f-body);padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1080px;margin:0 auto}
+h1,h2,h3{font-family:var(--f-display);line-height:1.04;margin:0;text-wrap:balance}
+h2{font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:800;letter-spacing:-.03em}
+h3{font-size:1.15rem;font-weight:700;letter-spacing:-.015em}
+p{margin:0}
+.label{font:500 .72rem/1.2 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.neg{color:var(--red)}.pos{color:var(--green)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+
+.top{display:flex;gap:16px;align-items:center;justify-content:space-between;padding-block:18px;flex-wrap:wrap}
+.brand{font:800 1.35rem var(--f-display);letter-spacing:-.04em;display:flex;align-items:center;gap:8px}
+.brand i{width:26px;height:10px;display:inline-block;background:linear-gradient(90deg,var(--red) 0 50%,var(--green) 50% 100%);border-radius:2px}
+.brand small{font:500 .7rem var(--f-mono);color:var(--muted);letter-spacing:.1em;text-transform:uppercase;margin-left:4px}
+nav{display:flex;gap:4px 16px;flex-wrap:wrap;font-size:.86rem;color:var(--muted)}
+nav a{text-decoration:none;padding:4px 0}nav a:hover{color:var(--ink)}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,56px);padding-block:30px 8px;align-items:center}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+.dateline{font:500 .76rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.hero h1{font-size:clamp(2.6rem,7.2vw,5.2rem);font-weight:800;letter-spacing:-.05em;line-height:.95}
+.hero h1 em{font-style:normal;color:var(--red)}
+.lede{margin-top:20px;font-size:clamp(1.02rem,1.8vw,1.2rem);max-width:54ch;line-height:1.55}
+
+.stmt{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;gap:14px;min-width:0}
+.stmt-h{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.stmt-h b{font:700 1.05rem var(--f-display)}
+.stmt-h span{font:500 .72rem var(--f-mono);color:var(--muted)}
+.srow{display:grid;grid-template-columns:62px minmax(0,1fr) 92px;gap:10px;align-items:center;font-size:.82rem}
+.srow .m{font:500 .74rem var(--f-mono);color:var(--muted)}
+.srow .v{font:500 .85rem var(--f-mono);text-align:right;white-space:nowrap}
+.trk{position:relative;height:26px;background:linear-gradient(90deg,var(--red-soft) 0 50%,var(--green-soft) 50% 100%);border-radius:4px}
+.trk::before{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:2px;background:var(--ink);transform:translateX(-1px);z-index:2}
+.trk .b{position:absolute;top:5px;height:16px;border-radius:2px}
+.trk .b.neg{background:var(--red)}.trk .b.pos{background:var(--green)}
+.trk .g{position:absolute;top:21px;height:3px;background:var(--muted);opacity:.7}
+.stmt-f{display:flex;gap:16px;flex-wrap:wrap;font:500 .7rem var(--f-mono);color:var(--muted)}
+.stmt-f i{display:inline-block;width:16px;height:8px;margin-right:6px;vertical-align:middle}
+.fiction{font-size:.78rem;color:var(--muted);margin-top:16px}
+
+section{padding-block:clamp(40px,7vw,80px)}
+section::before{content:"";display:block;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--red) 0 34%,var(--green) 34% 100%);margin-bottom:clamp(28px,5vw,48px)}
+.sec-head{display:grid;gap:12px;margin-bottom:28px;max-width:64ch}
+.sec-head p{color:var(--muted);font-size:1.04rem}
+
+.problem{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:start}
+@media(max-width:860px){.problem{grid-template-columns:minmax(0,1fr)}}
+.problem .txt{display:grid;gap:14px}.problem .txt p{max-width:58ch}
+.trap{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;gap:10px}
+.trap .eq{display:flex;justify-content:space-between;gap:12px;font:500 .9rem var(--f-mono);padding-bottom:8px;border-bottom:1px dotted var(--line)}
+.trap .eq:last-of-type{border-bottom:0}
+.trap .big{font:800 clamp(1.7rem,4.4vw,2.4rem)/1.05 var(--f-display);letter-spacing:-.04em;margin-top:6px}
+.trap small{color:var(--muted)}
+
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;align-items:end;margin-top:8px}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr);gap:8px}}
+.step{padding:14px 12px 16px;border:1px solid var(--line);background:var(--surface);min-width:0;display:grid;gap:4px;align-content:start}
+.step b{font:700 .98rem var(--f-display);letter-spacing:-.01em}
+.step span{font-size:.82rem;color:var(--muted)}
+.step .n{font:500 .68rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.step:nth-child(1){min-height:130px;border-top:4px solid var(--red)}
+.step:nth-child(2){min-height:150px;border-top:4px solid var(--ink)}
+.step:nth-child(3){min-height:170px;border-top:4px solid var(--green)}
+.step:nth-child(4){min-height:190px;border-top:4px solid var(--green)}
+.step:nth-child(5){min-height:210px;border-top:4px solid var(--green)}
+.step:nth-child(6){min-height:230px;border-top:4px solid var(--green)}
+@media(max-width:860px){.step{min-height:0!important}}
+
+.lab{background:var(--surface);border:1px solid var(--line);border-radius:16px;display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);overflow:hidden}
+@media(max-width:860px){.lab{grid-template-columns:minmax(0,1fr)}}
+.ctrl{padding:20px;background:var(--soft);display:grid;gap:13px;align-content:start}
+.ctrl h3{margin-bottom:2px}
+.field{display:grid;gap:5px;font-size:.86rem}
+.field label{display:flex;justify-content:space-between;gap:8px}
+.field output{font:500 .8rem var(--f-mono)}
+input[type=range]{width:100%;accent-color:var(--green)}
+.btn{font:600 .88rem var(--f-body);padding:10px 14px;border-radius:8px;border:0;background:var(--ink);color:var(--bg);cursor:pointer}
+.result{padding:20px;display:grid;gap:16px;min-width:0}
+canvas{width:100%;height:340px;display:block}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font:500 .74rem var(--f-mono);color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}.legend i{width:14px;height:10px;border-radius:2px;display:inline-block}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));border-top:1px solid var(--line)}
+.stat{padding:12px 14px 12px 0;border-bottom:1px solid var(--line);min-width:0}
+.stat span{display:block;font:500 .66rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.stat b{font:800 1.5rem/1.1 var(--f-display);letter-spacing:-.03em}
+.stat small{display:block;font-size:.78rem;color:var(--muted)}
+.cmp-row{display:grid;grid-template-columns:minmax(0,1fr) 1fr 1fr;gap:6px 12px;font-size:.88rem;align-items:baseline;padding:5px 0;border-bottom:1px solid var(--line)}
+.cmp-row.head{font:500 .66rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.cmp-row b{font:500 .9rem var(--f-mono)}
+.note{font-size:.8rem;color:var(--muted)}
+
+.stack{display:grid;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface)}
+.layer{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,1.1fr);gap:8px 20px;padding:18px 20px;border-bottom:1px solid var(--line);align-items:start}
+.layer:last-child{border-bottom:0}
+@media(max-width:760px){.layer{grid-template-columns:34px minmax(0,1fr)}.layer .det{grid-column:2}}
+.layer .n{font:500 .78rem var(--f-mono);color:var(--bg);background:var(--ink);width:30px;height:30px;border-radius:50%;display:grid;place-items:center}
+.layer h3{margin-bottom:4px}.layer p{color:var(--muted);font-size:.92rem}
+.layer .det{font:400 .8rem/1.55 var(--f-mono);color:var(--muted);min-width:0;overflow-wrap:anywhere}
+.layer .det b{color:var(--ink);font-weight:500}
+pre{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;color:var(--ink);padding:18px 20px;font:400 .82rem/1.7 var(--f-mono);overflow-x:auto}
+pre .c{color:var(--muted)}pre .r{color:var(--red)}pre .g{color:var(--green)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin-top:24px}
+.two>div{min-width:0}.two .label{display:block;margin-bottom:8px}
+
+.tl{border-left:2px solid var(--line);margin-left:6px;display:grid}
+.tl-item{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;padding:0 0 26px 20px;position:relative}
+.tl-item::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--muted)}
+.tl-item.key::before{background:var(--green);border-color:var(--green)}
+.tl-item .yr{font:500 .85rem var(--f-mono);color:var(--muted);padding-top:2px}
+.tl-item h3{font-size:1.02rem;margin-bottom:4px}.tl-item p{color:var(--muted);font-size:.94rem;max-width:62ch}
+.tag{font:500 .64rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase;padding:2px 6px;border-radius:4px;background:var(--soft);color:var(--muted);margin-left:6px;vertical-align:middle;white-space:nowrap}
+
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-bottom:32px}
+.who>div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:8px;align-content:start;min-width:0}
+.who .role{font:500 .7rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--green)}
+.who p{color:var(--muted);font-size:.92rem}
+.out{padding:20px;display:grid;gap:10px;align-content:start;min-width:0}
+.out .row{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding-bottom:9px;border-bottom:1px solid var(--line);font-size:.9rem}
+.out .row b{font:500 .95rem var(--f-mono);white-space:nowrap}
+.out .row.total{border-bottom:0}
+.out .row.total b{font:800 1.9rem/1 var(--f-display);letter-spacing:-.04em;color:var(--green)}
+
+.risks{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 40px}
+.risk{padding:16px 0;border-top:1px solid var(--line);min-width:0}
+.risk b{display:block;margin-bottom:4px;font:700 1.05rem var(--f-display);letter-spacing:-.01em}
+.risk p{color:var(--muted);font-size:.93rem}
+.ia{background:var(--soft);border-radius:16px;padding:clamp(20px,4vw,40px);display:grid;gap:20px}
+.ia ol{margin:0;padding:0;list-style:none;display:grid;gap:14px;counter-reset:s}
+.ia li{counter-increment:s;display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px}
+.ia li::before{content:counter(s);font:500 .85rem var(--f-mono);width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center}
+.ia li b{display:block}.ia li span{color:var(--muted);font-size:.93rem}
+footer{padding-block:40px 60px;color:var(--muted);font-size:.84rem;border-top:1px solid var(--line)}
+footer p+p{margin-top:8px}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><i></i>MiXCo Wealth<small>2035</small></div>
+    <nav aria-label="Seções"><a href="#problema">Problema</a><a href="#escada">Escada</a><a href="#simulador">Simulador</a><a href="#tecnologia">Tecnologia</a><a href="#mudou">O que mudou</a><a href="#negocio">Negócio</a><a href="#riscos">Riscos</a><a href="#ia">Uso de IA</a></nav>
+  </header>
+
+  <article class="hero">
+    <div>
+      <div class="dateline">São Paulo · 14 de maio de 2035 · Marco</div>
+      <h1>Sair do <em>vermelho</em> deixou de ser sorte.</h1>
+      <p class="lede">A MiXCo Wealth tirou 1,8 milhão de pessoas da renda endividada e as levou ao patrimônio. Um agente negocia a dívida com os credores, troca juros de 9% ao mês por 3%, move o dinheiro no dia do salário e só cobra uma parte do que a pessoa deixou de pagar de juros. A empresa fechou o último ano com R$ 1,5 bilhão de receita.</p>
+    </div>
+    <div class="stmt" aria-label="Extrato de patrimônio líquido de Maria">
+      <div class="stmt-h"><b>Patrimônio líquido · Maria, 34 anos</b><span>técnica de enfermagem</span></div>
+      <div id="stmt"></div>
+      <div class="stmt-f"><span><i style="background:var(--red)"></i>com a MiXCo, abaixo de zero</span><span><i style="background:var(--green)"></i>com a MiXCo, acima de zero</span><span><i style="background:var(--muted);height:3px"></i>sem plano</span></div>
+    </div>
+  </article>
+  <p class="fiction">Peça de ficção para o case Norte Ventures. A MiXCo Wealth de 2035, a personagem e os números do futuro são inventados. O simulador é real, roda no seu navegador e usa premissas visíveis.</p>
+
+  <section id="problema">
+    <div class="problem">
+      <div class="txt">
+        <span class="label">O problema</span>
+        <h2>A dívida cara é um imposto que só os mais pobres pagam.</h2>
+        <p>Cerca de três em cada quatro famílias brasileiras tinham alguma dívida em 2024, segundo a pesquisa de endividamento da CNC. Para muita gente, o problema não é gastar demais. É que os juros do rotativo e do cheque especial são maiores do que a sobra do mês.</p>
+        <p>Nessa conta, quem paga o mínimo nunca sai. A dívida não cai, porque os juros repõem o que foi pago. Sem renegociar, sem trocar por crédito mais barato e sem uma reserva para o imprevisto, o patrimônio fica fora de alcance.</p>
+        <p>A MiXCo Wealth existe para mudar essa conta: tirar as pessoas da renda endividada e ajudá-las a acumular patrimônio.</p>
+      </div>
+      <div class="trap" aria-label="Exemplo da armadilha da dívida">
+        <div class="label">Exemplo: renda de R$ 3.500, dívida de R$ 9.000</div>
+        <div class="eq"><span>Sobra do mês</span><b>+ R$ 525</b></div>
+        <div class="eq"><span>Juros do mês a 9%</span><b class="neg">− R$ 810</b></div>
+        <div class="eq"><span>Dívida depois de pagar</span><b class="neg">cresce</b></div>
+        <div class="big neg">A sobra não cobre os juros.</div>
+        <small>Com o plano: desconto na dívida, juros de 3% e uma esteira automática. A mesma sobra passa a reduzir a dívida todo mês.</small>
+      </div>
+    </div>
+  </section>
+
+  <section id="escada">
+    <div class="sec-head">
+      <span class="label">A escada do patrimônio</span>
+      <h2>Seis degraus, do vermelho ao patrimônio.</h2>
+      <p>A MiXCo não promete riqueza rápida. Ela organiza uma subida que cada pessoa consegue ver e medir: o primeiro degrau é sair do negativo, e o último é viver de uma renda que não depende só do salário.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="n">Degrau 1</span><b>No vermelho</b><span>Patrimônio líquido negativo. O plano nasce do mapa de todas as dívidas.</span></div>
+      <div class="step"><span class="n">Degrau 2</span><b>Linha do zero</b><span>A dívida cara está paga. O saldo líquido encosta no zero.</span></div>
+      <div class="step"><span class="n">Degrau 3</span><b>Colchão</b><span>Reserva de três meses de despesa. O imprevisto não vira dívida.</span></div>
+      <div class="step"><span class="n">Degrau 4</span><b>Primeiro ativo</b><span>R$ 10 mil investidos, com disciplina automática no dia do salário.</span></div>
+      <div class="step"><span class="n">Degrau 5</span><b>Renda que paga uma conta</b><span>O rendimento cobre uma conta fixa, como a de luz ou internet.</span></div>
+      <div class="step"><span class="n">Degrau 6</span><b>Patrimônio que sustenta</b><span>Seis meses de vida sem renda. A pessoa escolhe quando e como trabalhar.</span></div>
+    </div>
+  </section>
+
+  <section id="simulador">
+    <div class="sec-head">
+      <span class="label">Simulador ao vivo</span>
+      <h2>Veja uma saída do vermelho, mês a mês.</h2>
+      <p>O simulador gera 2.000 vidas por 10 anos. Cada uma tem renda que oscila e imprevistos que viram gasto. As duas linhas usam a mesma sorte, uma sem plano e outra com a MiXCo. Mude as premissas e veja quando o saldo cruza o zero.</p>
+    </div>
+    <div class="lab">
+      <div class="ctrl">
+        <h3>Premissas</h3>
+        <div class="field"><label for="inc">Renda mensal <output id="incO"></output></label><input id="inc" type="range" min="1500" max="12000" step="100" value="3500"></div>
+        <div class="field"><label for="sobra">Sobra depois das despesas <output id="sobraO"></output></label><input id="sobra" type="range" min="2" max="35" step="1" value="15"></div>
+        <div class="field"><label for="debt">Dívida cara <output id="debtO"></output></label><input id="debt" type="range" min="1000" max="40000" step="500" value="9000"></div>
+        <div class="field"><label for="r">Juros da dívida atual, ao mês <output id="rO"></output></label><input id="r" type="range" min="2" max="15" step="0.5" value="9"></div>
+        <div class="field"><label for="hair">Desconto obtido na renegociação <output id="hairO"></output></label><input id="hair" type="range" min="0" max="70" step="5" value="35"></div>
+        <div class="field"><label for="r2">Juros depois da portabilidade, ao mês <output id="r2O"></output></label><input id="r2" type="range" min="1" max="8" step="0.25" value="3"></div>
+        <div class="field"><label for="ps">Chance de imprevisto por mês <output id="psO"></output></label><input id="ps" type="range" min="0" max="15" step="1" value="5"></div>
+        <div class="field"><label for="vol">Oscilação da renda <output id="volO"></output></label><input id="vol" type="range" min="0" max="20" step="1" value="6"></div>
+        <div class="field"><label for="fee">Cobrança sobre os juros evitados <output id="feeO"></output></label><input id="fee" type="range" min="0" max="40" step="5" value="20"></div>
+        <button class="btn" id="rerun" type="button">Sortear novas vidas</button>
+      </div>
+      <div class="result">
+        <div class="label">Patrimônio líquido ao longo de 10 anos · faixa de 10% a 90% e mediana</div>
+        <canvas id="cv" role="img" aria-label="Gráfico do patrimônio líquido com e sem plano"></canvas>
+        <div class="legend"><span><i style="background:var(--muted);opacity:.6"></i>Sem plano</span><span><i style="background:var(--green)"></i>Com a MiXCo</span><span><i style="background:var(--red-soft);border:1px solid var(--red)"></i>Região vermelha, abaixo de zero</span></div>
+        <div class="stats" id="stats" aria-live="polite"></div>
+        <div id="cmp"></div>
+        <p class="note">Valores em reais correntes, sem inflação. A cobrança da MiXCo está incluída no cenário com plano. Resultados dependem das premissas ao lado.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="tecnologia">
+    <div class="sec-head">
+      <span class="label">Como funciona por dentro</span>
+      <h2>Cinco peças tiram a pessoa do vermelho e a mantêm fora.</h2>
+      <p>Cada peça resolve uma parte da armadilha: o que se deve, quanto custa, o que o credor aceita, onde o dinheiro vai e quanto falta para a próxima etapa.</p>
+    </div>
+    <div class="stack">
+      <div class="layer"><span class="n">1</span><div><h3>Mapa da dívida</h3><p>Open Finance e bureaus reúnem todas as dívidas, com custo efetivo, prazo e situação. O agente ordena por quanto cada uma custa por mês.</p></div><div class="det"><b>entrada:</b> saldo, juros, atraso, garantias<br><b>saída:</b> custo mensal por dívida e teto legal aplicável</div></div>
+      <div class="layer"><span class="n">2</span><div><h3>Agente negociador</h3><p>Agentes da MiXCo negociam com agentes dos credores. Dívida antiga vale pouco para o credor, e uma oferta à vista que supera o que ele recuperaria por cobrança fecha acordo.</p></div><div class="det"><b>acordo:</b> x* = (R + V) / 2<br>R = recuperação esperada do credor<br>V = o que a pessoa consegue pagar</div></div>
+      <div class="layer"><span class="n">3</span><div><h3>Crédito de saída</h3><p>O saldo renegociado migra para crédito de custo menor, financiado por fundo de recebíveis. O preço depende do Índice de Capacidade de Saída, calculado com o mesmo motor do simulador desta página.</p></div><div class="det"><b>de:</b> 9% ao mês · <b>para:</b> 3% ao mês<br><b>funding:</b> FIDC de crédito de saída</div></div>
+      <div class="layer"><span class="n">4</span><div><h3>Esteira automática</h3><p>No dia do salário, o Pix Automático move o dinheiro por uma ordem fixa: reserva inicial, dívida, colchão e primeiro ativo. A pessoa pode pausar a qualquer momento.</p></div><div class="det"><b>ordem:</b> reserva → dívida → colchão → ativo<br><b>padrão:</b> 92% da sobra vai para o plano</div></div>
+      <div class="layer"><span class="n">5</span><div><h3>Incentivo alinhado</h3><p>A MiXCo cobra uma parte dos juros que a pessoa deixou de pagar, e nada quando não há economia. A empresa só ganha quando o cliente sai do vermelho.</p></div><div class="det"><b>cobrança</b> = 20% × (juros sem plano − juros com plano)<br><b>vedado:</b> vender crédito mais caro</div></div>
+    </div>
+    <div class="two">
+      <div><span class="label">Exemplo de plano de saída</span>
+<pre><span class="c"># plano MXC · Maria, técnica de enfermagem</span>
+dívida      R$ 9.000 em 4 credores · 9,0% ao mês
+etapa 1     renegociar: alvo <span class="g">−35%</span> sobre o valor de face
+etapa 2     portar o saldo para <span class="g">3,0% ao mês</span>
+etapa 3     reserva de R$ 1.050 antes de amortizar
+etapa 4     <span class="g">92%</span> da sobra vai por Pix Automático
+cobrança    20% dos juros que você deixou de pagar
+previsão    saída do vermelho no <span class="g">mês 27</span> (mediana)</pre></div>
+      <div><span class="label">Por que o credor aceita</span>
+<pre><span class="c"># a divida antiga vale pouco para quem cobra</span>
+recuperação esperada R   =  <span class="r">R$ 1.200</span>
+capacidade de pagar V    =  <span class="g">R$ 5.850</span>
+acordo à vista x*        =  (R + V) / 2  =  R$ 3.525
+
+<span class="c"># os dois lados ganham em relação a não acordar</span>
+credor   recebe 3.525 &gt; 1.200
+pessoa   paga   3.525 &lt; 5.850</pre></div>
+    </div>
+    <p class="note" style="margin-top:12px">Os valores de recuperação, desconto e juros são hipóteses do autor para ilustrar a lógica. O desconto de 35% é um alvo, e o simulador permite testar outros.</p>
+  </section>
+
+  <section id="mudou">
+    <div class="sec-head">
+      <span class="label">O que mudou entre 2026 e 2035</span>
+      <h2>O que faltava era uma negociação barata, uma esteira automática e crédito de saída.</h2>
+      <p>Os marcos marcados como “base real” já existem em 2026. Os demais são a projeção em que o case se apoia.</p>
+    </div>
+    <div class="tl">
+      <div class="tl-item key"><div class="yr">2026</div><div><h3>A MiXCo Wealth existe e tem uma missão <span class="tag">base real</span></h3><p>Tirar as pessoas da renda endividada e ajudá-las a acumular patrimônio. As peças já existiam em separado: a Lei do Superendividamento (2021), o Desenrola (2023), o teto de juros do rotativo (2024), o Open Finance e o Pix Automático.</p></div></div>
+      <div class="tl-item"><div class="yr">2028</div><div><h3>Agentes passam a negociar entre si</h3><p>Bancos e fintechs abrem canais para agentes negociarem dívidas dentro de limites de risco. A renegociação deixa de ser uma fila de atendimento e vira um protocolo.</p></div></div>
+      <div class="tl-item"><div class="yr">2030</div><div><h3>Lançamento do Plano de Saída</h3><p>A MiXCo junta o mapa da dívida, a negociação e a esteira automática em um único plano. A primeira turma tem 8 mil pessoas e sai do vermelho em um tempo mediano de 30 meses.</p></div></div>
+      <div class="tl-item"><div class="yr">2032</div><div><h3>Primeiro fundo de crédito de saída</h3><p>Investidores financiam o crédito de custo menor. O preço cai porque a MiXCo prevê quem sai do vermelho com um modelo treinado nas turmas anteriores.</p></div></div>
+      <div class="tl-item key"><div class="yr">2035</div><div><h3>1,8 milhão de pessoas e R$ 1,5 bilhão de receita</h3><p>Empregadores oferecem o plano como benefício. O número de pessoas que chegam ao primeiro ativo supera o de quem sai do vermelho sem ajuda.</p></div></div>
+    </div>
+  </section>
+
+  <section id="negocio">
+    <div class="sec-head">
+      <span class="label">Modelo de negócio</span>
+      <h2>Quatro lados pagam, e todos ganham quando a pessoa sai do vermelho.</h2>
+    </div>
+    <div class="who">
+      <div><span class="role">Pessoas</span><h3>Pagam uma parte da economia</h3><p>20% dos juros que deixaram de pagar. Se não há economia, não há cobrança.</p></div>
+      <div><span class="role">Empregadores</span><h3>Oferecem como benefício</h3><p>Funcionário endurecido por dívida falta mais, rende menos e sai mais. O benefício custa pouco por pessoa.</p></div>
+      <div><span class="role">Credores</span><h3>Pagam pela recuperação</h3><p>Recebem mais do que pela cobrança tradicional e pagam uma comissão sobre o valor recuperado.</p></div>
+      <div><span class="role">Investidores</span><h3>Financiam o crédito de saída</h3><p>Compram recebíveis de pessoas que a MiXCo acompanha mês a mês e recebem o retorno do spread.</p></div>
+    </div>
+    <div class="lab">
+      <div class="ctrl">
+        <h3>Economia da MiXCo</h3>
+        <div class="field"><label for="pes">Pessoas atendidas <output id="pesO"></output></label><input id="pes" type="range" min="100" max="4000" step="50" value="1800"></div>
+        <div class="field"><label for="eco">Juros evitados por pessoa ao ano <output id="ecoO"></output></label><input id="eco" type="range" min="500" max="6000" step="100" value="2400"></div>
+        <div class="field"><label for="fee2">Cobrança sobre juros evitados <output id="fee2O"></output></label><input id="fee2" type="range" min="5" max="40" step="1" value="20"></div>
+        <div class="field"><label for="col">Pessoas cobertas por empregadores <output id="colO"></output></label><input id="col" type="range" min="0" max="3000" step="50" value="1200"></div>
+        <div class="field"><label for="ben">Benefício por pessoa ao mês <output id="benO"></output></label><input id="ben" type="range" min="5" max="40" step="1" value="15"></div>
+        <div class="field"><label for="db">Dívida média atendida <output id="dbO"></output></label><input id="db" type="range" min="3000" max="20000" step="500" value="9000"></div>
+        <div class="field"><label for="hr">Desconto médio obtido <output id="hrO"></output></label><input id="hr" type="range" min="10" max="60" step="5" value="35"></div>
+        <div class="field"><label for="adv">Adultos endividados no Brasil <output id="advO"></output></label><input id="adv" type="range" min="40" max="100" step="5" value="75"></div>
+      </div>
+      <div class="out" id="biz" aria-live="polite"></div>
+    </div>
+    <p class="note" style="margin-top:12px">Premissas ilustrativas do autor. Comissão de recuperação de 6% sobre o valor pago em 3 anos, 60% do saldo portado para crédito de saída a 4% de spread líquido, margem EBITDA de 25%. A validação exigiria dados da MiXCo, de credores e do Banco Central.</p>
+  </section>
+
+  <section id="riscos">
+    <div class="sec-head"><span class="label">O que pode dar errado</span><h2>Os riscos fazem parte do desenho.</h2></div>
+    <div class="risks">
+      <div class="risk"><b>Conflito de interesse</b><p>Uma empresa de dívida pode lucrar com a dívida. Por isso a cobrança é sobre juros evitados, e vender crédito mais caro é vedado por contrato e por auditoria.</p></div>
+      <div class="risk"><b>Superendividamento</b><p>Um crédito de saída mal desenhado poderia piorar a situação. Cada oferta passa pelo Índice de Capacidade de Saída, e a Lei do Superendividamento define os limites.</p></div>
+      <div class="risk"><b>Autonomia da pessoa</b><p>A esteira é automática, mas a pessoa pode pausar, mudar a ordem ou sair do plano sem custo. A decisão final é sempre dela.</p></div>
+      <div class="risk"><b>Credores que não aceitam</b><p>Nem todo credor negocia. O plano mostra as alternativas e o custo de cada uma, e o simulador deixa claro o que muda sem o desconto.</p></div>
+      <div class="risk"><b>Privacidade</b><p>Dados de dívida são sensíveis. O acesso é por consentimento, em conformidade com a LGPD, e os modelos usam apenas informações necessárias ao plano.</p></div>
+    </div>
+  </section>
+
+  <section id="ia">
+    <div class="ia">
+      <div class="sec-head" style="margin:0"><span class="label">Uso de IA neste case</span><h2>Como a IA entrou na construção.</h2></div>
+      <ol>
+        <li><div><b>Ponto de partida</b><span>A missão da MiXCo Wealth, tirar as pessoas da renda endividada e levá-las ao patrimônio, veio do autor. A IA ajudou a transformar essa missão em uma tese de 2035 com público, problema e mecanismo claros.</span></div></li>
+        <li><div><b>Modelo da armadilha da dívida</b><span>O simulador foi escrito com Claude: renda que oscila, imprevistos, juros com teto legal e uma esteira que prioriza reserva, dívida e ativo. As duas linhas usam a mesma sorte e as mesmas regras, para a comparação ser justa.</span></div></li>
+        <li><div><b>Calibração e correção</b><span>A primeira versão favorecia um dos lados por causa do teto de juros e por uma oscilação de renda alta demais. A IA ajudou a achar e corrigir essas falhas antes de publicar.</span></div></li>
+        <li><div><b>Dentro da MiXCo de 2035</b><span>A IA lê extratos, negocia dívidas com agentes de credores, monta o plano e explica cada passo em linguagem simples.</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <footer>
+    <p>Case desenvolvido para a Norte Ventures a partir da missão da MiXCo Wealth. Números de 2035, personagem e resultados são fictícios. Os dados citados como reais são aproximados e devem ser conferidos nas fontes oficiais.</p>
+    <p>Referências: Lei 14.181/2021 (superendividamento), Lei 14.690/2023 (teto de juros do rotativo), pesquisa de endividamento da CNC (PEIC) e Banco Central (Open Finance e Pix Automático).</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var brl=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
+  var num=new Intl.NumberFormat('pt-BR',{maximumFractionDigits:0});
+  function $(id){return document.getElementById(id)}
+  function pct(v,d){return (v*100).toLocaleString('pt-BR',{maximumFractionDigits:d==null?0:d})+'%'}
+  function money(v){var a=Math.abs(v),s=v<0?'−':(v>0?'+':'');
+    if(a>=1e9)return s+'R$ '+(a/1e9).toLocaleString('pt-BR',{maximumFractionDigits:1})+' bi';
+    if(a>=1e6)return s+'R$ '+(a/1e6).toLocaleString('pt-BR',{maximumFractionDigits:1})+' mi';
+    return s+'R$ '+num.format(a);}
+  function mny(v){return money(v).replace(/^\+/,'')}
+  function cls(v){return v<0?'neg':'pos'}
+  function r(a,b){return '<div class="row"><span>'+a+'</span><b>'+b+'</b></div>';}
+
+  var N=2000,T=120;
+  function rng32(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+  function gauss(f){var u=0;while(u===0)u=f();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*f())}
+
+  function sim(p,seed){
+    var f=rng32(seed),y0=p.inc,E=y0*(1-p.sobra),D0=p.debt;
+    var S_=new Float32Array((T+1)*N),M_=new Float32Array((T+1)*N),exS=[],exM=[],avoid=0,feeSum=0;
+    for(var i=0;i<N;i++){
+      var x=0,Ds=D0,As=0,cumS=0,Dm=D0*(1-p.hair),cumM=0,Am=0,eS=Infinity,eM=Infinity;
+      S_[i]=-Ds;M_[i]=Am-Dm;
+      for(var t=1;t<=T;t++){
+        x=0.85*x+p.vol*Math.sqrt(1-0.7225)*gauss(f);var y=y0*Math.exp(x);
+        var S=f()<p.ps?p.shock*y0*(0.5+f()):0,F=y-E-S;
+        var Dp=Ds;Ds=Ds*(1+p.r);var cap=2*(D0+cumS);if(Ds>cap)Ds=cap;var iS=Math.max(0,Ds-Dp);
+        if(F>=0){if(Ds>0.5){Ds-=Math.min(Ds,p.payS*F)}else{As+=p.saveS*F}}
+        else{var nd=-F,u=Math.min(As,nd);As-=u;nd-=u;if(nd>0){Ds+=nd;cumS+=nd}}
+        As*=1+p.rt;
+        var Dq=Dm;Dm=Dm*(1+p.r2);var capM=2*(D0*(1-p.hair)+cumM);if(Dm>capM)Dm=capM;var iM=Math.max(0,Dm-Dq);
+        var fee=p.fee*Math.max(0,iS-iM);feeSum+=fee;avoid+=iS-iM;var Fm=F-fee;
+        if(Fm>=0){var al=p.auto*Fm,tg=p.reserve*y0;if(Am<tg){var a=Math.min(al,tg-Am);Am+=a;al-=a}
+          if(Dm>0.5){var pm=Math.min(Dm,al);Dm-=pm;al-=pm}Am+=al}
+        else{var nd2=-Fm,u2=Math.min(Am,nd2);Am-=u2;nd2-=u2;if(nd2>0){Dm+=nd2;cumM+=nd2}}
+        Am*=1+p.rt;
+        S_[t*N+i]=As-Ds;M_[t*N+i]=Am-Dm;
+        if(eS===Infinity&&As-Ds>=0)eS=t;if(eM===Infinity&&Am-Dm>=0)eM=t;
+      }
+      exS.push(eS);exM.push(eM);
+    }
+    function q(a){var o=[];for(var t=0;t<=T;t++){var c=a.slice(t*N,(t+1)*N).sort();o.push([c[Math.floor(N*.1)],c[Math.floor(N*.5)],c[Math.floor(N*.9)]])}return o}
+    exS.sort(function(a,b){return a-b});exM.sort(function(a,b){return a-b});
+    function share(a,m){var c=0;for(var i=0;i<N;i++)if(a[i]<=m)c++;return c/N}
+    return{qs:q(S_),qm:q(M_),medS:exS[N>>1],medM:exM[N>>1],e36S:share(exS,36),e36M:share(exM,36),avoid:avoid/N,fee:feeSum/N};
+  }
+
+  var seed=7,last=null;
+  function params(){return{inc:+$('inc').value,sobra:+$('sobra').value/100,debt:+$('debt').value,r:+$('r').value/100,hair:+$('hair').value/100,r2:+$('r2').value/100,
+    ps:+$('ps').value/100,vol:+$('vol').value/100,fee:+$('fee').value/100,payS:.5,saveS:.3,auto:.92,reserve:.3,shock:.3,rt:.008}}
+  function labels(){
+    $('incO').textContent=brl.format(+$('inc').value);$('sobraO').textContent=$('sobra').value+'% da renda';$('debtO').textContent=brl.format(+$('debt').value);
+    $('rO').textContent=(+$('r').value).toLocaleString('pt-BR')+'%';$('hairO').textContent=$('hair').value+'%';$('r2O').textContent=(+$('r2').value).toLocaleString('pt-BR')+'%';
+    $('psO').textContent=$('ps').value+'%';$('volO').textContent=$('vol').value+'%';$('feeO').textContent=$('fee').value+'%';
+  }
+  function color(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()||'#888'}
+
+  function draw(res){
+    var cv=$('cv'),dpr=Math.min(window.devicePixelRatio||1,2),W=cv.clientWidth,H=340;
+    cv.width=W*dpr;cv.height=H*dpr;var g=cv.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
+    var L=84,R=10,Tp=10,Bt=28,pw=W-L-R,ph=H-Tp-Bt,mn=0,mx=0;
+    for(var t=0;t<=T;t++){mn=Math.min(mn,res.qs[t][0],res.qm[t][0]);mx=Math.max(mx,res.qs[t][2],res.qm[t][2]);}
+    mn=Math.min(mn*1.05,-1000);mx=Math.max(mx*1.05,1000);
+    function X(t){return L+pw*t/T}function Y(v){return Tp+ph*(1-(v-mn)/(mx-mn))}
+    var red=color('--red'),green=color('--green'),mut=color('--muted'),line=color('--line'),ink=color('--ink'),rs=color('--red-soft'),gs=color('--green-soft');
+    g.fillStyle=gs;g.fillRect(L,Tp,pw,Y(0)-Tp);g.fillStyle=rs;g.fillRect(L,Y(0),pw,Tp+ph-Y(0));
+    g.font='11px "JetBrains Mono",monospace';g.strokeStyle=line;g.lineWidth=1;g.fillStyle=mut;g.textAlign='right';
+    var raw=(mx-mn)/5,steps=[1000,2000,5000,10000,20000,25000,50000,100000],stp=steps[steps.length-1];for(var q=0;q<steps.length;q++){if(steps[q]>=raw){stp=steps[q];break}}for(var v=Math.ceil(mn/stp)*stp;v<=mx;v+=stp){var yy=Y(v);g.globalAlpha=.6;g.beginPath();g.moveTo(L,yy);g.lineTo(W-R,yy);g.stroke();g.globalAlpha=1;g.fillText(v===0?'R$ 0':mny(v),L-6,yy+4);}
+    for(var y=0;y<=10;y+=2){g.textAlign=y===0?'left':(y===10?'right':'center');g.fillText(y===0?'hoje':y+' anos',X(y*12),H-8);}
+    function band(q,col,al){g.beginPath();for(var t=0;t<=T;t++)g[t?'lineTo':'moveTo'](X(t),Y(q[t][2]));for(var t=T;t>=0;t--)g.lineTo(X(t),Y(q[t][0]));g.closePath();g.fillStyle=col;g.globalAlpha=al;g.fill();g.globalAlpha=1}
+    function med(q,col,w){g.beginPath();for(var t=0;t<=T;t++)g[t?'lineTo':'moveTo'](X(t),Y(q[t][1]));g.strokeStyle=col;g.lineWidth=w;g.stroke()}
+    band(res.qs,mut,.28);med(res.qs,mut,2);band(res.qm,green,.28);med(res.qm,green,2.8);
+    g.strokeStyle=ink;g.lineWidth=2;g.beginPath();g.moveTo(L,Y(0));g.lineTo(W-R,Y(0));g.stroke();
+    g.fillStyle=ink;g.textAlign='left';g.font='500 11px "JetBrains Mono",monospace';g.fillText('ZERO',L+6,Y(0)-6);
+  }
+  function st(a,b,c,k){return '<div class="stat"><span>'+a+'</span><b'+(k?' class="'+k+'"':'')+'>'+b+'</b><small>'+c+'</small></div>'}
+  function cr(a,b,c,k1,k2){return '<div class="cmp-row"><span>'+a+'</span><b'+(k1?' class="'+k1+'"':'')+'>'+b+'</b><b'+(k2?' class="'+k2+'"':'')+'>'+c+'</b></div>'}
+  function exitTxt(m){return m===Infinity?'nunca em 10 anos':'mês '+m}
+  function render(){
+    labels();var p=params(),res=sim(p,seed);last=res;draw(res);
+    var s120=res.qs[T],m120=res.qm[T],s60=res.qs[60],m60=res.qm[60];
+    $('stats').innerHTML=
+      st('Sai do vermelho (mediana)',res.medM===Infinity?'nunca':res.medM+' meses','com a MiXCo · sem plano: '+exitTxt(res.medS),res.medM===Infinity?'neg':'pos')+
+      st('Fora do vermelho em 3 anos',pct(res.e36M),'com a MiXCo · sem plano: '+pct(res.e36S))+
+      st('Patrimônio em 10 anos',mny(m120[1]),'mediana · sem plano: '+money(s120[1]),m120[1]<0?'neg':'pos')+
+      st('Juros evitados',mny(res.avoid),'em 10 anos, por pessoa')+
+      st('Cobrança da MiXCo',mny(res.fee),'em 10 anos, por pessoa');
+    $('cmp').innerHTML='<div class="cmp-row head"><span>Patrimônio líquido</span><span>Sem plano</span><span>Com a MiXCo</span></div>'+
+      cr('Em 5 anos · mediana',money(s60[1]),money(m60[1]),cls(s60[1]),cls(m60[1]))+
+      cr('Em 10 anos · pior caso (10%)',money(s120[0]),money(m120[0]),cls(s120[0]),cls(m120[0]))+
+      cr('Em 10 anos · mediana',money(s120[1]),money(m120[1]),cls(s120[1]),cls(m120[1]))+
+      cr('Em 10 anos · melhor caso (90%)',money(s120[2]),money(m120[2]),cls(s120[2]),cls(m120[2]));
+  }
+  ['inc','sobra','debt','r','hair','r2','ps','vol','fee'].forEach(function(id){$(id).addEventListener('input',render)});
+  $('rerun').addEventListener('click',function(){seed=Math.floor(Math.random()*1e9);render()});
+  window.addEventListener('resize',function(){if(last)draw(last)});
+  if(window.matchMedia){var mq=window.matchMedia('(prefers-color-scheme: dark)');if(mq.addEventListener)mq.addEventListener('change',function(){if(last)draw(last)})}
+  new MutationObserver(function(){if(last)draw(last)}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+
+  /* hero: extrato com a mediana do cenário padrão */
+  (function(){
+    var d=sim({inc:3500,sobra:.15,debt:9000,r:.09,hair:.35,r2:.03,payS:.5,saveS:.3,auto:.92,reserve:.3,ps:.05,shock:.3,vol:.06,fee:.2,rt:.008},7);
+    var rows=[[0,'Hoje'],[12,'Mês 12'],[24,'Mês 24'],[36,'Mês 36'],[60,'Mês 60']],scale=25000,h='';
+    rows.forEach(function(x){
+      var t=x[0],v=t===0?d.qs[0][1]:d.qm[t][1],g=d.qs[t][1];
+      function seg(val,cl){var w=Math.min(50,Math.abs(val)/scale*50);return val<0?'<span class="'+cl+' neg" style="right:50%;width:'+w+'%"></span>':'<span class="'+cl+' pos" style="left:50%;width:'+w+'%"></span>'}
+      var gh=(t===0)?'':'<span class="g" style="'+(g<0?'right:50%':'left:50%')+';width:'+Math.min(50,Math.abs(g)/scale*50)+'%"></span>';
+      h+='<div class="srow"><span class="m">'+x[1]+'</span><div class="trk">'+seg(v,'b')+gh+'</div><span class="v '+cls(v)+'">'+money(Math.round(v/100)*100)+'</span></div>';
+    });
+    $('stmt').innerHTML='<div style="display:grid;gap:10px">'+h+'</div>';
+  })();
+
+  /* economia do negócio */
+  function biz(){
+    var pes=+$('pes').value*1000,eco=+$('eco').value,fee=+$('fee2').value/100,col=+$('col').value*1000,ben=+$('ben').value,db=+$('db').value,hr=+$('hr').value/100,adv=+$('adv').value*1e6;
+    $('pesO').textContent=num.format(pes/1000)+' mil';$('ecoO').textContent=brl.format(eco);$('fee2O').textContent=(fee*100)+'%';$('colO').textContent=num.format(col/1000)+' mil';
+    $('benO').textContent=brl.format(ben);$('dbO').textContent=brl.format(db);$('hrO').textContent=(hr*100)+'%';$('advO').textContent=num.format(adv/1e6)+' mi';
+    var rPes=pes*eco*fee,rEmp=Math.min(col,pes)*ben*12,rec=pes*db*(1-hr)/3,rRec=rec*0.06,cart=pes*db*(1-hr)*0.6,rCred=cart*0.04,tot=rPes+rEmp+rRec+rCred;
+    $('biz').innerHTML=
+      r('Pessoas · cobrança sobre juros evitados',money(rPes))+
+      r('Empregadores · benefício',money(rEmp))+
+      r('Credores · comissão (recuperado: '+mny(rec)+'/ano)',money(rRec))+
+      r('Crédito de saída · spread (carteira: '+mny(cart)+')',money(rCred))+
+      r('Receita por pessoa ao ano',brl.format(tot/pes))+
+      r('EBITDA (margem de 25%)',money(tot*.25))+
+      r('Pool de receita do mercado brasileiro',money(adv*(tot/pes))+'/ano')+
+      '<div class="row total"><span>Receita total</span><b>'+mny(tot)+'</b></div>';
+  }
+  ['pes','eco','fee2','col','ben','db','hr','adv'].forEach(function(id){$(id).addEventListener('input',biz)});
+  biz();render();
+})();
+</script>
