@@ -144,6 +144,10 @@ input[type=range]{width:100%;accent-color:var(--forest)}
 .out .row.total b{font:800 1.7rem var(--f-display);color:var(--ok)}
 .note{font-size:.8rem;color:var(--muted)}
 
+.chart{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,3vw,24px);margin-bottom:20px}
+.chart svg{width:100%;height:auto;display:block}
+.chart text{fill:var(--muted);font:500 11px var(--f-mono)}
+.chart text.v{fill:var(--ink)}
 /* riscos */
 .risks{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 40px}
 .risk{padding:16px 0;border-top:1px solid var(--line);min-width:0}
@@ -167,27 +171,27 @@ footer p+p{margin-top:8px}
   <header class="top">
     <div class="brand"><i></i>Perene</div>
     <nav aria-label="Seções">
-      <a href="#problema">Problema</a><a href="#produto">Produto</a><a href="#mudou">O que mudou</a><a href="#negocio">Negócio</a><a href="#mercado">Mercado</a><a href="#riscos">Riscos</a><a href="#ia">Uso de IA</a>
+      <a href="#problema">Problema</a><a href="#produto">Produto</a><a href="#vantagem">Vantagem</a><a href="#mudou">O que mudou</a><a href="#negocio">Negócio</a><a href="#riscos">Riscos</a><a href="#ia">Uso de IA</a>
     </nav>
   </header>
 
   <article class="hero">
-    <div class="dateline">São Paulo · 11 de março de 2035 · Lançamento</div>
-    <h1>O patrimônio de uma família não precisa esperar um inventário.</h1>
-    <p class="lede">A Perene abre ao público a primeira infraestrutura brasileira de sucessão em vida. Agentes de IA mapeiam o patrimônio, propõem a transição entre gerações e preparam cada ato jurídico. Advogados, cartórios e herdeiros assinam. Nenhuma decisão sai do papel sem uma pessoa.</p>
+    <div class="dateline">São Paulo · 18 de novembro de 2035 · Marco</div>
+    <h1>Quatro anos atrás não existia. Hoje cuida do patrimônio de 180 mil famílias.</h1>
+    <p class="lede">A Perene é o sistema operacional do patrimônio familiar: um CFO de IA para quem tem entre R$ 500 mil e R$ 30 milhões, faixa que o private banking não atende bem. Ela mapeia tudo, gere a carteira dentro de um mandato, abre crédito sobre os ativos e prepara a sucessão. A empresa acaba de passar de R$ 119 bilhões sob gestão e fechou o ano com R$ 2,5 bilhões de receita.</p>
     <div class="cols">
-      <p><b>Para quem.</b> Famílias com patrimônio acima de R$ 1 milhão, em especial fundadores de empresas com mais de 60 anos, e as assessorias de patrimônio que cuidam delas.</p>
-      <p><b>O que resolve.</b> O inventário médio leva anos, custa caro e divide famílias. A Perene transforma a herança em um plano gradual, simulado e acordado enquanto todos estão vivos.</p>
-      <p><b>Por que agora.</b> ITCMD progressivo, registros e cartórios digitais, dados financeiros abertos e agentes de IA com trilha de auditoria chegaram à maturidade ao mesmo tempo.</p>
+      <p><b>Para quem.</b> Famílias com patrimônio entre R$ 500 mil e R$ 30 milhões, donos de empresas e profissionais liberais. Também as assessorias de patrimônio que as atendem.</p>
+      <p><b>O que resolve.</b> Quem tem R$ 30 milhões tem equipe. Quem tem R$ 2 milhões tem planilha, três corretoras e um contador. A Perene dá a esse segundo grupo o que só o primeiro tinha.</p>
+      <p><b>Por que agora.</b> Dados financeiros abertos, registros digitais, ITCMD progressivo e agentes de IA que trabalham com trilha de auditoria chegaram à maturidade ao mesmo tempo.</p>
     </div>
   </article>
-  <p class="fiction">Peça de ficção para o case Norte Ventures. A Perene, as famílias e os números de 2035 são inventados. As premissas estão explícitas e editáveis nas seções de negócio e mercado.</p>
+  <p class="fiction">Peça de ficção para o case Norte Ventures. A Perene, as famílias e os números de 2035 são inventados. As premissas estão explícitas e editáveis na seção de negócio.</p>
 
   <section id="problema">
     <div class="sec-head">
       <span class="label">O problema</span>
-      <h2>A maior transferência de riqueza da história do país vai acontecer num sistema feito para o papel.</h2>
-      <p>Até 2035, a geração que fundou empresas e comprou imóveis nos anos 80 e 90 chega aos 75 anos ou mais. O patrimônio está espalhado entre empresas, imóveis, corretoras, previdência e ativos digitais. A decisão costuma ser adiada até a morte, e o custo desse adiamento recai sobre os herdeiros.</p>
+      <h2>O patrimônio da família média-alta ficou complexo, e o atendimento continuou fragmentado.</h2>
+      <p>Uma família com R$ 2 milhões em 2035 tem quotas de empresa, imóveis, previdência, corretoras, seguros e ativos digitais. Ninguém olha para tudo ao mesmo tempo. O private banking exige milhões e cobra caro, o banco de varejo empurra produto, e a decisão mais cara da vida da família, a sucessão, é adiada até a morte.</p>
     </div>
     <div class="people">
       <div class="person">
@@ -197,15 +201,15 @@ footer p+p{margin-top:8px}
         <q>Eu sei o que quero deixar para cada um. Ninguém me mostra o caminho em português.</q>
       </div>
       <div class="person">
-        <span class="label">Quem recebe</span>
+        <span class="label">Quem tem R$ 2 milhões</span>
         <h3>Rafael, 46</h3>
-        <p>Filho do meio. Não quer dirigir a empresa e prefere receber em imóveis. Hoje só descobriria o plano depois do inventário.</p>
-        <q>Eu preciso saber agora, não aos 55 anos, num cartório.</q>
+        <p>Médico e sócio de uma clínica. Tem três corretoras, um imóvel e uma previdência que não sabe avaliar. Paga 2% a um gerente que nunca viu o quadro completo.</p>
+        <q>Eu queria alguém que olhasse para tudo e me dissesse o que fazer, sem me vender nada.</q>
       </div>
       <div class="person">
         <span class="label">Quem aconselha</span>
         <h3>Assessoria de patrimônio</h3>
-        <p>Sabe que sucessão é a conversa mais valiosa e a mais difícil de escalar. Cada plano consome meses de planilhas, advogados e reuniões de família.</p>
+        <p>Sabe que planejamento é a conversa mais valiosa e a mais difícil de escalar. Cada plano consome meses de planilhas, advogados e reuniões de família.</p>
         <q>Faço bem dez planos por ano. Preciso fazer cinquenta.</q>
       </div>
     </div>
@@ -214,17 +218,32 @@ footer p+p{margin-top:8px}
   <section id="produto">
     <div class="sec-head">
       <span class="label">Como funciona</span>
-      <h2>O agente propõe, o humano assina.</h2>
-      <p>A Perene tem três camadas: um mapa vivo do patrimônio, um plano de transição com simulação de custo e prazo, e um conselho de família digital onde os acordos ficam registrados. As telas abaixo são o produto como ele opera em 2035, com dados fictícios.</p>
+      <h2>O agente age dentro do mandato. Fora dele, pede permissão.</h2>
+      <p>A família assina um mandato com objetivos e limites. Dentro dele, os agentes da Perene executam e explicam. Fora dele, qualquer ação espera uma pessoa. O produto tem quatro módulos: Mapa, Carteira, Plano e Conselho, ligados por um mesmo registro do patrimônio. As telas abaixo mostram o produto em 2035, com dados fictícios.</p>
     </div>
     <div class="tabs" role="tablist" aria-label="Telas do produto">
-      <button class="tab" role="tab" id="t0" aria-selected="true" aria-controls="panel">1 · Mapa</button>
-      <button class="tab" role="tab" id="t1" aria-selected="false" aria-controls="panel">2 · Plano</button>
-      <button class="tab" role="tab" id="t2" aria-selected="false" aria-controls="panel">3 · Conselho</button>
+      <button class="tab" role="tab" id="t0" aria-selected="true" aria-controls="panel">Mapa</button>
+      <button class="tab" role="tab" id="t1" aria-selected="false" aria-controls="panel">Carteira</button>
+      <button class="tab" role="tab" id="t2" aria-selected="false" aria-controls="panel">Plano</button>
+      <button class="tab" role="tab" id="t3" aria-selected="false" aria-controls="panel">Conselho</button>
     </div>
     <div class="stage" id="panel" role="tabpanel">
       <div class="app" id="screen" aria-live="polite"></div>
       <div class="explain" id="explain"></div>
+    </div>
+  </section>
+
+  <section id="vantagem">
+    <div class="sec-head">
+      <span class="label">Por que a Perene ganha</span>
+      <h2>Quanto mais da vida financeira da família está dentro, mais difícil é sair.</h2>
+      <p>A porta de entrada é o mapa e a sucessão, que ninguém quer fazer sozinho. Depois vêm a gestão, o crédito e a governança, todos sobre o mesmo registro do patrimônio.</p>
+    </div>
+    <div class="risks">
+      <div class="risk"><b>Grafo do patrimônio familiar</b><p>A Perene sabe quem é dono de quê, com quem e sob quais regras. Nenhum banco ou gestora tem essa visão completa, e ela melhora a cada documento lido.</p></div>
+      <div class="risk"><b>Confiança regulada</b><p>Gestora registrada, crédito por instituição parceira, advogado habilitado em cada ato. Fazer isso direito leva anos, e é a barreira de entrada.</p></div>
+      <div class="risk"><b>Custo de atendimento 20 vezes menor</b><p>Agentes fazem o trabalho de análise e documentação que hoje exige uma equipe. A mesma família que não compensava para um private banking passa a ser lucrativa.</p></div>
+      <div class="risk"><b>Rede de assessorias e advogados</b><p>Quem aconselha usa a plataforma com a própria marca. Cada assessoria traz centenas de famílias e dados reais para treinar os agentes.</p></div>
     </div>
   </section>
 
@@ -238,69 +257,89 @@ footer p+p{margin-top:8px}
       <div class="tl-item"><div class="yr">2023–26</div><div><h3>As bases legais e digitais já existem <span class="tag-real">base real</span></h3><p>A reforma tributária tornou o ITCMD progressivo e definiu regras para quem paga o imposto. Notários fazem atos por videoconferência pelo e-Notariado, e o Sistema Eletrônico dos Registros Públicos (SERP) começa a unificar os cartórios. O Open Finance já compartilha dados bancários com consentimento.</p></div></div>
       <div class="tl-item"><div class="yr">2028</div><div><h3>Open Finance chega a investimentos, seguros e previdência</h3><p>Pela primeira vez, uma família consegue autorizar uma visão única do que tem em corretoras, seguradoras e fundos de pensão.</p></div></div>
       <div class="tl-item"><div class="yr">2030</div><div><h3>Agentes de IA passam a trabalhar horas seguidas com trilha de auditoria</h3><p>Eles leem escrituras, contratos sociais e extratos, comparam cenários e registram cada passo. Para a advocacia, o que muda é poder revisar o raciocínio do agente, e não só o resultado.</p></div></div>
-      <div class="tl-item key"><div class="yr">2031</div><div><h3>Fundação da Perene</h3><p>Uma advogada de sucessões e uma engenheira de dados se conhecem num caso em que a transição de uma empresa familiar levou quatro anos e custou a relação entre os irmãos. Elas decidem construir o que faltou: um plano feito em vida, com todos na mesma mesa.</p></div></div>
-      <div class="tl-item key"><div class="yr">2032</div><div><h3>Piloto com a MiXCo Wealth</h3><p>Quarenta famílias atendidas por uma assessoria de patrimônio usam a plataforma sob supervisão de advogados parceiros. O tempo de montagem de um plano cai de meses para semanas.</p></div></div>
-      <div class="tl-item"><div class="yr">2034</div><div><h3>Regulamentação reconhece planos assistidos por IA</h3><p>O Conselho Nacional de Justiça aceita planos com trilha de auditoria como base para atos notariais, desde que revisados por advogado habilitado.</p></div></div>
-      <div class="tl-item key"><div class="yr">2035</div><div><h3>Abertura ao público e às assessorias de todo o país</h3><p>Hoje a Perene atende famílias diretamente e fornece a plataforma para assessorias que querem oferecer sucessão como serviço recorrente.</p></div></div>
+      <div class="tl-item key"><div class="yr">2031</div><div><h3>Fundação da Perene</h3><p>Uma advogada de sucessões e uma engenheira de dados se conhecem num caso em que a transição de uma empresa familiar levou quatro anos e custou a relação entre os irmãos. Elas decidem construir primeiro o que faltou, um plano de sucessão feito em vida, e depois o sistema que cuida do resto do patrimônio.</p></div></div>
+      <div class="tl-item key"><div class="yr">2032</div><div><h3>Piloto com a MiXCo Wealth</h3><p>Quarenta famílias atendidas por uma assessoria de patrimônio usam a plataforma sob supervisão de advogados parceiros. O tempo de montagem de um plano cai de meses para semanas, e a assessoria passa a atender muito mais famílias com a mesma equipe.</p></div></div>
+      <div class="tl-item"><div class="yr">2034</div><div><h3>Regulação reconhece agentes sob mandato</h3><p>O Conselho Nacional de Justiça aceita planos com trilha de auditoria como base para atos notariais. A CVM regulamenta gestão por agentes de IA sob diretor responsável. A Perene cresce de 3,6 mil para 50 mil famílias.</p></div></div>
+      <div class="tl-item key"><div class="yr">2035</div><div><h3>180 mil famílias e R$ 119 bilhões sob gestão</h3><p>A Perene atende famílias diretamente e fornece a plataforma para assessorias de todo o país. Gestão, crédito e sucessão passam a representar a maior parte da receita.</p></div></div>
     </div>
   </section>
 
   <section id="negocio">
     <div class="sec-head">
       <span class="label">Modelo de negócio</span>
-      <h2>Quem paga, quanto e por quê.</h2>
-      <p>A Perene tem três fontes de receita. A recorrente dá previsibilidade, e a de estruturação acompanha o valor entregue à família.</p>
+      <h2>Quatro fontes de receita sobre o mesmo cliente.</h2>
+      <p>A assinatura cobre o sistema. A gestão, o crédito e a estruturação crescem com o patrimônio que a família confia à Perene.</p>
     </div>
     <div class="rev">
-      <div><span class="who">Famílias · direto</span><div class="price">R$ 490 <small>/ mês</small></div><p>Mapa vivo do patrimônio, plano de transição, simulações e conselho de família. Inclui revisão jurídica parceira dentro de uma franquia de horas.</p></div>
-      <div><span class="who">Assessorias · B2B2C</span><div class="price">R$ 2.900 <small>/ família / ano</small></div><p>A assessoria usa a plataforma com a própria marca e cobra seu honorário. É o canal de maior escala e de menor custo de aquisição.</p></div>
-      <div><span class="who">Estruturação · sucesso</span><div class="price">0,3% <small>do patrimônio estruturado</small></div><p>Cobrado uma vez, quando doações, holdings, seguros ou previdência saem do plano e são executados com os parceiros. Teto de R$ 250 mil por família.</p></div>
+      <div><span class="who">Assinatura</span><div class="price">R$ 490 <small>/ mês direto</small></div><p>Mapa, plano, conselho e agentes de análise. Via assessoria, R$ 2.900 por família ao ano. Receita média por família: R$ 4.200 ao ano.</p></div>
+      <div><span class="who">Gestão sob mandato</span><div class="price">0,6% <small>ao ano sobre o delegado</small></div><p>Menos da metade do que o private banking cobra, com custo de operação muito menor. Cresce com o patrimônio confiado.</p></div>
+      <div><span class="who">Crédito com garantia</span><div class="price">3% <small>de spread líquido</small></div><p>Crédito com garantia de ativos já mapeados, concedido por instituição parceira. O risco é menor porque a Perene vê todo o patrimônio.</p></div>
+      <div><span class="who">Estruturação</span><div class="price">0,3% <small>do patrimônio estruturado</small></div><p>Cobrado uma vez, quando doações, holdings, seguros ou previdência são executados com os parceiros. Teto de R$ 250 mil por família.</p></div>
     </div>
 
-    <div class="lab" aria-labelledby="simA">
+    <div class="lab" aria-labelledby="simM">
       <div>
-        <h3 id="simA">Quanto uma família economiza</h3>
-        <p class="sub">Simulador ilustrativo. Mexa nas premissas.</p>
+        <h3 id="simM">Motor financeiro de 2035</h3>
+        <p class="sub">Tudo é editável. Os valores iniciais são os do case.</p>
+        <div class="field"><label for="cli">Famílias clientes <output id="cliO"></output></label><input id="cli" type="range" min="20" max="400" step="5" value="180"></div>
+        <div class="field"><label for="patm">Patrimônio médio por família <output id="patmO"></output></label><input id="patm" type="range" min="0.8" max="6" step="0.1" value="2.2"></div>
+        <div class="field"><label for="del">Parte delegada à gestão <output id="delO"></output></label><input id="del" type="range" min="5" max="60" step="1" value="30"></div>
+        <div class="field"><label for="tg">Taxa de gestão ao ano <output id="tgO"></output></label><input id="tg" type="range" min="0.3" max="1.5" step="0.05" value="0.6"></div>
+        <div class="field"><label for="arpu">Assinatura por família ao ano <output id="arpuO"></output></label><input id="arpu" type="range" min="2000" max="7000" step="100" value="4200"></div>
+        <div class="field"><label for="cred">Patrimônio usado como garantia de crédito <output id="credO"></output></label><input id="cred" type="range" min="0" max="12" step="0.5" value="5"></div>
+        <div class="field"><label for="spr">Spread líquido do crédito <output id="sprO"></output></label><input id="spr" type="range" min="1" max="6" step="0.25" value="3"></div>
+        <div class="field"><label for="mult">Múltiplo de receita para valor da empresa <output id="multO"></output></label><input id="mult" type="range" min="2" max="10" step="0.5" value="5"></div>
+      </div>
+      <div class="out" id="motOut" aria-live="polite"></div>
+    </div>
+    <div class="chart" aria-label="Crescimento de famílias clientes de 2032 a 2035">
+      <div class="label" style="margin-bottom:10px">Famílias clientes por ano (mil), conforme o motor acima</div>
+      <svg id="growth" viewBox="0 0 520 190" role="img" aria-label="Gráfico de barras com a evolução de famílias clientes"></svg>
+    </div>
+    <p class="note">Premissas ilustrativas do autor. Sucessão: 12% da base por ano estrutura um patrimônio médio de R$ 6 milhões. Margem EBITDA de 30% e crescimento 2033–35 seguem o case. A validação viria de dados da Anbima, da Receita, do IBGE e de entrevistas com assessorias.</p>
+
+    <div class="lab" aria-labelledby="simA" style="margin-top:36px">
+      <div>
+        <h3 id="simA">Quanto uma família economiza na sucessão</h3>
+        <p class="sub">Simulador ilustrativo para o cliente final.</p>
         <div class="field"><label for="pat">Patrimônio <output id="patO"></output></label><input id="pat" type="range" min="2" max="100" step="1" value="38"></div>
-        <div class="field"><label for="trad">Custo de transmitir sem plano (impostos, honorários, custas) <output id="tradO"></output></label><input id="trad" type="range" min="6" max="22" step="0.5" value="14"></div>
+        <div class="field"><label for="trad">Custo de transmitir sem plano <output id="tradO"></output></label><input id="trad" type="range" min="6" max="22" step="0.5" value="14"></div>
         <div class="field"><label for="red">Redução do custo com planejamento em vida <output id="redO"></output></label><input id="red" type="range" min="10" max="70" step="5" value="40"></div>
         <div class="field"><label for="anos">Anos de plano antes da transição <output id="anosO"></output></label><input id="anos" type="range" min="1" max="10" step="1" value="4"></div>
       </div>
       <div class="out" id="simOut" aria-live="polite"></div>
     </div>
-    <p class="note">As premissas de custo são hipóteses do autor para ilustrar a lógica e precisam ser validadas com dados de inventários, ITCMD estadual e honorários reais.</p>
+    <p class="note">As premissas de custo são hipóteses do autor e precisam ser validadas com dados de inventários, ITCMD estadual e honorários reais.</p>
   </section>
 
   <section id="mercado">
     <div class="sec-head">
       <span class="label">Tamanho do mercado</span>
-      <h2>Um mercado pequeno em número de famílias e grande em valor por família.</h2>
-      <p>O cálculo é de baixo para cima: famílias com patrimônio relevante, as que estão em idade de sucessão, as que a Perene consegue alcançar e a fatia que ela conquista até 2035.</p>
+      <h2>A faixa que ninguém atende bem é a maior em número de famílias.</h2>
+      <p>O cálculo parte das famílias com mais de R$ 500 mil de patrimônio e da receita média por família do motor acima.</p>
     </div>
     <div class="lab" aria-labelledby="simB">
       <div>
-        <h3 id="simB">Premissas do mercado em 2035</h3>
-        <p class="sub">Todos os valores são hipóteses editáveis.</p>
-        <div class="field"><label for="fam">Famílias com patrimônio ≥ R$ 1 mi <output id="famO"></output></label><input id="fam" type="range" min="1000" max="4000" step="100" value="2400"></div>
-        <div class="field"><label for="idade">Com responsável de 60+ anos <output id="idadeO"></output></label><input id="idade" type="range" min="20" max="60" step="1" value="38"></div>
-        <div class="field"><label for="alc">Alcançáveis (digitais ou assessoradas) <output id="alcO"></output></label><input id="alc" type="range" min="10" max="80" step="1" value="45"></div>
-        <div class="field"><label for="pen">Participação da Perene em 2035 <output id="penO"></output></label><input id="pen" type="range" min="1" max="15" step="0.5" value="4"></div>
-        <div class="field"><label for="arpu">Receita recorrente por família ao ano <output id="arpuO"></output></label><input id="arpu" type="range" min="2000" max="7000" step="100" value="4200"></div>
+        <h3 id="simB">Pool de receita</h3>
+        <p class="sub">Hipótese para 2035.</p>
+        <div class="field"><label for="fam">Famílias com patrimônio ≥ R$ 500 mil <output id="famO"></output></label><input id="fam" type="range" min="2000" max="9000" step="250" value="5000"></div>
+        <div class="field"><label for="alc">Alcançáveis (digitais ou assessoradas) <output id="alcO"></output></label><input id="alc" type="range" min="20" max="90" step="1" value="55"></div>
       </div>
       <div class="out" id="mktOut" aria-live="polite"></div>
     </div>
-    <p class="note">A receita de estruturação supõe 35% da base entrando por ano, com patrimônio médio estruturado de R$ 6 milhões e taxa de 0,3%. Os números são ilustrativos. A validação viria de dados da Receita, do IBGE, da Anbima e de entrevistas com assessorias.</p>
+    <p class="note">O pool considera a receita média por família calculada no motor (assinatura, gestão, crédito e estruturação). Uma versão rigorosa separaria famílias por faixa de patrimônio.</p>
   </section>
 
   <section id="riscos">
     <div class="sec-head">
       <span class="label">O que precisa ser verdade</span>
-      <h2>Quatro riscos que a Perene trata como parte do produto.</h2>
+      <h2>Riscos que a Perene trata como parte do produto.</h2>
     </div>
     <div class="risks">
-      <div class="risk"><b>Responsabilidade jurídica</b><p>O agente nunca executa. Todo ato exige revisão de advogado habilitado e assinatura das partes. A plataforma guarda a trilha completa do raciocínio.</p></div>
+      <div class="risk"><b>Regulação e responsabilidade</b><p>Gestão e crédito são atividades reguladas. A Perene opera por gestora registrada na CVM, com diretor humano responsável, e crédito por instituição parceira. Atos jurídicos exigem advogado habilitado.</p></div>
       <div class="risk"><b>Confiança da família</b><p>Conversas sobre herança são íntimas. Dados ficam sob consentimento por membro, e ninguém vê o que outro não autorizou.</p></div>
       <div class="risk"><b>Conflito entre herdeiros</b><p>O conselho digital registra preferências e mostra o efeito de cada escolha sobre todos, mas a mediação final é humana, com parceiros especializados.</p></div>
+      <div class="risk"><b>Falha de um agente</b><p>Mandatos têm limites rígidos por operação, emissor e queda máxima. Toda decisão é explicável e reversível quando possível, e a família pode suspender os agentes a qualquer momento.</p></div>
       <div class="risk"><b>Mudança de regra tributária</b><p>Os planos são recalculados a cada alteração legal, e o cliente é avisado do impacto antes de qualquer execução.</p></div>
     </div>
   </section>
@@ -312,7 +351,7 @@ footer p+p{margin-top:8px}
         <h2>Como a IA entrou na construção.</h2>
       </div>
       <ol>
-        <li><div><b>Escolha do problema</b><span>A decisão de partir de sucessão patrimonial veio da atuação em wealth management. A IA ajudou a comparar alternativas (longevidade, ativos digitais, agentes financeiros) e a testar qual delas ainda seria relevante em 2035.</span></div></li>
+        <li><div><b>Escolha do problema</b><span>A decisão de partir de wealth management veio da atuação do autor no setor. A IA ajudou a comparar alternativas (longevidade, ativos digitais, agentes financeiros) e a definir a sucessão como porta de entrada para uma plataforma maior.</span></div></li>
         <li><div><b>Tese e história</b><span>A IA estruturou a linha do tempo, separando o que já existe em 2026 do que é projeção, para que o case não confunda fato com ficção.</span></div></li>
         <li><div><b>Produto e modelo</b><span>As telas, os simuladores de economia e de mercado e a lógica de preço foram escritos e ajustados com Claude. As premissas ficam visíveis e editáveis, porque o valor está em discuti-las.</span></div></li>
         <li><div><b>Dentro da própria empresa</b><span>Na Perene de 2035, a IA lê documentos, compara cenários e redige minutas. Humanos decidem e assinam, e cada passo deixa uma trilha de auditoria.</span></div></li>
@@ -321,7 +360,7 @@ footer p+p{margin-top:8px}
   </section>
 
   <footer>
-    <p>Case desenvolvido para o processo seletivo da Norte Ventures. Empresa, personagens e dados de 2035 são fictícios.</p>
+    <p>Case desenvolvido para a Norte Ventures. Empresa, personagens e dados de 2035 são fictícios.</p>
     <p>Marcos legais citados como base real: reforma tributária (EC 132/2023), e-Notariado (Provimento CNJ 100/2020), SERP (Lei 14.382/2022) e Open Finance (Banco Central).</p>
   </footer>
 </div>
@@ -342,6 +381,13 @@ footer p+p{margin-top:8px}
     '<div class="alert"><b>Concentração:</b> 52% do patrimônio está em uma única empresa. Isso limita a liquidez para pagar o imposto de transmissão.</div>'+
     '<div class="chips"><span class="chip">Open Finance</span><span class="chip">SERP · imóveis</span><span class="chip">Junta Comercial</span><span class="chip">Corretoras</span><span class="chip">Seguradoras</span></div>',
     side:['O mapa vivo','Ele reúne dados de bancos, corretoras, seguradoras, registros de imóveis e contratos sociais, com a autorização de cada titular. Quando algo muda, o mapa muda.',['Atualização contínua, sem planilha','Alertas de concentração, liquidez e risco jurídico','Visão separada para cada membro da família']]},
+   {title:'Carteira sob mandato',who:'Mandato: preservar patrimônio real · IPCA + 6%',
+    html:'<div class="cmp"><div class="good"><b>IPCA + 6,8%</b>retorno real em 12 meses</div><div><b>−7,4%</b>maior queda (limite do mandato: −12%)</div></div>'+
+    step('Hoje','Reduzir 4 pontos de renda variável externa','Risco cambial acima da faixa do mandato','Executado','ok')+
+    step('Hoje','Trocar fundo com taxa de 1,9% por equivalente a 0,4%','Mesma exposição, economia de R$ 21 mil por ano','Executado','ok')+
+    step('Ontem','Comprar R$ 800 mil em crédito privado de um único emissor','Passa do limite de 8% por emissor','Aguarda você','wait')+
+    '<div class="alert"><b>Regra do mandato:</b> o agente executa até 2% da carteira por operação e nunca opera fora das classes autorizadas. O resto depende de aprovação.</div>',
+    side:['Gestão com mandato claro','A carteira é gerida por agentes sob a responsabilidade de uma gestora registrada na CVM, com diretor humano responsável. Cada decisão tem justificativa em linguagem simples e fica registrada.',['Limites por emissor, classe, câmbio e queda máxima','Custos de produto expostos e trocados quando há equivalente mais barato','Operações fora do mandato esperam aprovação da família']]},
    {title:'Plano de transição',who:'Cenário recomendado · 4 anos',
     html:'<div class="cmp"><div class="good"><b>6,1%</b>custo estimado com o plano</div><div><b>14,3%</b>custo estimado sem plano</div></div>'+
     step('2035','Doar 30% das quotas, com reserva de usufruto','Mantém o controle da fundadora e antecipa a transição','Revisão jurídica ✓','ok')+
@@ -364,9 +410,9 @@ footer p+p{margin-top:8px}
     $('screen').innerHTML='<div class="app-bar"><b>'+s.title+'</b><span>'+s.who+'</span></div><div class="app-body">'+s.html+'</div>';
     var li=s.side[2].map(function(x){return '<li>'+x+'</li>'}).join('');
     $('explain').innerHTML='<div><h3>'+s.side[0]+'</h3><p>'+s.side[1]+'</p><ul>'+li+'</ul></div>';
-    [0,1,2].forEach(function(k){$('t'+k).setAttribute('aria-selected',k===i)});
+    [0,1,2,3].forEach(function(k){$('t'+k).setAttribute('aria-selected',k===i)});
   }
-  [0,1,2].forEach(function(k){$('t'+k).addEventListener('click',function(){show(k)})});
+  [0,1,2,3].forEach(function(k){$('t'+k).addEventListener('click',function(){show(k)})});
   show(0);
 
   /* ---------- simulador da família ---------- */
@@ -392,26 +438,53 @@ footer p+p{margin-top:8px}
   ['pat','trad','red','anos'].forEach(function(id){$(id).addEventListener('input',sim)});
   sim();
 
-  /* ---------- mercado ---------- */
-  function mkt(){
-    var fam=+$('fam').value*1000,idade=+$('idade').value/100,alc=+$('alc').value/100,pen=+$('pen').value/100,arpu=+$('arpu').value;
-    $('famO').textContent=num.format(fam/1000)+' mil';$('idadeO').textContent=Math.round(idade*100)+'%';
-    $('alcO').textContent=Math.round(alc*100)+'%';$('penO').textContent=(pen*100).toLocaleString('pt-BR')+'%';$('arpuO').textContent=brl.format(arpu);
-    var tam=fam*arpu;
-    var sam=fam*idade*alc;
-    var clientes=sam*pen;
-    var rec=clientes*arpu;
-    var estr=clientes*0.35*(6e6*0.003);
-    function m(v){return 'R$ '+(v/1e6).toLocaleString('pt-BR',{maximumFractionDigits:v>=1e9?0:1})+' mi';}
-    $('mktOut').innerHTML=
-     r('TAM · todas as famílias × receita recorrente',m(tam)+'/ano')+
-     r('Famílias alcançáveis em idade de sucessão',num.format(sam))+
-     r('Clientes da Perene em 2035',num.format(clientes))+
-     r('Receita recorrente',m(rec))+
-     r('Receita de estruturação',m(estr))+
-     '<div class="row total"><span>Receita total em 2035</span><b>'+m(rec+estr)+'</b></div>';
+  /* ---------- motor e mercado ---------- */
+  function m(v){return v>=1e9?'R$ '+(v/1e9).toLocaleString('pt-BR',{maximumFractionDigits:1})+' bi':'R$ '+(v/1e6).toLocaleString('pt-BR',{maximumFractionDigits:0})+' mi';}
+  var receitaPorFamilia=0;
+  function motor(){
+    var cli=+$('cli').value*1000,patm=+$('patm').value*1e6,del=+$('del').value/100,tg=+$('tg').value/100,arpu=+$('arpu').value,cred=+$('cred').value/100,spr=+$('spr').value/100,mult=+$('mult').value;
+    $('cliO').textContent=num.format(cli/1000)+' mil';$('patmO').textContent=mi(patm/1e6);$('delO').textContent=Math.round(del*100)+'%';
+    $('tgO').textContent=(tg*100).toLocaleString('pt-BR')+'%';$('arpuO').textContent=brl.format(arpu);$('credO').textContent=(cred*100).toLocaleString('pt-BR')+'%';
+    $('sprO').textContent=(spr*100).toLocaleString('pt-BR')+'%';$('multO').textContent=mult.toLocaleString('pt-BR')+'x';
+    var total=cli*patm,aum=total*del;
+    var rA=cli*arpu,rG=aum*tg,rC=total*cred*spr,rE=cli*0.12*6e6*0.003;
+    var rec=rA+rG+rC+rE;
+    receitaPorFamilia=rec/cli;
+    $('motOut').innerHTML=
+     r('Patrimônio mapeado',m(total))+
+     r('Patrimônio sob gestão',m(aum))+
+     r('Assinatura',m(rA))+r('Gestão',m(rG))+r('Crédito',m(rC))+r('Estruturação',m(rE))+
+     r('Receita por família ao ano',brl.format(rec/cli))+
+     r('EBITDA (margem de 30%)',m(rec*0.3))+
+     '<div class="row total"><span>Receita total · valor da empresa a '+mult.toLocaleString('pt-BR')+'x</span><b>'+m(rec)+' · '+m(rec*mult)+'</b></div>';
+    growth(cli);
+    mkt();
   }
-  ['fam','idade','alc','pen','arpu'].forEach(function(id){$(id).addEventListener('input',mkt)});
-  mkt();
+  function growth(cli){
+    var anos=[2032,2033,2034,2035],f=[40/180000,0.02,0.28,1],svg=$('growth'),h='',base=150,max=120;
+    for(var i=0;i<4;i++){
+      var v=Math.max(cli*f[i],40),bh=Math.max(v/cli*max,2),x=40+i*120;
+      var lbl=v>=1000?(v/1000).toLocaleString('pt-BR',{maximumFractionDigits:1})+' mil':num.format(v);
+      h+='<rect x="'+x+'" y="'+(base-bh)+'" width="70" height="'+bh+'" rx="4" fill="'+(i==3?'var(--ipe)':'var(--forest)')+'"/>';
+      h+='<text class="v" x="'+(x+35)+'" y="'+(base-bh-8)+'" text-anchor="middle">'+lbl+'</text>';
+      h+='<text x="'+(x+35)+'" y="'+(base+20)+'" text-anchor="middle">'+anos[i]+'</text>';
+    }
+    h+='<line x1="30" y1="'+base+'" x2="510" y2="'+base+'" stroke="var(--line)"/>';
+    svg.innerHTML=h;
+  }
+  function mkt(){
+    var fam=+$('fam').value*1000,alc=+$('alc').value/100,cli=+$('cli').value*1000;
+    $('famO').textContent=num.format(fam/1000)+' mil';$('alcO').textContent=Math.round(alc*100)+'%';
+    var tam=fam*receitaPorFamilia,sam=fam*alc*receitaPorFamilia;
+    $('mktOut').innerHTML=
+     r('Receita média por família ao ano',brl.format(receitaPorFamilia))+
+     r('TAM · todas as famílias',m(tam)+'/ano')+
+     r('SAM · famílias alcançáveis',m(sam)+'/ano')+
+     r('Clientes da Perene em 2035',num.format(cli))+
+     '<div class="row total"><span>Participação nas famílias do mercado</span><b>'+(cli/fam*100).toLocaleString('pt-BR',{maximumFractionDigits:1})+'%</b></div>';
+  }
+  ['cli','patm','del','tg','arpu','cred','spr','mult'].forEach(function(id){$(id).addEventListener('input',motor)});
+  ['fam','alc'].forEach(function(id){$(id).addEventListener('input',mkt)});
+  motor();
 })();
 </script>
