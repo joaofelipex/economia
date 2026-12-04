@@ -271,19 +271,55 @@ footer p+p{margin-top:8px}
 @media(max-width:1000px){.ladder{grid-template-columns:repeat(3,minmax(0,1fr))}.ladder li{min-height:0!important}}
 @media(max-width:600px){.ladder{grid-template-columns:minmax(0,1fr)}}
 h1 em.g{color:var(--brand)}
+/* why mixco wins */
+.label.sub{margin:8px 0 22px}
+.loop{margin-bottom:0}
+.loop-back{position:relative;margin:0 12.5% 64px;height:34px;border:1.5px solid var(--brand);border-top:0;border-radius:0 0 18px 18px}
+.loop-back::before{content:"";position:absolute;left:-6px;top:-2px;border:6px solid transparent;border-bottom:9px solid var(--brand);border-top:0}
+.loop-back span{position:absolute;left:50%;bottom:-11px;transform:translateX(-50%);background:var(--bg);padding:0 14px;font:600 .64rem var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--brand);white-space:nowrap}
+@media(max-width:900px){.loop-back{margin:0 0 56px;height:auto;border:0;border-top:1.5px solid var(--brand);border-radius:0;padding-top:12px}.loop-back::before{display:none}.loop-back span{position:static;transform:none;white-space:normal;padding:0;display:block}}
+.comp{border-top:1px solid var(--ink);margin-bottom:64px}
+.comp-r{display:grid;grid-template-columns:1.3fr 1.4fr 1fr 1.2fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--line);font-size:.92rem;color:var(--muted);align-items:start}
+.comp-r>span{min-width:0}
+.comp-r b{color:var(--ink);font:500 1.08rem/1.25 var(--f-display)}
+.comp-r.head{font:600 .62rem var(--f-body);letter-spacing:.18em;text-transform:uppercase;padding:12px 0}
+.comp-r.me{background:var(--brand-soft);padding-inline:16px;border-radius:10px;border-bottom:0;margin-top:8px;color:var(--ink)}
+.comp-r.me b{color:var(--brand)}
+@media(max-width:820px){.comp-r{grid-template-columns:minmax(0,1fr);gap:6px}.comp-r.head{display:none}
+  .comp-r>span:nth-child(2)::before{content:"Paid by: ";font-weight:600;color:var(--ink)}
+  .comp-r>span:nth-child(3)::before{content:"Side: ";font-weight:600;color:var(--ink)}
+  .comp-r>span:nth-child(4)::before{content:"Ends with: ";font-weight:600;color:var(--ink)}}
+.build{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-bottom:64px}
+@media(max-width:1000px){.build{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.build{grid-template-columns:minmax(0,1fr)}}
+.build>div{border-top:1px solid var(--ink);padding-top:18px;min-width:0}
+.build b{display:block;margin-bottom:8px;font:500 1.25rem var(--f-display)}
+.build p{color:var(--muted);font-size:.93rem}
+.mvp{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);gap:40px;background:var(--deep);color:var(--deep-ink);border-radius:18px;padding:clamp(26px,4vw,44px)}
+@media(max-width:860px){.mvp{grid-template-columns:minmax(0,1fr);gap:24px}}
+.mvp .label{color:#BFDDB3}
+.mvp-h{display:grid;gap:14px;align-content:start}
+.mvp-h h3{font-size:clamp(1.6rem,3vw,2.1rem);line-height:1.1}
+.mvp-h p{color:var(--deep-muted)}
+.mvp ul{list-style:none;margin:0;padding:0;display:grid}
+.mvp li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--deep-line)}
+.mvp li:first-child{border-top:0;padding-top:0}
+.mvp li b{font:600 .66rem var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:#BFDDB3;padding-top:4px}
+.mvp li span{color:var(--deep-ink);font-size:.95rem}
+@media(max-width:480px){.mvp li{grid-template-columns:minmax(0,1fr);gap:4px}}
 </style>
 
 <div class="wrap">
   <header class="top">
     <div class="brand-logo"><span class="wm">Mi<b>X</b>Co</span><span class="wl">Wealth</span></div>
-    <nav aria-label="Sections"><a href="#resumo">Summary</a><a href="#fardo">Zero burden</a><a href="#inovacao">Innovation</a><a href="#escada">Wealth ladder</a><a href="#como">How it works</a><a href="#produto">Product</a><a href="#negocio">Business</a><a href="#ia">Use of AI</a><a class="cta" href="#simulador">Run the simulator</a></nav>
+    <nav aria-label="Sections"><a href="#resumo">Summary</a><a href="#fardo">Zero burden</a><a href="#inovacao">Innovation</a><a href="#escada">Wealth ladder</a><a href="#produto">Product</a><a href="#negocio">Business</a><a href="#vence">Why we win</a><a href="#ia">Use of AI</a><a class="cta" href="#simulador">Run the simulator</a></nav>
   </header>
 
   <article class="hero">
     <div>
       <div class="dateline">São Paulo · May 14, 2035</div>
-      <h1>Building <em class="g">wealth</em> is no longer a privilege.</h1>
-      <p class="lede">MiXCo Wealth turns people with indebted income into owners. It buys their debt at a discount, turns the payoff into their first investment and automates every step that follows: a cushion, a first asset, income that pays the bills. In 2035, 1.8 million people use MiXCo, and together they have built R$&nbsp;21 billion in net worth.</p>
+      <h1>Your debt becomes your <em class="g">first investment</em>.</h1>
+      <p class="lede">MiXCo Wealth makes anyone an owner, even starting in debt. A fund buys people's debt at a discount, they pay far less with no interest and, when they finish, part of the profit comes back to them as fund units. From there, automation keeps climbing: a cushion, a first asset, income that pays the bills. In 2035, 1.8 million people use MiXCo, and together they have built R$&nbsp;21 billion in net worth.</p>
     </div>
     <div class="stmt" aria-label="Maria's net worth statement">
       <div class="stmt-h"><b>Net worth · Maria, 34</b><span>nursing technician</span></div>
@@ -368,7 +404,7 @@ h1 em.g{color:var(--brand)}
   <section id="inovacao">
     <div class="sec-head">
       <span class="label">The innovation</span>
-      <h2>Your debt becomes your <em>first investment</em>.</h2>
+      <h2>How a debt turns into <em>fund units</em>.</h2>
       <p>Banks sell portfolios of overdue debt for a fraction of their face value. Today the buyers are collection agencies, which profit by squeezing the debtor. MiXCo buys these portfolios through a fund, charges the person far less than they owed, with no interest, and, when they finish, gives back part of the profit as units of the fund itself. The person who owed becomes a partner of whoever bought the debt.</p>
     </div>
     <ol class="flow">
@@ -388,7 +424,7 @@ h1 em.g{color:var(--brand)}
       </div>
       <div class="out" id="iv_out" aria-live="polite"></div>
     </div>
-    <p class="note" style="margin-top:14px">Illustrative assumptions: operating cost of 7% of face value and a 12-month term. People who don't finish the plan receive no units. The idea is inspired by real debt-buying and forgiveness initiatives such as Undue Medical Debt in the United States, and goes further by turning the discount into ownership.</p>
+    <p class="note" style="margin-top:14px">Illustrative assumptions: operating cost of 7% of face value and a 12-month term. The investor return is gross, before extra defaults, fund fees and taxes. People who don't finish the plan receive no units. The idea is inspired by real debt-buying and forgiveness initiatives such as Undue Medical Debt in the United States, and goes further by turning the discount into ownership.</p>
   </section>
 
   <section id="escada">
@@ -406,26 +442,6 @@ h1 em.g{color:var(--brand)}
       <li data-t="250000"><span class="st">06</span><h3>Income that pays the rent</h3><p>Assets whose returns cover the rent. The person works because they want to.</p><b class="when"></b></li>
     </ol>
     <p class="note" style="margin-top:16px">Thresholds for Maria: monthly income of R$&nbsp;3,500 and expenses of R$&nbsp;2,975. Returns assumed at 0.8% a month, as in the simulator. Steps beyond year 10 depend on income growth that the model does not include.</p>
-  </section>
-
-  <section id="como">
-    <div class="sec-head">
-      <span class="label">How it works</span>
-      <h2>Four steps, almost all of them <em>automatic</em>.</h2>
-    </div>
-    <div class="who">
-      <div><span class="role">01</span><h3>Map</h3><p>The agent gathers every debt through Open Finance and ranks them by cost.</p></div>
-      <div><span class="role">02</span><h3>Renegotiate</h3><p>MiXCo agents negotiate with creditors. Creditors accept because they get more than they would through collection.</p></div>
-      <div><span class="role">03</span><h3>Swap the credit</h3><p>The renegotiated balance moves to cheaper credit, for example from 9% to 3% a month.</p></div>
-      <div><span class="role">04</span><h3>Automate</h3><p>On payday, automatic Pix sets aside a reserve, pays the debt and then starts investing.</p></div>
-    </div>
-    <div class="two">
-      <div><span class="label">Sample plan</span>
-<div class="code"><div class="c">plan · Maria, nursing technician</div><div class="ln"><span>debt</span><span>R$&nbsp;9,000 across 4 creditors · 9%/month</span></div><div class="ln"><span>step 1</span><span>renegotiate: target <span class="g">−35%</span> off face value</span></div><div class="ln"><span>step 2</span><span>move the balance to <span class="g">3%/month</span></span></div><div class="ln"><span>step 3</span><span>R$&nbsp;1,050 reserve before paying down</span></div><div class="ln"><span>step 4</span><span><span class="g">92%</span> of the leftover goes by automatic Pix</span></div><div class="ln"><span>fee</span><span>20% of the interest you no longer pay</span></div><div class="ln"><span>forecast</span><span>out of the red in <span class="g">month 27</span></span></div></div></div>
-      <div><span class="label">Why the creditor accepts</span>
-<div class="code"><div class="c">old debt is worth little to the collector</div><div class="ln"><span>creditor recovers by collection</span><span><span class="r">R$&nbsp;1,200</span></span></div><div class="ln"><span>Maria can pay upfront</span><span><span class="g">R$&nbsp;5,850</span></span></div><div class="ln"><span>deal in the middle</span><span>R$&nbsp;3,525</span></div><div class="c">both sides win</div><div class="ln"><span>creditor</span><span>gets 3,525 &gt; 1,200</span></div><div class="ln"><span>Maria</span><span>pays 3,525 &lt; 5,850</span></div></div></div>
-    </div>
-    <p class="note" style="margin-top:12px">Illustrative values. The 35% discount is a target, and the simulator below lets you test others.</p>
   </section>
 
   <section id="produto">
@@ -539,7 +555,64 @@ h1 em.g{color:var(--brand)}
       </div>
       <div class="out" id="biz" aria-live="polite"></div>
     </div>
-    <p class="note" style="margin-top:12px">Illustrative assumptions: 0.8% a year on invested assets, average debt of R$&nbsp;9,000, 35% discount, 20% fee, 6% commission on the amount recovered over 3 years, 60% of the balance moved to new credit at a 4% spread, 25% EBITDA margin and 75 million indebted adults. Validating this would require data from MiXCo, creditors and Brazil's Central Bank.</p>
+    <div class="lab" style="margin-top:20px">
+      <div class="ctrl">
+        <h3>One client</h3>
+        <div class="field"><label for="cac">Cost to acquire, via employers <output id="cacO"></output></label><input id="cac" type="range" min="50" max="1500" step="25" value="300"></div>
+        <div class="field"><label for="cts">Cost to serve per year <output id="ctsO"></output></label><input id="cts" type="range" min="100" max="1200" step="20" value="420"></div>
+        <div class="field"><label for="life">Average years as a client <output id="lifeO"></output></label><input id="life" type="range" min="1" max="10" step="1" value="6"></div>
+      </div>
+      <div class="out" id="unit" aria-live="polite"></div>
+    </div>
+    <p class="note" style="margin-top:12px">Illustrative assumptions: 0.8% a year on invested assets, average debt of R$&nbsp;9,000, 35% discount, 20% fee, 6% commission on the amount recovered over 3 years, 60% of the balance moved to new credit at a 4% spread and a 25% EBITDA margin. Interest avoided uses R$&nbsp;2,400 a year, below the R$&nbsp;3,700 of Maria's simulated case, because many clients have smaller debts or leave early. Employer contracts assume companies of 1,500 people with 35% joining. Fund management fees are left out. Cost to serve assumes an advisor costing about R$&nbsp;12,000 a month for 400 families plus R$&nbsp;5 a month of computing per client. Acquisition cost and client lifetime are hypotheses for the 2026 pilot to test.</p>
+  </section>
+
+  <section id="vence">
+    <div class="sec-head">
+      <span class="label">Why MiXCo wins</span>
+      <h2>Everyone else is paid by the creditor. MiXCo is on <em>the person's side</em>.</h2>
+      <p>Debt collectors, renegotiation platforms and banks all earn more when the person pays more. MiXCo earns more when the person owns more. That alignment, plus a learning loop no collector can copy, is the moat.</p>
+    </div>
+
+    <span class="label sub">The flywheel</span>
+    <ol class="flow loop">
+      <li><span class="fn">01</span><h3>People finish their plans</h3><p>Every cohort that pays off and climbs the ladder produces data no collector has: who gets out, how fast and why.</p></li>
+      <li><span class="fn">02</span><h3>The model gets sharper</h3><p>That data trains the engine that predicts each person's chance of getting out of the red.</p></li>
+      <li><span class="fn">03</span><h3>The fund bids better</h3><p>MiXCo knows which portfolios hold people who will finish, and pays the right price where others guess.</p></li>
+      <li><span class="fn">04</span><h3>More people, at lower cost</h3><p>Better-priced portfolios mean bigger discounts and more units for clients, which brings in the next cohort.</p></li>
+    </ol>
+    <div class="loop-back" aria-hidden="true"><span>and the loop repeats: every turn, MiXCo knows more and pays less per person</span></div>
+
+    <span class="label sub">The competition</span>
+    <div class="comp" role="table" aria-label="How MiXCo compares with other players">
+      <div class="comp-r head" role="row"><span role="columnheader">Player</span><span role="columnheader">Paid by</span><span role="columnheader">On whose side</span><span role="columnheader">What the person ends up with</span></div>
+      <div class="comp-r" role="row"><span role="cell"><b>Collection agencies and debt buyers</b></span><span role="cell">What they recover from the debtor, or a commission from the creditor</span><span role="cell">The creditor's recovery</span><span role="cell">A settled debt and no assets</span></div>
+      <div class="comp-r" role="row"><span role="cell"><b>Renegotiation platforms</b>, such as Serasa Limpa Nome</span><span role="cell">Mostly creditors, for each deal closed</span><span role="cell">The creditor's recovery</span><span role="cell">One deal, then on their own</span></div>
+      <div class="comp-r" role="row"><span role="cell"><b>Banks and fintechs</b></span><span role="cell">Interest and fees on credit</span><span role="cell">Their own loan book</span><span role="cell">Often, a new loan</span></div>
+      <div class="comp-r me" role="row"><span role="cell"><b>MiXCo Wealth</b></span><span role="cell">The person, from savings and then from wealth, plus investors in the fund</span><span role="cell">The person's net worth</span><span role="cell">Fund units, a cushion and assets</span></div>
+    </div>
+
+    <span class="label sub">How it is built</span>
+    <div class="build">
+      <div><b>The fund</b><p>A CVM-regulated fund for overdue receivables (in Brazil, an FIDC for non-performing loans), run by a licensed manager. Investors bring the capital. MiXCo designs the bids and services the plans.</p></div>
+      <div><b>The exit credit</b><p>First through a partner bank. Later, through MiXCo's own direct-credit license (an SCD, under Central Bank rules). Every offer passes an affordability check.</p></div>
+      <div><b>The investments</b><p>Clients invest in their own name, through licensed platforms. MiXCo advises under CVM rules and is paid on the client's net worth, not on the products it picks.</p></div>
+      <div><b>The data</b><p>Open Finance and credit bureaus, only with consent and under the LGPD. The person can revoke access at any time.</p></div>
+    </div>
+
+    <div class="mvp">
+      <div class="mvp-h">
+        <span class="label">Starting now · 2026</span>
+        <h3>The 90-day pilot, with no capital</h3>
+        <p>No fund, no credit license and no units yet. Only the part that proves the thesis.</p>
+      </div>
+      <ul>
+        <li><b>Channel</b><span>One employer offers MiXCo as a benefit and pays per employee. No consumer marketing.</span></li>
+        <li><b>Product</b><span>The Map Agent on Open Finance, the plan, negotiation through creditors' existing channels and payday reminders by Pix.</span></li>
+        <li><b>Cohort</b><span>About 100 people from one company.</span></li>
+        <li><b>Proof</b><span>Plans still running after 90 days, then the share with positive net worth within 36 months. The simulator says 76%. Below 40%, the thesis gets revised.</span></li>
+      </ul>
+    </div>
   </section>
 
   <section id="agora">
@@ -550,7 +623,7 @@ h1 em.g{color:var(--brand)}
     </div>
     <ol class="tl">
       <li><span class="yr">2021–25</span><div><h3>The legal and technical foundations <span class="tag">today</span></h3><p>Brazil's over-indebtedness law, the Desenrola renegotiation program, a cap on revolving-credit interest, Open Finance and automatic Pix. Each piece solves part of the problem, but no one puts them together for the person.</p></div></li>
-      <li><span class="yr">2026</span><div><h3>MiXCo Wealth and its mission <span class="tag">today</span></h3><p>Move people out of indebted income and help them build wealth.</p></div></li>
+      <li><span class="yr">2026</span><div><h3>MiXCo Wealth and its mission <span class="tag">today</span></h3><p>Move people out of indebted income and help them build wealth. Next: a 90-day pilot with one employer and no capital, described above.</p></div></li>
       <li><span class="yr">2028</span><div><h3>Creditors open channels for agents</h3><p>Renegotiation stops being a call-center queue and becomes a protocol between agents, with risk limits set by each creditor.</p></div></li>
       <li><span class="yr">2030</span><div><h3>The Exit Plan launches</h3><p>Mapping, negotiation, credit swap and automated payments in one product. The first cohort validates the model and feeds the simulator.</p></div></li>
       <li><span class="yr">2035</span><div><h3>1.8 million people, R$&nbsp;21 billion built</h3><p>Employers offer the plan as a benefit, investors finance the exit credit based on the cohorts' track record, and most clients are past the red and investing.</p></div></li>
@@ -578,7 +651,7 @@ h1 em.g{color:var(--brand)}
         <li><div><b>Converge</b><span>The author brought MiXCo's real mission: move people out of indebted income and into wealth. The thesis became: anyone can build wealth, even starting in debt. The AI turned it into a 2035 company, with a mechanism and four paying sides.</span></div></li>
         <li><div><b>Model and fix</b><span>The simulator was written and tested in code before publishing. The first version was biased toward one scenario: the interest cap applied to only one side and income swung too much. The flaw was found and fixed.</span></div></li>
         <li><div><b>Critique the design</b><span>The visual design went through four directions, from red and green to cobalt, midnight with gold, and finally green and cream. After each round of the author's feedback, the AI rebuilt the whole page in minutes.</span></div></li>
-        <li><div><b>Push for more</b><span>With the case ready, the author demanded something bold and a real pain solved with maximum technology. The AI proposed the fund that turns debt into units and the six agents that remove the burden from client and advisor.</span></div></li>
+        <li><div><b>Push for more</b><span>With the case ready, the author demanded something bold and a real pain solved with maximum technology. The AI proposed the fund that turns debt into units and the six agents. Then a three-lens critique (product, engineering, capital) cut a section and added the moat, the pilot and the unit economics.</span></div></li>
       </ol>
       <div class="split">
         <div><span class="label">What the AI did</span><p>Exploring alternatives, the simulator and calculator code, the app screens, the copy, the translation into English and the design versions.</p></div>
@@ -724,9 +797,25 @@ h1 em.g{color:var(--brand)}
       r('Wealth management · 0.8% a year',mny(rAum))+
       r('Revenue per person per year',brl.format(tot/pes))+
       r('EBITDA (25% margin)',mny(tot*.25))+
-      r('Revenue if all 75 mn indebted adults were served',mny(adv*(tot/pes))+'/year')+
+      r('Employer contracts behind it',num.format(Math.ceil(Math.min(col,pes)/(1500*0.35)))+' companies')+
       '<div class="row total"><span>Total revenue</span><b>'+mny(tot)+'</b></div>';
+    unitEc(tot/pes);
   }
+  var lastRpp=0;
+  function unitEc(rpp){
+    if(rpp!=null)lastRpp=rpp;rpp=lastRpp;
+    var cac=+$('cac').value,cts=+$('cts').value,life=+$('life').value;
+    $('cacO').textContent=brl.format(cac);$('ctsO').textContent=brl.format(cts);$('lifeO').textContent=life+(life===1?' year':' years');
+    var c=rpp-cts,ltv=c*life,pb=c>0?Math.ceil(cac/(c/12)):null,ratio=cac>0?ltv/cac:0;
+    $('unit').innerHTML=
+      r('Revenue per client per year',brl.format(rpp))+
+      r('Cost to serve per year',brl.format(cts))+
+      r('Contribution per year',brl.format(c)+(rpp>0?' · '+Math.round(c/rpp*100)+'%':''))+
+      r('Contribution over '+life+(life===1?' year':' years'),brl.format(ltv))+
+      r('Payback on acquisition cost',pb?(pb+' months'):'never')+
+      '<div class="row total"><span>Lifetime value / acquisition cost</span><b>'+(ratio>0?ratio.toLocaleString('en-US',{maximumFractionDigits:1})+'x':'below 1x')+'</b></div>';
+  }
+  ['cac','cts','life'].forEach(function(id){$(id).addEventListener('input',function(){unitEc()})});
   ['pes','eco','col','ben','aum'].forEach(function(id){$(id).addEventListener('input',biz)});
   biz();render();
   /* inovação: a conta de uma dívida */
@@ -741,7 +830,7 @@ h1 em.g{color:var(--brand)}
       r('The person pays, interest-free',brl.format(paid))+
       r('Debt the person no longer owes',brl.format(face-paid))+
       r('Expected fund profit',(profit<0?'−':'')+brl.format(Math.abs(profit)))+
-      r('Investor return on capital',(inv/capital*100).toLocaleString('en-US',{maximumFractionDigits:0})+'%')+
+      r('Investor return on capital, gross',(inv/capital*100).toLocaleString('en-US',{maximumFractionDigits:0})+'%')+
       '<div class="row total"><span>Units the person receives on finishing</span><b>'+brl.format(cota)+'</b></div>';
   }
   ['iv_face','iv_buy','iv_pay','iv_done','iv_share'].forEach(function(id){$(id).addEventListener('input',inov)});
