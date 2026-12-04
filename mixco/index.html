@@ -149,12 +149,52 @@ pre .c{color:#7F8DA2}pre .r{color:#E58A72}pre .g{color:#D4B06C}
 .ia li b{font:500 1.25rem var(--f-display)}.ia li span{color:#B3BDCA;font-size:.93rem}
 footer{padding-block:40px 64px;color:var(--muted);font-size:.84rem;border-top:1px solid var(--line)}
 footer p+p{margin-top:8px}
+
+/* telas do app */
+.phones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,32px);align-items:start}
+@media(max-width:900px){.phones{grid-template-columns:minmax(0,340px);justify-content:center}}
+.phone{margin:0;display:grid;gap:14px;justify-items:center}
+.phone .scr{width:100%;max-width:320px;background:var(--bg);border:1px solid #1E3350;border-radius:36px;padding:14px 18px 22px;display:grid;gap:12px;align-content:start;box-shadow:0 0 0 6px #0A1727,0 30px 60px -30px rgba(5,12,30,.6);min-height:560px}
+.phone figcaption{font:600 .66rem var(--f-body);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.bar{display:flex;justify-content:space-between;align-items:center;font:600 .7rem var(--f-body);color:var(--muted);padding:2px 6px 6px}
+.bar .pill{width:72px;height:20px;border-radius:12px;background:#000}
+.ph-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.ph-k{font:500 .76rem var(--f-body);color:var(--muted)}
+.ph-chip{font:600 .62rem var(--f-body);letter-spacing:.12em;text-transform:uppercase;padding:4px 9px;border:1px solid var(--line);border-radius:999px;color:var(--ink)}
+.ph-chip.gold{border-color:var(--gold);color:var(--gold)}
+.ph-big{font:300 2.6rem/1 var(--f-display);letter-spacing:-.03em}
+.ph-prog{height:4px;background:var(--line);border-radius:2px;overflow:hidden}
+.ph-prog span{display:block;height:100%;background:var(--gold)}
+.ph-list{list-style:none;margin:4px 0 0;padding:0;display:grid}
+.ph-list li{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:.8rem;color:var(--muted)}
+.ph-list b{font:500 .76rem var(--f-mono);color:var(--ink);text-align:right}
+.ph-list b.pos{color:var(--gold)}
+.ph-log{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:8px}
+.ph-log li{font-size:.8rem;line-height:1.45;padding:9px 11px;border-radius:12px 12px 12px 3px;background:var(--surface);border:1px solid var(--line);max-width:92%}
+.ph-log li.them{justify-self:end;border-radius:12px 12px 3px 12px;background:transparent}
+.ph-log small{display:block;font:600 .58rem var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:3px}
+.ph-log li.them small{color:var(--muted)}
+.ph-deal{display:flex;justify-content:space-between;align-items:baseline;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:.82rem;color:var(--muted)}
+.ph-deal b{font:500 .9rem var(--f-mono)}
+.ph-hero{padding:22px 16px;border:1px solid var(--gold);border-radius:16px;background:radial-gradient(240px 140px at 50% 0%,rgba(212,176,108,.16),transparent 70%);display:grid;gap:6px;text-align:center;margin:6px 0}
+.ph-hero p{font:400 1.15rem var(--f-display);font-style:italic}
+.ph-btn{margin-top:auto;text-align:center;font:600 .7rem var(--f-body);letter-spacing:.16em;text-transform:uppercase;padding:13px;border-radius:999px;background:var(--gold);color:#0A1727}
+.ph-btn.ghost{background:transparent;border:1px solid var(--line);color:var(--muted)}
+
+/* linha do tempo */
+.tl{list-style:none;margin:0;padding:0;display:grid;border-top:1px solid var(--ink)}
+.tl li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+@media(max-width:600px){.tl li{grid-template-columns:minmax(0,1fr);gap:6px}}
+.tl .yr{font:300 1.6rem/1 var(--f-display);color:var(--gold);letter-spacing:-.02em}
+.tl h3{font-size:1.25rem;margin-bottom:6px}
+.tl p{color:var(--muted);font-size:.95rem;max-width:66ch}
+.tag{font:600 .58rem var(--f-body);letter-spacing:.16em;text-transform:uppercase;padding:3px 8px;border:1px solid var(--gold);color:var(--gold);border-radius:999px;margin-left:8px;vertical-align:middle;white-space:nowrap}
 </style>
 
 <div class="wrap">
   <header class="top">
     <div class="brand-logo"><span class="wm">Mi<b>X</b>Co</span><span class="wl">Wealth · 2035</span></div>
-    <nav aria-label="Seções"><a href="#resumo">Resumo</a><a href="#como">Como funciona</a><a href="#negocio">Negócio</a><a href="#riscos">Riscos</a><a href="#ia">Uso de IA</a><a class="cta" href="#simulador">Rodar o simulador</a></nav>
+    <nav aria-label="Seções"><a href="#resumo">Resumo</a><a href="#como">Como funciona</a><a href="#produto">Produto</a><a href="#negocio">Negócio</a><a href="#riscos">Riscos</a><a href="#ia">Uso de IA</a><a class="cta" href="#simulador">Rodar o simulador</a></nav>
   </header>
 
   <article class="hero night">
@@ -234,6 +274,67 @@ Maria  paga   3.525 &lt; 5.850</pre></div>
     <p class="note" style="margin-top:12px">Valores ilustrativos. O desconto de 35% é um alvo, e o simulador abaixo permite testar outros.</p>
   </section>
 
+  <section id="produto">
+    <div class="sec-head">
+      <span class="label">O produto em 2035</span>
+      <h2>Como a Maria vê a MiXCo <em>no celular</em>.</h2>
+      <p>Três momentos do mesmo plano: o acompanhamento do mês, uma negociação feita por agentes e aprovada por ela, e o dia em que o saldo passa do zero.</p>
+    </div>
+    <div class="phones">
+      <figure class="phone night">
+        <div class="scr">
+          <div class="bar"><span>9:41</span><span class="pill"></span><span>5G</span></div>
+          <div class="ph-top"><span class="ph-k">Bom dia, Maria</span><span class="ph-chip">Mês 24</span></div>
+          <div class="ph-k">Patrimônio líquido</div>
+          <div class="ph-big neg">−R$ 900</div>
+          <div class="ph-prog"><span style="width:91%"></span></div>
+          <div class="ph-k">Faltam cerca de 3 meses para sair do vermelho</div>
+          <ul class="ph-list">
+            <li><span>Dívida restante</span><b>R$ 1.940 · 3% a.m.</b></li>
+            <li><span>Reserva</span><b class="pos">R$ 1.050 · completa</b></li>
+            <li><span>Juros evitados até hoje</span><b>R$ 11.300</b></li>
+            <li><span>Próximo Pix Automático</span><b>5 jun · R$ 483</b></li>
+          </ul>
+          <div class="ph-btn ghost">Pausar o plano</div>
+        </div>
+        <figcaption>Plano do mês</figcaption>
+      </figure>
+      <figure class="phone night">
+        <div class="scr">
+          <div class="bar"><span>9:41</span><span class="pill"></span><span>5G</span></div>
+          <div class="ph-top"><span class="ph-k">Negociação</span><span class="ph-chip">Cartão · Banco Alfa</span></div>
+          <div class="ph-k">Saldo devedor</div>
+          <div class="ph-big">R$ 4.200</div>
+          <ol class="ph-log">
+            <li><small>Agente MiXCo</small>Proposta à vista de R$ 2.300, pagamento em 48 horas.</li>
+            <li class="them"><small>Agente do Banco Alfa</small>Contraproposta de R$ 2.900.</li>
+            <li><small>Agente MiXCo</small>R$ 2.650. É mais do que a recuperação esperada por cobrança.</li>
+            <li class="them"><small>Agente do Banco Alfa</small>Aceito.</li>
+          </ol>
+          <div class="ph-deal"><span>Acordo</span><b class="pos">R$ 2.650 · −37%</b></div>
+          <div class="ph-btn">Aprovar acordo</div>
+        </div>
+        <figcaption>Negociação entre agentes</figcaption>
+      </figure>
+      <figure class="phone night">
+        <div class="scr">
+          <div class="bar"><span>9:41</span><span class="pill"></span><span>5G</span></div>
+          <div class="ph-top"><span class="ph-k">Mês 27</span><span class="ph-chip gold">Degrau 2 de 6</span></div>
+          <div class="ph-hero"><span class="ph-k">Patrimônio líquido</span><div class="ph-big pos">+R$ 210</div><p>Você saiu do vermelho.</p></div>
+          <div class="ph-k">Próximos degraus</div>
+          <ul class="ph-list">
+            <li><span>Colchão de 3 meses</span><b>12%</b></li>
+            <li><span>Primeiro ativo, R$ 10 mil</span><b>2%</b></li>
+            <li><span>Renda que paga uma conta</span><b>—</b></li>
+          </ul>
+          <div class="ph-btn">Ver o novo plano</div>
+        </div>
+        <figcaption>O dia em que o saldo passa do zero</figcaption>
+      </figure>
+    </div>
+    <p class="note" style="margin-top:20px">Telas conceituais com dados fictícios. Banco Alfa é um nome inventado. Nenhum acordo é fechado sem a aprovação da pessoa.</p>
+  </section>
+
   <section id="simulador">
     <div class="sec-head">
       <span class="label">Simulador ao vivo</span>
@@ -284,6 +385,21 @@ Maria  paga   3.525 &lt; 5.850</pre></div>
       <div class="out" id="biz" aria-live="polite"></div>
     </div>
     <p class="note" style="margin-top:12px">Premissas ilustrativas: dívida média de R$ 9.000, desconto de 35%, cobrança de 20%, comissão de 6% sobre o valor recuperado em 3 anos, 60% do saldo portado a 4% de spread, margem EBITDA de 25% e 75 milhões de adultos endividados. A validação exigiria dados da MiXCo, de credores e do Banco Central.</p>
+  </section>
+
+  <section id="agora">
+    <div class="sec-head">
+      <span class="label">Por que agora</span>
+      <h2>As peças já existem. Em 2035, elas <em>trabalham juntas</em>.</h2>
+      <p>Os marcos com a etiqueta “hoje” já existem em 2026. Os demais são a projeção em que o case se apoia.</p>
+    </div>
+    <ol class="tl">
+      <li><span class="yr">2021–25</span><div><h3>As bases legais e técnicas <span class="tag">hoje</span></h3><p>Lei do Superendividamento, Desenrola, teto de juros do rotativo, Open Finance e Pix Automático. Cada peça resolve um pedaço do problema, mas ninguém as junta para a pessoa.</p></div></li>
+      <li><span class="yr">2026</span><div><h3>A MiXCo Wealth e a sua missão <span class="tag">hoje</span></h3><p>Tirar as pessoas da renda endividada e ajudá-las a acumular patrimônio.</p></div></li>
+      <li><span class="yr">2028</span><div><h3>Credores abrem canais para agentes</h3><p>A renegociação deixa de ser uma fila de atendimento e vira um protocolo entre agentes, com limites de risco definidos por cada credor.</p></div></li>
+      <li><span class="yr">2030</span><div><h3>Lançamento do Plano de Saída</h3><p>Mapa, negociação, troca de crédito e esteira automática em um só produto. A primeira turma valida o modelo e alimenta o simulador.</p></div></li>
+      <li><span class="yr">2035</span><div><h3>1,8 milhão de pessoas</h3><p>Empregadores oferecem o plano como benefício, e investidores financiam o crédito de saída com base no histórico das turmas.</p></div></li>
+    </ol>
   </section>
 
   <section id="riscos">
