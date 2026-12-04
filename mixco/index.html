@@ -257,19 +257,33 @@ footer p+p{margin-top:8px}
 .code .ln>span:first-child{color:var(--deep-muted)}
 .code .ln>span:last-child{font-variant-numeric:tabular-nums lining-nums}
 .code .g{color:#BFDDB3;font-weight:600}.code .r{color:#F0B79A;font-weight:600}
+/* wealth ladder */
+.ladder{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;align-items:end}
+.ladder li{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px 18px;display:flex;flex-direction:column;gap:10px}
+.ladder li:nth-child(1){min-height:250px}.ladder li:nth-child(2){min-height:280px}.ladder li:nth-child(3){min-height:310px}
+.ladder li:nth-child(4){min-height:340px}.ladder li:nth-child(5){min-height:370px}.ladder li:nth-child(6){min-height:400px}
+.ladder .st{font:500 .8rem var(--f-num);letter-spacing:.1em;color:var(--brand)}
+.ladder h3{font-size:1.2rem;line-height:1.2}
+.ladder p{margin:0;font-size:.86rem;color:var(--muted)}
+.ladder .when{margin-top:auto;font:600 .95rem var(--f-num);color:var(--brand);padding-top:12px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.ladder li:not(.later){background:var(--brand-soft);border-color:transparent}
+.ladder li.later .when{color:var(--muted);font-weight:500}
+@media(max-width:1000px){.ladder{grid-template-columns:repeat(3,minmax(0,1fr))}.ladder li{min-height:0!important}}
+@media(max-width:600px){.ladder{grid-template-columns:minmax(0,1fr)}}
+h1 em.g{color:var(--brand)}
 </style>
 
 <div class="wrap">
   <header class="top">
     <div class="brand-logo"><span class="wm">Mi<b>X</b>Co</span><span class="wl">Wealth</span></div>
-    <nav aria-label="Sections"><a href="#resumo">Summary</a><a href="#fardo">Zero burden</a><a href="#inovacao">Innovation</a><a href="#como">How it works</a><a href="#produto">Product</a><a href="#negocio">Business</a><a href="#riscos">Risks</a><a href="#ia">Use of AI</a><a class="cta" href="#simulador">Run the simulator</a></nav>
+    <nav aria-label="Sections"><a href="#resumo">Summary</a><a href="#fardo">Zero burden</a><a href="#inovacao">Innovation</a><a href="#escada">Wealth ladder</a><a href="#como">How it works</a><a href="#produto">Product</a><a href="#negocio">Business</a><a href="#ia">Use of AI</a><a class="cta" href="#simulador">Run the simulator</a></nav>
   </header>
 
   <article class="hero">
     <div>
       <div class="dateline">São Paulo · May 14, 2035</div>
-      <h1>Getting out of <em>debt</em> is no longer a matter of luck.</h1>
-      <p class="lede">MiXCo Wealth buys the debt of people who are in the red, charges them far less than they owed and, once they finish paying, gives back part of the profit as fund units. The debt becomes their first investment. In 2035, MiXCo serves 1.8 million people and earns R$&nbsp;1.5 billion in revenue.</p>
+      <h1>Building <em class="g">wealth</em> is no longer a privilege.</h1>
+      <p class="lede">MiXCo Wealth turns people with indebted income into owners. It buys their debt at a discount, turns the payoff into their first investment and automates every step that follows: a cushion, a first asset, income that pays the bills. In 2035, 1.8 million people use MiXCo, and together they have built R$&nbsp;21 billion in net worth.</p>
     </div>
     <div class="stmt" aria-label="Maria's net worth statement">
       <div class="stmt-h"><b>Net worth · Maria, 34</b><span>nursing technician</span></div>
@@ -282,12 +296,12 @@ footer p+p{margin-top:8px}
   <section id="resumo">
     <div class="sec-head"><span class="label">The case in 30 seconds</span><h2>Simple math that almost no one can <em>solve alone</em>.</h2></div>
     <div class="sum">
-      <div><span class="label">Problem</span><p>For millions of Brazilians, the monthly interest on their debt is larger than what is left of their paycheck. Paying the minimum never gets them out.</p></div>
+      <div><span class="label">Problem</span><p>Most Brazilians never build wealth. Money that could become an asset is lost to interest, month after month.</p></div>
       <div><span class="label">Zero burden</span><p>Six AI agents do the work that exhausts both the client and the advisor today. People are left with the decisions and the conversations.</p></div>
-      <div><span class="label">Solution</span><p>A fund buys the debt at a discount, the person pays much less and, when they finish, receives part of the profit as fund units. An automated plan handles the rest.</p></div>
-      <div><span class="label">Who pays</span><p>The person pays 20% of the interest they no longer pay. Employers, creditors and investors pay for other services.</p></div>
+      <div><span class="label">Solution</span><p>MiXCo takes people from negative net worth to owners: it buys their debt, turns the payoff into their first investment and automates every step up a six-step wealth ladder.</p></div>
+      <div><span class="label">Who pays</span><p>During the exit, 20% of the interest the person no longer pays. After it, 0.8% a year on the wealth they build. MiXCo earns more when the client owns more.</p></div>
       <div><span class="label">Why 2035</span><p>Open data, automatic payments and AI agents that negotiate with creditors make the plan cheap to run.</p></div>
-      <div><span class="label">Size</span><p>1.8 million people generate R$&nbsp;1.5 billion. The market is tens of millions of indebted adults.</p></div>
+      <div><span class="label">Size</span><p>1.8 million people have built R$&nbsp;21 billion in net worth and generate R$&nbsp;1.7 billion in revenue. The market is tens of millions of adults with no wealth at all.</p></div>
     </div>
   </section>
 
@@ -295,16 +309,16 @@ footer p+p{margin-top:8px}
     <div class="problem">
       <div class="txt">
         <span class="label">The problem</span>
-        <h2>Expensive debt is a <em>tax</em> that only the poor pay.</h2>
-        <p>Roughly three in four Brazilian families had some kind of debt in 2024, according to the CNC household debt survey. Often the problem is not overspending. It is that revolving credit and overdraft interest is larger than what is left at the end of the month.</p>
-        <p>MiXCo Wealth exists to change that math: to move people out of indebted income and help them build wealth.</p>
+        <h2>Interest moves <em>wealth</em> from those who have little to those who have a lot.</h2>
+        <p>Roughly three in four Brazilian families had some kind of debt in 2024, according to the CNC household debt survey. Often the problem is not overspending. It is that revolving credit and overdraft interest is larger than what is left at the end of the month. Every real paid in interest is a real that never becomes an asset.</p>
+        <p>MiXCo Wealth exists to reverse that flow: to move people out of indebted income and make them owners.</p>
       </div>
       <div class="trap" aria-label="Example of the debt trap">
         <div class="label">Example: R$&nbsp;3,500 income, R$&nbsp;9,000 debt</div>
         <div class="eq"><span>Left over each month</span><b>+ R$&nbsp;525</b></div>
         <div class="eq"><span>Monthly interest at 9%</span><b class="neg">− R$&nbsp;810</b></div>
         <div class="big neg">What's left doesn't cover the interest.</div>
-        <small>With the plan, the debt is discounted, interest falls to 3% and the same leftover starts shrinking the balance every month.</small>
+        <small>With the plan, the debt is discounted, interest falls to 3% and the same leftover first clears the debt, then starts building wealth.</small>
       </div>
     </div>
   </section>
@@ -321,7 +335,7 @@ footer p+p{margin-top:8px}
       <div class="duty-r" role="row"><span role="cell"><b>Find every debt</b></span><span role="cell">The client gathers paperwork, the advisor builds a spreadsheet<small>about 2 weeks</small></span><span role="cell"><i>Map Agent</i> reads Open Finance and credit bureaus<small>3 minutes</small></span><span role="cell">Authorize access</span></div>
       <div class="duty-r" role="row"><span role="cell"><b>Negotiate with each creditor</b></span><span role="cell">The client calls, the advisor mediates<small>weeks per creditor</small></span><span role="cell"><i>Negotiator Agent</i> talks to the creditors' agents, all at once<small>hours</small></span><span role="cell">Approve the deal</span></div>
       <div class="duty-r" role="row"><span role="cell"><b>Build the plan</b></span><span role="cell">The advisor, in a spreadsheet, with one scenario<small>1 day</small></span><span role="cell"><i>Planner Agent</i> tests 2,000 scenarios and proposes three plans<small>seconds</small></span><span role="cell">Pick a plan</span></div>
-      <div class="duty-r" role="row"><span role="cell"><b>Pay on time</b></span><span role="cell">The client remembers, or pays late and gets fined</span><span role="cell"><i>Treasurer Agent</i> moves the money by automatic Pix on payday</span><span role="cell">Nothing</span></div>
+      <div class="duty-r" role="row"><span role="cell"><b>Pay on time</b></span><span role="cell">The client remembers, or pays late and gets fined</span><span role="cell"><i>Treasurer Agent</i> moves the money by automatic Pix on payday: first the debt, then the cushion, then investments</span><span role="cell">Nothing</span></div>
       <div class="duty-r" role="row"><span role="cell"><b>React to a setback</b></span><span role="cell">The client disappears, the plan breaks, the advisor finds out months later</span><span role="cell"><i>Sentinel Agent</i> spots an income drop or unusual spending and redoes the plan the same day</span><span role="cell">Confirm the new plan</span></div>
       <div class="duty-r" role="row"><span role="cell"><b>Document and comply</b></span><span role="cell">The advisor fills in reports and records</span><span role="cell"><i>Clerk Agent</i> produces the audit trail and reports automatically</span><span role="cell">Review whenever they want</span></div>
       <div class="duty-r human" role="row"><span role="cell"><b>The hard conversation</b></span><span role="cell">The advisor barely has time for it</span><span role="cell">The agents prepare a summary and talking points</span><span role="cell">The conversation, between people</span></div>
@@ -375,6 +389,23 @@ footer p+p{margin-top:8px}
       <div class="out" id="iv_out" aria-live="polite"></div>
     </div>
     <p class="note" style="margin-top:14px">Illustrative assumptions: operating cost of 7% of face value and a 12-month term. People who don't finish the plan receive no units. The idea is inspired by real debt-buying and forgiveness initiatives such as Undue Medical Debt in the United States, and goes further by turning the discount into ownership.</p>
+  </section>
+
+  <section id="escada">
+    <div class="sec-head">
+      <span class="label">The wealth ladder</span>
+      <h2>Getting out of the red is only <em>step one</em>.</h2>
+      <p>MiXCo measures success by net worth, not by debt paid. After the exit, the same automation keeps going: the money that used to pay interest now climbs six steps. The months below come from Maria's median path in the simulator, with its default assumptions.</p>
+    </div>
+    <ol class="ladder" id="ladder">
+      <li data-t="0"><span class="st">01</span><h3>Out of the red</h3><p>Net worth above zero. Debt bought, renegotiated or swapped for cheaper credit.</p><b class="when"></b></li>
+      <li data-t="8925"><span class="st">02</span><h3>A cushion</h3><p>Three months of expenses set aside, so a setback no longer means new debt.</p><b class="when"></b></li>
+      <li data-t="25000"><span class="st">03</span><h3>Assets that pay a bill</h3><p>About R$&nbsp;25k invested. The returns cover one bill a month, like electricity.</p><b class="when"></b></li>
+      <li data-t="42000"><span class="st">04</span><h3>A year of income</h3><p>Twelve months of income invested. Losing a job is no longer a crisis.</p><b class="when"></b></li>
+      <li data-t="100000"><span class="st">05</span><h3>Ownership</h3><p>A down payment on a home or a stake in a small business, financed without expensive credit.</p><b class="when"></b></li>
+      <li data-t="250000"><span class="st">06</span><h3>Income that pays the rent</h3><p>Assets whose returns cover the rent. The person works because they want to.</p><b class="when"></b></li>
+    </ol>
+    <p class="note" style="margin-top:16px">Thresholds for Maria: monthly income of R$&nbsp;3,500 and expenses of R$&nbsp;2,975. Returns assumed at 0.8% a month, as in the simulator. Steps beyond year 10 depend on income growth that the model does not include.</p>
   </section>
 
   <section id="como">
@@ -447,8 +478,8 @@ footer p+p{margin-top:8px}
           <div class="ph-k">Next steps</div>
           <ul class="ph-list">
             <li><span>3-month cushion</span><b>12%</b></li>
-            <li><span>First asset, R$&nbsp;10k</span><b>2%</b></li>
-            <li><span>Income that pays a bill</span><b>—</b></li>
+            <li><span>R$&nbsp;25k invested</span><b>1%</b></li>
+            <li><span>A year of income</span><b>—</b></li>
           </ul>
           <div class="ph-btn">See the new plan</div>
         </div>
@@ -461,8 +492,8 @@ footer p+p{margin-top:8px}
   <section id="simulador">
     <div class="sec-head">
       <span class="label">Live simulator</span>
-      <h2>Watch a way out of the <em class="r">red</em>, month by month.</h2>
-      <p>The simulator generates 2,000 lives over 10 years, with fluctuating income and unexpected expenses. Both lines share the same luck: one without a plan, one with MiXCo. Change the assumptions and see when the balance crosses zero.</p>
+      <h2>Watch net worth being <em>built</em>, month by month.</h2>
+      <p>The simulator generates 2,000 lives over 10 years, with fluctuating income and unexpected expenses. Both lines share the same luck: one without a plan, one with MiXCo. Change the assumptions and see when the balance crosses zero and how much wealth is built after it.</p>
     </div>
     <div class="lab">
       <div class="ctrl">
@@ -489,10 +520,10 @@ footer p+p{margin-top:8px}
   <section id="negocio">
     <div class="sec-head">
       <span class="label">Business model</span>
-      <h2>Four sides pay, and they all win when the person <em>gets out of the red</em>.</h2>
+      <h2>Revenue grows as clients <em>build wealth</em>.</h2>
     </div>
     <div class="who">
-      <div><span class="role">People</span><h3>A share of the savings</h3><p>20% of the interest they no longer pay. No savings, no fee.</p></div>
+      <div><span class="role">People</span><h3>A share of savings, then of wealth</h3><p>20% of the interest they no longer pay during the exit. Then 0.8% a year on the assets they build.</p></div>
       <div><span class="role">Employers</span><h3>A per-employee benefit</h3><p>Debt leads to absences, lower output and turnover. The benefit costs little per person.</p></div>
       <div><span class="role">Creditors</span><h3>A commission on what's recovered</h3><p>They receive more than through traditional collection.</p></div>
       <div><span class="role">Investors</span><h3>The fund and exit credit</h3><p>They buy units in the fund that acquires debt portfolios and finance the cheaper credit.</p></div>
@@ -504,10 +535,11 @@ footer p+p{margin-top:8px}
         <div class="field"><label for="eco">Interest avoided per person per year <output id="ecoO"></output></label><input id="eco" type="range" min="500" max="6000" step="100" value="2400"></div>
         <div class="field"><label for="col">People covered by employers <output id="colO"></output></label><input id="col" type="range" min="0" max="3000" step="50" value="1200"></div>
         <div class="field"><label for="ben">Benefit per person per month <output id="benO"></output></label><input id="ben" type="range" min="5" max="40" step="1" value="15"></div>
+        <div class="field"><label for="aum">Average invested per client <output id="aumO"></output></label><input id="aum" type="range" min="0" max="50000" step="1000" value="12000"></div>
       </div>
       <div class="out" id="biz" aria-live="polite"></div>
     </div>
-    <p class="note" style="margin-top:12px">Illustrative assumptions: average debt of R$&nbsp;9,000, 35% discount, 20% fee, 6% commission on the amount recovered over 3 years, 60% of the balance moved to new credit at a 4% spread, 25% EBITDA margin and 75 million indebted adults. Validating this would require data from MiXCo, creditors and Brazil's Central Bank.</p>
+    <p class="note" style="margin-top:12px">Illustrative assumptions: 0.8% a year on invested assets, average debt of R$&nbsp;9,000, 35% discount, 20% fee, 6% commission on the amount recovered over 3 years, 60% of the balance moved to new credit at a 4% spread, 25% EBITDA margin and 75 million indebted adults. Validating this would require data from MiXCo, creditors and Brazil's Central Bank.</p>
   </section>
 
   <section id="agora">
@@ -521,7 +553,7 @@ footer p+p{margin-top:8px}
       <li><span class="yr">2026</span><div><h3>MiXCo Wealth and its mission <span class="tag">today</span></h3><p>Move people out of indebted income and help them build wealth.</p></div></li>
       <li><span class="yr">2028</span><div><h3>Creditors open channels for agents</h3><p>Renegotiation stops being a call-center queue and becomes a protocol between agents, with risk limits set by each creditor.</p></div></li>
       <li><span class="yr">2030</span><div><h3>The Exit Plan launches</h3><p>Mapping, negotiation, credit swap and automated payments in one product. The first cohort validates the model and feeds the simulator.</p></div></li>
-      <li><span class="yr">2035</span><div><h3>1.8 million people</h3><p>Employers offer the plan as a benefit, and investors finance the exit credit based on the cohorts' track record.</p></div></li>
+      <li><span class="yr">2035</span><div><h3>1.8 million people, R$&nbsp;21 billion built</h3><p>Employers offer the plan as a benefit, investors finance the exit credit based on the cohorts' track record, and most clients are past the red and investing.</p></div></li>
     </ol>
   </section>
 
@@ -543,7 +575,7 @@ footer p+p{margin-top:8px}
       </div>
       <ol>
         <li><div><b>Diverge</b><span>The AI generated different AI-and-wealth theses: lifetime estate succession, an income insurance against automation and six other one-line ideas. Two became full websites. The author discarded both.</span></div></li>
-        <li><div><b>Converge</b><span>The author brought MiXCo's real mission: move people out of indebted income and into wealth. The AI turned the mission into a 2035 thesis, with a mechanism and four paying sides.</span></div></li>
+        <li><div><b>Converge</b><span>The author brought MiXCo's real mission: move people out of indebted income and into wealth. The thesis became: anyone can build wealth, even starting in debt. The AI turned it into a 2035 company, with a mechanism and four paying sides.</span></div></li>
         <li><div><b>Model and fix</b><span>The simulator was written and tested in code before publishing. The first version was biased toward one scenario: the interest cap applied to only one side and income swung too much. The flaw was found and fixed.</span></div></li>
         <li><div><b>Critique the design</b><span>The visual design went through four directions, from red and green to cobalt, midnight with gold, and finally green and cream. After each round of the author's feedback, the AI rebuilt the whole page in minutes.</span></div></li>
         <li><div><b>Push for more</b><span>With the case ready, the author demanded something bold and a real pain solved with maximum technology. The AI proposed the fund that turns debt into units and the six agents that remove the burden from client and advisor.</span></div></li>
@@ -666,7 +698,7 @@ footer p+p{margin-top:8px}
   /* hero: extrato com a mediana do cenário padrão */
   (function(){
     var d=sim({inc:3500,sobra:.15,debt:9000,r:.09,hair:.35,r2:.03,payS:.5,saveS:.3,auto:.92,reserve:.3,ps:.05,shock:.3,vol:.06,fee:.2,rt:.008},7);
-    var rows=[[0,'Today'],[12,'Month 12'],[24,'Month 24'],[36,'Month 36'],[60,'Month 60']],scale=25000,h='';
+    var rows=[[0,'Today'],[12,'Year 1'],[36,'Year 3'],[60,'Year 5'],[120,'Year 10']],scale=60000,h='';
     rows.forEach(function(x){
       var t=x[0],v=t===0?d.qs[0][1]:d.qm[t][1],g=d.qs[t][1];
       function seg(val,cl){var w=Math.min(50,Math.abs(val)/scale*50);return val<0?'<span class="'+cl+' neg" style="right:50%;width:'+w+'%"></span>':'<span class="'+cl+' pos" style="left:50%;width:'+w+'%"></span>'}
@@ -674,24 +706,28 @@ footer p+p{margin-top:8px}
       h+='<div class="srow"><span class="m">'+x[1]+'</span><div class="trk">'+seg(v,'b')+gh+'</div><span class="v '+cls(v)+'">'+money(Math.round(v/100)*100)+'</span></div>';
     });
     $('stmt').innerHTML='<div style="display:grid;gap:10px">'+h+'</div>';
+    [].forEach.call(document.querySelectorAll('#ladder li'),function(li){var th=+li.getAttribute('data-t'),m=null;
+      for(var t=1;t<=T;t++){if(d.qm[t][1]>=th){m=t;break}}
+      li.querySelector('.when').textContent=m?('Month '+m):'After year 10';if(!m)li.classList.add('later');});
   })();
 
   /* economia do negócio */
   function biz(){
-    var pes=+$('pes').value*1000,eco=+$('eco').value,col=+$('col').value*1000,ben=+$('ben').value,fee=.2,db=9000,hr=.35,adv=75e6;
-    $('pesO').textContent=ppl(pes);$('ecoO').textContent=brl.format(eco);$('colO').textContent=ppl(col);$('benO').textContent=brl.format(ben);
-    var rPes=pes*eco*fee,rEmp=Math.min(col,pes)*ben*12,rec=pes*db*(1-hr)/3,rRec=rec*0.06,cart=pes*db*(1-hr)*0.6,rCred=cart*0.04,tot=rPes+rEmp+rRec+rCred;
+    var pes=+$('pes').value*1000,eco=+$('eco').value,col=+$('col').value*1000,ben=+$('ben').value,aum=+$('aum').value,fee=.2,db=9000,hr=.35,adv=75e6;
+    $('pesO').textContent=ppl(pes);$('ecoO').textContent=brl.format(eco);$('colO').textContent=ppl(col);$('benO').textContent=brl.format(ben);$('aumO').textContent=brl.format(aum);
+    var rPes=pes*eco*fee,rEmp=Math.min(col,pes)*ben*12,rec=pes*db*(1-hr)/3,rRec=rec*0.06,cart=pes*db*(1-hr)*0.6,rCred=cart*0.04,rAum=pes*aum*0.008,tot=rPes+rEmp+rRec+rCred+rAum;
     $('biz').innerHTML=
       r('People · fee on interest avoided',mny(rPes))+
       r('Employers · benefit',mny(rEmp))+
       r('Creditors · commission',mny(rRec))+
       r('Exit credit · spread',mny(rCred))+
+      r('Wealth management · 0.8% a year',mny(rAum))+
       r('Revenue per person per year',brl.format(tot/pes))+
       r('EBITDA (25% margin)',mny(tot*.25))+
       r('Revenue if all 75 mn indebted adults were served',mny(adv*(tot/pes))+'/year')+
       '<div class="row total"><span>Total revenue</span><b>'+mny(tot)+'</b></div>';
   }
-  ['pes','eco','col','ben'].forEach(function(id){$(id).addEventListener('input',biz)});
+  ['pes','eco','col','ben','aum'].forEach(function(id){$(id).addEventListener('input',biz)});
   biz();render();
   /* inovação: a conta de uma dívida */
   function inov(){
