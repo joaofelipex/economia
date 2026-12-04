@@ -219,9 +219,9 @@ footer p+p{margin-top:8px}
 .duty-r.head>span:last-child{color:var(--muted);font-weight:600}
 .duty-r.human{background:var(--brand-soft);padding-inline:16px;border-radius:10px;border-bottom:0;margin-top:8px}
 @media(max-width:820px){.duty-r{grid-template-columns:minmax(0,1fr);gap:6px}.duty-r.head{display:none}
-  .duty-r>span:nth-child(2)::before{content:"Hoje: ";font-weight:600;color:var(--ink)}
-  .duty-r>span:nth-child(3)::before{content:"Na MiXCo: ";font-weight:600;color:var(--ink)}
-  .duty-r>span:nth-child(4)::before{content:"Sobra: ";font-weight:600;color:var(--muted)}}
+  .duty-r>span:nth-child(2)::before{content:"Today: ";font-weight:600;color:var(--ink)}
+  .duty-r>span:nth-child(3)::before{content:"At MiXCo: ";font-weight:600;color:var(--ink)}
+  .duty-r>span:nth-child(4)::before{content:"Left for people: ";font-weight:600;color:var(--muted)}}
 .console{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 40px 80px -50px rgba(30,45,30,.5)}
 .cs-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--soft);font:500 .78rem var(--f-body);color:var(--muted)}
 .dots{display:flex;gap:6px}.dots i{width:10px;height:10px;border-radius:50%;background:var(--line)}
@@ -244,336 +244,338 @@ footer p+p{margin-top:8px}
 .cs-card span{font-size:.86rem;color:var(--muted)}
 .cs-card em{font:600 .64rem var(--f-body);font-style:normal;letter-spacing:.14em;text-transform:uppercase;padding:9px 14px;border-radius:999px;background:var(--brand);color:var(--on-brand);white-space:nowrap}
 @media(max-width:560px){.cs-card{flex-direction:column;align-items:flex-start}.cs-col{padding:20px}}
+.field output{white-space:nowrap}
 </style>
 
 <div class="wrap">
   <header class="top">
     <div class="brand-logo"><span class="wm">Mi<b>X</b>Co</span><span class="wl">Wealth</span></div>
-    <nav aria-label="Seções"><a href="#resumo">Resumo</a><a href="#fardo">Fardo zero</a><a href="#inovacao">Inovação</a><a href="#como">Como funciona</a><a href="#produto">Produto</a><a href="#negocio">Negócio</a><a href="#riscos">Riscos</a><a href="#ia">Uso de IA</a><a class="cta" href="#simulador">Rodar o simulador</a></nav>
+    <nav aria-label="Sections"><a href="#resumo">Summary</a><a href="#fardo">Zero burden</a><a href="#inovacao">Innovation</a><a href="#como">How it works</a><a href="#produto">Product</a><a href="#negocio">Business</a><a href="#riscos">Risks</a><a href="#ia">Use of AI</a><a class="cta" href="#simulador">Run the simulator</a></nav>
   </header>
 
   <article class="hero">
     <div>
-      <div class="dateline">São Paulo · 14 de maio de 2035</div>
-      <h1>Sair do <em>vermelho</em> deixou de ser sorte.</h1>
-      <p class="lede">A MiXCo Wealth compra a dívida de quem está no vermelho, cobra bem menos do que a pessoa devia e, quando ela termina de pagar, devolve parte do lucro em cotas. A dívida vira o primeiro investimento. Em 2035, são 1,8 milhão de pessoas atendidas e R$ 1,5 bilhão de receita.</p>
+      <div class="dateline">São Paulo · May 14, 2035</div>
+      <h1>Getting out of <em>debt</em> is no longer a matter of luck.</h1>
+      <p class="lede">MiXCo Wealth buys the debt of people who are in the red, charges them far less than they owed and, once they finish paying, gives back part of the profit as fund units. The debt becomes their first investment. In 2035, MiXCo serves 1.8 million people and earns R$&nbsp;1.5 billion in revenue.</p>
     </div>
-    <div class="stmt" aria-label="Extrato de patrimônio líquido de Maria">
-      <div class="stmt-h"><b>Patrimônio líquido · Maria, 34 anos</b><span>técnica de enfermagem</span></div>
+    <div class="stmt" aria-label="Maria's net worth statement">
+      <div class="stmt-h"><b>Net worth · Maria, 34</b><span>nursing technician</span></div>
       <div id="stmt"></div>
-      <div class="stmt-f"><span><i style="background:var(--debt)"></i>com a MiXCo, abaixo de zero</span><span><i style="background:var(--brand)"></i>com a MiXCo, acima de zero</span><span><i style="background:var(--muted);height:3px"></i>sem plano</span></div>
+      <div class="stmt-f"><span><i style="background:var(--debt)"></i>with MiXCo, below zero</span><span><i style="background:var(--brand)"></i>with MiXCo, above zero</span><span><i style="background:var(--muted);height:3px"></i>no plan</span></div>
     </div>
   </article>
-  <p class="fiction">Case de ficção para a Norte Ventures. O futuro, a personagem e os números de 2035 são inventados. O simulador é real e roda no navegador, com premissas visíveis.</p>
+  <p class="fiction">A fiction case for Norte Ventures. The future, the character and the 2035 figures are invented. The simulator is real: it runs in your browser and its assumptions are visible. Amounts are in Brazilian reais (R$).</p>
 
   <section id="resumo">
-    <div class="sec-head"><span class="label">O case em 30 segundos</span><h2>Uma conta simples que quase ninguém consegue <em>resolver sozinho</em>.</h2></div>
+    <div class="sec-head"><span class="label">The case in 30 seconds</span><h2>Simple math that almost no one can <em>solve alone</em>.</h2></div>
     <div class="sum">
-      <div><span class="label">Problema</span><p>Para muita gente, os juros da dívida são maiores que a sobra do mês. Quem paga só o mínimo nunca sai do vermelho.</p></div>
-      <div><span class="label">Fardo zero</span><p>Seis agentes de IA fazem o trabalho que hoje cansa o cliente e o assessor. Para as pessoas, sobram as decisões e a conversa.</p></div>
-      <div><span class="label">Solução</span><p>Um fundo compra a dívida com desconto, a pessoa paga bem menos e, ao terminar, recebe parte do lucro em cotas. Um plano automático cuida do resto.</p></div>
-      <div><span class="label">Quem paga</span><p>A pessoa paga 20% dos juros que deixou de pagar. Empregadores, credores e investidores pagam por outros serviços.</p></div>
-      <div><span class="label">Por que 2035</span><p>Dados abertos, Pix Automático e agentes de IA que negociam com os credores deixam o plano barato de operar.</p></div>
-      <div><span class="label">Tamanho</span><p>1,8 milhão de pessoas geram R$ 1,5 bilhão. O mercado são dezenas de milhões de adultos endividados.</p></div>
+      <div><span class="label">Problem</span><p>For millions of Brazilians, the monthly interest on their debt is larger than what is left of their paycheck. Paying the minimum never gets them out.</p></div>
+      <div><span class="label">Zero burden</span><p>Six AI agents do the work that exhausts both the client and the advisor today. People are left with the decisions and the conversations.</p></div>
+      <div><span class="label">Solution</span><p>A fund buys the debt at a discount, the person pays much less and, when they finish, receives part of the profit as fund units. An automated plan handles the rest.</p></div>
+      <div><span class="label">Who pays</span><p>The person pays 20% of the interest they no longer pay. Employers, creditors and investors pay for other services.</p></div>
+      <div><span class="label">Why 2035</span><p>Open data, automatic payments and AI agents that negotiate with creditors make the plan cheap to run.</p></div>
+      <div><span class="label">Size</span><p>1.8 million people generate R$&nbsp;1.5 billion. The market is tens of millions of indebted adults.</p></div>
     </div>
   </section>
 
   <section id="problema">
     <div class="problem">
       <div class="txt">
-        <span class="label">O problema</span>
-        <h2>A dívida cara é um <em>imposto</em> que só os mais pobres pagam.</h2>
-        <p>Cerca de três em cada quatro famílias brasileiras tinham alguma dívida em 2024, segundo a pesquisa de endividamento da CNC. O problema, muitas vezes, não é gastar demais. É que os juros do rotativo e do cheque especial são maiores que a sobra do mês.</p>
-        <p>A MiXCo Wealth existe para mudar essa conta: tirar as pessoas da renda endividada e ajudá-las a acumular patrimônio.</p>
+        <span class="label">The problem</span>
+        <h2>Expensive debt is a <em>tax</em> that only the poor pay.</h2>
+        <p>Roughly three in four Brazilian families had some kind of debt in 2024, according to the CNC household debt survey. Often the problem is not overspending. It is that revolving credit and overdraft interest is larger than what is left at the end of the month.</p>
+        <p>MiXCo Wealth exists to change that math: to move people out of indebted income and help them build wealth.</p>
       </div>
-      <div class="trap" aria-label="Exemplo da armadilha da dívida">
-        <div class="label">Exemplo: renda de R$ 3.500, dívida de R$ 9.000</div>
-        <div class="eq"><span>Sobra do mês</span><b>+ R$ 525</b></div>
-        <div class="eq"><span>Juros do mês, a 9%</span><b class="neg">− R$ 810</b></div>
-        <div class="big neg">A sobra não cobre os juros.</div>
-        <small>Com o plano, a dívida cai com desconto, os juros caem para 3% e a mesma sobra passa a reduzir o saldo todo mês.</small>
+      <div class="trap" aria-label="Example of the debt trap">
+        <div class="label">Example: R$&nbsp;3,500 income, R$&nbsp;9,000 debt</div>
+        <div class="eq"><span>Left over each month</span><b>+ R$&nbsp;525</b></div>
+        <div class="eq"><span>Monthly interest at 9%</span><b class="neg">− R$&nbsp;810</b></div>
+        <div class="big neg">What's left doesn't cover the interest.</div>
+        <small>With the plan, the debt is discounted, interest falls to 3% and the same leftover starts shrinking the balance every month.</small>
       </div>
     </div>
   </section>
 
   <section id="fardo">
     <div class="sec-head">
-      <span class="label">Fardo zero</span>
-      <h2>Nem o cliente nem o assessor deveriam <em>carregar a burocracia</em> da dívida.</h2>
-      <p>Hoje, sair do vermelho dá trabalho para os dois lados. O cliente junta extratos, liga para credores e esquece boletos. O assessor monta planilhas, intermedia negociações e refaz o plano a cada imprevisto. Na MiXCo, seis agentes de IA assumem esse trabalho. Para as pessoas, sobram as decisões e a conversa.</p>
+      <span class="label">Zero burden</span>
+      <h2>Neither the client nor the advisor should <em>carry the paperwork</em> of debt.</h2>
+      <p>Today, getting out of debt is hard work for both sides. The client gathers statements, calls creditors and forgets bills. The advisor builds spreadsheets, mediates negotiations and redoes the plan after every setback. At MiXCo, six AI agents take over that work. People are left with the decisions and the conversations.</p>
     </div>
 
-    <div class="duty" role="table" aria-label="Quem faz cada tarefa hoje e na MiXCo">
-      <div class="duty-r head" role="row"><span role="columnheader">Tarefa</span><span role="columnheader">Hoje</span><span role="columnheader">Na MiXCo</span><span role="columnheader">O que sobra para a pessoa</span></div>
-      <div class="duty-r" role="row"><span role="cell"><b>Levantar todas as dívidas</b></span><span role="cell">Cliente junta papéis, assessor monta a planilha<small>cerca de 2 semanas</small></span><span role="cell"><i>Agente de Mapa</i> lê Open Finance e bureaus<small>3 minutos</small></span><span role="cell">Autorizar o acesso</span></div>
-      <div class="duty-r" role="row"><span role="cell"><b>Negociar com cada credor</b></span><span role="cell">Cliente liga, assessor intermedia<small>semanas por credor</small></span><span role="cell"><i>Agente Negociador</i> fala com os agentes dos credores, todos ao mesmo tempo<small>horas</small></span><span role="cell">Aprovar o acordo</span></div>
-      <div class="duty-r" role="row"><span role="cell"><b>Montar o plano</b></span><span role="cell">Assessor em planilha, um cenário só<small>1 dia</small></span><span role="cell"><i>Agente Planejador</i> testa 2.000 cenários e propõe três planos<small>segundos</small></span><span role="cell">Escolher um plano</span></div>
-      <div class="duty-r" role="row"><span role="cell"><b>Pagar em dia</b></span><span role="cell">Cliente lembra, ou atrasa e paga multa</span><span role="cell"><i>Agente Tesoureiro</i> move o dinheiro por Pix Automático no dia do salário</span><span role="cell">Nada</span></div>
-      <div class="duty-r" role="row"><span role="cell"><b>Reagir a um imprevisto</b></span><span role="cell">Cliente some, o plano quebra, o assessor descobre meses depois</span><span role="cell"><i>Agente Sentinela</i> detecta queda de renda ou gasto fora do padrão e refaz o plano no mesmo dia</span><span role="cell">Confirmar o novo plano</span></div>
-      <div class="duty-r" role="row"><span role="cell"><b>Documentar e cumprir regras</b></span><span role="cell">Assessor preenche relatórios e registros</span><span role="cell"><i>Agente Escrivão</i> gera a trilha de auditoria e os relatórios automaticamente</span><span role="cell">Revisar quando quiser</span></div>
-      <div class="duty-r human" role="row"><span role="cell"><b>A conversa difícil</b></span><span role="cell">O assessor quase não tem tempo para ela</span><span role="cell">Os agentes preparam um resumo e os pontos da conversa</span><span role="cell">A conversa, entre pessoas</span></div>
+    <div class="duty" role="table" aria-label="Who does each task today and at MiXCo">
+      <div class="duty-r head" role="row"><span role="columnheader">Task</span><span role="columnheader">Today</span><span role="columnheader">At MiXCo</span><span role="columnheader">What's left for people</span></div>
+      <div class="duty-r" role="row"><span role="cell"><b>Find every debt</b></span><span role="cell">The client gathers paperwork, the advisor builds a spreadsheet<small>about 2 weeks</small></span><span role="cell"><i>Map Agent</i> reads Open Finance and credit bureaus<small>3 minutes</small></span><span role="cell">Authorize access</span></div>
+      <div class="duty-r" role="row"><span role="cell"><b>Negotiate with each creditor</b></span><span role="cell">The client calls, the advisor mediates<small>weeks per creditor</small></span><span role="cell"><i>Negotiator Agent</i> talks to the creditors' agents, all at once<small>hours</small></span><span role="cell">Approve the deal</span></div>
+      <div class="duty-r" role="row"><span role="cell"><b>Build the plan</b></span><span role="cell">The advisor, in a spreadsheet, with one scenario<small>1 day</small></span><span role="cell"><i>Planner Agent</i> tests 2,000 scenarios and proposes three plans<small>seconds</small></span><span role="cell">Pick a plan</span></div>
+      <div class="duty-r" role="row"><span role="cell"><b>Pay on time</b></span><span role="cell">The client remembers, or pays late and gets fined</span><span role="cell"><i>Treasurer Agent</i> moves the money by automatic Pix on payday</span><span role="cell">Nothing</span></div>
+      <div class="duty-r" role="row"><span role="cell"><b>React to a setback</b></span><span role="cell">The client disappears, the plan breaks, the advisor finds out months later</span><span role="cell"><i>Sentinel Agent</i> spots an income drop or unusual spending and redoes the plan the same day</span><span role="cell">Confirm the new plan</span></div>
+      <div class="duty-r" role="row"><span role="cell"><b>Document and comply</b></span><span role="cell">The advisor fills in reports and records</span><span role="cell"><i>Clerk Agent</i> produces the audit trail and reports automatically</span><span role="cell">Review whenever they want</span></div>
+      <div class="duty-r human" role="row"><span role="cell"><b>The hard conversation</b></span><span role="cell">The advisor barely has time for it</span><span role="cell">The agents prepare a summary and talking points</span><span role="cell">The conversation, between people</span></div>
     </div>
 
-    <div class="console" aria-label="Painel do assessor, tela conceitual">
-      <div class="cs-bar"><span class="dots"><i></i><i></i><i></i></span><span>Painel do assessor · terça, 8h02</span><span class="cs-user">Carla · 412 famílias</span></div>
+    <div class="console" aria-label="Advisor dashboard, concept screen">
+      <div class="cs-bar"><span class="dots"><i></i><i></i><i></i></span><span>Advisor dashboard · Tuesday, 8:02 am</span><span class="cs-user">Carla · 412 families</span></div>
       <div class="cs-body">
         <div class="cs-col">
-          <span class="label">Os agentes fizeram desde ontem</span>
+          <span class="label">What the agents did since yesterday</span>
           <ul class="cs-done">
-            <li><b>38</b><span>acordos negociados com credores, 31 já aprovados pelos clientes</span></li>
-            <li><b>214</b><span>Pix Automáticos executados no dia do salário</span></li>
-            <li><b>9</b><span>planos refeitos depois de queda de renda ou imprevisto</span></li>
-            <li><b>412</b><span>relatórios de compliance gerados e arquivados</span></li>
+            <li><b>38</b><span>deals negotiated with creditors, 31 already approved by clients</span></li>
+            <li><b>214</b><span>automatic Pix payments made on payday</span></li>
+            <li><b>9</b><span>plans redone after an income drop or a setback</span></li>
+            <li><b>412</b><span>compliance reports produced and filed</span></li>
           </ul>
-          <div class="cs-health"><span><b>371</b> no plano</span><span><b>38</b> em atenção, com agente</span><span class="me"><b>3</b> precisam de você</span></div>
+          <div class="cs-health"><span><b>371</b> on track</span><span><b>38</b> at risk, handled by agents</span><span class="me"><b>3</b> need you</span></div>
         </div>
         <div class="cs-col">
-          <span class="label">Precisa de você hoje</span>
-          <div class="cs-card"><div><b>João, 41</b><span>Perdeu o emprego. O Sentinela pausou a esteira e preparou dois planos. Ele está ansioso e pediu para conversar.</span></div><em>Ligar às 10h</em></div>
-          <div class="cs-card"><div><b>Ana, 29</b><span>Saiu do vermelho ontem. Vale uma mensagem pessoal e a conversa sobre o primeiro investimento.</span></div><em>Mensagem</em></div>
-          <div class="cs-card"><div><b>Família Souza</b><span>Um credor recusou três propostas. O Negociador sugere levar o caso à mediação prevista na lei.</span></div><em>Decidir</em></div>
+          <span class="label">Needs you today</span>
+          <div class="cs-card"><div><b>João, 41</b><span>Lost his job. The Sentinel paused his plan and prepared two alternatives. He is anxious and asked to talk.</span></div><em>Call at 10</em></div>
+          <div class="cs-card"><div><b>Ana, 29</b><span>Got out of the red yesterday. Worth a personal message and a talk about her first investment.</span></div><em>Message</em></div>
+          <div class="cs-card"><div><b>The Souza family</b><span>A creditor rejected three offers. The Negotiator suggests taking the case to the mediation provided for by law.</span></div><em>Decide</em></div>
         </div>
       </div>
     </div>
-    <p class="note" style="margin-top:16px">Tela conceitual com dados fictícios. A meta é que cada assessor acompanhe cerca de 400 famílias, contra algumas dezenas hoje, gastando o tempo só onde uma pessoa faz diferença. Os números são hipóteses.</p>
+    <p class="note" style="margin-top:16px">Concept screen with fictional data. The goal is for each advisor to follow about 400 families, compared with a few dozen today, spending time only where a person makes a difference. The figures are hypotheses.</p>
   </section>
 
   <section id="inovacao">
     <div class="sec-head">
-      <span class="label">A inovação</span>
-      <h2>A sua dívida vira o seu <em>primeiro investimento</em>.</h2>
-      <p>Bancos vendem carteiras de dívidas vencidas por uma fração do valor de face. Hoje, quem compra são empresas de cobrança, que lucram apertando o devedor. A MiXCo compra essas carteiras por meio de um fundo, cobra da pessoa muito menos do que ela devia, sem juros, e, quando ela termina, devolve parte do lucro em cotas do próprio fundo. Quem devia vira sócio de quem comprou a dívida.</p>
+      <span class="label">The innovation</span>
+      <h2>Your debt becomes your <em>first investment</em>.</h2>
+      <p>Banks sell portfolios of overdue debt for a fraction of their face value. Today the buyers are collection agencies, which profit by squeezing the debtor. MiXCo buys these portfolios through a fund, charges the person far less than they owed, with no interest, and, when they finish, gives back part of the profit as units of the fund itself. The person who owed becomes a partner of whoever bought the debt.</p>
     </div>
     <ol class="flow">
-      <li><span class="fn">01</span><h3>O fundo compra a carteira</h3><p>A dívida de R$ 4.200 da Maria, vencida há dois anos, é comprada dentro de uma carteira por cerca de <b>R$ 340</b>.</p></li>
-      <li><span class="fn">02</span><h3>A IA dá o lance</h3><p>Cobradores precificam quanto conseguem arrancar. A MiXCo precifica a chance de cada pessoa sair do vermelho, com o mesmo motor do simulador, e por isso paga melhor pelas carteiras certas.</p></li>
-      <li><span class="fn">03</span><h3>A Maria paga 35%</h3><p>Ela quita com <b>R$ 1.470</b> em 12 parcelas sem juros, em vez de R$ 4.200 crescendo todo mês.</p></li>
-      <li><span class="fn">04</span><h3>A dívida vira cota</h3><p>Ao terminar, ela recebe <b>cerca de R$ 150 em cotas</b> do fundo. É o primeiro ativo dela, e ele financia a compra da próxima carteira.</p></li>
+      <li><span class="fn">01</span><h3>The fund buys the portfolio</h3><p>Maria's R$&nbsp;4,200 debt, two years overdue, is bought as part of a portfolio for about <b>R$&nbsp;340</b>.</p></li>
+      <li><span class="fn">02</span><h3>AI makes the bid</h3><p>Collectors price how much they can squeeze out. MiXCo prices each person's chance of getting out of the red, using the same engine as the simulator, so it can outbid them for the right portfolios.</p></li>
+      <li><span class="fn">03</span><h3>Maria pays 35%</h3><p>She settles with <b>R$&nbsp;1,470</b> in 12 interest-free installments, instead of R$&nbsp;4,200 that grows every month.</p></li>
+      <li><span class="fn">04</span><h3>The debt becomes units</h3><p>When she finishes, she receives <b>about R$&nbsp;150 in fund units</b>. It is her first asset, and it helps finance the next portfolio.</p></li>
     </ol>
     <div class="lab">
       <div class="ctrl">
-        <h3>A conta de uma dívida</h3>
-        <div class="field"><label for="iv_face">Valor de face da dívida <output id="iv_faceO"></output></label><input id="iv_face" type="range" min="1000" max="20000" step="100" value="4200"></div>
-        <div class="field"><label for="iv_buy">Preço de compra pelo fundo <output id="iv_buyO"></output></label><input id="iv_buy" type="range" min="2" max="25" step="1" value="8"></div>
-        <div class="field"><label for="iv_pay">Quanto a pessoa paga <output id="iv_payO"></output></label><input id="iv_pay" type="range" min="10" max="70" step="5" value="35"></div>
-        <div class="field"><label for="iv_done">Chance de concluir o plano <output id="iv_doneO"></output></label><input id="iv_done" type="range" min="30" max="95" step="5" value="65"></div>
-        <div class="field"><label for="iv_share">Lucro devolvido em cotas <output id="iv_shareO"></output></label><input id="iv_share" type="range" min="0" max="60" step="5" value="30"></div>
+        <h3>The math of one debt</h3>
+        <div class="field"><label for="iv_face">Face value of the debt <output id="iv_faceO"></output></label><input id="iv_face" type="range" min="1000" max="20000" step="100" value="4200"></div>
+        <div class="field"><label for="iv_buy">Price paid by the fund <output id="iv_buyO"></output></label><input id="iv_buy" type="range" min="2" max="25" step="1" value="8"></div>
+        <div class="field"><label for="iv_pay">What the person pays <output id="iv_payO"></output></label><input id="iv_pay" type="range" min="10" max="70" step="5" value="35"></div>
+        <div class="field"><label for="iv_done">Chance of finishing the plan <output id="iv_doneO"></output></label><input id="iv_done" type="range" min="30" max="95" step="5" value="65"></div>
+        <div class="field"><label for="iv_share">Profit returned as units <output id="iv_shareO"></output></label><input id="iv_share" type="range" min="0" max="60" step="5" value="30"></div>
       </div>
       <div class="out" id="iv_out" aria-live="polite"></div>
     </div>
-    <p class="note" style="margin-top:14px">Premissas ilustrativas: custo de operação de 7% do valor de face e prazo de 12 meses. Quem não conclui o plano não recebe cotas. A ideia se inspira em iniciativas reais de compra e perdão de dívidas, como a Undue Medical Debt, nos Estados Unidos, e vai além delas ao transformar o desconto em participação.</p>
+    <p class="note" style="margin-top:14px">Illustrative assumptions: operating cost of 7% of face value and a 12-month term. People who don't finish the plan receive no units. The idea is inspired by real debt-buying and forgiveness initiatives such as Undue Medical Debt in the United States, and goes further by turning the discount into ownership.</p>
   </section>
 
   <section id="como">
     <div class="sec-head">
-      <span class="label">Como funciona</span>
-      <h2>Quatro passos, quase todos <em>automáticos</em>.</h2>
+      <span class="label">How it works</span>
+      <h2>Four steps, almost all of them <em>automatic</em>.</h2>
     </div>
     <div class="who">
-      <div><span class="role">01</span><h3>Mapear</h3><p>O agente reúne todas as dívidas pelo Open Finance e ordena pelo custo de cada uma.</p></div>
-      <div><span class="role">02</span><h3>Renegociar</h3><p>Agentes da MiXCo negociam com os credores. O credor aceita porque recebe mais do que receberia por cobrança.</p></div>
-      <div><span class="role">03</span><h3>Trocar o crédito</h3><p>O saldo renegociado passa para um crédito de juros menores, como de 9% para 3% ao mês.</p></div>
-      <div><span class="role">04</span><h3>Automatizar</h3><p>No dia do salário, o Pix Automático separa uma reserva, paga a dívida e depois começa a investir.</p></div>
+      <div><span class="role">01</span><h3>Map</h3><p>The agent gathers every debt through Open Finance and ranks them by cost.</p></div>
+      <div><span class="role">02</span><h3>Renegotiate</h3><p>MiXCo agents negotiate with creditors. Creditors accept because they get more than they would through collection.</p></div>
+      <div><span class="role">03</span><h3>Swap the credit</h3><p>The renegotiated balance moves to cheaper credit, for example from 9% to 3% a month.</p></div>
+      <div><span class="role">04</span><h3>Automate</h3><p>On payday, automatic Pix sets aside a reserve, pays the debt and then starts investing.</p></div>
     </div>
     <div class="two">
-      <div><span class="label">Exemplo de plano</span>
-<pre><span class="c"># plano · Maria, técnica de enfermagem</span>
-dívida      R$ 9.000 em 4 credores · 9% ao mês
-passo 1     renegociar: alvo <span class="g">−35%</span> sobre o valor de face
-passo 2     portar o saldo para <span class="g">3% ao mês</span>
-passo 3     reserva de R$ 1.050 antes de amortizar
-passo 4     <span class="g">92%</span> da sobra vai por Pix Automático
-cobrança    20% dos juros que você deixou de pagar
-previsão    saída do vermelho no <span class="g">mês 27</span></pre></div>
-      <div><span class="label">Por que o credor aceita</span>
-<pre><span class="c"># dívida antiga vale pouco para quem cobra</span>
-credor recupera por cobrança  <span class="r">R$ 1.200</span>
-Maria consegue pagar à vista  <span class="g">R$ 5.850</span>
-acordo no meio do caminho     R$ 3.525
+      <div><span class="label">Sample plan</span>
+<pre><span class="c"># plan · Maria, nursing technician</span>
+debt        R$&nbsp;9,000 across 4 creditors · 9%/month
+step 1      renegotiate: target <span class="g">−35%</span> off face value
+step 2      move the balance to <span class="g">3%/month</span>
+step 3      R$&nbsp;1,050 reserve before paying down
+step 4      <span class="g">92%</span> of the leftover goes by automatic Pix
+fee         20% of the interest you no longer pay
+forecast    out of the red in <span class="g">month 27</span></pre></div>
+      <div><span class="label">Why the creditor accepts</span>
+<pre><span class="c"># old debt is worth little to the collector</span>
+creditor recovers by collection  <span class="r">R$&nbsp;1,200</span>
+Maria can pay upfront            <span class="g">R$&nbsp;5,850</span>
+deal in the middle               R$&nbsp;3,525
 
-<span class="c"># os dois lados ganham</span>
-credor recebe 3.525 &gt; 1.200
-Maria  paga   3.525 &lt; 5.850</pre></div>
+<span class="c"># both sides win</span>
+creditor gets 3,525 &gt; 1,200
+Maria    pays 3,525 &lt; 5,850</pre></div>
     </div>
-    <p class="note" style="margin-top:12px">Valores ilustrativos. O desconto de 35% é um alvo, e o simulador abaixo permite testar outros.</p>
+    <p class="note" style="margin-top:12px">Illustrative values. The 35% discount is a target, and the simulator below lets you test others.</p>
   </section>
 
   <section id="produto">
     <div class="sec-head">
-      <span class="label">O produto</span>
-      <h2>Como a Maria vê a MiXCo <em>no celular</em>.</h2>
-      <p>Três momentos do mesmo plano: o acompanhamento do mês, uma negociação feita por agentes e aprovada por ela, e o dia em que o saldo passa do zero.</p>
+      <span class="label">The product</span>
+      <h2>How Maria sees MiXCo <em>on her phone</em>.</h2>
+      <p>Three moments of the same plan: the monthly check-in, a negotiation run by agents and approved by her, and the day her balance crosses zero.</p>
     </div>
     <div class="phones">
       <figure class="phone">
         <div class="scr">
           <div class="bar"><span>9:41</span><span class="pill"></span><span>5G</span></div>
-          <div class="ph-top"><span class="ph-k">Bom dia, Maria</span><span class="ph-chip">Mês 24</span></div>
-          <div class="ph-k">Patrimônio líquido</div>
-          <div class="ph-big neg">−R$ 900</div>
+          <div class="ph-top"><span class="ph-k">Good morning, Maria</span><span class="ph-chip">Month 24</span></div>
+          <div class="ph-k">Net worth</div>
+          <div class="ph-big neg">−R$&nbsp;900</div>
           <div class="ph-prog"><span style="width:91%"></span></div>
-          <div class="ph-k">Faltam cerca de 3 meses para sair do vermelho</div>
+          <div class="ph-k">About 3 months until you're out of the red</div>
           <ul class="ph-list">
-            <li><span>Dívida restante</span><b>R$ 1.940 · 3% a.m.</b></li>
-            <li><span>Reserva</span><b class="pos">R$ 1.050 · completa</b></li>
-            <li><span>Juros evitados até hoje</span><b>R$ 11.300</b></li>
-            <li><span>Próximo Pix Automático</span><b>5 jun · R$ 483</b></li>
+            <li><span>Debt left</span><b>R$&nbsp;1,940 · 3%/mo</b></li>
+            <li><span>Reserve</span><b class="pos">R$&nbsp;1,050 · full</b></li>
+            <li><span>Interest avoided so far</span><b>R$&nbsp;11,300</b></li>
+            <li><span>Next automatic Pix</span><b>Jun 5 · R$&nbsp;483</b></li>
           </ul>
-          <div class="ph-btn ghost">Pausar o plano</div>
+          <div class="ph-btn ghost">Pause the plan</div>
         </div>
-        <figcaption>Plano do mês</figcaption>
+        <figcaption>Monthly plan</figcaption>
       </figure>
       <figure class="phone">
         <div class="scr">
           <div class="bar"><span>9:41</span><span class="pill"></span><span>5G</span></div>
-          <div class="ph-top"><span class="ph-k">Negociação</span><span class="ph-chip">Cartão · Banco Alfa</span></div>
-          <div class="ph-k">Saldo devedor</div>
-          <div class="ph-big">R$ 4.200</div>
+          <div class="ph-top"><span class="ph-k">Negotiation</span><span class="ph-chip">Card · Banco Alfa</span></div>
+          <div class="ph-k">Balance owed</div>
+          <div class="ph-big">R$&nbsp;4,200</div>
           <ol class="ph-log">
-            <li><small>Agente MiXCo</small>Proposta à vista de R$ 2.300, pagamento em 48 horas.</li>
-            <li class="them"><small>Agente do Banco Alfa</small>Contraproposta de R$ 2.900.</li>
-            <li><small>Agente MiXCo</small>R$ 2.650. É mais do que a recuperação esperada por cobrança.</li>
-            <li class="them"><small>Agente do Banco Alfa</small>Aceito.</li>
+            <li><small>MiXCo agent</small>Lump-sum offer of R$&nbsp;2,300, paid within 48 hours.</li>
+            <li class="them"><small>Banco Alfa agent</small>Counteroffer of R$&nbsp;2,900.</li>
+            <li><small>MiXCo agent</small>R$&nbsp;2,650. That's more than your expected recovery through collection.</li>
+            <li class="them"><small>Banco Alfa agent</small>Accepted.</li>
           </ol>
-          <div class="ph-deal"><span>Acordo</span><b class="pos">R$ 2.650 · −37%</b></div>
-          <div class="ph-btn">Aprovar acordo</div>
+          <div class="ph-deal"><span>Deal</span><b class="pos">R$&nbsp;2,650 · −37%</b></div>
+          <div class="ph-btn">Approve deal</div>
         </div>
-        <figcaption>Negociação entre agentes</figcaption>
+        <figcaption>Agent-to-agent negotiation</figcaption>
       </figure>
       <figure class="phone">
         <div class="scr">
           <div class="bar"><span>9:41</span><span class="pill"></span><span>5G</span></div>
-          <div class="ph-top"><span class="ph-k">Mês 27</span><span class="ph-chip gold">Degrau 2 de 6</span></div>
-          <div class="ph-hero"><span class="ph-k">Patrimônio líquido</span><div class="ph-big pos">+R$ 210</div><p>Você saiu do vermelho.</p></div>
-          <div class="ph-k">Próximos degraus</div>
+          <div class="ph-top"><span class="ph-k">Month 27</span><span class="ph-chip gold">Step 2 of 6</span></div>
+          <div class="ph-hero"><span class="ph-k">Net worth</span><div class="ph-big pos">+R$&nbsp;210</div><p>You're out of the red.</p></div>
+          <div class="ph-k">Next steps</div>
           <ul class="ph-list">
-            <li><span>Colchão de 3 meses</span><b>12%</b></li>
-            <li><span>Primeiro ativo, R$ 10 mil</span><b>2%</b></li>
-            <li><span>Renda que paga uma conta</span><b>—</b></li>
+            <li><span>3-month cushion</span><b>12%</b></li>
+            <li><span>First asset, R$&nbsp;10k</span><b>2%</b></li>
+            <li><span>Income that pays a bill</span><b>—</b></li>
           </ul>
-          <div class="ph-btn">Ver o novo plano</div>
+          <div class="ph-btn">See the new plan</div>
         </div>
-        <figcaption>O dia em que o saldo passa do zero</figcaption>
+        <figcaption>The day the balance crosses zero</figcaption>
       </figure>
     </div>
-    <p class="note" style="margin-top:20px">Telas conceituais com dados fictícios. Banco Alfa é um nome inventado. Nenhum acordo é fechado sem a aprovação da pessoa.</p>
+    <p class="note" style="margin-top:20px">Concept screens with fictional data. Banco Alfa is a made-up name. No deal is closed without the person's approval.</p>
   </section>
 
   <section id="simulador">
     <div class="sec-head">
-      <span class="label">Simulador ao vivo</span>
-      <h2>Veja uma saída do <em class="r">vermelho</em>, mês a mês.</h2>
-      <p>O simulador gera 2.000 vidas por 10 anos, com renda que oscila e imprevistos. As duas linhas usam a mesma sorte: uma sem plano e outra com a MiXCo. Mude as premissas e veja quando o saldo cruza o zero.</p>
+      <span class="label">Live simulator</span>
+      <h2>Watch a way out of the <em class="r">red</em>, month by month.</h2>
+      <p>The simulator generates 2,000 lives over 10 years, with fluctuating income and unexpected expenses. Both lines share the same luck: one without a plan, one with MiXCo. Change the assumptions and see when the balance crosses zero.</p>
     </div>
     <div class="lab">
       <div class="ctrl">
-        <h3>Premissas</h3>
-        <div class="field"><label for="inc">Renda mensal <output id="incO"></output></label><input id="inc" type="range" min="1500" max="12000" step="100" value="3500"></div>
-        <div class="field"><label for="sobra">Sobra depois das despesas <output id="sobraO"></output></label><input id="sobra" type="range" min="2" max="35" step="1" value="15"></div>
-        <div class="field"><label for="debt">Dívida cara <output id="debtO"></output></label><input id="debt" type="range" min="1000" max="40000" step="500" value="9000"></div>
-        <div class="field"><label for="r">Juros da dívida atual, ao mês <output id="rO"></output></label><input id="r" type="range" min="2" max="15" step="0.5" value="9"></div>
-        <div class="field"><label for="hair">Desconto na renegociação <output id="hairO"></output></label><input id="hair" type="range" min="0" max="70" step="5" value="35"></div>
-        <div class="field"><label for="r2">Juros depois da troca, ao mês <output id="r2O"></output></label><input id="r2" type="range" min="1" max="8" step="0.25" value="3"></div>
-        <button class="btn" id="rerun" type="button">Sortear novas vidas</button>
+        <h3>Assumptions</h3>
+        <div class="field"><label for="inc">Monthly income <output id="incO"></output></label><input id="inc" type="range" min="1500" max="12000" step="100" value="3500"></div>
+        <div class="field"><label for="sobra">Left over after expenses <output id="sobraO"></output></label><input id="sobra" type="range" min="2" max="35" step="1" value="15"></div>
+        <div class="field"><label for="debt">Expensive debt <output id="debtO"></output></label><input id="debt" type="range" min="1000" max="40000" step="500" value="9000"></div>
+        <div class="field"><label for="r">Current interest, per month <output id="rO"></output></label><input id="r" type="range" min="2" max="15" step="0.5" value="9"></div>
+        <div class="field"><label for="hair">Renegotiation discount <output id="hairO"></output></label><input id="hair" type="range" min="0" max="70" step="5" value="35"></div>
+        <div class="field"><label for="r2">Interest after the swap, per month <output id="r2O"></output></label><input id="r2" type="range" min="1" max="8" step="0.25" value="3"></div>
+        <button class="btn" id="rerun" type="button">Draw new lives</button>
       </div>
       <div class="result">
-        <div class="label">Patrimônio líquido em 10 anos · faixa de 10% a 90% e mediana</div>
-        <canvas id="cv" role="img" aria-label="Gráfico do patrimônio líquido com e sem plano"></canvas>
-        <div class="legend"><span><i style="background:var(--muted);opacity:.6"></i>Sem plano</span><span><i style="background:var(--brand)"></i>Com a MiXCo</span><span><i style="background:var(--debt-soft);border:1px solid var(--debt)"></i>Abaixo de zero</span></div>
+        <div class="label">Net worth over 10 years · 10th–90th percentile band and median</div>
+        <canvas id="cv" role="img" aria-label="Chart of net worth with and without a plan"></canvas>
+        <div class="legend"><span><i style="background:var(--muted);opacity:.6"></i>No plan</span><span><i style="background:var(--brand)"></i>With MiXCo</span><span><i style="background:var(--debt-soft);border:1px solid var(--debt)"></i>Below zero</span></div>
         <div class="stats" id="stats" aria-live="polite"></div>
         <div id="cmp"></div>
-        <p class="note">Fixos no modelo: imprevisto com chance de 5% ao mês, oscilação de renda de 6% e cobrança da MiXCo de 20% dos juros evitados, já descontada no cenário com plano. Valores em reais correntes.</p>
+        <p class="note">Fixed in the model: a 5% monthly chance of an unexpected expense, 6% income volatility and a MiXCo fee of 20% of the interest avoided, already deducted in the plan scenario. Values in current reais.</p>
       </div>
     </div>
   </section>
 
   <section id="negocio">
     <div class="sec-head">
-      <span class="label">Modelo de negócio</span>
-      <h2>Quatro lados pagam, e todos ganham quando a pessoa <em>sai do vermelho</em>.</h2>
+      <span class="label">Business model</span>
+      <h2>Four sides pay, and they all win when the person <em>gets out of the red</em>.</h2>
     </div>
     <div class="who">
-      <div><span class="role">Pessoas</span><h3>Uma parte da economia</h3><p>20% dos juros que deixaram de pagar. Sem economia, sem cobrança.</p></div>
-      <div><span class="role">Empregadores</span><h3>Benefício por pessoa</h3><p>Dívida faz faltar, render menos e sair. O benefício custa pouco por pessoa.</p></div>
-      <div><span class="role">Credores</span><h3>Comissão sobre o recuperado</h3><p>Recebem mais do que pela cobrança tradicional.</p></div>
-      <div><span class="role">Investidores</span><h3>Fundo e crédito de saída</h3><p>Compram cotas do fundo que adquire carteiras de dívida e financiam o crédito mais barato.</p></div>
+      <div><span class="role">People</span><h3>A share of the savings</h3><p>20% of the interest they no longer pay. No savings, no fee.</p></div>
+      <div><span class="role">Employers</span><h3>A per-employee benefit</h3><p>Debt leads to absences, lower output and turnover. The benefit costs little per person.</p></div>
+      <div><span class="role">Creditors</span><h3>A commission on what's recovered</h3><p>They receive more than through traditional collection.</p></div>
+      <div><span class="role">Investors</span><h3>The fund and exit credit</h3><p>They buy units in the fund that acquires debt portfolios and finance the cheaper credit.</p></div>
     </div>
     <div class="lab">
       <div class="ctrl">
-        <h3>Economia da MiXCo</h3>
-        <div class="field"><label for="pes">Pessoas atendidas <output id="pesO"></output></label><input id="pes" type="range" min="100" max="4000" step="50" value="1800"></div>
-        <div class="field"><label for="eco">Juros evitados por pessoa ao ano <output id="ecoO"></output></label><input id="eco" type="range" min="500" max="6000" step="100" value="2400"></div>
-        <div class="field"><label for="col">Pessoas cobertas por empregadores <output id="colO"></output></label><input id="col" type="range" min="0" max="3000" step="50" value="1200"></div>
-        <div class="field"><label for="ben">Benefício por pessoa ao mês <output id="benO"></output></label><input id="ben" type="range" min="5" max="40" step="1" value="15"></div>
+        <h3>MiXCo's economics</h3>
+        <div class="field"><label for="pes">People served <output id="pesO"></output></label><input id="pes" type="range" min="100" max="4000" step="50" value="1800"></div>
+        <div class="field"><label for="eco">Interest avoided per person per year <output id="ecoO"></output></label><input id="eco" type="range" min="500" max="6000" step="100" value="2400"></div>
+        <div class="field"><label for="col">People covered by employers <output id="colO"></output></label><input id="col" type="range" min="0" max="3000" step="50" value="1200"></div>
+        <div class="field"><label for="ben">Benefit per person per month <output id="benO"></output></label><input id="ben" type="range" min="5" max="40" step="1" value="15"></div>
       </div>
       <div class="out" id="biz" aria-live="polite"></div>
     </div>
-    <p class="note" style="margin-top:12px">Premissas ilustrativas: dívida média de R$ 9.000, desconto de 35%, cobrança de 20%, comissão de 6% sobre o valor recuperado em 3 anos, 60% do saldo portado a 4% de spread, margem EBITDA de 25% e 75 milhões de adultos endividados. A validação exigiria dados da MiXCo, de credores e do Banco Central.</p>
+    <p class="note" style="margin-top:12px">Illustrative assumptions: average debt of R$&nbsp;9,000, 35% discount, 20% fee, 6% commission on the amount recovered over 3 years, 60% of the balance moved to new credit at a 4% spread, 25% EBITDA margin and 75 million indebted adults. Validating this would require data from MiXCo, creditors and Brazil's Central Bank.</p>
   </section>
 
   <section id="agora">
     <div class="sec-head">
-      <span class="label">Por que agora</span>
-      <h2>As peças já existem. Em 2035, elas <em>trabalham juntas</em>.</h2>
-      <p>Os marcos com a etiqueta “hoje” já existem em 2026. Os demais são a projeção em que o case se apoia.</p>
+      <span class="label">Why now</span>
+      <h2>The pieces already exist. By 2035, they <em>work together</em>.</h2>
+      <p>Milestones tagged “today” already exist in 2026. The rest is the projection this case relies on.</p>
     </div>
     <ol class="tl">
-      <li><span class="yr">2021–25</span><div><h3>As bases legais e técnicas <span class="tag">hoje</span></h3><p>Lei do Superendividamento, Desenrola, teto de juros do rotativo, Open Finance e Pix Automático. Cada peça resolve um pedaço do problema, mas ninguém as junta para a pessoa.</p></div></li>
-      <li><span class="yr">2026</span><div><h3>A MiXCo Wealth e a sua missão <span class="tag">hoje</span></h3><p>Tirar as pessoas da renda endividada e ajudá-las a acumular patrimônio.</p></div></li>
-      <li><span class="yr">2028</span><div><h3>Credores abrem canais para agentes</h3><p>A renegociação deixa de ser uma fila de atendimento e vira um protocolo entre agentes, com limites de risco definidos por cada credor.</p></div></li>
-      <li><span class="yr">2030</span><div><h3>Lançamento do Plano de Saída</h3><p>Mapa, negociação, troca de crédito e esteira automática em um só produto. A primeira turma valida o modelo e alimenta o simulador.</p></div></li>
-      <li><span class="yr">2035</span><div><h3>1,8 milhão de pessoas</h3><p>Empregadores oferecem o plano como benefício, e investidores financiam o crédito de saída com base no histórico das turmas.</p></div></li>
+      <li><span class="yr">2021–25</span><div><h3>The legal and technical foundations <span class="tag">today</span></h3><p>Brazil's over-indebtedness law, the Desenrola renegotiation program, a cap on revolving-credit interest, Open Finance and automatic Pix. Each piece solves part of the problem, but no one puts them together for the person.</p></div></li>
+      <li><span class="yr">2026</span><div><h3>MiXCo Wealth and its mission <span class="tag">today</span></h3><p>Move people out of indebted income and help them build wealth.</p></div></li>
+      <li><span class="yr">2028</span><div><h3>Creditors open channels for agents</h3><p>Renegotiation stops being a call-center queue and becomes a protocol between agents, with risk limits set by each creditor.</p></div></li>
+      <li><span class="yr">2030</span><div><h3>The Exit Plan launches</h3><p>Mapping, negotiation, credit swap and automated payments in one product. The first cohort validates the model and feeds the simulator.</p></div></li>
+      <li><span class="yr">2035</span><div><h3>1.8 million people</h3><p>Employers offer the plan as a benefit, and investors finance the exit credit based on the cohorts' track record.</p></div></li>
     </ol>
   </section>
 
   <section id="riscos">
-    <div class="sec-head"><span class="label">O que pode dar errado</span><h2>Três riscos que fazem parte do <em>desenho</em>.</h2></div>
+    <div class="sec-head"><span class="label">What could go wrong</span><h2>Three risks that are part of the <em>design</em>.</h2></div>
     <div class="risks">
-      <div class="risk"><b>Conflito de interesse</b><p>Uma empresa de dívida poderia lucrar com a dívida. Por isso a cobrança é sobre juros evitados, e vender crédito mais caro é vedado.</p></div>
-      <div class="risk"><b>Crédito que piora a situação</b><p>Cada oferta passa por uma checagem de capacidade de pagamento e respeita a Lei do Superendividamento.</p></div>
-      <div class="risk"><b>Autonomia e privacidade</b><p>A pessoa pode pausar ou sair do plano sem custo. Os dados são usados só com consentimento, conforme a LGPD.</p></div>
+      <div class="risk"><b>Conflict of interest</b><p>A debt company could profit from debt. That is why the fee is based on interest avoided, and selling more expensive credit is forbidden.</p></div>
+      <div class="risk"><b>Credit that makes things worse</b><p>Every offer goes through an affordability check and complies with Brazil's over-indebtedness law.</p></div>
+      <div class="risk"><b>Autonomy and privacy</b><p>People can pause or leave the plan at no cost. Data is used only with consent, under Brazil's data protection law (LGPD).</p></div>
     </div>
   </section>
 
   <section id="ia">
     <div class="ia">
       <div class="sec-head" style="margin:0">
-        <span class="label">Uso de IA neste case</span>
-        <h2>Como este case foi <em>construído com IA</em>.</h2>
-        <p class="ia-intro">O case foi feito com o Claude em uma única sessão de trabalho, alternando entre gerar opções, testar em código e cortar. A IA produziu rápido. As escolhas e os cortes foram do autor.</p>
+        <span class="label">Use of AI in this case</span>
+        <h2>How this case was <em>built with AI</em>.</h2>
+        <p class="ia-intro">This case was built with Claude, by Anthropic, used as a coding agent (Claude Code). The work alternated between generating options, testing them in code and cutting. The AI was fast. The choices and the cuts were the author's.</p>
       </div>
       <ol>
-        <li><div><b>Divergir</b><span>A IA gerou teses diferentes de wealth com IA: sucessão patrimonial em vida, um seguro de renda contra a automação e outras seis ideias em uma linha. Duas viraram sites completos. O autor descartou as duas.</span></div></li>
-        <li><div><b>Convergir</b><span>O autor trouxe a missão real da MiXCo, tirar as pessoas da renda endividada e levá-las ao patrimônio. A IA transformou a missão em uma tese de 2035, com mecanismo e quatro lados pagando.</span></div></li>
-        <li><div><b>Modelar e corrigir</b><span>O simulador foi escrito e testado em código antes de publicar. A primeira versão favorecia um dos cenários: o teto de juros valia só para um lado e a renda oscilava demais. A falha foi encontrada e corrigida.</span></div></li>
-        <li><div><b>Criticar o design</b><span>O visual passou por quatro direções, do vermelho e verde ao cobalto, à meia-noite com ouro e ao verde e creme. A cada crítica do autor, a IA refez a página inteira em minutos.</span></div></li>
-        <li><div><b>Forçar uma inovação</b><span>Com o case pronto, o autor cobrou algo absurdo. A IA propôs o fundo que compra a dívida e devolve parte do lucro em cotas, e montou a conta com premissas editáveis.</span></div></li>
+        <li><div><b>Diverge</b><span>The AI generated different AI-and-wealth theses: lifetime estate succession, an income insurance against automation and six other one-line ideas. Two became full websites. The author discarded both.</span></div></li>
+        <li><div><b>Converge</b><span>The author brought MiXCo's real mission: move people out of indebted income and into wealth. The AI turned the mission into a 2035 thesis, with a mechanism and four paying sides.</span></div></li>
+        <li><div><b>Model and fix</b><span>The simulator was written and tested in code before publishing. The first version was biased toward one scenario: the interest cap applied to only one side and income swung too much. The flaw was found and fixed.</span></div></li>
+        <li><div><b>Critique the design</b><span>The visual design went through four directions, from red and green to cobalt, midnight with gold, and finally green and cream. After each round of the author's feedback, the AI rebuilt the whole page in minutes.</span></div></li>
+        <li><div><b>Push for more</b><span>With the case ready, the author demanded something bold and a real pain solved with maximum technology. The AI proposed the fund that turns debt into units and the six agents that remove the burden from client and advisor.</span></div></li>
       </ol>
       <div class="split">
-        <div><span class="label">O que foi da IA</span><p>Exploração de alternativas, código do simulador e das calculadoras, telas do app, textos e as versões de design.</p></div>
-        <div><span class="label">O que foi do autor</span><p>A missão da MiXCo, a escolha da tese, os cortes, a crítica de cada versão e a decisão final sobre o que entra.</p></div>
-        <div><span class="label">O que a IA faz dentro da MiXCo</span><p>Precifica carteiras de dívida pessoa por pessoa, negocia com agentes dos credores, monta o plano e explica cada passo em linguagem simples.</p></div>
+        <div><span class="label">What the AI did</span><p>Exploring alternatives, the simulator and calculator code, the app screens, the copy, the translation into English and the design versions.</p></div>
+        <div><span class="label">What the author did</span><p>MiXCo's mission, the choice of thesis, the cuts, the critique of each version and the final say on what goes in.</p></div>
+        <div><span class="label">What AI does inside MiXCo</span><p>Prices debt portfolios person by person, negotiates with creditors' agents, builds the plan and explains every step in plain language.</p></div>
       </div>
     </div>
   </section>
 
   <footer>
-    <p>Case desenvolvido para a Norte Ventures a partir da missão da MiXCo Wealth. Resultados, personagem e números de 2035 são fictícios. Os dados citados como reais são aproximados e devem ser conferidos nas fontes oficiais.</p>
-    <p>Referências: Lei 14.181/2021 (superendividamento), Lei 14.690/2023 (teto de juros do rotativo), pesquisa de endividamento da CNC (PEIC) e Banco Central (Open Finance e Pix Automático).</p>
+    <p>Case built for Norte Ventures from the mission of MiXCo Wealth. Results, characters and 2035 figures are fictional. Data cited as real is approximate and should be checked against official sources.</p>
+    <p>References: Law 14,181/2021 (over-indebtedness), Law 14,690/2023 (revolving-credit interest cap), CNC household debt survey (PEIC) and Banco Central do Brasil (Open Finance and automatic Pix).</p>
   </footer>
 </div>
 
 <script>
 (function(){
-  var brl=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
-  var num=new Intl.NumberFormat('pt-BR',{maximumFractionDigits:0});
+  var num=new Intl.NumberFormat('en-US',{maximumFractionDigits:0});
+  var brl={format:function(v){return (v<0?'−':'')+'R$\u00a0'+num.format(Math.abs(v))}};
   function $(id){return document.getElementById(id)}
-  function pct(v,d){return (v*100).toLocaleString('pt-BR',{maximumFractionDigits:d==null?0:d})+'%'}
+  function pct(v,d){return (v*100).toLocaleString('en-US',{maximumFractionDigits:d==null?0:d})+'%'}
   function money(v){var a=Math.abs(v),s=v<0?'−':(v>0?'+':'');
-    if(a>=1e9)return s+'R$ '+(a/1e9).toLocaleString('pt-BR',{maximumFractionDigits:1})+' bi';
-    if(a>=1e6)return s+'R$ '+(a/1e6).toLocaleString('pt-BR',{maximumFractionDigits:1})+' mi';
-    return s+'R$ '+num.format(a);}
+    if(a>=1e9)return s+'R$\u00a0'+(a/1e9).toLocaleString('en-US',{maximumFractionDigits:1})+' bn';
+    if(a>=1e6)return s+'R$\u00a0'+(a/1e6).toLocaleString('en-US',{maximumFractionDigits:1})+' mn';
+    return s+'R$\u00a0'+num.format(a);}
   function mny(v){return money(v).replace(/^\+/,'')}
+  function ppl(v){return v>=1e6?(v/1e6).toLocaleString('en-US',{maximumFractionDigits:2})+' million':num.format(v/1000)+'k'}
   function cls(v){return v<0?'neg':'pos'}
   function r(a,b){return '<div class="row"><span>'+a+'</span><b>'+b+'</b></div>';}
 
@@ -615,8 +617,8 @@ Maria  paga   3.525 &lt; 5.850</pre></div>
   function params(){return{inc:+$('inc').value,sobra:+$('sobra').value/100,debt:+$('debt').value,r:+$('r').value/100,hair:+$('hair').value/100,r2:+$('r2').value/100,
     ps:.05,vol:.06,fee:.2,payS:.5,saveS:.3,auto:.92,reserve:.3,shock:.3,rt:.008}}
   function labels(){
-    $('incO').textContent=brl.format(+$('inc').value);$('sobraO').textContent=$('sobra').value+'% da renda';$('debtO').textContent=brl.format(+$('debt').value);
-    $('rO').textContent=(+$('r').value).toLocaleString('pt-BR')+'%';$('hairO').textContent=$('hair').value+'%';$('r2O').textContent=(+$('r2').value).toLocaleString('pt-BR')+'%';
+    $('incO').textContent=brl.format(+$('inc').value);$('sobraO').textContent=$('sobra').value+'% of income';$('debtO').textContent=brl.format(+$('debt').value);
+    $('rO').textContent=(+$('r').value).toLocaleString('en-US')+'%';$('hairO').textContent=$('hair').value+'%';$('r2O').textContent=(+$('r2').value).toLocaleString('en-US')+'%';
     
   }
   function color(n){return getComputedStyle($('cv')).getPropertyValue(n).trim()||'#888'}
@@ -632,7 +634,7 @@ Maria  paga   3.525 &lt; 5.850</pre></div>
     g.fillStyle=gs;g.fillRect(L,Tp,pw,Y(0)-Tp);g.fillStyle=rs;g.fillRect(L,Y(0),pw,Tp+ph-Y(0));
     g.font='11px "JetBrains Mono",monospace';g.strokeStyle=line;g.lineWidth=1;g.fillStyle=mut;g.textAlign='right';
     var raw=(mx-mn)/5,steps=[1000,2000,5000,10000,20000,25000,50000,100000],stp=steps[steps.length-1];for(var q=0;q<steps.length;q++){if(steps[q]>=raw){stp=steps[q];break}}for(var v=Math.ceil(mn/stp)*stp;v<=mx;v+=stp){var yy=Y(v);g.globalAlpha=.6;g.beginPath();g.moveTo(L,yy);g.lineTo(W-R,yy);g.stroke();g.globalAlpha=1;g.fillText(v===0?'R$ 0':mny(v),L-6,yy+4);}
-    for(var y=0;y<=10;y+=2){g.textAlign=y===0?'left':(y===10?'right':'center');g.fillText(y===0?'hoje':y+' anos',X(y*12),H-8);}
+    for(var y=0;y<=10;y+=2){g.textAlign=y===0?'left':(y===10?'right':'center');g.fillText(y===0?'today':y+' years',X(y*12),H-8);}
     function band(q,col,al){g.beginPath();for(var t=0;t<=T;t++)g[t?'lineTo':'moveTo'](X(t),Y(q[t][2]));for(var t=T;t>=0;t--)g.lineTo(X(t),Y(q[t][0]));g.closePath();g.fillStyle=col;g.globalAlpha=al;g.fill();g.globalAlpha=1}
     function med(q,col,w){g.beginPath();for(var t=0;t<=T;t++)g[t?'lineTo':'moveTo'](X(t),Y(q[t][1]));g.strokeStyle=col;g.lineWidth=w;g.stroke()}
     band(res.qs,mut,.22);med(res.qs,mut,1.6);band(res.qm,green,.18);med(res.qm,green,2.6);
@@ -641,21 +643,21 @@ Maria  paga   3.525 &lt; 5.850</pre></div>
   }
   function st(a,b,c,k){return '<div class="stat"><span>'+a+'</span><b'+(k?' class="'+k+'"':'')+'>'+b+'</b><small>'+c+'</small></div>'}
   function cr(a,b,c,k1,k2){return '<div class="cmp-row"><span>'+a+'</span><b'+(k1?' class="'+k1+'"':'')+'>'+b+'</b><b'+(k2?' class="'+k2+'"':'')+'>'+c+'</b></div>'}
-  function exitTxt(m){return m===Infinity?'nunca em 10 anos':'mês '+m}
+  function exitTxt(m){return m===Infinity?'never in 10 years':'month '+m}
   function render(){
     labels();var p=params(),res=sim(p,seed);last=res;draw(res);
     var s120=res.qs[T],m120=res.qm[T],s60=res.qs[60],m60=res.qm[60];
     $('stats').innerHTML=
-      st('Sai do vermelho (mediana)',res.medM===Infinity?'nunca':res.medM+' meses','com a MiXCo · sem plano: '+exitTxt(res.medS),res.medM===Infinity?'neg':'pos')+
-      st('Fora do vermelho em 3 anos',pct(res.e36M),'com a MiXCo · sem plano: '+pct(res.e36S))+
-      st('Patrimônio em 10 anos',mny(m120[1]),'mediana · sem plano: '+money(s120[1]),m120[1]<0?'neg':'pos')+
-      st('Juros evitados',mny(res.avoid),'em 10 anos, por pessoa')+
-      st('Cobrança da MiXCo',mny(res.fee),'em 10 anos, por pessoa');
-    $('cmp').innerHTML='<div class="cmp-row head"><span>Patrimônio líquido</span><span>Sem plano</span><span>Com a MiXCo</span></div>'+
-      cr('Em 5 anos · mediana',money(s60[1]),money(m60[1]),cls(s60[1]),cls(m60[1]))+
-      cr('Em 10 anos · pior caso (10%)',money(s120[0]),money(m120[0]),cls(s120[0]),cls(m120[0]))+
-      cr('Em 10 anos · mediana',money(s120[1]),money(m120[1]),cls(s120[1]),cls(m120[1]))+
-      cr('Em 10 anos · melhor caso (90%)',money(s120[2]),money(m120[2]),cls(s120[2]),cls(m120[2]));
+      st('Out of the red (median)',res.medM===Infinity?'never':res.medM+' months','with MiXCo · no plan: '+exitTxt(res.medS),res.medM===Infinity?'neg':'pos')+
+      st('Out of the red within 3 years',pct(res.e36M),'with MiXCo · no plan: '+pct(res.e36S))+
+      st('Net worth at 10 years',mny(m120[1]),'median · no plan: '+money(s120[1]),m120[1]<0?'neg':'pos')+
+      st('Interest avoided',mny(res.avoid),'over 10 years, per person')+
+      st('MiXCo fee',mny(res.fee),'over 10 years, per person');
+    $('cmp').innerHTML='<div class="cmp-row head"><span>Net worth</span><span>No plan</span><span>With MiXCo</span></div>'+
+      cr('At 5 years · median',money(s60[1]),money(m60[1]),cls(s60[1]),cls(m60[1]))+
+      cr('At 10 years · worst case (10%)',money(s120[0]),money(m120[0]),cls(s120[0]),cls(m120[0]))+
+      cr('At 10 years · median',money(s120[1]),money(m120[1]),cls(s120[1]),cls(m120[1]))+
+      cr('At 10 years · best case (90%)',money(s120[2]),money(m120[2]),cls(s120[2]),cls(m120[2]));
   }
   ['inc','sobra','debt','r','hair','r2'].forEach(function(id){$(id).addEventListener('input',render)});
   $('rerun').addEventListener('click',function(){seed=Math.floor(Math.random()*1e9);render()});
@@ -666,7 +668,7 @@ Maria  paga   3.525 &lt; 5.850</pre></div>
   /* hero: extrato com a mediana do cenário padrão */
   (function(){
     var d=sim({inc:3500,sobra:.15,debt:9000,r:.09,hair:.35,r2:.03,payS:.5,saveS:.3,auto:.92,reserve:.3,ps:.05,shock:.3,vol:.06,fee:.2,rt:.008},7);
-    var rows=[[0,'Hoje'],[12,'Mês 12'],[24,'Mês 24'],[36,'Mês 36'],[60,'Mês 60']],scale=25000,h='';
+    var rows=[[0,'Today'],[12,'Month 12'],[24,'Month 24'],[36,'Month 36'],[60,'Month 60']],scale=25000,h='';
     rows.forEach(function(x){
       var t=x[0],v=t===0?d.qs[0][1]:d.qm[t][1],g=d.qs[t][1];
       function seg(val,cl){var w=Math.min(50,Math.abs(val)/scale*50);return val<0?'<span class="'+cl+' neg" style="right:50%;width:'+w+'%"></span>':'<span class="'+cl+' pos" style="left:50%;width:'+w+'%"></span>'}
@@ -679,17 +681,17 @@ Maria  paga   3.525 &lt; 5.850</pre></div>
   /* economia do negócio */
   function biz(){
     var pes=+$('pes').value*1000,eco=+$('eco').value,col=+$('col').value*1000,ben=+$('ben').value,fee=.2,db=9000,hr=.35,adv=75e6;
-    $('pesO').textContent=num.format(pes/1000)+' mil';$('ecoO').textContent=brl.format(eco);$('colO').textContent=num.format(col/1000)+' mil';$('benO').textContent=brl.format(ben);
+    $('pesO').textContent=ppl(pes);$('ecoO').textContent=brl.format(eco);$('colO').textContent=ppl(col);$('benO').textContent=brl.format(ben);
     var rPes=pes*eco*fee,rEmp=Math.min(col,pes)*ben*12,rec=pes*db*(1-hr)/3,rRec=rec*0.06,cart=pes*db*(1-hr)*0.6,rCred=cart*0.04,tot=rPes+rEmp+rRec+rCred;
     $('biz').innerHTML=
-      r('Pessoas · cobrança sobre juros evitados',mny(rPes))+
-      r('Empregadores · benefício',mny(rEmp))+
-      r('Credores · comissão',mny(rRec))+
-      r('Crédito de saída · spread',mny(rCred))+
-      r('Receita por pessoa ao ano',brl.format(tot/pes))+
-      r('EBITDA (margem de 25%)',mny(tot*.25))+
-      r('Receita se atendesse os 75 mi de endividados',mny(adv*(tot/pes))+'/ano')+
-      '<div class="row total"><span>Receita total</span><b>'+mny(tot)+'</b></div>';
+      r('People · fee on interest avoided',mny(rPes))+
+      r('Employers · benefit',mny(rEmp))+
+      r('Creditors · commission',mny(rRec))+
+      r('Exit credit · spread',mny(rCred))+
+      r('Revenue per person per year',brl.format(tot/pes))+
+      r('EBITDA (25% margin)',mny(tot*.25))+
+      r('Revenue if all 75 mn indebted adults were served',mny(adv*(tot/pes))+'/year')+
+      '<div class="row total"><span>Total revenue</span><b>'+mny(tot)+'</b></div>';
   }
   ['pes','eco','col','ben'].forEach(function(id){$(id).addEventListener('input',biz)});
   biz();render();
@@ -700,13 +702,13 @@ Maria  paga   3.525 &lt; 5.850</pre></div>
     $('iv_payO').textContent=Math.round(pay*100)+'% · '+brl.format(face*pay);$('iv_doneO').textContent=Math.round(done*100)+'%';$('iv_shareO').textContent=Math.round(share*100)+'%';
     var paid=face*pay,rec=done*paid,capital=face*buy+face*cost,profit=rec-capital,cota=profit>0?profit*share/done:0,inv=profit>0?profit*(1-share):profit;
     $('iv_out').innerHTML=
-      r('O fundo paga pela dívida',brl.format(face*buy))+
-      r('Custo de operação',brl.format(face*cost))+
-      r('A pessoa paga, sem juros',brl.format(paid))+
-      r('A pessoa deixa de dever',brl.format(face-paid))+
-      r('Lucro esperado do fundo',(profit<0?'−':'')+brl.format(Math.abs(profit)))+
-      r('Retorno do investidor sobre o capital',(inv/capital*100).toLocaleString('pt-BR',{maximumFractionDigits:0})+'%')+
-      '<div class="row total"><span>Cotas que a pessoa recebe ao terminar</span><b>'+brl.format(cota)+'</b></div>';
+      r('The fund pays for the debt',brl.format(face*buy))+
+      r('Operating cost',brl.format(face*cost))+
+      r('The person pays, interest-free',brl.format(paid))+
+      r('Debt the person no longer owes',brl.format(face-paid))+
+      r('Expected fund profit',(profit<0?'−':'')+brl.format(Math.abs(profit)))+
+      r('Investor return on capital',(inv/capital*100).toLocaleString('en-US',{maximumFractionDigits:0})+'%')+
+      '<div class="row total"><span>Units the person receives on finishing</span><b>'+brl.format(cota)+'</b></div>';
   }
   ['iv_face','iv_buy','iv_pay','iv_done','iv_share'].forEach(function(id){$(id).addEventListener('input',inov)});
   inov();
