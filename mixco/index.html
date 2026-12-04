@@ -7,25 +7,15 @@
 /* Direção pedida: verde e creme, clean e sofisticado. Fundo creme, verde-floresta como cor principal, sálvia nos detalhes,
    terracota discreto só para a dívida. Serifa leve nos títulos, linhas finas, muito respiro. */
 :root{
-  --bg:#F4EFE4; --surface:#FBF8F2; --ink:#1A2A21; --muted:#5F6B62; --line:#DED6C5; --soft:#EEE7D9;
+  --bg:#F8F5EE; --surface:#FFFEFB; --ink:#1A2A21; --muted:#5F6B62; --line:#DED6C5; --soft:#EEE7D9;
   --brand:#1F4D36; --brand-soft:#E2E9DA; --on-brand:#F7F3EA; --sage:#9DB59A;
   --debt:#A9542F; --debt-soft:#F1E0D2;
   --gold:#2F6B4C; --rust:#A9542F;
-  --deep:#1C3A2A; --deep-ink:#F1ECE0; --deep-muted:#B4C3B3; --deep-line:#2E5140;
+  --deep:#1C3A2A; --deep-ink:#F1ECE0; --deep-muted:#B4C3B3; --deep-line:#2E5140; color-scheme:light;
   --f-display:'Newsreader',Georgia,'Times New Roman',serif;
   --f-body:'Hanken Grotesk','Helvetica Neue',Arial,sans-serif;
   --f-mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#0F1713; --surface:#15211B; --ink:#EFE9DC; --muted:#A4AFA5; --line:#27362D; --soft:#18261F;
-  --brand:#93C7A4; --brand-soft:rgba(147,199,164,.12); --on-brand:#0F1713; --sage:#6E8F73;
-  --debt:#E0936F; --debt-soft:rgba(224,147,111,.12); --gold:#93C7A4; --rust:#E0936F;
-  --deep:#173226; --deep-line:#2B4A3A; color-scheme:dark}}
-:root[data-theme="dark"]{
-  --bg:#0F1713; --surface:#15211B; --ink:#EFE9DC; --muted:#A4AFA5; --line:#27362D; --soft:#18261F;
-  --brand:#93C7A4; --brand-soft:rgba(147,199,164,.12); --on-brand:#0F1713; --sage:#6E8F73;
-  --debt:#E0936F; --debt-soft:rgba(224,147,111,.12); --gold:#93C7A4; --rust:#E0936F;
-  --deep:#173226; --deep-line:#2B4A3A; color-scheme:dark}
 
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font:400 16px/1.7 var(--f-body);padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px));font-variant-numeric:lining-nums}
