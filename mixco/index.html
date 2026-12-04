@@ -185,19 +185,39 @@ footer p+p{margin-top:8px}
 .tl h3{font-size:1.28rem;margin-bottom:6px}
 .tl p{color:var(--muted);font-size:.95rem;max-width:66ch}
 .tag{font:600 .56rem var(--f-body);letter-spacing:.18em;text-transform:uppercase;padding:3px 9px;border:1px solid var(--brand);color:var(--brand);border-radius:999px;margin-left:8px;vertical-align:middle;white-space:nowrap}
+
+/* inovação */
+.flow{list-style:none;margin:0 0 40px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--ink)}
+@media(max-width:900px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.flow{grid-template-columns:minmax(0,1fr)}}
+.flow li{padding:22px 22px 26px 0;display:grid;gap:10px;align-content:start;min-width:0;position:relative}
+.flow li+li{padding-left:22px;border-left:1px solid var(--line)}
+@media(max-width:900px){.flow li:nth-child(3){padding-left:0;border-left:0}}
+@media(max-width:560px){.flow li+li{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+.flow .fn{font:300 2rem/1 var(--f-display);font-style:italic;color:var(--brand)}
+.flow p{color:var(--muted);font-size:.94rem}.flow b{color:var(--ink);font-weight:600}
+/* uso de IA */
+.ia-intro{color:var(--deep-muted)!important;max-width:60ch}
+.ia ol{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:24px!important}
+@media(max-width:1000px){.ia ol{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:560px){.ia ol{grid-template-columns:minmax(0,1fr)!important}}
+.ia li>div{display:grid;gap:8px}
+.ia .split{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;padding-top:28px;border-top:1px solid var(--deep-line)}
+.ia .split>div{display:grid;gap:10px;align-content:start}
+.ia .split p{color:var(--deep-ink);font-size:.96rem}
 </style>
 
 <div class="wrap">
   <header class="top">
     <div class="brand-logo"><span class="wm">Mi<b>X</b>Co</span><span class="wl">Wealth</span></div>
-    <nav aria-label="Seções"><a href="#resumo">Resumo</a><a href="#como">Como funciona</a><a href="#produto">Produto</a><a href="#negocio">Negócio</a><a href="#riscos">Riscos</a><a href="#ia">Uso de IA</a><a class="cta" href="#simulador">Rodar o simulador</a></nav>
+    <nav aria-label="Seções"><a href="#resumo">Resumo</a><a href="#inovacao">Inovação</a><a href="#como">Como funciona</a><a href="#produto">Produto</a><a href="#negocio">Negócio</a><a href="#riscos">Riscos</a><a href="#ia">Uso de IA</a><a class="cta" href="#simulador">Rodar o simulador</a></nav>
   </header>
 
   <article class="hero">
     <div>
       <div class="dateline">São Paulo · 14 de maio de 2035</div>
       <h1>Sair do <em>vermelho</em> deixou de ser sorte.</h1>
-      <p class="lede">A MiXCo Wealth ajuda quem vive endividado a quitar a dívida e começar a acumular patrimônio. Em 2035, são 1,8 milhão de pessoas atendidas e R$ 1,5 bilhão de receita.</p>
+      <p class="lede">A MiXCo Wealth compra a dívida de quem está no vermelho, cobra bem menos do que a pessoa devia e, quando ela termina de pagar, devolve parte do lucro em cotas. A dívida vira o primeiro investimento. Em 2035, são 1,8 milhão de pessoas atendidas e R$ 1,5 bilhão de receita.</p>
     </div>
     <div class="stmt" aria-label="Extrato de patrimônio líquido de Maria">
       <div class="stmt-h"><b>Patrimônio líquido · Maria, 34 anos</b><span>técnica de enfermagem</span></div>
@@ -211,7 +231,7 @@ footer p+p{margin-top:8px}
     <div class="sec-head"><span class="label">O case em 30 segundos</span><h2>Uma conta simples que quase ninguém consegue <em>resolver sozinho</em>.</h2></div>
     <div class="sum">
       <div><span class="label">Problema</span><p>Para muita gente, os juros da dívida são maiores que a sobra do mês. Quem paga só o mínimo nunca sai do vermelho.</p></div>
-      <div><span class="label">Solução</span><p>Um plano automático que renegocia a dívida, troca por um crédito mais barato e move o dinheiro no dia do salário.</p></div>
+      <div><span class="label">Solução</span><p>Um fundo compra a dívida com desconto, a pessoa paga bem menos e, ao terminar, recebe parte do lucro em cotas. Um plano automático cuida do resto.</p></div>
       <div><span class="label">Quem paga</span><p>A pessoa paga 20% dos juros que deixou de pagar. Empregadores, credores e investidores pagam por outros serviços.</p></div>
       <div><span class="label">Por que 2035</span><p>Dados abertos, Pix Automático e agentes de IA que negociam com os credores deixam o plano barato de operar.</p></div>
       <div><span class="label">Tamanho</span><p>1,8 milhão de pessoas geram R$ 1,5 bilhão. O mercado são dezenas de milhões de adultos endividados.</p></div>
@@ -234,6 +254,32 @@ footer p+p{margin-top:8px}
         <small>Com o plano, a dívida cai com desconto, os juros caem para 3% e a mesma sobra passa a reduzir o saldo todo mês.</small>
       </div>
     </div>
+  </section>
+
+  <section id="inovacao">
+    <div class="sec-head">
+      <span class="label">A inovação</span>
+      <h2>A sua dívida vira o seu <em>primeiro investimento</em>.</h2>
+      <p>Bancos vendem carteiras de dívidas vencidas por uma fração do valor de face. Hoje, quem compra são empresas de cobrança, que lucram apertando o devedor. A MiXCo compra essas carteiras por meio de um fundo, cobra da pessoa muito menos do que ela devia, sem juros, e, quando ela termina, devolve parte do lucro em cotas do próprio fundo. Quem devia vira sócio de quem comprou a dívida.</p>
+    </div>
+    <ol class="flow">
+      <li><span class="fn">01</span><h3>O fundo compra a carteira</h3><p>A dívida de R$ 4.200 da Maria, vencida há dois anos, é comprada dentro de uma carteira por cerca de <b>R$ 340</b>.</p></li>
+      <li><span class="fn">02</span><h3>A IA dá o lance</h3><p>Cobradores precificam quanto conseguem arrancar. A MiXCo precifica a chance de cada pessoa sair do vermelho, com o mesmo motor do simulador, e por isso paga melhor pelas carteiras certas.</p></li>
+      <li><span class="fn">03</span><h3>A Maria paga 35%</h3><p>Ela quita com <b>R$ 1.470</b> em 12 parcelas sem juros, em vez de R$ 4.200 crescendo todo mês.</p></li>
+      <li><span class="fn">04</span><h3>A dívida vira cota</h3><p>Ao terminar, ela recebe <b>cerca de R$ 150 em cotas</b> do fundo. É o primeiro ativo dela, e ele financia a compra da próxima carteira.</p></li>
+    </ol>
+    <div class="lab">
+      <div class="ctrl">
+        <h3>A conta de uma dívida</h3>
+        <div class="field"><label for="iv_face">Valor de face da dívida <output id="iv_faceO"></output></label><input id="iv_face" type="range" min="1000" max="20000" step="100" value="4200"></div>
+        <div class="field"><label for="iv_buy">Preço de compra pelo fundo <output id="iv_buyO"></output></label><input id="iv_buy" type="range" min="2" max="25" step="1" value="8"></div>
+        <div class="field"><label for="iv_pay">Quanto a pessoa paga <output id="iv_payO"></output></label><input id="iv_pay" type="range" min="10" max="70" step="5" value="35"></div>
+        <div class="field"><label for="iv_done">Chance de concluir o plano <output id="iv_doneO"></output></label><input id="iv_done" type="range" min="30" max="95" step="5" value="65"></div>
+        <div class="field"><label for="iv_share">Lucro devolvido em cotas <output id="iv_shareO"></output></label><input id="iv_share" type="range" min="0" max="60" step="5" value="30"></div>
+      </div>
+      <div class="out" id="iv_out" aria-live="polite"></div>
+    </div>
+    <p class="note" style="margin-top:14px">Premissas ilustrativas: custo de operação de 7% do valor de face e prazo de 12 meses. Quem não conclui o plano não recebe cotas. A ideia se inspira em iniciativas reais de compra e perdão de dívidas, como a Undue Medical Debt, nos Estados Unidos, e vai além delas ao transformar o desconto em participação.</p>
   </section>
 
   <section id="como">
@@ -368,7 +414,7 @@ Maria  paga   3.525 &lt; 5.850</pre></div>
       <div><span class="role">Pessoas</span><h3>Uma parte da economia</h3><p>20% dos juros que deixaram de pagar. Sem economia, sem cobrança.</p></div>
       <div><span class="role">Empregadores</span><h3>Benefício por pessoa</h3><p>Dívida faz faltar, render menos e sair. O benefício custa pouco por pessoa.</p></div>
       <div><span class="role">Credores</span><h3>Comissão sobre o recuperado</h3><p>Recebem mais do que pela cobrança tradicional.</p></div>
-      <div><span class="role">Investidores</span><h3>Crédito de saída</h3><p>Financiam o crédito mais barato e recebem o spread.</p></div>
+      <div><span class="role">Investidores</span><h3>Fundo e crédito de saída</h3><p>Compram cotas do fundo que adquire carteiras de dívida e financiam o crédito mais barato.</p></div>
     </div>
     <div class="lab">
       <div class="ctrl">
@@ -409,13 +455,23 @@ Maria  paga   3.525 &lt; 5.850</pre></div>
 
   <section id="ia">
     <div class="ia">
-      <div class="sec-head" style="margin:0"><span class="label">Uso de IA neste case</span><h2>Como a IA entrou na construção.</h2></div>
+      <div class="sec-head" style="margin:0">
+        <span class="label">Uso de IA neste case</span>
+        <h2>Como este case foi <em>construído com IA</em>.</h2>
+        <p class="ia-intro">O case foi feito com o Claude em uma única sessão de trabalho, alternando entre gerar opções, testar em código e cortar. A IA produziu rápido. As escolhas e os cortes foram do autor.</p>
+      </div>
       <ol>
-        <li><div><b>Tese</b><span>A missão da MiXCo, tirar as pessoas da renda endividada e levá-las ao patrimônio, veio do autor. A IA ajudou a comparar ideias e a transformá-la em uma tese de 2035 com problema, mecanismo e modelo de negócio.</span></div></li>
-        <li><div><b>Simulador</b><span>O modelo foi escrito com Claude e testado em código antes de publicar. As duas linhas usam a mesma sorte e as mesmas regras, para a comparação ser justa.</span></div></li>
-        <li><div><b>Revisão</b><span>A primeira versão favorecia um dos cenários, por causa do teto de juros e de uma oscilação de renda alta demais. As duas falhas foram encontradas e corrigidas.</span></div></li>
-        <li><div><b>Dentro da MiXCo</b><span>A IA lê extratos, negocia com agentes dos credores, monta o plano e explica cada passo em linguagem simples.</span></div></li>
+        <li><div><b>Divergir</b><span>A IA gerou teses diferentes de wealth com IA: sucessão patrimonial em vida, um seguro de renda contra a automação e outras seis ideias em uma linha. Duas viraram sites completos. O autor descartou as duas.</span></div></li>
+        <li><div><b>Convergir</b><span>O autor trouxe a missão real da MiXCo, tirar as pessoas da renda endividada e levá-las ao patrimônio. A IA transformou a missão em uma tese de 2035, com mecanismo e quatro lados pagando.</span></div></li>
+        <li><div><b>Modelar e corrigir</b><span>O simulador foi escrito e testado em código antes de publicar. A primeira versão favorecia um dos cenários: o teto de juros valia só para um lado e a renda oscilava demais. A falha foi encontrada e corrigida.</span></div></li>
+        <li><div><b>Criticar o design</b><span>O visual passou por quatro direções, do vermelho e verde ao cobalto, à meia-noite com ouro e ao verde e creme. A cada crítica do autor, a IA refez a página inteira em minutos.</span></div></li>
+        <li><div><b>Forçar uma inovação</b><span>Com o case pronto, o autor cobrou algo absurdo. A IA propôs o fundo que compra a dívida e devolve parte do lucro em cotas, e montou a conta com premissas editáveis.</span></div></li>
       </ol>
+      <div class="split">
+        <div><span class="label">O que foi da IA</span><p>Exploração de alternativas, código do simulador e das calculadoras, telas do app, textos e as versões de design.</p></div>
+        <div><span class="label">O que foi do autor</span><p>A missão da MiXCo, a escolha da tese, os cortes, a crítica de cada versão e a decisão final sobre o que entra.</p></div>
+        <div><span class="label">O que a IA faz dentro da MiXCo</span><p>Precifica carteiras de dívida pessoa por pessoa, negocia com agentes dos credores, monta o plano e explica cada passo em linguagem simples.</p></div>
+      </div>
     </div>
   </section>
 
@@ -555,5 +611,23 @@ Maria  paga   3.525 &lt; 5.850</pre></div>
   }
   ['pes','eco','col','ben'].forEach(function(id){$(id).addEventListener('input',biz)});
   biz();render();
+  /* inovação: a conta de uma dívida */
+  function inov(){
+    var face=+$('iv_face').value,buy=+$('iv_buy').value/100,pay=+$('iv_pay').value/100,done=+$('iv_done').value/100,share=+$('iv_share').value/100,cost=.07;
+    $('iv_faceO').textContent=brl.format(face);$('iv_buyO').textContent=Math.round(buy*100)+'% · '+brl.format(face*buy);
+    $('iv_payO').textContent=Math.round(pay*100)+'% · '+brl.format(face*pay);$('iv_doneO').textContent=Math.round(done*100)+'%';$('iv_shareO').textContent=Math.round(share*100)+'%';
+    var paid=face*pay,rec=done*paid,capital=face*buy+face*cost,profit=rec-capital,cota=profit>0?profit*share/done:0,inv=profit>0?profit*(1-share):profit;
+    $('iv_out').innerHTML=
+      r('O fundo paga pela dívida',brl.format(face*buy))+
+      r('Custo de operação',brl.format(face*cost))+
+      r('A pessoa paga, sem juros',brl.format(paid))+
+      r('A pessoa deixa de dever',brl.format(face-paid))+
+      r('Lucro esperado do fundo',(profit<0?'−':'')+brl.format(Math.abs(profit)))+
+      r('Retorno do investidor sobre o capital',(inv/capital*100).toLocaleString('pt-BR',{maximumFractionDigits:0})+'%')+
+      '<div class="row total"><span>Cotas que a pessoa recebe ao terminar</span><b>'+brl.format(cota)+'</b></div>';
+  }
+  ['iv_face','iv_buy','iv_pay','iv_done','iv_share'].forEach(function(id){$(id).addEventListener('input',inov)});
+  inov();
+
 })();
 </script>
