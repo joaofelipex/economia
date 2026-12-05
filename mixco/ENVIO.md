@@ -23,27 +23,26 @@ Se usou mais alguma ferramenta (por exemplo, ChatGPT, Gemini, Perplexity ou Midj
 
 ## 3. Vídeo (até 3 minutos)
 
-Pode ser em português. Grave a tela com a página aberta, rolando enquanto fala. Ferramentas como Loom ou o gravador do celular servem, e o link precisa abrir para qualquer pessoa.
+Pode ser em português. Grave a tela no computador, com o app aberto (https://claude.ai/artifact/9m4z1BekXjS3WT1N9BYSBt) e o case numa segunda aba. Os dois links precisam estar liberados no Share.
 
-### Roteiro (cerca de 2min40)
+Dica: no app, o botão **Play the whole demo** roda tudo sozinho (cerca de 1 minuto e meio). Clique nele quando chegar na parte 3 e narre por cima.
 
-**[0:00, topo da página] Abertura**
-"Oi, eu sou o João Felipe. Para o case, usei a MiXCo Wealth, a empresa que eu tenho hoje. A missão dela é tirar as pessoas da renda endividada e levá-las ao patrimônio. A pergunta foi: como essa empresa funcionaria em 2035?"
+### Roteiro (cerca de 2min50)
 
-**[0:20] O que eu tentei primeiro**
-"Comecei pedindo à IA, o Claude, teses de wealth com IA. Ela gerou várias, e duas viraram sites completos: uma de sucessão patrimonial em vida e outra de seguro de renda contra a automação. Eu descartei as duas. Eram tecnicamente interessantes, mas não eram meu problema nem meu negócio."
+**[0:00, topo do case] Abertura (15s)**
+"Oi, eu sou o João Felipe. Para o case usei a MiXCo Wealth, a empresa que eu tenho hoje. A missão é tirar as pessoas da renda endividada e levá-las a construir patrimônio. A pergunta foi: como isso funcionaria em 2035?"
 
-**[0:45] O que não funcionou**
-"Muita coisa deu errado no caminho. O design passou por quatro versões até chegar ao verde e creme, porque as primeiras não tinham nada a ver com o conceito. O simulador também tinha um viés: a primeira versão favorecia um dos cenários, porque o teto de juros valia só para um lado. Eu questionei o resultado, achamos o erro e corrigimos antes de publicar."
+**[0:15] O que eu tentei e não funcionou (35s)**
+"Comecei pedindo ao Claude teses de wealth com IA. Duas viraram sites completos: sucessão patrimonial em vida e um mercado de capital humano. Descartei as duas, porque eram bonitas mas não eram o meu negócio. O design também passou por quatro versões até chegar no verde e creme. E o primeiro simulador tinha um erro: o teto de juros valia só para um cenário e favorecia o plano. Eu questionei o resultado, achamos o viés e corrigimos antes de publicar."
 
-**[1:10, rolar até o Problema e a Inovação] A virada**
-"Quando o case estava pronto, achei que faltava algo ousado. Daí veio a inovação: um fundo compra a dívida da pessoa com desconto, ela paga bem menos, sem juros, e quando termina recebe parte do lucro em cotas. A dívida vira o primeiro investimento dela. A calculadora aqui mostra que a conta fecha para a pessoa e para o investidor."
+**[0:50, seção Innovation] A ideia (30s)**
+"A tese é: sua dívida vira seu primeiro investimento. Um fundo compra a dívida da pessoa com desconto, ela paga bem menos, sem juros, e quando termina recebe parte do lucro em cotas. Depois, seis agentes de IA tiram a burocracia do cliente e do assessor, e uma escada de seis degraus leva a pessoa até renda que paga o aluguel."
 
-**[1:40, rolar até Zero burden] A dor**
-"Depois eu quis atacar uma dor real com o máximo de tecnologia: a burocracia da dívida, que cansa o cliente e o assessor. São seis agentes de IA, que mapeiam, negociam, planejam, pagam, vigiam imprevistos e documentam. O assessor só entra na conversa difícil e passa a acompanhar cerca de 400 famílias."
+**[1:20, abrir o app e clicar em Play the whole demo] A demo (60s)**
+"Esse é o app. A Maria, 34 anos, deve R$ 9 mil a 9% ao mês. O agente de mapa acha as dívidas, o planejador roda 2.000 simulações ao vivo e oferece três planos, e o negociador fecha com cada credor. Aqui o Banco Alfa vende a dívida ao fundo e ela paga 35%. O Pix Automático cuida do resto. E aqui a máquina do tempo: ela sai do vermelho no mês 27 e termina o ano 10 com R$ 53 mil. No painel da assessora, uma pessoa acompanha 412 famílias e só vê as três que precisam dela."
 
-**[2:05, rolar até o Simulador] Como usei a IA**
-"Usei a IA como uma equipe inteira: ela gerou alternativas, escreveu e testou o código do simulador, desenhou as telas e traduziu tudo para inglês. O meu papel foi escolher, cortar e criticar cada versão. O simulador é real: roda 2.000 vidas por 10 anos no navegador."
+**[2:20, case, seções Why we win e Business] Prova (25s)**
+"Para ser defensável, o case tem concorrência, o motor de aprendizado do fundo, o veículo regulatório e um piloto de 90 dias sem capital, com uma métrica que derruba a tese se der errado. E a economia por cliente: o custo de aquisição volta em 7 meses, com hipóteses que eu mesmo declaro."
 
-**[2:30] Fechamento**
-"O que eu aprendi é que a IA acelera muito, mas a decisão do que importa continua sendo minha. Obrigado."
+**[2:45] Como usei a IA e fechamento (15s)**
+"A IA gerou opções, escreveu e testou o simulador, desenhou as telas, o app e a tradução. Eu escolhi a tese, cortei e critiquei cada versão. Ela acelera, mas a decisão do que importa continua sendo minha. Obrigado."
