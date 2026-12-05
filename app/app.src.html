@@ -1,0 +1,682 @@
+<title>MiXCo Wealth App</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: a demo guide on the left, a phone (client) or a console (advisor) on the right. Green and cream, light only. */
+:root{
+  --bg:#F8F5EE;--surface:#FFFEFB;--ink:#1A2A21;--muted:#5F6B62;--line:#DED6C5;--soft:#EEE7D9;
+  --brand:#1F4D36;--brand-soft:#E2E9DA;--on-brand:#F7F3EA;--debt:#A9542F;--debt-soft:#F1E0D2;
+  --deep:#1C3A2A;--deep-ink:#F1ECE0;--deep-muted:#B4C3B3;--deep-line:#2E5140;--lime:#BFDDB3;
+  --f-display:'Newsreader',Georgia,'Times New Roman',serif;
+  --f-body:'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.5 var(--f-body);-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums lining-nums}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.wrap{max-width:1280px;margin:0 auto;padding-block:28px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:48px;align-items:start}
+@media(max-width:960px){.wrap{grid-template-columns:minmax(0,1fr);gap:24px;padding-block:16px 32px}}
+
+/* guide */
+.guide{display:grid;gap:22px;position:sticky;top:16px;min-width:0}
+@media(max-width:960px){.guide{position:static;gap:16px}}
+.brandrow{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.wm{font:400 1.7rem/1 var(--f-display);letter-spacing:-.03em}.wm b{font-weight:400;font-style:italic;color:var(--brand)}
+.wl{font:600 .62rem var(--f-body);letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.pill{margin-left:auto;font:600 .62rem var(--f-body);letter-spacing:.16em;text-transform:uppercase;background:var(--brand);color:var(--on-brand);padding:5px 10px;border-radius:999px}
+.guide h1{font:400 clamp(1.8rem,3.2vw,2.5rem)/1.08 var(--f-display);letter-spacing:-.02em;text-wrap:balance}
+.guide h1 em{font-style:italic;font-weight:300;color:var(--brand)}
+.lede{color:var(--muted);font-size:.95rem}
+@media(max-width:960px){.lede{display:none}}
+.seg{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--surface)}
+.seg button{border:0;background:transparent;padding:9px 12px;border-radius:999px;font-weight:600;font-size:.86rem;color:var(--muted)}
+.seg button[aria-selected=true]{background:var(--brand);color:var(--on-brand)}
+.steps{display:grid;gap:2px;border-top:1px solid var(--ink)}
+.steps li button{width:100%;display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;border:0;background:transparent;padding:11px 8px;border-bottom:1px solid var(--line);border-radius:0}
+.steps .n{width:24px;height:24px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font:600 .72rem var(--f-body);color:var(--muted)}
+.steps b{font:500 1.02rem var(--f-display)}
+.steps small{font:600 .66rem var(--f-body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.steps li.on button{background:var(--brand-soft)}
+.steps li.on .n{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
+.steps li.done .n{background:var(--brand-soft);border-color:var(--brand);color:var(--brand)}
+@media(max-width:960px){.steps{display:flex;overflow-x:auto;border-top:0;gap:8px;padding-bottom:4px}.steps li{flex:none}.steps li button{border:1px solid var(--line);border-radius:999px;padding:8px 14px 8px 10px;grid-template-columns:24px auto}.steps small{display:none}}
+.what{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:grid;gap:8px}
+.what .lab{font:600 .62rem var(--f-body);letter-spacing:.2em;text-transform:uppercase;color:var(--brand)}
+.what p{font-size:.92rem;color:var(--muted)}
+.what .on{color:var(--ink);font-weight:600}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.btn{border:0;background:var(--brand);color:var(--on-brand);padding:12px 20px;border-radius:999px;font:600 .72rem var(--f-body);letter-spacing:.14em;text-transform:uppercase}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn[disabled]{opacity:.45;cursor:default}
+.gnote{font-size:.78rem;color:var(--muted)}
+@media(max-width:960px){.gnote{display:none}}
+
+/* stage */
+.stage{min-width:0;display:grid;justify-items:center}
+.phone{width:min(100%,392px);height:780px;background:var(--surface);border:10px solid var(--deep);border-radius:46px;position:relative;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 50px 90px -50px rgba(28,58,42,.55)}
+@media(max-width:480px){.phone{border-width:6px;border-radius:32px;height:720px}}
+.sb{display:flex;justify-content:space-between;align-items:center;padding:12px 24px 6px;font:600 .72rem var(--f-body);flex:none}
+.sb i{width:84px;height:22px;border-radius:12px;background:var(--deep)}
+.view{flex:1;overflow-y:auto;overflow-x:hidden;padding:8px 20px 24px;display:flex;flex-direction:column;gap:16px;scrollbar-width:none}
+.view::-webkit-scrollbar{display:none}
+.view>*{flex-shrink:0}
+.view.has-tabs{padding-bottom:12px}
+.kick{font:600 .62rem var(--f-body);letter-spacing:.2em;text-transform:uppercase;color:var(--brand)}
+.pv h2,.view h2{font:400 1.7rem/1.1 var(--f-display);letter-spacing:-.02em;text-wrap:balance}
+.view h2 em{font-style:italic;font-weight:300;color:var(--brand)}
+.sub{color:var(--muted);font-size:.9rem}
+.pbtn{border:0;background:var(--brand);color:var(--on-brand);width:100%;padding:15px 20px;border-radius:999px;font:600 .74rem var(--f-body);letter-spacing:.14em;text-transform:uppercase;flex:none}
+.pbtn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.pbtn[disabled]{opacity:.5}
+.spacer{flex:1}
+.inst{display:grid;border-top:1px solid var(--line)}
+.inst li{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.inst .ok{width:20px;height:20px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:.72rem;font-weight:700;flex:none}
+.inst small{margin-left:auto;color:var(--muted);font-size:.76rem}
+.consent{background:var(--soft);border-radius:14px;padding:14px 16px;font-size:.84rem;color:var(--muted);display:grid;gap:6px}
+.consent b{color:var(--ink)}
+.agent{display:flex;align-items:center;gap:10px}
+.ag{width:30px;height:30px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font:700 .78rem var(--f-body);flex:none}
+.ag.s{background:var(--debt-soft);color:var(--debt)}
+.agent b{font-size:.9rem}.agent small{display:block;color:var(--muted);font-size:.74rem}
+.pulse{width:8px;height:8px;border-radius:50%;background:var(--brand);margin-left:auto;animation:pu 1.2s infinite}
+.pulse.off{animation:none;background:var(--line)}
+@keyframes pu{50%{opacity:.25}}
+.bar{height:6px;border-radius:99px;background:var(--soft);overflow:hidden}
+.bar span{display:block;height:100%;background:var(--brand);width:0;transition:width .5s}
+.log{display:grid;gap:8px;font-size:.84rem;color:var(--muted);min-height:92px}
+.log li{display:flex;gap:8px;align-items:center}
+.log li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--brand);flex:none}
+.nwbig{display:grid;gap:2px}
+.nwbig .l{color:var(--muted);font-size:.82rem}
+.nwbig b{font:500 2.6rem/1 var(--f-body);letter-spacing:-.045em}
+.neg{color:var(--debt)}.pos{color:var(--brand)}
+.mathbox{border:1px solid var(--line);border-radius:14px;padding:6px 16px}
+.mathbox div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.mathbox div:last-child{border:0;font-weight:700}
+.mathbox b{font-weight:600}
+.drow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.drow b{font-weight:600;font-size:.94rem}
+.drow span{color:var(--muted);font-size:.78rem}
+.drow em{font-style:normal;font-weight:600;text-align:right}
+.drow .r{grid-column:2;grid-row:2;text-align:right}
+.plans{display:grid;gap:10px}
+.plan{text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:14px 16px;display:grid;gap:8px}
+.plan[aria-checked=true]{border-color:var(--brand);background:var(--brand-soft)}
+.plan .ph{display:flex;align-items:center;gap:8px}
+.plan .ph b{font:500 1.15rem var(--f-display)}
+.rec{font:700 .56rem var(--f-body);letter-spacing:.14em;text-transform:uppercase;background:var(--brand);color:var(--on-brand);padding:3px 8px;border-radius:99px}
+.plan p{font-size:.8rem;color:var(--muted)}
+.plan dl{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px}
+.plan dt{font-size:.68rem;color:var(--muted)}
+.plan dd{font-weight:700;font-size:.95rem}
+.cv{width:100%;height:176px;display:block}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.72rem;color:var(--muted)}
+.legend i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.chatbox{display:grid;gap:8px;align-content:start;min-height:210px}
+.msg{max-width:86%;padding:10px 12px;border-radius:14px;background:var(--brand-soft);font-size:.84rem;animation:in .3s}
+.msg small{display:block;font:700 .56rem var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.msg.them{justify-self:end;background:var(--soft)}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font:600 .68rem var(--f-body);padding:5px 10px;border-radius:99px;background:var(--soft);color:var(--muted)}
+.chip.cur{background:var(--deep);color:var(--deep-ink)}
+.chip.done{background:var(--brand-soft);color:var(--brand)}
+.deal{border:1px solid var(--brand);background:var(--surface);border-radius:14px;padding:14px 16px;display:grid;gap:6px;animation:in .3s}
+.deal .t{font:600 .62rem var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:var(--brand)}
+.deal b{font:500 1.5rem/1.1 var(--f-body);letter-spacing:-.03em}
+.deal p{font-size:.82rem;color:var(--muted)}
+.why{font-size:.78rem;color:var(--muted);background:var(--soft);border-radius:10px;padding:8px 10px}
+.flow5{display:grid;gap:0;border-top:1px solid var(--ink)}
+.flow5 li{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);font-size:.88rem}
+.flow5 .n{font:300 1.4rem var(--f-display);font-style:italic;color:var(--brand)}
+.flow5 b{font-weight:700}
+.deepcard{background:var(--deep);color:var(--deep-ink);border-radius:18px;padding:16px 18px;display:grid;gap:6px}
+.deepcard small{color:var(--deep-muted);font-size:.78rem}
+.deepcard b{font:500 1.9rem/1 var(--f-body);letter-spacing:-.04em}
+
+/* live */
+.tabbar{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);background:var(--surface);padding:6px 6px 14px;flex:none}
+.tabbar button{border:0;background:transparent;padding:8px 2px;display:grid;gap:3px;justify-items:center;font:600 .62rem var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.tabbar button svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tabbar button[aria-selected=true]{color:var(--brand)}
+.tm{border-top:1px solid var(--line);background:var(--soft);padding:10px 16px 8px;display:grid;gap:6px;flex:none}
+.tm-top{display:flex;align-items:center;gap:10px}
+.play{width:34px;height:34px;border-radius:50%;border:0;background:var(--brand);color:var(--on-brand);display:grid;place-items:center;flex:none}
+.play svg{width:14px;height:14px;fill:currentColor}
+.tm-top b{font-size:.84rem}.tm-top span{margin-left:auto;font-size:.72rem;color:var(--muted)}
+.tm input{width:100%;accent-color:var(--brand);margin:0}
+.jumps{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.jumps button{flex:none;border:1px solid var(--line);background:var(--surface);border-radius:99px;padding:3px 10px;font:600 .66rem var(--f-body);color:var(--muted)}
+.hi{display:flex;justify-content:space-between;align-items:center}
+.hi b{font:400 1.2rem var(--f-display)}
+.mo{font:600 .66rem var(--f-body);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line);border-radius:99px;padding:4px 10px;color:var(--muted)}
+.stats3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.stats3 div{background:var(--soft);border-radius:12px;padding:10px 10px}
+.stats3 small{display:block;font-size:.62rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.stats3 b{font-size:.95rem;font-weight:700;letter-spacing:-.02em}
+.latest{border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:start}
+.latest.major{background:var(--brand-soft);border-color:transparent}
+.latest p{font-size:.84rem}.latest small{color:var(--muted);font-size:.7rem}
+.card{border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:grid;gap:6px}
+.card h3{font:500 1.05rem var(--f-display)}
+.card .big{font:500 1.9rem/1 var(--f-body);letter-spacing:-.04em}
+.agents6{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.agents6 div{border:1px solid var(--line);border-radius:12px;padding:10px;display:grid;gap:4px;align-content:start}
+.agents6 b{font-size:.82rem}.agents6 small{font-size:.7rem;color:var(--muted)}
+.feed{display:grid;border-top:1px solid var(--line)}
+.feed li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;padding:11px 0;border-bottom:1px solid var(--line)}
+.feed p{font-size:.84rem}.feed small{font-size:.7rem;color:var(--muted)}
+.feed li.major p{font-weight:700}
+.lad{display:grid;gap:8px}
+.lad li{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:12px}
+.lad .n{width:26px;height:26px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font:700 .72rem var(--f-body);color:var(--muted)}
+.lad li.got{background:var(--brand-soft);border-color:transparent}.lad li.got .n{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
+.lad b{font-size:.88rem}.lad small{display:block;font-size:.7rem;color:var(--muted)}
+.lad em{font-style:normal;font-weight:700;font-size:.78rem;color:var(--brand)}
+.lad .mini{height:4px;border-radius:99px;background:var(--soft);overflow:hidden;margin-top:5px}.lad .mini i{display:block;height:100%;background:var(--brand)}
+.cele{background:var(--deep);color:var(--deep-ink);border-radius:16px;padding:14px 16px;display:grid;gap:2px}
+.cele b{font:400 1.3rem var(--f-display)}.cele small{color:var(--deep-muted)}
+
+/* advisor */
+.win{width:100%;max-width:880px;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 50px 90px -60px rgba(28,58,42,.55)}
+.wbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--soft);font-size:.8rem;color:var(--muted)}
+.wbar .dots{display:flex;gap:6px}.wbar .dots i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.wbar b{color:var(--ink)}
+.adv{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+@media(max-width:860px){.adv{grid-template-columns:minmax(0,1fr)}}
+.advm{padding:20px;display:grid;gap:16px;align-content:start;min-width:0}
+.advs{padding:20px;border-left:1px solid var(--line);display:grid;gap:14px;align-content:start;min-width:0;background:var(--bg)}
+@media(max-width:860px){.advs{border-left:0;border-top:1px solid var(--line)}}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media(max-width:560px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kpis div{border-top:1px solid var(--ink);padding-top:8px}
+.kpis b{display:block;font:500 1.7rem/1 var(--f-body);letter-spacing:-.04em;color:var(--brand)}
+.kpis small{font-size:.72rem;color:var(--muted)}
+.pills{display:flex;gap:6px;flex-wrap:wrap}
+.pills button{border:1px solid var(--line);background:var(--surface);border-radius:99px;padding:6px 12px;font:600 .74rem var(--f-body);color:var(--muted)}
+.pills button b{color:var(--ink)}
+.pills button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:var(--deep-ink)}
+.pills button[aria-pressed=true] b{color:var(--deep-ink)}
+.fam{border-top:1px solid var(--line)}
+.fam button{width:100%;display:grid;grid-template-columns:minmax(0,1fr) 84px 76px;gap:12px;align-items:center;text-align:left;border:0;background:transparent;padding:10px 8px;border-bottom:1px solid var(--line)}
+.fam button[aria-current=true]{background:var(--brand-soft)}
+.fam b{font-weight:600;font-size:.88rem}.fam small{display:block;color:var(--muted);font-size:.72rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fam .nw{font-size:.8rem;font-weight:600}
+.st{font:700 .58rem var(--f-body);letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:99px;white-space:nowrap}
+.st.ok{background:var(--brand-soft);color:var(--brand)}.st.risk{background:var(--debt-soft);color:var(--debt)}.st.need{background:var(--brand);color:var(--on-brand)}
+.advs h3{font:400 1.5rem/1.1 var(--f-display)}
+.advs h4{font:600 .62rem var(--f-body);letter-spacing:.18em;text-transform:uppercase;color:var(--brand);margin:0}
+.advs ul{display:grid;gap:6px;font-size:.86rem}
+.advs li{display:flex;gap:8px}.advs li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--brand);margin-top:8px;flex:none}
+.advs textarea{width:100%;min-height:92px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font:inherit;font-size:.86rem;background:var(--surface);resize:vertical}
+.advs .acts button{flex:1 1 auto}
+.toast{font-size:.8rem;background:var(--deep);color:var(--deep-ink);padding:8px 12px;border-radius:10px}
+.more{border:1px solid var(--line);background:transparent;border-radius:99px;padding:8px 16px;font:600 .74rem var(--f-body);color:var(--muted);justify-self:start}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<div class="wrap">
+  <aside class="guide">
+    <div class="brandrow"><span class="wm">Mi<b>X</b>Co</span><span class="wl">Wealth</span><span class="pill">Live demo</span></div>
+    <h1>Maria's next ten years, in <em>one app</em>.</h1>
+    <p class="lede">Maria is 34, a nursing technician earning R$&nbsp;3,500 a month, with R$&nbsp;9,000 of debt at 9% a month. Follow her from the first tap to net worth in the black, then switch to the advisor who follows 412 families without doing any of the paperwork.</p>
+    <div class="seg" role="tablist" aria-label="Choose a view"><button role="tab" id="v-client" aria-selected="true">Client app</button><button role="tab" id="v-advisor" aria-selected="false">Advisor console</button></div>
+    <ol class="steps" id="steps"></ol>
+    <div class="what" id="what"></div>
+    <div class="acts"><button class="btn" id="auto">Play the whole demo</button><button class="btn ghost" id="reset">Reset</button></div>
+    <p class="gnote">Fictional data. The projections come from the same Monte Carlo model as the case: 2,000 simulated lives, run in your browser. <a href="https://claude.ai/artifact/4VkqgCWqLiRi7C55pzx6F7" target="_blank" rel="noopener">Back to the case</a></p>
+  </aside>
+  <main class="stage" id="stage">
+    <div class="phone" id="phone" aria-live="polite"><div class="sb"><span>9:41</span><i></i><span>5G</span></div><div class="view" id="view"></div><div id="foot"></div></div>
+    <div class="win" id="win" hidden></div>
+  </main>
+</div>
+
+<script>
+(function(){
+/*ENGINE*/
+var TS=window.__TS||1;
+function $(id){return document.getElementById(id)}
+var nf=new Intl.NumberFormat('en-US',{maximumFractionDigits:0});
+function R(v,sg){var a=Math.abs(Math.round(v));var s=v<0?'−':(sg&&v>0?'+':'');return s+'R$ '+nf.format(a)}
+function P(o){var p={};for(var k in BASE)p[k]=BASE[k];for(var k in o)p[k]=o[k];return p}
+function W(ms){return new Promise(function(r){setTimeout(r,ms/TS)})}
+function cssv(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()}
+function dateOf(t){return new Date(2035,4+t,5).toLocaleDateString('en-US',{month:'short',year:'numeric'})}
+
+var PLANS=[
+ {id:'steady',name:'Steady',rec:1,res:'R$ 1,050',desc:'R$ 1,050 starter reserve, then 92% of what is left goes to the plan. The balance the case is built on.',o:{auto:.92,reserve:.3}},
+ {id:'sprint',name:'Sprint',res:'R$ 350',desc:'A thin R$ 350 reserve and 98% to the plan. Fastest exit, but a setback often means new debt.',o:{auto:.98,reserve:.1}},
+ {id:'safe',name:'Safety first',res:'R$ 2,100',desc:'A R$ 2,100 reserve and 85% to the plan. Slower, and it rarely needs new debt.',o:{auto:.85,reserve:.6}}];
+var DEBTS=[
+ {id:'alfa',name:'Banco Alfa',type:'Credit card',face:4200,rate:'10%',age:'Overdue 2 years, charged off',deal:1470,path:'fund'},
+ {id:'beta',name:'Banco Beta',type:'Overdraft',face:2100,rate:'8%',age:'Overdue 4 months',deal:1900,path:'swap'},
+ {id:'gama',name:'Lojas Gama',type:'Store card',face:1500,rate:'9%',age:'Overdue 7 months',deal:1350,path:'swap'},
+ {id:'delta',name:'Financeira Delta',type:'Personal loan',face:1200,rate:'7.25%',age:'Overdue 3 months',deal:1130,path:'swap'}];
+var SCRIPT={
+ alfa:{who:'Banco Alfa agent',msgs:[['me','Fund I bids R$ 280 for the charged-off balance of R$ 4,200.'],['them','Counter: R$ 520.'],['me','R$ 340. Collection recovers about R$ 300 on card debt this old, after fees.'],['them','Accepted.']],
+  title:'Sold to MiXCo Fund I',big:'You pay R$ 1,470',p:'35% of the face value, in 12 installments of R$ 122.50 with no interest. When you finish, about R$ 150 comes back to you as fund units.',why:'The bank takes R$ 340 now instead of about R$ 300 later, and Maria pays 65% less than she owed.'},
+ beta:{who:'Banco Beta agent',msgs:[['me','R$ 1,400 as a lump sum within 48 hours.'],['them','Counter: R$ 2,000.'],['me','R$ 1,900, paid tomorrow through the exit credit. Collection nets about R$ 1,100.'],['them','Accepted.']],
+  title:'Renegotiated',big:'You pay R$ 1,900',p:'10% off R$ 2,100, paid in full tomorrow through the exit credit.',why:'The bank gets 73% more than collection would bring, and gets it in a day.'},
+ gama:{who:'Lojas Gama agent',msgs:[['me','R$ 1,100 upfront.'],['them','Counter: R$ 1,450.'],['me','R$ 1,350. Store credit recovers poorly after 7 months overdue.'],['them','Accepted.']],
+  title:'Renegotiated',big:'You pay R$ 1,350',p:'10% off R$ 1,500, paid in full through the exit credit.',why:'Store credit older than six months recovers very little through collection.'},
+ delta:{who:'Financeira Delta agent',msgs:[['me','R$ 1,000 upfront.'],['them','Counter: R$ 1,200, no discount.'],['me','R$ 1,130 and the contract is closed today.'],['them','Accepted.']],
+  title:'Renegotiated',big:'You pay R$ 1,130',p:'6% off R$ 1,200, paid in full through the exit credit.',why:'A closed contract today beats three more months of collection costs.'}};
+var LADDER=[['Out of the red',0,'Net worth above zero.'],['A cushion',8925,'Three months of expenses set aside.'],['Assets that pay a bill',25000,'About R$ 25k invested.'],['A year of income',42000,'Twelve months of income invested.'],['Ownership',100000,'A down payment or a stake in a business.'],['Income that pays the rent',250000,'Returns cover the rent.']];
+var STEPS=[
+ {k:'Connect',s:'Consent',a:'Consent',w:'Maria authorizes MiXCo through Open Finance. In real life this is a standard consent screen from her bank. MiXCo reads balances, rates and history for 12 months, and she can revoke it at any time.'},
+ {k:'Map',s:'Map Agent',a:'Map Agent',w:'The Map Agent finds every debt and ranks them by cost. Today this is about two weeks of paperwork between the client and the advisor. Here it takes minutes.'},
+ {k:'Plan',s:'Planner Agent',a:'Planner Agent',w:'The Planner Agent runs the same 2,000-life Monte Carlo model as the case, live in your browser. The three plans trade speed against the risk of new debt. Pick one.'},
+ {k:'Negotiate',s:'Negotiator Agent',a:'Negotiator Agent',w:'The Negotiator Agent talks to each creditor\'s agent. Maria only approves. Banco Alfa sells its old debt to MiXCo Fund I, which is the innovation: her debt becomes fund units.'},
+ {k:'Automate',s:'Treasurer Agent',a:'Treasurer Agent',w:'The Treasurer Agent moves money by Pix Automático on payday: reserve first, then debt, then investments. Maria authorizes it once.'},
+ {k:'Live',s:'Sentinel and Clerk',a:'Sentinel Agent and Clerk Agent',w:'Drag the time machine or press play. The path is one of the 2,000 simulated lives, the one closest to the median. Every setback and every agent action comes from the model.'}];
+var ADV_W='Carla follows 412 families. The agents did the work overnight, so she sees only the three people who need a person. Click a family to see what the agents prepared. Maria, from the client app, is on this list.';
+
+var S={view:'client',step:0,plan:'steady',t:0,tab:'home',pi:null,L:null,D:null,run:0,playing:null,mandate:false,agF:'all',advF:'all',advSel:'joao',advN:10,mapDone:false,planReady:false,dealReady:false,negoDone:false,toast:''};
+var PR={},plansP=null,AT=0,fam=null;
+function plans(){if(!plansP)plansP=new Promise(function(res){setTimeout(function(){PLANS.forEach(function(p){PR[p.id]=sim(P(p.o),7)});res()},30)});return plansP}
+
+/* ---------- guide ---------- */
+function renderGuide(){
+  var el=$('steps');
+  if(S.view==='client'){
+    el.hidden=false;
+    el.innerHTML=STEPS.map(function(s,i){return '<li class="'+(i===S.step?'on':(i<S.step?'done':''))+'"><button data-step="'+i+'"><span class="n">'+(i<S.step?'✓':(i+1))+'</span><b>'+s.k+'</b><small>'+s.s+'</small></button></li>'}).join('');
+    $('what').innerHTML='<span class="lab">Step '+(S.step+1)+' of 6 · '+STEPS[S.step].a+'</span><p>'+STEPS[S.step].w+'</p>';
+  }else{
+    el.hidden=true;
+    $('what').innerHTML='<span class="lab">Advisor console · Carla</span><p>'+ADV_W+'</p>';
+  }
+  $('v-client').setAttribute('aria-selected',S.view==='client');
+  $('v-advisor').setAttribute('aria-selected',S.view==='advisor');
+  $('auto').textContent=AT&&S.autoOn?'Stop the demo':'Play the whole demo';
+}
+function setView(v){
+  S.view=v;$('phone').hidden=v!=='client';$('win').hidden=v!=='advisor';
+  if(v==='advisor')renderAdvisor();
+  renderGuide();
+}
+
+/* ---------- navigation ---------- */
+function go(i){
+  S.run++;S.step=i;stopPlay();
+  renderGuide();
+  $('foot').innerHTML='';$('view').classList.remove('has-tabs');
+  var run=S.run;
+  if(i===0)vConnect();
+  if(i===1){vMap();mapFlow(run)}
+  if(i===2){vPlan();planFlow(run)}
+  if(i===3){vNego();negoFlow(run)}
+  if(i===4)vAuto();
+  if(i===5)vLive();
+  $('view').scrollTop=0;
+}
+function stopAuto(){if(S.autoOn){AT++;S.autoOn=false;renderGuide()}}
+
+/* ---------- step 0 connect ---------- */
+function vConnect(){
+  $('view').innerHTML='<div class="kick">Welcome</div><h2>Hi Maria. Let\'s see where you <em>stand</em>.</h2>'+
+  '<p class="sub">Three minutes, no paperwork. Your employer, Hospital Aurora, offers MiXCo as a benefit, so starting costs you nothing.</p>'+
+  '<ul class="inst"><li><span class="ok">✓</span>Banco Alfa<small>card</small></li><li><span class="ok">✓</span>Banco Beta<small>account and overdraft</small></li><li><span class="ok">✓</span>Lojas Gama<small>store card</small></li><li><span class="ok">✓</span>Financeira Delta<small>personal loan</small></li><li><span class="ok">✓</span>Credit bureaus<small>history</small></li></ul>'+
+  '<div class="consent"><span><b>What MiXCo reads:</b> balances, rates and payment history.</span><span><b>For how long:</b> 12 months. You can revoke it any time.</span><span><b>Protected by:</b> Open Finance rules and the LGPD.</span></div>'+
+  '<div class="spacer"></div><button class="pbtn" id="b-connect">Authorize with Open Finance</button>';
+}
+function doConnect(){var b=$('b-connect');if(!b||b.disabled)return;b.disabled=true;b.textContent='Opening your bank…';var run=S.run;W(900).then(function(){if(S.run===run)go(1)})}
+
+/* ---------- step 1 map ---------- */
+function vMap(){
+  S.mapDone=false;
+  $('view').innerHTML='<div class="agent"><span class="ag">M</span><div><b>Map Agent</b><small>Reading your accounts</small></div><span class="pulse" id="mpulse"></span></div>'+
+  '<div class="bar"><span id="mapbar"></span></div><ul class="log" id="maplog"></ul><div id="mapres" hidden></div>';
+}
+async function mapFlow(run){
+  var lines=['Connecting to 5 institutions through Open Finance','Reading 14 accounts, cards and loans','Matching with credit bureau records','Found 4 debts. Ranking by monthly cost'];
+  for(var i=0;i<lines.length;i++){
+    await W(650);if(S.run!==run)return;
+    var li=document.createElement('li');li.textContent=lines[i];$('maplog').appendChild(li);
+    $('mapbar').style.width=((i+1)/lines.length*100)+'%';
+  }
+  await W(500);if(S.run!==run)return;
+  $('mpulse').classList.add('off');
+  var rows=DEBTS.slice().sort(function(a,b){return b.face*parseFloat(b.rate)-a.face*parseFloat(a.rate)}).map(function(d){return '<div class="drow"><b>'+d.name+'</b><em>'+R(d.face)+'</em><span>'+d.type+' · '+d.age+'</span><span class="r">'+d.rate+' a month</span></div>'}).join('');
+  $('mapres').innerHTML='<div class="nwbig"><span class="l">Your net worth today</span><b class="neg">'+R(-9000)+'</b></div>'+
+   '<div>'+rows+'</div>'+
+   '<div class="mathbox"><div><span>Left over each month</span><b>+ R$ 525</b></div><div><span>Interest each month, at 9%</span><b class="neg">− R$ 810</b></div><div><span>The debt grows by</span><b class="neg">R$ 285 a month</b></div></div>'+
+   '<p class="sub">Your leftover does not cover the interest. This is the trap the plan breaks.</p><button class="pbtn" id="b-plan">Build my plan</button>';
+  $('mapres').hidden=false;$('mapres').style.display='grid';$('mapres').style.gap='16px';
+  $('view').scrollTo({top:0});S.mapDone=true;
+}
+
+/* ---------- step 2 plan ---------- */
+function vPlan(){
+  S.planReady=false;
+  $('view').innerHTML='<div class="agent"><span class="ag">P</span><div><b>Planner Agent</b><small id="plsub">Simulating 2,000 versions of your next 10 years</small></div><span class="pulse" id="ppulse"></span></div>'+
+  '<div class="bar"><span id="plbar"></span></div><p class="sub" id="plcount">0 of 2,000 lives</p><div id="planres" hidden></div>';
+}
+async function planFlow(run){
+  var pp=plans();
+  for(var i=1;i<=10;i++){await W(160);if(S.run!==run)return;$('plbar').style.width=(i*10)+'%';$('plcount').textContent=nf.format(i*200)+' of 2,000 lives'}
+  await pp;if(S.run!==run)return;
+  $('ppulse').classList.add('off');$('plsub').textContent='Three plans, ready';$('plbar').parentNode.hidden=true;$('plcount').hidden=true;
+  renderPlans();$('planres').hidden=false;S.planReady=true;
+}
+function renderPlans(){
+  var cards=PLANS.map(function(p){var r=PR[p.id];return '<button class="plan" role="radio" aria-checked="'+(S.plan===p.id)+'" data-plan="'+p.id+'"><div class="ph"><b>'+p.name+'</b>'+(p.rec?'<span class="rec">Recommended</span>':'')+'</div><p>'+p.desc+'</p><dl><div><dt>Out of the red</dt><dd>Month '+r.medM+'</dd></div><div><dt>Out within 3 years</dt><dd>'+Math.round(r.e36M*100)+'%</dd></div><div><dt>Net worth at 10 years</dt><dd>'+R(r.qm[120][1],1)+'</dd></div><div><dt>Borrow again after a setback</dt><dd>'+Math.round(r.rb*100)+'%</dd></div></dl></button>'}).join('');
+  $('planres').innerHTML='<div class="plans" role="radiogroup" aria-label="Choose a plan">'+cards+'</div>'+
+   '<div class="kick" style="margin-top:4px">Net worth over 10 years, with this plan</div><canvas class="cv" id="fan" role="img" aria-label="Chart of net worth with and without the plan"></canvas>'+
+   '<div class="legend"><span><i style="background:var(--brand)"></i>With MiXCo</span><span><i style="background:var(--muted)"></i>No plan</span></div>'+
+   '<p class="sub" style="font-size:.76rem">Bands show the 10th to 90th percentile. The projection charges 3% a month on the whole R$ 5,850, even on the fund\'s interest-free part, so it is conservative.</p>'+
+   '<button class="pbtn" id="b-useplan">Use the '+PLANS.filter(function(p){return p.id===S.plan})[0].name+' plan</button>';
+  $('planres').style.display='grid';$('planres').style.gap='14px';
+  drawFan($('fan'),PR[S.plan]);
+}
+function usePlan(){
+  S.pi=pick(PR[S.plan]);var p=PLANS.filter(function(x){return x.id===S.plan})[0];
+  S.L=sim(P(p.o),7,S.pi).L;derive();S.t=0;go(3);
+}
+
+/* ---------- charts ---------- */
+function setup(cv){var dpr=Math.min(window.devicePixelRatio||1,2),W=cv.clientWidth,H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;var g=cv.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);return{g:g,W:W,H:H}}
+function nice(mn,mx){var raw=(mx-mn)/4,st=[5000,10000,20000,25000,50000],s=st[st.length-1];for(var i=0;i<st.length;i++){if(st[i]>=raw){s=st[i];break}}return s}
+function axes(c,mn,mx,L,Tp,pw,ph){
+  var g=c.g;function Y(v){return Tp+ph*(1-(v-mn)/(mx-mn))}
+  g.fillStyle=cssv('--brand-soft');g.fillRect(L,Tp,pw,Math.max(0,Y(0)-Tp));g.fillStyle=cssv('--debt-soft');g.fillRect(L,Y(0),pw,Tp+ph-Y(0));
+  g.font='10.5px "Hanken Grotesk",system-ui,sans-serif';g.textAlign='right';g.fillStyle=cssv('--muted');g.strokeStyle=cssv('--line');g.lineWidth=1;
+  var s=nice(mn,mx);for(var v=Math.ceil(mn/s)*s;v<=mx;v+=s){var y=Y(v);g.globalAlpha=.7;g.beginPath();g.moveTo(L,y);g.lineTo(L+pw,y);g.stroke();g.globalAlpha=1;g.fillText(v===0?'0':(v/1000)+'k',L-5,y+3.5)}
+  g.strokeStyle=cssv('--ink');g.lineWidth=1.6;g.beginPath();g.moveTo(L,Y(0));g.lineTo(L+pw,Y(0));g.stroke();
+  g.fillStyle=cssv('--muted');g.textAlign='left';g.fillText('today',L,c.H-5);g.textAlign='center';g.fillText('5 years',L+pw/2,c.H-5);g.textAlign='right';g.fillText('10 years',L+pw,c.H-5);
+  return Y;
+}
+function drawFan(cv,res){
+  if(!cv)return;var c=setup(cv),g=c.g,L=34,Tp=8,Bt=20,pw=c.W-L-8,ph=c.H-Tp-Bt,mn=0,mx=0;
+  for(var t=0;t<=T;t++){mn=Math.min(mn,res.qs[t][0],res.qm[t][0]);mx=Math.max(mx,res.qs[t][2],res.qm[t][2])}
+  mn*=1.05;mx*=1.05;var Y=axes(c,mn,mx,L,Tp,pw,ph);function X(t){return L+pw*t/T}
+  function band(q,col,al){g.beginPath();for(var t=0;t<=T;t++)g[t?'lineTo':'moveTo'](X(t),Y(q[t][2]));for(var t=T;t>=0;t--)g.lineTo(X(t),Y(q[t][0]));g.closePath();g.fillStyle=col;g.globalAlpha=al;g.fill();g.globalAlpha=1}
+  function med(q,col,w){g.beginPath();for(var t=0;t<=T;t++)g[t?'lineTo':'moveTo'](X(t),Y(q[t][1]));g.strokeStyle=col;g.lineWidth=w;g.stroke()}
+  band(res.qs,cssv('--muted'),.22);med(res.qs,cssv('--muted'),1.4);band(res.qm,cssv('--brand'),.2);med(res.qm,cssv('--brand'),2.4);
+}
+function drawLife(cv){
+  var D=S.D;if(!cv||!D)return;var c=setup(cv),g=c.g,L=34,Tp=8,Bt=20,pw=c.W-L-8,ph=c.H-Tp-Bt,mn=0,mx=0;
+  for(var t=0;t<=T;t++){mn=Math.min(mn,D.nw[t],D.nw0[t]);mx=Math.max(mx,D.nw[t])}
+  mn*=1.05;mx*=1.05;var Y=axes(c,mn,mx,L,Tp,pw,ph);function X(t){return L+pw*t/T}
+  function line(arr,from,to,col,w,al){g.beginPath();for(var t=from;t<=to;t++)g[t===from?'moveTo':'lineTo'](X(t),Y(arr[t]));g.strokeStyle=col;g.lineWidth=w;g.globalAlpha=al;g.stroke();g.globalAlpha=1}
+  line(D.nw0,0,T,cssv('--muted'),1.4,.8);
+  line(D.nw,0,T,cssv('--brand'),2,.28);line(D.nw,0,S.t,cssv('--brand'),2.6,1);
+  g.strokeStyle=cssv('--ink');g.lineWidth=1;g.globalAlpha=.35;g.beginPath();g.moveTo(X(S.t),Tp);g.lineTo(X(S.t),Tp+ph);g.stroke();g.globalAlpha=1;
+  g.fillStyle=D.nw[S.t]<0?cssv('--debt'):cssv('--brand');g.beginPath();g.arc(X(S.t),Y(D.nw[S.t]),4.5,0,7);g.fill();g.strokeStyle=cssv('--surface');g.lineWidth=2;g.stroke();
+}
+
+/* ---------- step 3 negotiate ---------- */
+function vNego(){
+  S.negoDone=false;S.dealReady=false;
+  $('view').innerHTML='<div class="agent"><span class="ag">N</span><div><b>Negotiator Agent</b><small id="nsub">Talking to the creditors\' agents</small></div><span class="pulse" id="npulse"></span></div>'+
+  '<div class="chips" id="nchips">'+DEBTS.map(function(d){return '<span class="chip" id="c-'+d.id+'">'+d.name+'</span>'}).join('')+'</div>'+
+  '<div class="chatbox" id="chat"></div><div id="dealbox" style="display:grid;gap:12px"></div>';
+}
+async function negoFlow(run){
+  var total=0;
+  for(var i=0;i<DEBTS.length;i++){
+    var d=DEBTS[i],sc=SCRIPT[d.id];S.dealReady=false;
+    $('chat').innerHTML='';$('dealbox').innerHTML='';
+    DEBTS.forEach(function(x,j){var c=$('c-'+x.id);c.className='chip'+(j<i?' done':(j===i?' cur':''))});
+    for(var m=0;m<sc.msgs.length;m++){
+      await W(850);if(S.run!==run)return;
+      var e=document.createElement('div');e.className='msg'+(sc.msgs[m][0]==='them'?' them':'');
+      e.innerHTML='<small>'+(sc.msgs[m][0]==='me'?'MiXCo agent':sc.who)+'</small>'+sc.msgs[m][1];$('chat').appendChild(e);
+    }
+    await W(600);if(S.run!==run)return;
+    var disc=Math.round((1-d.deal/d.face)*100);
+    $('dealbox').innerHTML='<div class="deal"><span class="t">'+sc.title+' · '+d.name+' · −'+disc+'%</span><b>'+sc.big+'</b><p>'+sc.p+'</p></div><div class="why">'+sc.why+'</div><button class="pbtn" id="b-appr">Approve deal '+(i+1)+' of 4</button>';
+    $('view').scrollTo({top:$('view').scrollHeight,behavior:'smooth'});
+    S.dealReady=true;
+    await new Promise(function(res){S.appr=res});if(S.run!==run)return;
+    total+=d.deal;S.dealReady=false;
+  }
+  DEBTS.forEach(function(x){$('c-'+x.id).className='chip done'});$('npulse').classList.add('off');$('nsub').textContent='All four deals approved';
+  $('chat').innerHTML='';
+  $('dealbox').innerHTML='<div class="nwbig"><span class="l">You owed '+R(9000)+'. You now owe</span><b class="pos">'+R(total)+'</b></div>'+
+   '<div class="mathbox"><div><span>Discount obtained</span><b>'+R(9000-total)+' · 35%</b></div><div><span>Net worth today</span><b>'+R(-total)+'</b></div><div><span>Fund units on completion</span><b>about R$ 150</b></div></div>'+
+   '<button class="pbtn" id="b-nextauto">Set up payday automation</button>';
+  S.negoDone=true;$('view').scrollTo({top:$('view').scrollHeight,behavior:'smooth'});
+}
+
+/* ---------- step 4 automate ---------- */
+function vAuto(){
+  var on=S.mandate;
+  $('view').innerHTML='<div class="agent"><span class="ag">T</span><div><b>Treasurer Agent</b><small>Payday automation</small></div><span class="pulse '+(on?'':'off')+'"></span></div>'+
+  '<h2>One authorization, then <em>nothing to remember</em>.</h2>'+
+  '<div class="deepcard"><small>Exit credit, replacing four debts</small><b>R$\u00a05,850</b><small>at 3% a month, down from 9% on average</small></div>'+
+  '<p class="sub">On the 5th, when your salary lands, the Treasurer Agent moves your leftover in this order.</p>'+
+  '<ol class="flow5"><li><span class="n">1</span><span>Starter reserve, until it reaches <b>'+PLANS.filter(function(p){return p.id===S.plan})[0].res+'</b></span><span></span></li><li><span class="n">2</span><span>The exit credit, until it is paid off</span><span></span></li><li><span class="n">3</span><span>Your investments, from then on</span><span></span></li></ol>'+
+  '<div class="mathbox"><div><span>Example payday leftover</span><b>R$ 525</b></div><div><span>Moved by Pix Automático</span><b>R$ 483</b></div><div><span>Stays in your account</span><b>R$ 42</b></div></div>'+
+  '<div class="spacer"></div>'+
+  (on?'<button class="pbtn" id="b-start">Start my plan</button>':'<button class="pbtn" id="b-mandate">Authorize Pix Automático</button><p class="sub" style="font-size:.74rem;text-align:center">Up to R$ 600 a month. You can pause or cancel at any time.</p>');
+}
+
+/* ---------- derived life ---------- */
+function derive(){
+  var L=S.L,D={nw:[],nw0:[],avoid:[],fee:[],ev:[],ex:null,cl:null,lad:[]};
+  var av=0,fe=0,dipPrev=false,resDone=false,y0=3500,thr=LADDER.map(function(x){return x[1]}),got={};
+  function E(t,ag,txt,maj,k){D.ev.push({t:t,a:ag,x:txt,m:!!maj,k:k||'',o:D.ev.length})}
+  E(0,'M','Found 4 debts worth R$ 9,000 and ranked them by cost.',0,'Map');
+  E(0,'N','Four deals approved. R$ 3,150 less to pay.',0,'Negotiator');
+  E(0,'P','Plan chosen: '+PLANS.filter(function(p){return p.id===S.plan})[0].name+'.',0,'Planner');
+  E(0,'T','Pix Automático authorized for payday.',0,'Treasurer');
+  for(var t=0;t<=T;t++){
+    D.nw[t]=L.Am[t]-L.Dm[t];D.nw0[t]=L.As[t]-L.Ds[t];
+    if(t>0){av+=L.iS[t]-L.iM[t];fe+=L.fee[t]}
+    D.avoid[t]=av;D.fee[t]=fe;
+    if(t===0)continue;
+    var moved=L.res[t]+L.pay[t]+L.inv[t];
+    if(D.ex===null&&D.nw[t]>=0){D.ex=t}
+    if(D.cl===null&&L.Dm[t]<0.5){D.cl=t}
+    var dip=L.y[t]<y0*0.9;
+    if(L.shock[t]>0){
+      E(t,'S','Unexpected expense of '+R(L.shock[t])+'. '+(L.draw[t]>0?'Used '+R(L.draw[t])+' from your reserve. ':'')+(L.newd[t]>0?'Added '+R(L.newd[t])+' to the plan. ':'Pix adjusted to '+R(moved)+' this month. ')+'The plan stays on track.',1,'Sentinel');
+    }else if(dip&&!dipPrev){
+      E(t,'S','Income dipped '+Math.round((1-L.y[t]/y0)*100)+'% below normal. Pix lowered to '+R(moved)+' this month.',0,'Sentinel');
+    }
+    dipPrev=dip;
+    if(!resDone&&L.Am[t]>=1050){resDone=true;E(t,'T','Starter reserve complete.',1,'Treasurer')}
+    if(D.cl===t){E(t,'T','Exit credit paid off. About R$ 150 in Fund I units released to you.',1,'Treasurer');E(t,'C','Plan completion report filed to your advisor, Carla.',0,'Clerk')}
+    if(D.ex===t)E(t,'P','You are out of the red. A new plan for the next step is ready.',1,'Planner');
+    for(var s=1;s<thr.length;s++){if(!got[s]&&D.nw[t]>=thr[s]){got[s]=1;E(t,'P','Ladder step '+(s+1)+' reached: '+LADDER[s][0]+'.',1,'Planner')}}
+    if(t%3===0)E(t,'C','Quarterly report filed to your advisor, Carla.',0,'Clerk');
+    E(t,'T',(L.pay[t]>0?'Moved '+R(moved)+' by Pix: '+(L.res[t]>0?R(L.res[t])+' to reserve, ':'')+R(L.pay[t])+' to the exit credit'+(L.inv[t]>0?', '+R(L.inv[t])+' invested':'')+'.':(moved>0?'Moved '+R(moved)+' by Pix'+(L.res[t]>0?': '+R(L.res[t])+' to reserve and '+R(L.inv[t])+' invested':', all invested')+'.':'No leftover this month. Nothing moved.')),0,'Treasurer');
+  }
+  D.lad=thr.map(function(th){for(var t=0;t<=T;t++)if(D.nw[t]>=th)return t;return null});
+  D.ev.sort(function(a,b){return b.t-a.t||b.o-a.o});
+  S.D=D;
+}
+
+/* ---------- step 5 live ---------- */
+var AGN={M:'Map Agent',N:'Negotiator Agent',P:'Planner Agent',T:'Treasurer Agent',S:'Sentinel Agent',C:'Clerk Agent'};
+function ico(k){var p={home:'<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/>',debt:'<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/>',ag:'<circle cx="12" cy="8" r="3.5"/><path d="M5 20c1-4 4-5 7-5s6 1 7 5"/>',ladder:'<path d="M7 3v18M17 3v18M7 7h10M7 12h10M7 17h10"/>'};return '<svg viewBox="0 0 24 24">'+p[k]+'</svg>'}
+function vLive(){
+  if(!PR[S.plan]){plans().then(vLive);return}
+  if(!S.L){var p=PLANS.filter(function(x){return x.id===S.plan})[0];S.pi=pick(PR[S.plan]);S.L=sim(P(p.o),7,S.pi).L;derive()}
+  $('view').classList.add('has-tabs');
+  $('foot').innerHTML='<div class="tm"><div class="tm-top"><button class="play" id="play" aria-label="Play or pause"></button><b id="tmlab"></b><span id="tmdate"></span></div><input type="range" id="tmr" min="0" max="120" step="1" value="'+S.t+'" aria-label="Month"><div class="jumps" id="jumps"></div></div>'+
+   '<div class="tabbar" role="tablist">'+[['home','Home'],['debt','Debts'],['ag','Agents'],['ladder','Wealth']].map(function(x){return '<button role="tab" data-tab="'+x[0]+'" aria-selected="'+(S.tab===x[0])+'">'+ico(x[0])+x[1]+'</button>'}).join('')+'</div>';
+  var D=S.D,j=[['Start',0]];if(D.ex)j.push(['Out of the red · m'+D.ex,D.ex]);if(D.cl)j.push(['Debt-free · m'+D.cl,D.cl]);j.push(['5 years',60],['10 years',120]);
+  $('jumps').innerHTML=j.map(function(x){return '<button data-jump="'+x[1]+'">'+x[0]+'</button>'}).join('');
+  setT(S.t);
+}
+function playIcon(){$('play').innerHTML=S.playing?'<svg viewBox="0 0 14 14"><rect x="2" y="1" width="3.5" height="12"/><rect x="8.5" y="1" width="3.5" height="12"/></svg>':'<svg viewBox="0 0 14 14"><path d="M3 1l10 6-10 6z"/></svg>'}
+function setT(t){
+  S.t=Math.max(0,Math.min(T,t));
+  if($('tmr')){$('tmr').value=S.t;$('tmlab').textContent=(S.t===0?'Day one':'Month '+S.t+(S.t>=12?' · year '+(S.t/12).toFixed(1).replace('.0',''):''));$('tmdate').textContent=dateOf(S.t);playIcon()}
+  renderTab();
+}
+function renderTab(){
+  var D=S.D,L=S.L,t=S.t,h='';
+  if(!D)return;
+  var nw=D.nw[t],Dm=L.Dm[t],Am=L.Am[t],res=Math.min(Am,1050),inv=Math.max(0,Am-1050);
+  if(S.tab==='home'){
+    var prog,progTxt;
+    if(nw<0){prog=(nw+5850)/5850;progTxt='About '+Math.max(1,(D.ex||T)-t)+' months until you are out of the red'}
+    else{var nx=0;for(var i=0;i<LADDER.length;i++){if(nw>=LADDER[i][1])nx=i+1}
+      if(nx>=LADDER.length){prog=1;progTxt='Top of the ladder'}else{var lo=LADDER[nx-1][1];prog=(nw-lo)/(LADDER[nx][1]-lo);progTxt='Next step: '+LADDER[nx][0]+' at '+R(LADDER[nx][1])}}
+    var lastMaj=null,lastAny=null;for(var k=0;k<D.ev.length;k++){var e=D.ev[k];if(e.t<=t){if(!lastAny)lastAny=e;if(e.m&&!lastMaj&&t-e.t<=3)lastMaj=e}}
+    var le=lastMaj||lastAny;
+    h+='<div class="hi"><b>'+(t===0?'Welcome, Maria':'Good morning, Maria')+'</b><span class="mo">Month '+t+'</span></div>'+
+     '<div class="nwbig"><span class="l">Net worth</span><b class="'+(nw<0?'neg':'pos')+'">'+R(nw,nw>0)+'</b></div>'+
+     '<div><div class="bar"><span style="width:'+Math.max(2,Math.min(100,prog*100))+'%"></span></div><p class="sub" style="font-size:.78rem;margin-top:6px">'+progTxt+'</p></div>'+
+     '<div class="stats3"><div><small>Debt left</small><b>'+R(Dm)+'</b></div><div><small>Reserve</small><b>'+R(res)+'</b></div><div><small>Invested</small><b>'+R(inv)+'</b></div></div>'+
+     '<canvas class="cv" id="lc" role="img" aria-label="Maria\'s net worth over time"></canvas><div class="legend"><span><i style="background:var(--brand)"></i>With MiXCo</span><span><i style="background:var(--muted)"></i>No plan, same life</span></div>'+
+     '<div class="stats3"><div><small>Interest avoided</small><b>'+R(D.avoid[t])+'</b></div><div><small>Fee to MiXCo</small><b>'+R(D.fee[t])+'</b></div><div><small>No plan</small><b class="'+(D.nw0[t]<0?'neg':'pos')+'">'+R(D.nw0[t])+'</b></div></div>'+
+     (le?'<div class="latest'+(le.m?' major':'')+'"><span class="ag'+(le.a==='S'?' s':'')+'">'+le.a+'</span><div><p>'+le.x+'</p><small>'+AGN[le.a]+' · '+(le.t===0?'Day one':'month '+le.t)+'</small></div></div>':'');
+  }
+  if(S.tab==='debt'){
+    var paid=1-Dm/5850;
+    h+='<div class="kick">Exit credit</div><div class="card"><div class="big">'+R(Dm)+'</div><div class="bar"><span style="width:'+Math.max(0,Math.min(100,paid*100))+'%"></span></div><p class="sub" style="font-size:.78rem">'+(Dm<0.5?'Paid off in month '+D.cl+'.':'Started at R$ 5,850 · 3% a month · '+Math.round(Math.max(0,paid)*100)+'% paid')+'</p></div>'+
+     '<div class="kick">Your four deals</div><div>'+DEBTS.map(function(d){var done=D.cl!==null&&t>=D.cl;return '<div class="drow"><b>'+d.name+'</b><em>'+R(d.deal)+'</em><span>'+(d.path==='fund'?'Sold to Fund I · 12 × R$ 122.50':'Renegotiated')+' · was '+R(d.face)+'</span><span class="r">'+(done?'Paid':'In plan')+'</span></div>'}).join('')+'</div>'+
+     '<div class="card"><h3>Fund units</h3><div class="big">'+(D.cl!==null&&t>=D.cl?'R$ 150':'R$ 0')+'</div><p class="sub" style="font-size:.78rem">'+(D.cl!==null&&t>=D.cl?'Released when the plan completed. This is Maria\'s first asset. It is not counted in the net worth above.':'About R$ 150 will be released when the exit credit is paid off.')+'</p></div>';
+  }
+  if(S.tab==='ag'){
+    var ags=['M','N','P','T','S','C'];
+    h+='<div class="kick">Your six agents</div><div class="agents6">'+ags.map(function(a){var le2=null;for(var k=0;k<D.ev.length;k++){if(D.ev[k].a===a&&D.ev[k].t<=t){le2=D.ev[k];break}}return '<div><span class="agent"><span class="ag'+(a==='S'?' s':'')+'">'+a+'</span><b>'+AGN[a].replace(' Agent','')+'</b></span><small>'+(le2?(le2.t===0?'Day one':'Month '+le2.t)+': '+le2.x.slice(0,64)+(le2.x.length>64?'…':''):'Waiting')+'</small></div>'}).join('')+'</div>'+
+     '<div class="chips">'+[['all','All'],['Treasurer','Treasurer'],['Sentinel','Sentinel'],['Clerk','Clerk'],['major','Milestones']].map(function(f){return '<button class="chip'+(S.agF===f[0]?' cur':'')+'" data-agf="'+f[0]+'" style="border:0">'+f[1]+'</button>'}).join('')+'</div>';
+    var list=D.ev.filter(function(e){return e.t<=t&&(S.agF==='all'||(S.agF==='major'?e.m:e.k===S.agF))}).slice(0,14);
+    h+='<ul class="feed">'+(list.length?list.map(function(e){return '<li class="'+(e.m?'major':'')+'"><span class="ag'+(e.a==='S'?' s':'')+'">'+e.a+'</span><div><p>'+e.x+'</p><small>'+AGN[e.a]+' · '+(e.t===0?'day one':'month '+e.t+', '+dateOf(e.t))+'</small></div></li>'}).join(''):'<li><span></span><div><p>Nothing yet. Move the time machine forward.</p></div></li>')+'</ul>';
+  }
+  if(S.tab==='ladder'){
+    var reached=0;for(var i2=0;i2<LADDER.length;i2++)if(nw>=LADDER[i2][1])reached=i2+1;
+    h+='<div class="kick">The wealth ladder</div><h2>'+(reached?'Step '+reached+' of 6: <em>'+LADDER[reached-1][0]+'</em>':'Still <em>climbing out</em>')+'</h2>'+
+     '<ul class="lad">'+LADDER.map(function(x,i){var got=nw>=x[1],cur=i===reached,pr=cur?Math.max(0,Math.min(1,(nw-(i?LADDER[i-1][1]:-5850))/(x[1]-(i?LADDER[i-1][1]:-5850)))):0;
+       return '<li class="'+(got?'got':'')+'"><span class="n">'+(got?'✓':(i+1))+'</span><div><b>'+x[0]+'</b><small>'+x[2]+' ('+R(x[1])+')</small>'+(cur?'<div class="mini"><i style="width:'+Math.round(pr*100)+'%"></i></div>':'')+'</div><em>'+(D.lad[i]!==null&&t>=D.lad[i]?'Month '+D.lad[i]:(D.lad[i]!==null?'m'+D.lad[i]:'after yr 10'))+'</em></li>'}).join('')+'</ul>'+
+     '<div class="cele"><b>Net worth '+R(nw,nw>0)+'</b><small>Without a plan, the same life would be at '+R(D.nw0[t])+'.</small></div>';
+  }
+  $('view').innerHTML=h;
+  if(S.tab==='home')drawLife($('lc'));
+}
+function play(){
+  if(S.playing){stopPlay();setT(S.t);return}
+  if(S.t>=T)S.t=0;
+  S.playing=setInterval(function(){if(S.t>=T){stopPlay();setT(S.t);return}setT(S.t+1)},Math.round(120/TS));setT(S.t);
+}
+function stopPlay(){if(S.playing){clearInterval(S.playing);S.playing=null}}
+
+/* ---------- advisor ---------- */
+function buildFam(){
+  var f=rng32(42),FN=['Lucas','Marta','Rafael','Camila','Diego','Beatriz','Paulo','Juliana','Thiago','Fernanda','Bruno','Aline','Gustavo','Larissa','Rodrigo','Patricia','Felipe','Daniela','Marcos','Renata','Andre','Carolina','Vinicius','Priscila','Leandro','Tatiana','Caio','Vanessa','Igor','Simone'];
+  var LI='ABCDEFGHJLMNPRSTV',stageNW=[[-6000,-300],[0,8800],[9000,24500],[25000,41500],[42000,99000],[100000,240000]],wt=[.45,.22,.15,.1,.06,.02];
+  var risk=['Income down 14% for two months. Pix lowered to R$ 310.','Missed the Pix on the 5th: low balance. Retrying Friday.','A creditor reopened a settled deal. Negotiator is disputing it.','Unexpected expense of R$ 1,100. Plan rebalanced.','New debt found at another bank through Open Finance.','Salary arrived 9 days late. Pix moved to the 14th.'];
+  var ok=['Pix of R$ 483 moved on the 5th.','Quarterly report filed.','Plan on track. Nothing to do.','Reserve complete. Investing from now on.','Ladder step reached this month.','Exit credit 60% paid.'];
+  function stage(){var r=f(),a=0;for(var i=0;i<wt.length;i++){a+=wt[i];if(r<a)return i}return 0}
+  function nm(){return FN[Math.floor(f()*FN.length)]+' '+LI[Math.floor(f()*LI.length)]+'.'}
+  var out=[{id:'joao',n:'João',age:41,st:'need',stage:0,nw:-3900,note:'Lost his job. Plan paused.'},{id:'ana',n:'Ana',age:29,st:'need',stage:1,nw:240,note:'Out of the red yesterday.'},{id:'souza',n:'Souza family',age:47,st:'need',stage:0,nw:-6200,note:'Creditor rejected 3 offers.'}];
+  for(var i=0;i<38;i++){var s=stage(),r=stageNW[s];out.push({id:'r'+i,n:nm(),age:24+Math.floor(f()*34),st:'risk',stage:s,nw:Math.round((r[0]+f()*(r[1]-r[0]))/50)*50,note:risk[Math.floor(f()*risk.length)]})}
+  for(var j=0;j<370;j++){var s2=stage(),r2=stageNW[s2];out.push({id:'o'+j,n:nm(),age:24+Math.floor(f()*34),st:'ok',stage:s2,nw:Math.round((r2[0]+f()*(r2[1]-r2[0]))/50)*50,note:ok[Math.floor(f()*ok.length)]})}
+  out.splice(41,0,{id:'maria',n:'Maria',age:34,st:'ok',stage:0,nw:0,note:'',live:1});
+  return out;
+}
+function mariaRow(m){
+  if(!S.D)return;var nw=S.D.nw[S.t];m.nw=nw;var st=0;for(var i=0;i<LADDER.length;i++)if(nw>=LADDER[i][1])st=i+1;m.stage=st;
+  var le=null;for(var k=0;k<S.D.ev.length;k++)if(S.D.ev[k].t<=S.t){le=S.D.ev[k];break}
+  m.note=le?le.x:'Plan not started.';
+}
+var BR={
+ joao:{h:['Lost his job on Friday. The Sentinel saw payroll deposits stop through Open Finance.'],did:['Paused the automatic Pix. His R$ 1,050 reserve is untouched.','Planner built two options: pause for 60 days, or lower the Pix to R$ 180 and extend by 6 months.','Negotiator asked the exit-credit bank for a 60-day grace period. It needs your approval.'],say:['Start with how he is, not with the plan.','He asked to talk and is anxious about the reserve.','Offer the pause. Explain that no interest runs during the grace period.'],msg:'Hi João, it\'s Carla. I saw the news and I\'m sorry. Your reserve is untouched and your payments are paused for now. Can I call you at 10 to go through two options?',btn:['Schedule call at 10','Send message','Approve grace period']},
+ ana:{h:['Got out of the red yesterday, in month 26.'],did:['Clerk filed the completion report.','Fund I released R$ 64 in units, her first asset.','Planner prepared the next step: a three-month cushion with R$ 310 a month.'],say:['Celebrate first. She has been in debt for six years.','Show the next step and ask what she wants the money for.','If she mentions a home, flag step 5 on the ladder.'],msg:'Ana, congratulations! You are officially out of the red. Do you have 15 minutes this week to plan what comes next?',btn:['Send message','Approve next plan']},
+ souza:{h:['A creditor rejected three offers in a row.'],did:['Negotiator offered R$ 2,900, R$ 3,100 and R$ 3,350. The creditor wants R$ 4,100.','Expected recovery by collection is about R$ 1,900, so the creditor is likely bluffing.','Prepared the filing for the mediation hearing under the over-indebtedness law.'],say:['Explain that mediation is free and takes about 45 days.','Raising the offer to R$ 3,600 costs them R$ 250 more a month.','Ask which option they can live with.'],msg:'Hello Souza family, the creditor did not accept three offers. I\'d like to walk you through two ways forward. Are you free tomorrow morning?',btn:['Approve mediation','Raise the offer','Send message']}
+};
+function briefFor(r){
+  if(BR[r.id])return BR[r.id];
+  if(r.live)return{h:['Maria is following the client app in this demo. Her live status is below.'],did:[r.note],say:['Nothing needed. She is on plan.'],msg:'Hi Maria, great progress this month. Anything you want to talk through?',btn:['Send message']};
+  if(r.st==='risk')return{h:[r.note],did:['Sentinel adjusted this month\'s Pix.','Planner recalculated the plan. The exit date moved by about 2 months.'],say:['No call needed unless this lasts two more months.'],msg:'Hi '+r.n.split(' ')[0]+', a quick check-in. Your plan was adjusted this month and everything is on track.',btn:['Send message','Keep watching']};
+  return{h:[r.note],did:['Treasurer moved the Pix on payday.','Clerk filed this quarter\'s report.'],say:['Nothing needed this month.'],msg:'Hi '+r.n.split(' ')[0]+', nice work this month.',btn:['Send message']};
+}
+function renderAdvisor(){
+  if(!fam)fam=buildFam();
+  var maria=fam.filter(function(x){return x.live})[0];mariaRow(maria);
+  var cnt={all:fam.length,ok:0,risk:0,need:0};fam.forEach(function(x){cnt[x.st]++});
+  var rows=fam.filter(function(x){return S.advF==='all'||x.st===S.advF});
+  var order={need:0,risk:1,ok:2};rows=rows.slice().sort(function(a,b){return order[a.st]-order[b.st]});
+  var show=rows.slice(0,S.advN);
+  var sel=fam.filter(function(x){return x.id===S.advSel})[0]||fam[0];
+  var b=briefFor(sel);
+  var stl=['In debt','Step 1','Step 2','Step 3','Step 4','Step 5','Step 6'];
+  var lab={need:'Needs you',risk:'At risk',ok:'On track'};
+  $('win').innerHTML='<div class="wbar"><span class="dots"><i></i><i></i><i></i></span><span>Advisor console · Tuesday, 8:02 am</span><span><b>Carla</b> · 412 families</span></div>'+
+   '<div class="adv"><section class="advm"><div class="kpis"><div><b>38</b><small>deals negotiated, 31 approved</small></div><div><b>214</b><small>Pix payments made on payday</small></div><div><b>9</b><small>plans redone after a setback</small></div><div><b>412</b><small>compliance reports filed</small></div></div>'+
+   '<div class="pills" role="group" aria-label="Filter families">'+[['all','All'],['ok','On track'],['risk','At risk'],['need','Needs you']].map(function(f){return '<button data-advf="'+f[0]+'" aria-pressed="'+(S.advF===f[0])+'">'+f[1]+' <b>'+cnt[f[0]]+'</b></button>'}).join('')+'</div>'+
+   '<div class="fam">'+show.map(function(x){return '<button data-fam="'+x.id+'" aria-current="'+(x.id===sel.id)+'"><span><b>'+x.n+', '+x.age+'</b><small>'+(x.note||'')+'</small></span><span class="nw '+(x.nw<0?'neg':'pos')+'">'+R(x.nw)+'<small>'+stl[x.stage]+'</small></span><span class="st '+x.st+'">'+lab[x.st]+'</span></button>'}).join('')+'</div>'+
+   (rows.length>show.length?'<button class="more" id="more">Show '+Math.min(10,rows.length-show.length)+' more of '+(rows.length-show.length)+'</button>':'')+'</section>'+
+   '<aside class="advs"><div><span class="st '+sel.st+'">'+lab[sel.st]+'</span></div><h3>'+sel.n+', '+sel.age+'</h3>'+
+   '<h4>What happened</h4><ul>'+b.h.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'+
+   '<h4>What the agents already did</h4><ul>'+b.did.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'+
+   '<h4>Suggested conversation</h4><ul>'+b.say.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'+
+   '<h4>Draft message, written by the agent</h4><textarea id="draft" aria-label="Draft message">'+b.msg+'</textarea>'+
+   '<div class="acts">'+b.btn.map(function(x,i){return '<button class="btn'+(i?' ghost':'')+'" data-act="'+x+'">'+x+'</button>'}).join('')+'</div>'+
+   (S.toast?'<div class="toast">'+S.toast+'</div>':'')+'</aside></div>';
+}
+
+/* ---------- events ---------- */
+document.addEventListener('click',function(e){
+  var t=e.target.closest('button,a');if(!t||t.tagName==='A')return;
+  var id=t.id,d=t.dataset;
+  if(id==='auto'){if(S.autoOn){stopAuto()}else autoplay();return}
+  if(id==='reset'){stopAuto();reset();return}
+  if(id==='v-client'||id==='v-advisor'){stopAuto();setView(id==='v-client'?'client':'advisor');return}
+  if(d.step!==undefined){stopAuto();go(+d.step);return}
+  if(id==='b-connect'){stopAuto();doConnect();return}
+  if(id==='b-plan'){stopAuto();go(2);return}
+  if(d.plan){stopAuto();S.plan=d.plan;renderPlans();return}
+  if(id==='b-useplan'){stopAuto();usePlan();return}
+  if(id==='b-appr'){stopAuto();if(S.appr)S.appr();return}
+  if(id==='b-nextauto'){stopAuto();go(4);return}
+  if(id==='b-mandate'){stopAuto();S.mandate=true;vAuto();return}
+  if(id==='b-start'){stopAuto();S.tab='home';go(5);return}
+  if(id==='play'){stopAuto();play();return}
+  if(d.tab){stopAuto();S.tab=d.tab;var tb=document.querySelectorAll('.tabbar button');for(var i=0;i<tb.length;i++)tb[i].setAttribute('aria-selected',tb[i].dataset.tab===S.tab);renderTab();$('view').scrollTop=0;return}
+  if(d.jump!==undefined){stopAuto();stopPlay();setT(+d.jump);return}
+  if(d.agf){S.agF=d.agf;renderTab();return}
+  if(d.advf){S.advF=d.advf;S.advN=10;renderAdvisor();return}
+  if(d.fam){stopAuto();S.advSel=d.fam;S.toast='';renderAdvisor();return}
+  if(id==='more'){S.advN+=10;renderAdvisor();return}
+  if(d.act){S.toast='Demo only: "'+d.act+'" recorded for '+(fam.filter(function(x){return x.id===S.advSel})[0].n)+'. Nothing was sent.';renderAdvisor();return}
+});
+document.addEventListener('input',function(e){if(e.target.id==='tmr'){stopAuto();stopPlay();setT(+e.target.value)}});
+window.addEventListener('resize',function(){if(S.view==='client'){if(S.step===2&&$('fan'))drawFan($('fan'),PR[S.plan]);if(S.step===5&&$('lc'))drawLife($('lc'))}});
+
+/* ---------- autoplay ---------- */
+async function autoplay(){
+  var my=++AT;S.autoOn=true;renderGuide();
+  function sl(ms){return new Promise(function(res,rej){setTimeout(function(){AT===my?res():rej('stop')},ms/TS)})}
+  async function until(fn){while(!fn()){await sl(100)}}
+  try{
+    reset(true);setView('client');await sl(1500);
+    doConnect();await until(function(){return S.step===1&&S.mapDone});await sl(2000);
+    go(2);await until(function(){return S.planReady});await sl(2200);
+    S.plan='sprint';renderPlans();await sl(1400);S.plan='steady';renderPlans();await sl(1600);
+    usePlan();
+    for(var i=0;i<4;i++){await until(function(){return S.dealReady});await sl(1200);if(S.appr)S.appr();await sl(300)}
+    await until(function(){return S.negoDone});await sl(2200);go(4);await sl(2400);
+    S.mandate=true;vAuto();await sl(1400);S.tab='home';go(5);await sl(1500);
+    for(var m=1;m<=120;m++){setT(m);await sl(m===S.D.ex||m===S.D.cl?1500:70)}
+    await sl(1500);
+    S.tab='ag';setT(S.t);await sl(2600);S.tab='ladder';setT(S.t);await sl(2600);
+    setView('advisor');await sl(3000);S.advSel='ana';S.toast='';renderAdvisor();await sl(2500);S.advSel='joao';renderAdvisor();await sl(2500);
+  }catch(x){return}
+  S.autoOn=false;renderGuide();
+}
+function reset(keep){
+  S.run++;stopPlay();S.step=0;S.t=0;S.mandate=false;S.tab='home';S.plan='steady';S.L=null;S.D=null;S.pi=null;S.agF='all';S.advF='all';S.advSel='joao';S.advN=10;S.toast='';
+  if(!keep)setView('client');
+  go(0);
+}
+
+plans();
+setView('client');go(0);
+window.__app={go:go,S:S,setT:setT,autoplay:autoplay};
+})();
+</script>
