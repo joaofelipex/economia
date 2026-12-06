@@ -4,10 +4,9 @@ Prazo: domingo, 6 de dezembro, 16h (horário de Brasília). Depois de enviar, n�
 
 ## 1. Link do trabalho (em inglês)
 
-URL pública do Cloudflare Pages (preencher). Reserva: https://claude.ai/artifact/4VkqgCWqLiRi7C55pzx6F7
+https://mixco-wealth-2035.pages.dev (reserva: https://claude.ai/artifact/4VkqgCWqLiRi7C55pzx6F7)
 
 Antes de colar no formulário:
-- Na página do artifact, abra **Share** e libere para "qualquer pessoa com o link".
 - Abra o link numa janela anônima para confirmar que abre sem login.
 - A versão em português continua em `mixco/pt.html`, só como referência.
 
@@ -23,7 +22,7 @@ Se usou mais alguma ferramenta (por exemplo, ChatGPT, Gemini, Perplexity ou Midj
 
 ## 3. Vídeo (até 3 minutos)
 
-Pode ser em português. Grave a tela no computador, com o app aberto (https://claude.ai/artifact/9m4z1BekXjS3WT1N9BYSBt) e o case numa segunda aba. Os dois links precisam estar liberados no Share.
+Pode ser em português. Grave a tela no computador, com o app aberto (https://mixco-wealth-2035.pages.dev/app/) e o case numa segunda aba. Os dois links precisam estar liberados no Share.
 
 Dica: no app, o botão **Play the whole demo** roda tudo sozinho (cerca de 1 minuto e meio). Clique nele quando chegar na parte 3 e narre por cima.
 
