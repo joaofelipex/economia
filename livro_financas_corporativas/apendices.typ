@@ -24,6 +24,10 @@
   [$r_E$, $r_D$, $r_f$], [Custos do capital próprio e da dívida, e taxa livre de risco],
   [$beta_L$, $beta_U$], [Betas alavancado (do capital próprio) e desalavancado (dos ativos)],
   [$"WACC"$], [Custo médio ponderado de capital, $E/(E+D) r_E + D/(E+D) r_D (1 - t)$],
+  [$"LPA"$], [Lucro por ação],
+  [$"CDG"$, $T$], [Capital de giro e saldo de tesouraria (modelo Fleuriet)],
+  [$"PD"$, $"LGD"$, $"EAD"$], [Probabilidade de inadimplência, perda dada a inadimplência e exposição na inadimplência],
+  [$S$], [Valor presente das sinergias de uma aquisição],
   [$D$, $E$], [Dívida (líquida, quando indicado) e patrimônio líquido],
 )
 
@@ -31,28 +35,36 @@
 
 / Alavancagem financeira: Uso de dívida para financiar ativos; amplia o retorno e o risco do acionista.
 / Alavancagem operacional: Efeito dos custos fixos: a variação percentual do EBIT é maior que a das vendas.
+/ Aquisição alavancada (LBO): Compra de empresa financiada em grande parte por dívida garantida pelos ativos e fluxos da própria empresa adquirida.
 / Balanço patrimonial: Demonstração da posição financeira em uma data: ativo igual a passivo mais patrimônio líquido.
 / Benefícios privados do controle: Vantagens que o controlador obtém e que não são repartidas com os demais acionistas.
 / Canibalização: Perda de vendas de produtos existentes causada por um novo produto ou projeto da própria empresa.
 / Capital circulante líquido: Ativo circulante menos passivo circulante.
+/ Capital de giro (CDG): No modelo Fleuriet, fontes de longo prazo menos ativo permanente; recursos disponíveis para financiar a operação.
 / Capital investido: Patrimônio líquido mais dívida líquida; equivale ao capital aplicado nas operações.
 / Ciclo financeiro: Prazo entre o pagamento ao fornecedor e o recebimento do cliente: PMR mais PME menos PMP.
 / Ciclo operacional: Prazo entre a compra do insumo e o recebimento da venda: PMR mais PME.
 / Competência (regime de): Reconhecimento de receitas e despesas quando ocorrem, independentemente do pagamento.
 / Conflito de agência: Divergência de interesses entre quem decide (agente) e quem arca com as consequências (principal).
+/ Cram down: Aprovação forçada do plano de recuperação judicial pelo juiz, quando cumpridos os requisitos do art. 58, §1º, da Lei 11.101/2005.
 / Custo anual equivalente: Parcela anual uniforme com o mesmo valor presente do custo de um ativo ao longo de sua vida útil; compara ativos de vidas diferentes.
 / Custo de agência: Soma dos custos de monitoramento, de garantia e da perda residual decorrentes do conflito de agência.
 / Custo de capital: Retorno exigido pelos provedores de capital, e portanto mínimo para a empresa não destruir valor.
 / Custo irrecuperável: Gasto já realizado que não muda com a decisão e, por isso, é irrelevante para ela.
+/ Debt overhang: Situação em que o excesso de dívida leva os acionistas a recusar projetos de VPL positivo, pois o ganho iria aos credores.
+/ Direito de preferência: Direito do acionista de subscrever novas ações na proporção de sua participação, protegendo-o da diluição.
 / DuPont (decomposição de): Separação do ROE em margem, giro e alavancagem (e, em cinco fatores, cargas tributária e de juros).
 / EBITDA: Lucro antes de juros, impostos, depreciação e amortização; não é medida contábil definida em norma.
+/ Efeito tesoura: Crescimento da NCG mais rápido que o do capital de giro, com saldo de tesouraria negativo e crescente.
 / Equivalente-certeza: Valor certo que o decisor trocaria por um fluxo incerto; descontado pela taxa livre de risco.
 / Escudo fiscal: Redução de imposto por uma despesa dedutível (juros ou depreciação), igual à alíquota vezes a despesa.
 / EVA: Valor econômico agregado: lucro operacional após impostos menos o custo do capital investido.
 / FCFE: Fluxo de caixa livre do acionista: o que pode ser distribuído sem alterar o caixa.
 / FCFF: Fluxo de caixa livre da firma: o caixa operacional após impostos e investimentos, disponível a credores e acionistas.
 / Governança corporativa: Mecanismos que alinham as decisões de gestores e controladores aos interesses dos investidores.
+/ Hierarquia de financiamento: Teoria segundo a qual a empresa prefere recursos internos, depois dívida e por último ações (pecking order).
 / Índice de lucratividade: Valor presente dos fluxos futuros dividido pelo investimento inicial.
+/ Lote econômico: Quantidade de compra que minimiza a soma dos custos de pedir e de manter estoques.
 / Método indireto: Forma de apresentar o fluxo de caixa operacional a partir do lucro líquido, com ajustes.
 / NCG: Necessidade de capital de giro: recursos permanentemente aplicados no ciclo operacional.
 / Necessidade de financiamento externo: Recursos que faltam para sustentar o crescimento planejado, depois do lucro retido.
@@ -60,13 +72,23 @@
 / Novo Mercado: Segmento de listagem da B3 com regras de governança além das da lei.
 / Opção real: Direito, sem obrigação, de adiar, expandir, reduzir ou abandonar um investimento real; acrescenta valor ao VPL tradicional.
 / Payback: Tempo para recuperar o investimento inicial com os fluxos do projeto, sem desconto (simples) ou com desconto.
+/ Perda esperada: Produto da probabilidade de inadimplência, da perda dada a inadimplência e da exposição.
 / Ponto de equilíbrio: Nível de receita em que o resultado, no critério adotado, é nulo.
+/ Pós-dinheiro e pré-dinheiro: Valor de uma empresa depois e antes de um aporte; o pós é o pré mais o aporte.
 / Racionamento de capital: Situação em que o orçamento não permite financiar todos os projetos de VPL positivo.
+/ Recompra de ações: Aquisição das próprias ações pela empresa, que distribui caixa e reduz o número de ações.
+/ Recuperação judicial: Processo da Lei 11.101/2005 em que o devedor negocia com os credores, sob supervisão judicial, um plano de reestruturação.
 / ROIC: Retorno sobre o capital investido: NOPAT dividido pelo capital investido.
+/ Saldo de tesouraria: Capital de giro menos NCG; igual a ativos erráticos (caixa) menos passivos erráticos (dívida de curto prazo).
+/ Sinergia: Valor adicional da combinação de duas empresas em relação à soma de seus valores independentes.
+/ Stay period: Período de suspensão das ações e execuções contra o devedor após o deferimento da recuperação judicial.
+/ Subprecificação (underpricing): Diferença positiva entre o preço do primeiro dia de negociação e o preço de oferta de um IPO.
 / Substituição de ativos: Troca, pelos acionistas, de projetos seguros por arriscados, em prejuízo dos credores.
 / Tag along: Direito de os minoritários venderem suas ações em condições mínimas semelhantes às do controlador, na venda do controle.
 / Taxa de Fisher: Taxa de desconto em que dois projetos excludentes têm o mesmo VPL; é a TIR do projeto incremental.
 / TIR modificada: Taxa que iguala o valor futuro dos fluxos positivos, reinvestidos ao custo de capital, ao investimento inicial.
+/ Trade-off (teoria do): Teoria segundo a qual a estrutura ótima equilibra o benefício fiscal da dívida e os custos de dificuldades financeiras.
+/ Valor presente ajustado (APV): Valor do projeto sem dívida mais o valor presente dos efeitos do financiamento.
 / VPL: Valor presente líquido: soma dos fluxos descontados ao custo de capital; mede a riqueza criada.
 / WACC: Custo médio ponderado de capital, com pesos de mercado ou de estrutura-alvo e custo da dívida após impostos.
 / Z-score de Altman: Índice composto de indicadores contábeis usado como sinal de dificuldades financeiras.
@@ -133,6 +155,60 @@
   [7], [8], [$beta_L = "1,10" times (1 + "0,66" times "0,4") = "1,390"$; $r_E = "17,65%"$; $D/V = "28,6%"$; taxa de corte $= "14,87%"$. $"VPL" = 110/"0,1487" - 800 = -"60,16"$; com o WACC de 12%, $110/"0,12" - 800 = "116,67"$.],
   [7], [9], [$r_E = 3/50 + "6%" = "12%"$, abaixo do CAPM de 15%: o modelo de Gordon é sensível a $g$ e supõe dividendos estáveis; diferenças indicam premissas inconsistentes (crescimento ou prêmio de risco).],
   [7], [10], [$r_P = 9 / (80 times "0,95") = "11,84%"$. Dividendos são distribuição de lucro, e não despesa dedutível.],
+  [8], [1], [Juros de 80; ponto de indiferença: $"EBIT" = 200$. Com EBIT de 400: sem dívida, LPA $= 400 times "0,66"/200 = "R\$ 1,32"$; com dívida, $(400 - 80) times "0,66"/120 = "R\$ 1,76"$.],
+  [8], [2], [$V_U = "3.333,33"$; $V_L = "3.333,33" + "0,34" times 1.000 = "3.673,33"$; $E = "2.673,33"$; $r_E = 15% + 3% times "0,66" times "0,374" = "15,74%"$; $"WACC" = 15% times (1 - "0,34" times 1.000/"3.673,33") = "13,61%"$.],
+  [8], [3], [$r_E = "12%" + (12% - 8%) times "0,5" = "14%"$. O WACC permanece em 12%: $(2/3) times "14%" + (1/3) times "8%" = "12%"$.],
+  [8], [4], [Benefício fiscal anual $= "0,34" times "0,10" times 400 = "13,6"$; a $10%$, perpétuo: $"13,6"/"0,10" = 136 = t D$.],
+  [8], [5], [Valores: 2.000; 2.130; 2.180; 2.150. O melhor entre os testados é $D = 1.000$ (benefício fiscal 340 menos custo esperado de 160 em $D = 1.000$).],
+  [8], [6], [Valor com o projeto $= 600 + 130 = 730$; capital próprio $= 730 - 700 = 30$, para um aporte de 80: perda de 50. Os acionistas não investem. Os credores passam de 600 a 700 (ganho de 100). Solução: credores participam do aporte ou convertem dívida.],
+  [8], [7], [Valor esperado com o projeto $= (120 + 40)/2 + 66 = 146$; fração exigida $60/146 = "41,1%"$. Empresa boa: $(1 - "0,411") times 186 = "109,6" < 120$: recusa. Empresa ruim: $"0,589" times 106 = "62,4" > 40$: emite. Só a ruim emite.],
+  [8], [8], [$"APV" = 200 + 45 - 12 = 233$.],
+  [8], [9], [Dívida líquida/EBITDA $= "1,5"$; cobertura $= 600/150 = "4,0"$. Com EBITDA de 560, a razão é $"2,14" > "2,0"$: o covenant é violado.],
+  [9], [1], [Total distribuído $= 200 times "1,50" = 300$; preço ex-dividendo $= 25 - "1,5" = "R\$ 23,50"$. O acionista recebe R\$ 1,50 e a ação cai R\$ 1,50: riqueza inalterada.],
+  [9], [2], [Ações recompradas: $300/25 = 12$; ficam 188 milhões. LPA antes: R\$ 2,00; depois: $400/188 = "R\$ 2,128"$. P/L antes $= "12,5"$; depois $= "11,75"$. Preço inalterado a R\$ 25.],
+  [9], [3], [$"1,00" + "0,25" times ("0,6" times 3 - 1) = "R\$ 1,20"$. Com $s = 1$: $"R\$ 1,80"$ (payout-alvo imediato).],
+  [9], [4], [Parte própria $= 600 times "0,6" = 360$; dividendo $= 500 - 360 = 140$. Com investimento de 200: parte própria 120, dividendo 380.],
+  [9], [5], [Sem dividendo: vender 100 ações ($2.000/20$). Com dividendo de R\$ 3 (3.000 no total) que não quer: reinvestir comprando ações a R\$ 20 (150 ações).],
+  [9], [6], [Novo preço R\$ 30; 200 milhões de ações. Participação de 1.000 ações: 120.000 antes; 4.000 ações $times$ 30 = 120.000 depois.],
+  [9], [9], [Mínimo $= "0,25" times 400 = 100$; com JCP de 40 imputado, faltam 60 de dividendos.],
+  [9], [10], [Economia fiscal do JCP $= "0,34" times 100 = 34$; dividendo, 0. Mas o JCP é tributado na fonte do beneficiário e o dividendo tem regime próprio (que mudou); o saldo líquido depende do acionista.],
+  [10], [1], [Recebe $1.000 - 25 = 975$; custo efetivo $= "13,72%"$ (contra 13% do cupom).],
+  [10], [2], [Razão atual $= "1,8"$. EBITDA mínimo $= 1.800/"2,5" = 720$: queda tolerável de 28%. Dívida adicional com EBITDA constante: $"2,5" times 1.000 - 1.800 = 700$.],
+  [10], [3], [Valor presente dos pagamentos a 12%: $40 times "3,0373" + 500/"1,12"^4 = "439,25"$; subsídio $= 500 - "439,25" = "60,75"$.],
+  [10], [4], [Bruto 2.000; líquido $2.000 - 100 - 10 = 1.890$; subprecificação $= (44 - 40) times 50 = 200$; custo total $= (110 + 200)/2.000 = "15,5%"$.],
+  [10], [5], [400 ações novas; preço ex-direitos $= (30.000 + 4.800)/2.400 = "R\$ 14,50"$; valor de cada direito $= "0,50"$. Com 500 ações: exercendo, paga 1.200 por 100 ações; posição $= 600 times "14,50" - 1.200 = 7.500$. Vendendo os direitos: $500 times "14,50" + 500 times "0,50" = 7.500$. Ambos preservam a riqueza (7.500 $= 500 times 15$).],
+  [10], [6], [Pós-dinheiro 30; investidor com 20%. Segunda rodada: pós $= 60$, novo investidor com 20%; primeiro investidor: $20% times 80% = 16%$.],
+  [10], [9], [Taxa do período $1/"0,92" - 1 = "8,70%"$ em 60 dias; mensal $(1/"0,92")^(30/60) - 1 = "4,26%"$; anual $(1/"0,92")^(365/60) - 1 = "66,1%"$.],
+  [11], [1], [$"CDG" = 900 + 500 - 1.200 = 200$; $"NCG" = 800 - 350 = 450$; $T = -250$. A operação precisa de 450 e só 200 vêm de longo prazo: dependência de curto prazo.],
+  [11], [2], [$C^* = sqrt(2 times 40 times 7.200/"0,08") = "2.683"$; 2,68 operações por ano; custo total $= "214,66"$.],
+  [11], [3], [$z = ((3 times 30 times 640.000)/(4 times "0,0004"))^(1/3) = "3.301,9"$; retorno $= "4.301,9"$; limite superior $= "10.905,8"$.],
+  [11], [4], [Recebíveis: de 197,26 para 90,74 (redução de 106,52), com economia financeira de $"15,98"$; contribuição perdida $-48$; menor perda esperada $+"38,88"$. Ganho líquido $= +"6,86"$: compensa por pouco.],
+  [11], [5], [$(1/"0,97")^(365/30) - 1 = "44,9%"$ ao ano.],
+  [11], [6], [$Q^* = sqrt(2 times 6.400 times 80/5) = "452,5"$; $"14,1"$ pedidos; custo total $= "2.262,7"$.],
+  [11], [7], [Período: $1/"0,95" - 1 = "5,26%"$; mensal $= "2,60%"$; anual (365 dias) $= "36,6%"$.],
+  [11], [8], [$"PMR" = 300/3.650 times 365 = 30$ dias; liberar 100 exige reduzir o PMR em $100/10 = 10$ dias.],
+  [12], [1], [Perda esperada $= 800 times "0,04" times "0,50" = 16$; spread aproximado $= "PD" times "LGD" = "2%"$.],
+  [12], [2], [$F = "5,00" times ("1,13"/"1,04")^("0,75") = "R\$ 5,3211"$; receita fixada $= "R\$ 26,61"$ milhões.],
+  [12], [3], [Com hedge, menos sem hedge: $+"4,11"$ (câmbio de 4,50); $+"1,61"$ (5,00); $-"2,39"$ (5,80), em R\$ milhões.],
+  [12], [4], [$h^* = "0,9" times "30%"/"25%" = "1,08"$; eficácia $= "81%"$; contratos: $5.000 times "1,08"/100 = 54$.],
+  [12], [5], [Lucros $-300$, 300 e 100: ano 2, compensa 90, imposto $"0,34" times 210 = "71,4"$; ano 3, compensa 30, imposto $"0,34" times 70 = "23,8"$; total 95,2 e prejuízo remanescente de 180. Com 33,33 por ano: 34,0.],
+  [12], [9], [Provisão $= 6 + 10 + 20 + 30 = 66$ ($"6,9"%$ do saldo de 950).],
+  [13], [1], [Prêmio $= 750 - 600 = 150$; $"VPL" = 200 - 150 = 50$; ganho do alvo 150; valor do adquirente $= 2.000 + 600 + 200 - 750 = 2.050$.],
+  [13], [2], [Preço máximo $= 600 + 200 = 800$; prêmio máximo $= 200/600 = "33,3%"$.],
+  [13], [3], [Ações emitidas: $1.050/15 = 70$ milhões; combinada $= 4.200$ com 270 milhões: R\$ 15,56. Alvo: $70 times "15,56" - 900 = "+188,9"$; adquirente: $200 times "15,56" - 3.000 = "+111,1"$.],
+  [13], [4], [LPA antes $= "1,50"$; ações emitidas $= 72$ milhões; depois $= 390/272 = "R\$ 1,434"$: diluição de 4,4% (P/L pago $= 12 > 10$). Com preço de 1.500: 100 milhões de ações; LPA $= "1,30"$ (diluição de 13,3%).],
+  [13], [5], [Lucro menos juros após impostos: $390 - 1.080 times "0,12" times "0,66" = "304,5"$; LPA $= "R\$ 1,522"$: acréscimo de 1,5%.],
+  [13], [6], [EV $= 1.200$; dívida 840; capital 360. Saída: EV $= 1.440$; capital $= 840$. Múltiplo $= "2,33"$; TIR $= "23,6%"$.],
+  [13], [7], [Saída a 5 vezes: EV $= 1.200$; capital $= 600$; múltiplo $= "1,67"$; TIR $= "13,6%"$. A alavancagem amplia o efeito da queda do múltiplo.],
+  [13], [8], [R\$ 1,2 bilhão supera 750 milhões, mas 60 milhões não atinge 75 milhões: não notifica. Com 90 milhões, notifica (aplicando os limites da Portaria 994/2012, a conferir).],
+  [13], [9], [Fora do Novo Mercado: 80% de R\$ 20 $=$ R\$ 16,00. No Novo Mercado: 100%, R\$ 20,00.],
+  [14], [1], [$Z = "0,06" + "0,14" + "0,132" + "0,30" + "0,90" = "1,53"$: zona de perigo.],
+  [14], [2], [Liquidação de 400: trabalhistas 30; garantia real 280; restam 90 para quirografários de $370 + 20 = 390$: 23,1% cada. Os quirografários recebem 85,4 (perda de 76,9%); o banco recebe mais 4,6.],
+  [14], [3], [Reorganização: $700 - 30 - 300 = 370$ para os quirografários: 100%, contra 85,4 na liquidação.],
+  [14], [4], [Valor com o projeto $= 590 < 600$: o capital próprio vale zero e os acionistas perdem 50 ao aportar. Os credores ganham 90 de valor. Solução: credores aportam ou convertem dívida.],
+  [14], [5], [A classe II rejeitou, de modo que o art. 45 não é atendido. No cram down: mais da metade do valor de todos (sim); três classes (I, III, IV: sim); mais de um terço na classe dissidente (40%: sim). Se o plano não discrimina a classe II (§2º), o juiz pode conceder.],
+  [14], [6], [Pela regra geral, 180 dias, prorrogáveis uma vez por igual período (360 dias). Sem deliberação, os credores podem propor plano alternativo (30 dias para apresentá-lo; nova suspensão de 180 dias nos termos do art. 6º, §4º-A).],
+  [14], [8], [Na votação, o credor vota na classe II até o valor do bem (400) e na classe III pelo restante (100). Na falência, recebe até 400 na classe de garantia real e 100 como quirografário.],
 )
 
 == Apêndice D --- Referências
@@ -142,6 +218,19 @@ As referências de periódicos abaixo foram conferidas por título, autores, vol
 #strong[Artigos e livros]
 
 - Altman, E. I. (1968). Financial ratios, discriminant analysis and the prediction of corporate bankruptcy. #emph[The Journal of Finance], 23(4), 589--609.
+- Andrade, G.; Mitchell, M.; Stafford, E. (2001). New evidence and perspectives on mergers. #emph[Journal of Economic Perspectives], 15(2), 103--120.
+- Brav, A.; Graham, J. R.; Harvey, C. R.; Michaely, R. (2005). Payout policy in the 21st century. #emph[Journal of Financial Economics], 77(3), 483--527.
+- Easterbrook, F. H. (1984). Two agency-cost explanations of dividends. #emph[The American Economic Review], 74(4), 650--659.
+- Froot, K. A.; Scharfstein, D. S.; Stein, J. C. (1993). Risk management: coordinating corporate investment and financing policies. #emph[The Journal of Finance], 48(5), 1629--1658.
+- Jensen, M. C.; Ruback, R. S. (1983). The market for corporate control: the scientific evidence. #emph[Journal of Financial Economics], 11(1--4), 5--50.
+- Lintner, J. (1956). Distribution of incomes of corporations among dividends, retained earnings, and taxes. #emph[The American Economic Review], 46(2), 97--113.
+- Miller, M. H. (1977). Debt and taxes. #emph[The Journal of Finance], 32(2), 261--275.
+- Miller, M. H.; Modigliani, F. (1961). Dividend policy, growth, and the valuation of shares. #emph[The Journal of Business], 34(4), 411--433.
+- Miller, M. H.; Rock, K. (1985). Dividend policy under asymmetric information. #emph[The Journal of Finance], 40(4), 1031--1051.
+- Myers, S. C. (1977). Determinants of corporate borrowing. #emph[Journal of Financial Economics], 5(2), 147--175.
+- Myers, S. C.; Majluf, N. S. (1984). Corporate financing and investment decisions when firms have information that investors do not have. #emph[Journal of Financial Economics], 13(2), 187--221.
+- Roll, R. (1986). The hubris hypothesis of corporate takeovers. #emph[The Journal of Business], 59(2), 197--216.
+- Smith, C. W.; Stulz, R. M. (1985). The determinants of firms\' hedging policies. #emph[Journal of Financial and Quantitative Analysis], 20(4), 391--405.
 - Dixit, A. K.; Pindyck, R. S. (1994). #emph[Investment under Uncertainty]. Princeton: Princeton University Press.
 - Berle, A. A.; Means, G. C. (1932). #emph[The Modern Corporation and Private Property]. New York: Macmillan.
 - Friedman, M. (1970). The social responsibility of business is to increase its profits. #emph[The New York Times Magazine], 13 set.
@@ -162,6 +251,9 @@ As referências de periódicos abaixo foram conferidas por título, autores, vol
 #strong[Normas citadas]
 
 - Lei 6.404, de 15 de dezembro de 1976 (Lei das Sociedades por Ações), com as alterações das Leis 10.303/2001, 11.638/2007, 11.941/2009 e 14.195/2021; arts. 15, 16-A, 110-A, 142, 176, 178, 187, 202 e 254-A conferidos no texto consolidado da Câmara dos Deputados.
+- Lei 11.101, de 9 de fevereiro de 2005, com as alterações da Lei Complementar 147/2014 e da Lei 14.112/2020: arts. 6º, 41, 45, 50, 53, 58, 58-A, 69-A, 69-B, 83 e 163 conferidos no texto consolidado da Câmara dos Deputados.
+- Lei 12.529/2011, art. 88 (e Portaria Interministerial 994/2012): limites de notificação ao CADE, conferidos por busca; Lei 6.404/1976, arts. 30, 137, 171 e 227 a 229, citados sem conferência de texto.
+- Comissão de Valores Mobiliários: Resoluções CVM 77/2022 (negociação com ações próprias), 85/2022 (ofertas públicas de aquisição de ações) e 160/2022 (ofertas públicas); conferir versões vigentes. Lei 9.065/1995 (compensação de prejuízos fiscais), citada sem conferência.
 - Lei 9.249, de 26 de dezembro de 1995, art. 9º (juros sobre capital próprio); Lei Complementar 224/2025 (conforme conferido no Livro de Investimentos).
 - Receita Federal: Instrução Normativa RFB 1.700/2017, Anexo III (taxas de depreciação fiscal; conferir a versão vigente).
 - Comitê de Pronunciamentos Contábeis: CPC 03, CPC 06, CPC 09, CPC 26, CPC 47 e CPC 48 (numeração e correspondência com as normas internacionais conforme o conhecimento do autor; conferir a versão vigente).

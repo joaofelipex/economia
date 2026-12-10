@@ -181,6 +181,61 @@ def fig_wacc():
     titulo(ax, "Custo de capital e endividamento (ilustração)")
     salvar(fig, "fig_wacc")
 
+# ---------------- Capítulo 8: valor da empresa e endividamento (trade-off)
+def fig_tradeoff():
+    D = np.linspace(0, 1000, 300); t = 0.34
+    escudo = t * D; custo = 0.5 * (D / 1000) ** 3 * 0.5 * 1000; V = 1000 + escudo - custo
+    fig, ax = plt.subplots(figsize=(6.4, 3.3))
+    ax.plot(D, 1000 + escudo, color=AZUL, ls="--", label=r"$V_U + tD$ (sem custos de dificuldades)")
+    ax.plot(D, V, color=TEAL, lw=2.6, label="Valor $V$ com custos esperados de dificuldades")
+    ax.axhline(1000, color=CINZA, lw=1); ax.text(15, 1006, "$V_U$ = 1.000 (sem dívida)", fontsize=8, color=CINZA)
+    i = int(np.argmax(V)); ax.scatter([D[i]], [V[i]], color=ESC, zorder=5)
+    ax.annotate(f"ótimo: D ≈ {pt(D[i],0)}, V ≈ {pt(V[i],0)}", (D[i], V[i]), (140, 1215), fontsize=8.5, color=ESC, arrowprops=dict(arrowstyle="-", color=CINZA))
+    ax.set_xlabel("Dívida perpétua D (R\\$ milhões)"); ax.set_ylabel("Valor da empresa (R\\$ milhões)")
+    ax.xaxis.set_major_formatter(F(0)); ax.yaxis.set_major_formatter(F(0)); ax.legend(loc="upper left", bbox_to_anchor=(0.0, 0.92))
+    titulo(ax, "Teoria do trade-off: o valor tem máximo interior")
+    salvar(fig, "fig_tradeoff")
+
+# ---------------- Capítulo 8: lucro por ação e alavancagem
+def fig_lpa():
+    e = np.linspace(0, 320, 100); t = 0.34
+    fig, ax = plt.subplots(figsize=(6.4, 3.2))
+    ax.plot(e, e * (1 - t) / 100, color=TEAL, label="Só capital próprio (100 ações)")
+    ax.plot(e, (e - 60) * (1 - t) / 50, color=LAR, label="50% dívida a 12% (50 ações)")
+    ax.axhline(0, color=CINZA, lw=1); ax.axvline(120, color=CINZA, ls="--", lw=1)
+    ax.text(124, 0.15, "ponto de indiferença\nEBIT = 120", fontsize=8, color=CINZA)
+    ax.set_xlabel("EBIT (R\\$ milhões)"); ax.set_ylabel("Lucro por ação (R\\$)")
+    ax.xaxis.set_major_formatter(F(0)); ax.yaxis.set_major_formatter(F(1)); ax.legend(loc="upper left")
+    titulo(ax, "Alavancagem amplia o lucro por ação, para cima e para baixo")
+    salvar(fig, "fig_lpa")
+
+# ---------------- Capítulo 12: receita com e sem hedge cambial
+def fig_hedge():
+    S = np.linspace(4.6, 6.6, 100); F0 = 5.6401
+    fig, ax = plt.subplots(figsize=(6.4, 3.2))
+    ax.plot(S, 10 * S, color=LAR, label="Sem hedge: 10 milhões de dólares × câmbio")
+    ax.plot(S, np.full_like(S, 10 * F0), color=TEAL, label="Com contrato a termo a R\\$ 5,6401")
+    ax.fill_between(S, 10 * S, 10 * F0, where=10 * S < 10 * F0, color=TEAL, alpha=0.12)
+    ax.set_xlabel("Câmbio no vencimento (R\\$/US\\$)"); ax.set_ylabel("Receita em reais (R\\$ milhões)")
+    ax.xaxis.set_major_formatter(F(1)); ax.yaxis.set_major_formatter(F(0)); ax.legend(loc="upper left")
+    titulo(ax, "O hedge troca incerteza por um valor fixo")
+    salvar(fig, "fig_hedge")
+
+# ---------------- Capítulo 14: cascata de pagamentos (liquidação x reorganização)
+def fig_cascata():
+    classes = ["Trabalhista\n(50)", "Garantia real\n(400)", "Quirografários\n(450)"]
+    liq = [50, 355, 45]; rec = [50, 400, 350]; dem = [50, 400, 450]
+    x = np.arange(3); w = 0.26
+    fig, ax = plt.subplots(figsize=(6.4, 3.2))
+    ax.bar(x - w, dem, w, color="#d1d5db", label="Crédito")
+    ax.bar(x, liq, w, color=LAR, label="Liquidação (450)")
+    ax.bar(x + w, rec, w, color=TEAL, label="Reorganização (800)")
+    for xi, a, b, c in zip(x, dem, liq, rec):
+        ax.text(xi, b + 8, pt(b, 0), ha="center", fontsize=8, color=LAR); ax.text(xi + w, c + 8, pt(c, 0), ha="center", fontsize=8, color=TEAL)
+    ax.set_xticks(x); ax.set_xticklabels(classes); ax.grid(axis="x", visible=False); ax.set_ylabel("R\\$ milhões"); ax.yaxis.set_major_formatter(F(0)); ax.legend(loc="upper left")
+    titulo(ax, "Quanto cada classe recebe em cada cenário")
+    salvar(fig, "fig_cascata")
+
 if __name__ == "__main__":
     for nome, f in list(globals().items()):
         if nome.startswith("fig_") and callable(f):
