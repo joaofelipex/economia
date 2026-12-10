@@ -474,6 +474,18 @@ def fig_car():
     ax.set_xlabel("Dias em relação ao anúncio"); ax.set_ylabel("CAR (%)"); ax.yaxis.set_major_formatter(F(0)); ax.legend(loc="center right")
     titulo(ax, "Estudo de evento: três reações a uma notícia positiva"); salvar(fig, "fig33_car")
 
+# ---------------- Capítulo 2: linha do tempo institucional
+def fig_linha_tempo():
+    ev = [(1964, "Lei 4.595:\nCMN e Banco Central"), (1965, "Lei 4.728:\nmercado de capitais"), (1976, "Leis 6.385 e 6.404:\nCVM e S.A."), (1995, "PROER"), (1999, "Metas para\na inflação"), (2020, "Pix"), (2021, "LC 179:\nautonomia do BC")]
+    fig, ax = plt.subplots(figsize=(6.5, 2.9))
+    ax.axhline(0, color=ESC, lw=2.2); ax.set_ylim(-1.6, 1.6); ax.set_xlim(1958, 2027)
+    alt = [1.0, -1.0, 1.0, -1.0, 1.0, -1.0, 1.0]
+    for (x, s), y in zip(ev, alt):
+        ax.plot([x, x], [0, y * 0.55], color=CINZA, lw=1); ax.plot([x], [0], "o", color=TEAL, ms=7)
+        ax.text(x, y * 0.62, f"{x}\n{s}", ha="center", va="bottom" if y > 0 else "top", fontsize=7.6, color=ESC)
+    ax.axis("off"); ax.grid(False)
+    titulo(ax, "Marcos institucionais do sistema financeiro brasileiro"); salvar(fig, "fig34_linha_tempo")
+
 if __name__ == "__main__":
     for nome, fn in list(globals().items()):
         if nome.startswith("fig_") and callable(fn):

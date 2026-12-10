@@ -16,7 +16,7 @@ O PDF é gerado com essas fontes embutidas, de modo que a aparência não depend
 
 ## Figuras
 
-As 33 figuras ficam em `figuras/` (SVG vetorial) e são geradas por `figuras/gerar_figuras.py` (requer matplotlib, numpy e scipy), com os mesmos números dos exemplos do texto. Para regenerar: `python livro_investimentos/figuras/gerar_figuras.py` e depois `python livro_investimentos/compilar.py`.
+As 34 figuras ficam em `figuras/` (SVG vetorial) e são geradas por `figuras/gerar_figuras.py` (requer matplotlib, numpy e scipy), com os mesmos números dos exemplos do texto. Para regenerar: `python livro_investimentos/figuras/gerar_figuras.py` e depois `python livro_investimentos/compilar.py`.
 
 ## Índice remissivo
 

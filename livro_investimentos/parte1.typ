@@ -49,6 +49,10 @@ A transformação de liquidez gera fragilidade. No modelo de Diamond e Dybvig h�
   Um banco aplica R\$ 1 por depositante em um projeto que rende 1,20 no segundo período, mas que, se liquidado antes, rende só 0,70 por real. O contrato promete 1,00 a quem sacar no primeiro período, atendido por ordem de chegada. Se uma fração $f$ dos depositantes saca, o banco deve liquidar $f / "0,70"$ do projeto, restando $1 - f / "0,70"$ para render 1,20 e pagar $1 - f$ aos demais: o banco é solvente se $(1 - f / "0,70") times "1,20" >= 1 - f$, isto é, $f <= "0,20" / ("1,20" / "0,70" - 1) = "28%"$. Se mais de 28% sacarem, o banco não consegue pagar todos, e então é racional para cada depositante sacar também: o saque de uma minoria desencadeia a corrida.
 ]
 
+#mercado[
+  #strong[Duas corridas reais.] No Brasil, em 1995, o Banco Econômico sofreu intervenção do Banco Central (11 de agosto) e, em novembro, o Banco Nacional entrou em regime de administração especial temporária. O governo respondeu com o PROER (Medida Provisória 1.179 e Resolução CMN 2.208, de 3 de novembro de 1995, depois convertida na Lei 9.710/1998), que financiava a reorganização de bancos e a transferência de depósitos a instituições mais sólidas, com o objetivo declarado de evitar o pânico entre depositantes. Em 2023, nos Estados Unidos, o Silicon Valley Bank perdeu mais de US\$ 40 bilhões de depósitos em um só dia (9 de março), segundo a revisão do Federal Reserve, e foi fechado no dia seguinte. Parte relevante dos depósitos não era segurada, e as retiradas eram feitas por meios eletrônicos: a corrida do modelo de Diamond e Dybvig, em velocidade digital.
+]
+
 As respostas institucionais são o #strong[seguro de depósitos] (no Brasil, o Fundo Garantidor de Créditos, Capítulo 7) e o #strong[emprestador de última instância] (o banco central), que removem o incentivo à corrida. Ambos criam #emph[risco moral]: bancos e depositantes assumem mais risco por saberem do amparo, razão pela qual vêm acompanhados de regulação prudencial (exigências de capital e de liquidez, Capítulo 2).
 
 #fig("fig01_corrida", [Limiar de uma corrida bancária (exemplo da seção 1.3). Se mais de 28% dos depositantes sacarem no primeiro período, o valor disponível cai abaixo do devido aos demais.])
@@ -102,6 +106,7 @@ A inovação reduz custos e amplia o acesso, mas também cria riscos novos. No B
   + Um ativo tem spread relativo de 2%. Calcule o custo anualizado de liquidez para horizontes de 1, 4 e 10 anos.
   + Descreva dois mecanismos de amplificação de uma crise financeira.
   + Por que o seguro de depósitos, ao reduzir a corrida, pode aumentar a assunção de risco pelos bancos?
+  + Um banco tem depósitos de 100, ativos líquidos de 15 e ativos ilíquidos de 85, que, se vendidos antes do vencimento, valem 75% do valor de face. Que fração dos depósitos pode ser sacada sem que o banco precise vender ativos com perda? O que acontece com os demais depositantes se o saque for maior?
 ]
 
 == Capítulo 2 --- Estrutura institucional do mercado financeiro brasileiro
@@ -131,6 +136,10 @@ O Sistema Financeiro Nacional (SFN) é o conjunto de instituições, normas e in
 #strong[A autonomia do Banco Central.] A Lei Complementar 179/2021 estabelece a autonomia do Banco Central: o presidente e os diretores têm mandatos fixos, o do presidente de quatro anos, que começa no terceiro ano do mandato do Presidente da República, e os dos diretores escalonados, com dois diretores iniciando mandato a cada ano (a diretoria tem nove membros, e é admitida uma recondução); a exoneração só ocorre nas hipóteses previstas em lei. O objetivo fundamental é assegurar a estabilidade de preços, e, sem prejuízo dele, zelar pela estabilidade e a eficiência do sistema financeiro, suavizar as flutuações do nível de atividade e fomentar o pleno emprego. A razão econômica é a #emph[inconsistência temporal]: governos têm incentivo a inflar a economia no curto prazo, e uma autoridade monetária com horizonte e mandato independentes ancora as expectativas de inflação (Kydland e Prescott, 1977; Rogoff, 1985). A lei foi questionada no Supremo Tribunal Federal (ADI 6.696); confira o estado da ação.
 
 #fig("fig02_sfn", [Estrutura do Sistema Financeiro Nacional: órgãos normativos, entidades supervisoras, operadores e infraestrutura de mercado.])
+
+#strong[Marcos institucionais.] O desenho atual é resultado de reformas sucessivas: a Lei 4.595/1964 criou o Conselho Monetário Nacional e o Banco Central; a Lei 4.728/1965 disciplinou o mercado de capitais; as Leis 6.385 e 6.404, de 1976, criaram a CVM e reformaram a lei das sociedades por ações; o PROER (1995) reestruturou bancos em crise; o Decreto 3.088/1999 instituiu o regime de metas para a inflação; a Resolução CMN 4.958/2021 e normas anteriores incorporaram Basileia III; o Pix foi lançado em 2020; e a Lei Complementar 179/2021 deu autonomia ao Banco Central.
+
+#fig("fig34_linha_tempo", [Linha do tempo de marcos institucionais do sistema financeiro brasileiro (1964 a 2021).])
 
 === 2.2 Instituições financeiras e o capital bancário
 
@@ -190,6 +199,7 @@ A integração financeira exige coordenação. O Comitê de Basileia estabelece 
   + Por que a integração vertical da infraestrutura de mercado traz eficiência e risco, ao mesmo tempo?
   + Quais ativos o FGC cobre e quais não cobre? Por que a cobertura por limite é um instrumento contra o risco moral?
   + Descreva, em linhas gerais, os três níveis do SFN e dê um exemplo de entidade em cada.
+  + Um banco com RWA de R\$ 2.000 tem capital total de R\$ 190. Ele cumpre o mínimo de 8% e o requerimento com colchão de conservação de 10,5%? Qual o déficit ou a folga em reais em cada caso?
 ]
 
 == Capítulo 3 --- Moeda, juros e política monetária

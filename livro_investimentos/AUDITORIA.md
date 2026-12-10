@@ -1,6 +1,6 @@
 # Auditoria e revisão editorial: *Investimentos, Economia e Mercado Financeiro*
 
-Relatório da auditoria feita sobre os 20 capítulos e os 4 apêndices (145 páginas no PDF atual, com 33 figuras, 5 estudos de caso e índice remissivo). Este documento separa
+Relatório da auditoria feita sobre os 20 capítulos e os 4 apêndices (145 páginas no PDF atual, com 34 figuras, 5 estudos de caso e índice remissivo). Este documento separa
 (1) o que foi verificado e está consistente, (2) o que foi encontrado e corrigido, (3) o que **continua dependendo de
 conferência** e (4) recomendações para uma próxima edição.
 
@@ -113,7 +113,7 @@ ilustrações, e não dados de mercado. Não devem ser usados como parâmetros.
 
 ## 6. Lacunas e recomendações para a próxima edição
 
-1. **Figuras (feito).** Foram incluídas 33 figuras vetoriais (fronteira eficiente e CML, SML, curvas de juros e Nelson-Siegel, payoffs de opções, VaR e ES, ciclo de liquidação, entre outras), com os números dos exemplos do texto; o gerador está em `figuras/gerar_figuras.py`. O livro continua sem gráficos com dados reais de mercado.
+1. **Figuras (feito).** Foram incluídas 34 figuras vetoriais (fronteira eficiente e CML, SML, curvas de juros e Nelson-Siegel, payoffs de opções, VaR e ES, ciclo de liquidação, entre outras), com os números dos exemplos do texto; o gerador está em `figuras/gerar_figuras.py`. O livro continua sem gráficos com dados reais de mercado.
 2. **Revisão por especialistas**, em especial de direito tributário (Cap. 20), regulação de mercado de capitais (Cap. 19) e matemática financeira aplicada (Caps. 4 a 6).
 3. **Conferência das 34 entradas restantes da bibliografia** (livros e clássicos antigos) e inclusão de DOI.
 4. **Índice remissivo (feito).** Apêndice F, com 127 entradas, gerado por `gerar_indice.py` a partir do PDF.
@@ -143,7 +143,7 @@ ilustrações, e não dados de mercado. Não devem ser usados como parâmetros.
 | Grafia (item 5) | Resolvido | Três correções |
 | Notação e glossário (item 6) | Resolvido | 18 linhas de notação e 64 termos |
 | Objetivos de aprendizagem (item 7) | Resolvido | Em todos os 20 capítulos |
-| Figuras (seção 6, item 1) | Resolvido | 33 figuras; sem dados reais de mercado |
+| Figuras (seção 6, item 1) | Resolvido | 34 figuras; sem dados reais de mercado |
 | Design e tipografia | Feito | Fontes livres embutidas, capa, caixas e tabelas redesenhadas |
 | Conferência de normas e tributação (seção 4.1) | **Em grande parte feito** | Dividendos, JCP, fundos, IOF/VGBL, CVM 30 e 50, falência, LC 179 e outros conferidos em texto oficial; ver seções 4.1 e 4.4 |
 | Evidências e episódios de memória (seção 4.2) | **Em grande parte feito** | Maioria confirmada; ver seção 4.2 |
