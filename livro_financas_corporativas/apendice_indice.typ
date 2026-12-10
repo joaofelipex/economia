@@ -18,13 +18,13 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[Alfa Indústria S\.A\.] #h(0.4em) 13, 19, 20, 21, 22, 37, 44, 45
 
-#strong[Altman (Z-score)] #h(0.4em) 18, 22, 23, 76, 80, 86
+#strong[Altman (Z-score)] #h(0.4em) 18, 22, 23, 76, 80, 86, 88
 
 #strong[análise de cenários] #h(0.4em) 37
 
 #strong[análise de sensibilidade] #h(0.4em) 35, 36, 37, 39, 40, 43, 70, 84
 
-#strong[APV (valor presente ajustado)] #h(0.4em) 44, 48, 51, 52, 53
+#strong[APV (valor presente ajustado)] #h(0.4em) 44, 48, 51, 52, 53, 88
 
 #strong[aquisição alavancada (LBO)] #h(0.4em) 51, 72, 73, 74, 75
 
@@ -56,7 +56,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[capital de risco (venture capital)] #h(0.4em) 58, 60, 73
 
-#strong[capital investido] #h(0.4em) 8, 11, 21, 23, 74
+#strong[capital investido] #h(0.4em) 8, 11, 21, 23, 74, 88
 
 #strong[CAPM] #h(0.4em) 42, 46, 47
 
@@ -144,7 +144,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[estrutura-alvo] #h(0.4em) 42, 43, 44, 45, 46, 47, 56, 84
 
-#strong[EVA (valor econômico agregado)] #h(0.4em) 21, 23, 42, 45
+#strong[EVA (valor econômico agregado)] #h(0.4em) 21, 23, 42, 45, 88
 
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[F]
@@ -207,7 +207,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[M]
 
-#strong[margem de segurança] #h(0.4em) 28, 32, 35, 37, 40, 84
+#strong[margem de segurança] #h(0.4em) 28, 32, 35, 37, 40, 84, 88
 
 #strong[mercado de controle] #h(0.4em) 9, 10, 72
 
@@ -220,9 +220,9 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[NCG (necessidade de capital de giro)] #h(0.4em) 19, 21, 23, 25, 32, 33, 63, 66
 
-#strong[necessidade de financiamento externo] #h(0.4em) 25, 26, 27, 29, 82, 83
+#strong[necessidade de financiamento externo] #h(0.4em) 25, 26, 27, 29, 82, 83, 87
 
-#strong[NOPAT] #h(0.4em) 21, 23, 25, 26, 29, 33
+#strong[NOPAT] #h(0.4em) 21, 23, 25, 26, 29, 33, 88
 
 #strong[Novo Mercado] #h(0.4em) 10, 74, 75
 
@@ -244,7 +244,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[payback] #h(0.4em) 30, 31, 32, 33, 35
 
-#strong[payout] #h(0.4em) 26, 29, 55, 56, 83
+#strong[payout] #h(0.4em) 26, 29, 55, 56, 83, 87
 
 #strong[perda esperada] #h(0.4em) 51, 67, 70
 
@@ -260,7 +260,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[prazo médio de recebimento (PMR)] #h(0.4em) 19, 23, 27, 83
 
-#strong[prêmio de risco] #h(0.4em) 38, 42, 43, 46, 47, 83
+#strong[prêmio de risco] #h(0.4em) 38, 42, 43, 46, 47, 83, 88
 
 #strong[projetos excludentes] #h(0.4em) 30, 31, 32, 35
 
@@ -279,7 +279,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[recuperação judicial] #h(0.4em) 76, 77, 78, 79, 80, 85
 
-#strong[reestruturação] #h(0.4em) 74, 76, 78, 79, 80
+#strong[reestruturação] #h(0.4em) 74, 76, 78, 79, 80, 88
 
 #strong[retenção de lucros] #h(0.4em) 7, 17, 22, 27, 29, 44, 51, 54
 
@@ -289,7 +289,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[ROE] #h(0.4em) 20, 21, 22, 23, 27, 83
 
-#strong[ROIC] #h(0.4em) 18, 21, 22, 23, 26, 45, 46
+#strong[ROIC] #h(0.4em) 18, 21, 22, 23, 26, 45, 46, 88
 
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[S]
@@ -327,6 +327,6 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[W]
 
-#strong[WACC] #h(0.4em) 21, 42, 44, 45, 46, 47, 48, 52
+#strong[WACC] #h(0.4em) 21, 42, 44, 45, 46, 47, 48, 88
 
 ]

@@ -119,7 +119,7 @@ Este livro apresenta, em registro acadêmico, a teoria e a prática das finança
 
 === Estado desta edição
 
-Esta é a primeira edição completa do plano: os Capítulos 1 a 15 estão escritos; os Capítulos 1 a 14 trazem exercícios com respostas, e o 15 reúne estudos de caso integrados com solução comentada. Cada capítulo traz, no início, os objetivos de aprendizagem e, no fim, uma síntese e exercícios; as respostas dos exercícios numéricos estão no Apêndice C.
+Esta é a primeira edição completa do plano: os Capítulos 1 a 15 estão escritos; os Capítulos 1 a 14 trazem exercícios com respostas, e o 15 reúne estudos de caso integrados com solução comentada e exercícios de revisão. Cada capítulo traz, no início, os objetivos de aprendizagem e, no fim, uma síntese e exercícios; as respostas dos exercícios numéricos estão no Apêndice C.
 
 === Como o livro está organizado
 
