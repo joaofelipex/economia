@@ -18,7 +18,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[Alfa Indústria S\.A\.] #h(0.4em) 13, 19, 20, 21, 22, 37, 44, 45
 
-#strong[Altman (Z-score)] #h(0.4em) 18, 22, 23, 76, 80
+#strong[Altman (Z-score)] #h(0.4em) 18, 22, 23, 76, 80, 86
 
 #strong[análise de cenários] #h(0.4em) 37
 
@@ -80,7 +80,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[CPC (pronunciamentos contábeis)] #h(0.4em) 12, 16, 17, 58, 67, 69, 70
 
-#strong[cram down] #h(0.4em) 78, 80
+#strong[cram down] #h(0.4em) 78, 80, 86, 87
 
 #strong[crédito (política de)] #h(0.4em) 13, 14, 15, 17, 19, 23, 63, 64
 
@@ -99,9 +99,9 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[D]
 
-#strong[debêntures] #h(0.4em) 44, 52, 58, 59, 60, 61
+#strong[debêntures] #h(0.4em) 44, 52, 58, 59, 60, 61, 85, 86
 
-#strong[debt overhang (subinvestimento)] #h(0.4em) 51, 52, 68, 70, 76, 79, 80
+#strong[debt overhang (subinvestimento)] #h(0.4em) 51, 52, 68, 70, 76, 79, 80, 86
 
 #strong[demonstração dos fluxos de caixa (DFC)] #h(0.4em) 9, 10, 11, 12, 14, 15, 25, 30
 
@@ -196,7 +196,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[L]
 
-#strong[Lei 11\.101/2005] #h(0.4em) 76, 77, 79
+#strong[Lei 11\.101/2005] #h(0.4em) 76, 77, 79, 86
 
 #strong[Lei 6\.404/1976 (Lei das S\.A\.)] #h(0.4em) 7, 9, 10, 12, 54, 59, 72, 74
 
@@ -237,7 +237,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[orçamento de capital] #h(0.4em) 7, 30, 32, 35, 82
 
-#strong[ordem de pagamento (falência)] #h(0.4em) 76, 78, 79, 80
+#strong[ordem de pagamento (falência)] #h(0.4em) 76, 78, 79, 80, 86
 
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[P]
@@ -275,9 +275,9 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[recompra de ações] #h(0.4em) 7, 12, 14, 25, 54, 55, 56, 74
 
-#strong[recuperação extrajudicial] #h(0.4em) 77, 78
+#strong[recuperação extrajudicial] #h(0.4em) 77, 78, 86, 87
 
-#strong[recuperação judicial] #h(0.4em) 76, 77, 78, 79, 80
+#strong[recuperação judicial] #h(0.4em) 76, 77, 78, 79, 80, 85
 
 #strong[reestruturação] #h(0.4em) 74, 76, 78, 79, 80
 
@@ -318,7 +318,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[V]
 
-#strong[valor de continuidade e de liquidação] #h(0.4em) 76, 77, 79, 80
+#strong[valor de continuidade e de liquidação] #h(0.4em) 76, 77, 79, 80, 86, 87
 
 #strong[valor presente líquido (VPL)] #h(0.4em) 30, 31, 32, 34, 35, 37, 40, 84
 

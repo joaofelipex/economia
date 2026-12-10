@@ -131,7 +131,7 @@ Esta é a primeira edição completa do plano: os Capítulos 1 a 15 estão escri
   [III], [7 a 10], [Financiamento: custo de capital (7), estrutura de capital (8), dividendos e recompras (9), fontes de financiamento (10).], [Pronta],
   [IV], [11 e 12], [Gestão financeira de curto prazo: capital de giro (11); tesouraria, crédito e hedge corporativo (12).], [Pronta],
   [V], [13 e 14], [Eventos corporativos: fusões e aquisições (13); reestruturação e insolvência (14).], [Pronta],
-  [VI], [15], [Integração: três estudos de caso que combinam diagnóstico, planejamento, orçamento de capital, custo de capital e aquisições.], [Pronta],
+  [VI], [15], [Integração: quatro estudos de caso que combinam diagnóstico, planejamento, orçamento de capital, custo de capital, aquisições e reestruturação.], [Pronta],
 )
 
 #definicao("convenção do exemplo contínuo")[A Alfa Indústria S.A. é uma empresa industrial hipotética usada nos Capítulos 2 a 11, com demonstrações que se conectam. Os valores estão em R\$ milhões, e as demonstrações do ano 1 e do ano 0 estão no Capítulo 2.]
