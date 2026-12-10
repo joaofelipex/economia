@@ -91,6 +91,8 @@ Das 135 entradas, **100 artigos foram conferidos contra o Crossref** (título, p
 
 - **Opções na B3 (Capítulo 14):** vencimento na terceira sexta-feira desde 2021 (antes, terceira segunda-feira), calls americanas ou europeias e puts europeias, exercício automático: resultado de busca nas páginas da B3, sem leitura do regulamento.
 
+- **Matemática dos Capítulos 4 a 6 (recálculo independente, dezembro de 2026):** todos os exemplos numéricos e as respostas do Apêndice C foram recalculados por script próprio (VPL, TIR, Price e SAC, anuidades, taxas equivalentes, duration, convexidade, DV01, imunização, bootstrapping, taxas a termo, Nelson-Siegel, DI1, roll-down). Resultado: uma divergência de arredondamento, corrigida (Nelson-Siegel em 0,25 ano: 9,29%, e não 9,30%). Demais valores conferem. O recálculo é do próprio autor do texto; não substitui revisão independente.
+
 ### 4.4.1 Ainda pendente
 
 | Tema | Por que continua pendente |
@@ -100,7 +102,7 @@ Das 135 entradas, **100 artigos foram conferidos contra o Crossref** (título, p
 | ACP Contracíclico e Sistêmico (Basileia III) | Os mínimos de 8% (PR), 6% (Nível I) e 4,5% (Capital Principal) e o ACP Conservação de 2,5% foram confirmados em páginas do BCB (tradução inglesa da Resolução CMN 4.958/2021 e Resolução BCB 200/2022); os valores vigentes dos demais adicionais não foram verificados |
 | Fundos: exceções por veículo (FIP, FIDC, ETF) | Resumo baseado na Receita Federal e em fontes secundárias |
 | Regulamento do FGC e regras de captação de 2026 | Limites de R$ 250 mil e R$ 1 milhão em quatro anos confirmados em páginas do próprio FGC (sem alteração); a regra de 2026 sobre limite de captação (10 vezes o patrimônio líquido) consta só de coluna da B3 e não está no texto |
-| **Revisão por especialista humano** | Direito tributário (Cap. 20), regulação (Cap. 19) e matemática financeira (Caps. 4 a 6) |
+| **Revisão por especialista humano** | Direito tributário (Cap. 20), regulação (Cap. 19) e matemática financeira (Caps. 4 a 6, já recalculada por script; falta revisor independente) |
 
 ### 4.5 Premissas e valores hipotéticos
 

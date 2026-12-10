@@ -324,7 +324,7 @@ Cada termo tem interpretação econômica (Diebold e Li, 2006):
   #table(
     columns: (auto, auto, auto, auto, auto, auto, auto),
     table.header([Prazo $tau$ (anos)], [0,25], [1], [2], [5], [10], [30]),
-    [Taxa $y(tau)$], [9,30%], [10,00%], [10,63%], [11,47%], [11,79%], [11,93%],
+    [Taxa $y(tau)$], [9,29%], [10,00%], [10,63%], [11,47%], [11,79%], [11,93%],
   )
 
   A taxa parte de 9% (curto prazo, $beta_0 + beta_1$) e converge a 12% (longo prazo, $beta_0$). O modelo de Svensson (1994) acrescenta um quarto termo de curvatura para ajustar duas corcovas, e é usado por vários bancos centrais.
