@@ -89,6 +89,8 @@ Das 135 entradas, **100 artigos foram conferidos contra o Crossref** (título, p
 
 - **Caso Sadia/Perdigão (Capítulo 19):** sentença de 2011 e acórdão do TRF-3 de 2013, conforme comunicados da CVM (gov.br/cvm, notícias de 18/02/2011 e 04/02/2013); penas do art. 27-C e 27-D da Lei 6.385/1976 conferidas em texto consolidado (resultado de busca). Instâncias posteriores (STJ e STF) não foram incluídas no texto.
 
+- **Opções na B3 (Capítulo 14):** vencimento na terceira sexta-feira desde 2021 (antes, terceira segunda-feira), calls americanas ou europeias e puts europeias, exercício automático: resultado de busca nas páginas da B3, sem leitura do regulamento.
+
 ### 4.4.1 Ainda pendente
 
 | Tema | Por que continua pendente |

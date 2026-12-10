@@ -342,6 +342,8 @@ Os derivativos permitem transferir e dimensionar risco, mas expõem a riscos pr�
   - Interpretar a volatilidade implícita e aplicar opções a finanças corporativas.
 ]
 
+#emph[Roteiro de leitura.] O capítulo é o mais longo do livro. Numa primeira leitura, basta o essencial: as seções 14.1 a 14.4 (payoffs, limites de arbitragem, estratégias e o modelo binomial), a fórmula e a interpretação de Black-Scholes-Merton (14.5, sem a derivação), as gregas (14.6) e as limitações (14.9). Marcadas como #emph[avançadas] e dispensáveis na primeira leitura: a derivação por replicação e as opções binárias (14.5), a volatilidade implícita e as extensões (14.7) e a visão de opções em finanças corporativas (14.8), esta última retomada no valuation e no crédito (Capítulos 7 e 12).
+
 
 === 14.1 Contratos, terminologia e payoffs
 
@@ -356,7 +358,7 @@ A posição do titular tem perda limitada ao prêmio e ganho potencialmente gran
 ]
 
 #mercado[
-  Na B3, opções sobre ações são negociadas por séries identificadas por letras: calls de A (janeiro) a L (dezembro) e puts de M (janeiro) a X (dezembro), com vencimento, em geral, na terceira sexta-feira do mês. O lote padrão e as regras de ajuste por proventos constam do regulamento do produto; confira a versão vigente.
+  Na B3, opções sobre ações são negociadas por séries identificadas por letras: calls de A (janeiro) a L (dezembro) e puts de M (janeiro) a X (dezembro), com vencimento, em geral, na terceira sexta-feira do mês (regra em vigor desde 2021; antes, o vencimento era na terceira segunda-feira). As calls podem ser de estilo americano ou europeu, e as puts são de estilo europeu; as opções dentro do dinheiro no vencimento são, em regra, exercidas automaticamente, salvo instrução contrária do titular. O lote padrão e as regras de ajuste por proventos constam do regulamento do produto; confira a versão vigente.
 ]
 
 === 14.2 Limites de arbitragem sem modelo
@@ -444,7 +446,7 @@ O número $q in (0, 1)$ é a #strong[probabilidade neutra ao risco]: aquela sob 
 
 #strong[Hipóteses.] O ativo segue um movimento geométrico browniano, $d S = mu S d t + sigma S d W$, com $sigma$ e a taxa livre de risco $r$ constantes; negociação contínua e sem custos; sem arbitragem; ativo sem dividendos (relaxável).
 
-#strong[Derivação por replicação.] Seja $V(S, t)$ o preço de um derivativo. Pelo lema de Itô,
+#strong[Derivação por replicação (avançado).] Seja $V(S, t)$ o preço de um derivativo. Pelo lema de Itô,
 $ d V = (V_t + mu S V_S + 1/2 sigma^2 S^2 V_(S S)) d t + sigma S V_S d W. $
 Forme a carteira $Pi = V - V_S S$ (vendida em $V_S$ unidades do ativo). Como o termo estocástico se cancela, $d Pi = (V_t + 1/2 sigma^2 S^2 V_(S S)) d t$ é determinístico. Na ausência de arbitragem, deve render a taxa livre de risco: $d Pi = r Pi d t$. Daí, a #strong[equação diferencial parcial de Black-Scholes]:
 $ (partial V) / (partial t) + 1/2 sigma^2 S^2 (partial^2 V) / (partial S^2) + r S (partial V) / (partial S) - r V = 0. $
@@ -464,7 +466,7 @@ Note que $mu$ desaparece: a taxa de retorno esperada do ativo não afeta o preç
   Call: $100 times "0,6368" - "95,12" times "0,5596" = "10,45"$. Put: $"95,12" times "0,4404" - 100 times "0,3632" = "5,57"$. Paridade: $"10,45" - "5,57" = "4,88" = 100 - "95,12"$. A probabilidade, sob $Q$, de a call terminar dentro do dinheiro é de 56%. Com rendimento de dividendos de 3% ao ano, os preços caem para 8,65 (call) e sobem para 6,73 (put): o dividendo reduz o crescimento esperado do ativo.
 ]
 
-#strong[Opções binárias.] Uma opção digital que paga uma unidade monetária se $S_T > K$ vale $e^(-r T) N(d_2)$; no exemplo, $"0,9512" times "0,5596" = "0,532"$. Um portfólio de opções digitais aproxima payoffs arbitrários, e a derivada do preço da call em relação a $K$ é o valor (negativo) da digital: $partial c slash partial K = - e^(-r T) N(d_2)$.
+#strong[Opções binárias (avançado).] Uma opção digital que paga uma unidade monetária se $S_T > K$ vale $e^(-r T) N(d_2)$; no exemplo, $"0,9512" times "0,5596" = "0,532"$. Um portfólio de opções digitais aproxima payoffs arbitrários, e a derivada do preço da call em relação a $K$ é o valor (negativo) da digital: $partial c slash partial K = - e^(-r T) N(d_2)$.
 
 #fig("fig20_black_scholes", [Esquerda: preço da call europeia (K = 100; T = 1; r = 5%; σ = 20%), limite inferior e valor intrínseco. Direita: delta.])
 
@@ -498,7 +500,7 @@ Se o ativo sobe de 100 para 103 (sem passagem de tempo), a call varia $"0,6368" 
 
 #strong[Hedge delta.] Um lançador de 1.000 calls do exemplo compra $1.000 times "0,6368" approx 637$ ativos para zerar a exposição a variações pequenas. Como o delta muda com $S$ e com o tempo, o hedge exige #emph[rebalanceamento]. Quem está vendido em gama compra o ativo quando ele sobe e vende quando cai, realizando pequenas perdas a cada rebalanceamento. Em um modelo perfeito, o hedge dinâmico replica a opção e custa exatamente o prêmio; na prática, o resultado da posição depende da diferença entre a volatilidade #emph[realizada] e a #emph[implícita] embutida no prêmio, e custos de transação e saltos de preço quebram a replicação.
 
-=== 14.7 Volatilidade implícita, #emph[smile] e extensões
+=== 14.7 Volatilidade implícita, #emph[smile] e extensões (avançado)
 
 Dos parâmetros do modelo, apenas $sigma$ não é observável. A #strong[volatilidade implícita] $sigma_"imp"$ é o valor de $sigma$ que iguala o preço do modelo ao preço de mercado; resolve-se numericamente, pois o preço é crescente em $sigma$ (vega positivo). No exemplo, um prêmio de 12,00 para a call ATM corresponde a $sigma_"imp" approx "24,1%"$, e um prêmio de 8,00, a $approx "13,4%"$. A volatilidade implícita traduz preços de opções em uma unidade comparável entre contratos, prazos e preços de exercício.
 
@@ -510,7 +512,7 @@ Se o modelo fosse exato, $sigma_"imp"$ seria a mesma para todos os preços de ex
 
 Extensões que acomodam esses fatos: #strong[volatilidade local] (Dupire, 1994), em que $sigma$ é função de $S$ e $t$ calibrada ao #emph[smile]; #strong[volatilidade estocástica] (Heston, 1993), em que a própria variância segue um processo estocástico correlacionado com o ativo; e modelos com saltos (Merton, 1976). Um índice de volatilidade implícita de mercado (como o VIX nos Estados Unidos) sintetiza as volatilidades implícitas das opções do índice e é tratado como "índice de medo". Empiricamente, a volatilidade implícita tende a exceder a realizada, e essa diferença é o #emph[prêmio de risco de volatilidade], que remunera os vendedores de seguro contra choques (Carr e Wu, 2009).
 
-=== 14.8 Opções e finanças corporativas
+=== 14.8 Opções e finanças corporativas (avançado)
 
 #strong[O capital próprio como opção.] Merton (1974) vê as ações de uma firma alavancada como uma call europeia sobre o valor dos ativos $V$, com preço de exercício igual ao valor de face da dívida $D$ que vence em $T$: se $V_T > D$, os acionistas pagam a dívida e ficam com o resto; se $V_T < D$, exercem o direito de entregar a firma aos credores (responsabilidade limitada). Assim, $E = V N(d_1) - D e^(-r T) N(d_2)$, e a dívida vale $V - E$, equivalente a um título livre de risco menos uma put vendida aos acionistas.
 
