@@ -16,7 +16,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[alavancagem operacional] #h(0.4em) 25, 27, 28, 29
 
-#strong[Alfa Indústria S\.A\.] #h(0.4em) 13, 19, 20, 21, 22, 37, 44, 45
+#strong[Alfa Indústria S\.A\.] #h(0.4em) 13, 19, 20, 21, 22, 37, 43, 44
 
 #strong[Altman (Z-score)] #h(0.4em) 18, 22, 23, 76, 80, 86, 88
 
@@ -24,7 +24,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[análise de sensibilidade] #h(0.4em) 35, 36, 37, 39, 40, 43, 70, 84
 
-#strong[APV (valor presente ajustado)] #h(0.4em) 44, 48, 51, 52, 53, 88
+#strong[APV (valor presente ajustado)] #h(0.4em) 44, 48, 52, 53, 88
 
 #strong[aquisição alavancada (LBO)] #h(0.4em) 51, 72, 73, 74, 75
 
@@ -68,7 +68,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[competência (regime de)] #h(0.4em) 12, 13, 16
 
-#strong[conflito entre acionistas e credores] #h(0.4em) 9, 10, 11, 50, 52, 79, 80
+#strong[conflito entre acionistas e credores] #h(0.4em) 9, 10, 11, 51, 52, 79, 80
 
 #strong[contabilidade de hedge] #h(0.4em) 67, 69, 70
 
@@ -90,9 +90,9 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[custo de capital] #h(0.4em) 7, 31, 32, 33, 35, 42, 46, 84
 
-#strong[custo do capital próprio] #h(0.4em) 8, 42, 44, 46, 48, 51, 74, 79
+#strong[custo do capital próprio] #h(0.4em) 8, 42, 44, 46, 48, 52, 74, 79
 
-#strong[custos de dificuldades financeiras] #h(0.4em) 9, 22, 23, 36, 46, 48, 49, 76
+#strong[custos de dificuldades financeiras] #h(0.4em) 9, 22, 23, 36, 46, 48, 50, 76
 
 #strong[custos irrecuperáveis] #h(0.4em) 30, 33, 35
 
@@ -140,7 +140,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[estoques (lote econômico)] #h(0.4em) 63, 65, 66
 
-#strong[estrutura de capital] #h(0.4em) 7, 9, 21, 29, 46, 48, 50, 52
+#strong[estrutura de capital] #h(0.4em) 7, 9, 21, 29, 46, 48, 51, 52
 
 #strong[estrutura-alvo] #h(0.4em) 42, 43, 44, 45, 46, 47, 56, 84
 
@@ -149,7 +149,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[F]
 
-#strong[falência] #h(0.4em) 48, 49, 76, 77, 78, 79, 80
+#strong[falência] #h(0.4em) 48, 50, 76, 77, 78, 79, 80
 
 #strong[FCFE] #h(0.4em) 25, 26, 29, 42
 
@@ -252,7 +252,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[planejamento financeiro] #h(0.4em) 25, 26, 29
 
-#strong[ponto de equilíbrio] #h(0.4em) 25, 28, 29, 37, 40, 84
+#strong[ponto de equilíbrio] #h(0.4em) 25, 28, 29, 37, 40, 64, 84
 
 #strong[prazo médio de estocagem (PME)] #h(0.4em) 19, 23, 27, 83
 
@@ -313,7 +313,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[TIR modificada (TIRM)] #h(0.4em) 30, 31, 35
 
-#strong[trade-off (teoria do)] #h(0.4em) 48, 49, 50, 51, 52, 53
+#strong[trade-off (teoria do)] #h(0.4em) 48, 50, 51, 52, 53
 
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[V]

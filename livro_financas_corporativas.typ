@@ -119,7 +119,7 @@ Este livro apresenta, em registro acadêmico, a teoria e a prática das finança
 
 === Estado desta edição
 
-Esta é a primeira edição completa do plano: os Capítulos 1 a 15 estão escritos; os Capítulos 1 a 14 trazem exercícios com respostas, e o 15 reúne estudos de caso integrados com solução comentada e exercícios de revisão. Cada capítulo traz, no início, os objetivos de aprendizagem e, no fim, uma síntese e exercícios; as respostas dos exercícios numéricos estão no Apêndice C.
+Esta é a primeira edição completa do plano: os Capítulos 1 a 15 estão escritos; os Capítulos 1 a 14 trazem exercícios com respostas, e o 15 reúne estudos de caso integrados com solução comentada e exercícios de revisão. Cada capítulo traz, no início, os objetivos de aprendizagem e, no fim, uma síntese e exercícios (o 15, de natureza integradora, traz estudos de caso e exercícios de revisão, sem síntese); as respostas dos exercícios numéricos estão no Apêndice C.
 
 === Como o livro está organizado
 
@@ -140,7 +140,7 @@ Esta é a primeira edição completa do plano: os Capítulos 1 a 15 estão escri
 
 #strong[Pré-requisitos.] Matemática financeira básica (valor presente, taxa de juros) e noções de contabilidade; o Capítulo 2 retoma o essencial. O livro é conceitual e não usa programação.
 
-#strong[Sobre números e normas.] Os exemplos são ilustrativos e foram calculados para este texto. Alíquotas, limites e normas refletem consultas feitas em dezembro de 2026 e mudam com frequência; a Lei 6.404/1976 foi conferida no texto consolidado da Câmara dos Deputados, e as demais normas citadas (pronunciamentos do CPC, resoluções da CVM, regulamentos da B3) devem ser conferidas na versão vigente antes de qualquer uso formal. Este livro não é aconselhamento contábil, jurídico nem tributário.
+#strong[Sobre números e normas.] Os exemplos são ilustrativos e foram calculados para este texto. Alíquotas, limites e normas refletem consultas feitas em dezembro de 2026 e mudam com frequência; a Lei 6.404/1976 e a Lei 11.101/2005 foram conferidas no texto consolidado da Câmara dos Deputados, e as Resoluções CVM 77/2022 e 215/2024, no texto da CVM; as demais normas citadas (pronunciamentos do CPC, regulamentos da B3, normas tributárias e outras) devem ser conferidas na versão vigente antes de qualquer uso formal. Este livro não é aconselhamento contábil, jurídico nem tributário.
 
 #strong[Convenções.] Usa-se a vírgula como separador decimal e o ponto para milhares (R\$ 1.000,50). Valores em R\$ milhões, salvo indicação. Siglas: BP (balanço patrimonial), DRE, DFC, PL (patrimônio líquido), NCG (necessidade de capital de giro), FCFF e FCFE (fluxos de caixa livres da firma e do acionista), WACC (custo médio ponderado de capital).
 

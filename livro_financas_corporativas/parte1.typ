@@ -57,7 +57,7 @@ A frase "maximizar o valor para os acionistas" não significa ignorar os demais 
 
 === 1.4 O problema de agência
 
-Uma #strong[relação de agência] existe quando uma parte (o #emph[principal]) contrata outra (o #emph[agente]) para decidir em seu nome. Jensen e Meckling (1976) mostram que o conflito de interesses entre as partes, somado à assimetria de informação, gera três custos: de #emph[monitoramento] pelo principal, de #emph[garantia] (bonding) pelo agente, e uma #emph[perda residual], a diferença entre as decisões do agente e as que maximizariam o valor para o principal. Em empresas, há quatro relações de agência relevantes.
+Uma #strong[relação de agência] existe quando uma parte (o #emph[principal]) contrata outra (o #emph[agente]) para decidir em seu nome. Jensen e Meckling (1976) mostram que o conflito de interesses entre as partes, somado à assimetria de informação, gera três custos: de #emph[monitoramento] pelo principal, de #emph[garantia] (bonding) pelo agente, e uma #emph[perda residual], a diferença entre as decisões do agente e as que maximizariam o valor para o principal. Em empresas, há três relações de agência relevantes.
 
 #strong[Acionistas e gestores.] O gestor tem metas próprias (salário, prestígio, tranquilidade, poder) e obtém só uma parte do valor que cria. Os custos incluem consumo de benefícios privados, aversão excessiva a riscos que podem custar o emprego e a tendência a aumentar a empresa além do ótimo (#emph[empire building]).
 
@@ -65,7 +65,7 @@ Uma #strong[relação de agência] existe quando uma parte (o #emph[principal]) 
   O dono-gestor de uma empresa vale R\$ 1.000 sem benefícios privados e detém 100% do capital. Ele vende 40% a investidores externos (fica com $alpha = "60%"$). Um gasto de R\$ 50 em benefícios privados (um escritório de luxo, por exemplo) lhe dá satisfação de R\$ 40 (0,8 por real gasto) e reduz o valor da empresa em R\$ 50. Com 100% do capital, ele arcaria com R\$ 50 para obter R\$ 40, e não gastaria. Com 60%, arca com $"0,6" times 50 = 30$ e obtém 40: o gasto passa a compensar para ele, e os acionistas externos perdem 20. Os investidores antecipam o comportamento e pagam apenas $"0,4" times 950 = 380$ pelos 40% (e não 400). O dono recebe 380 pela venda, mais 570 pelos seus 60% de uma empresa que agora vale 950, mais 40 de satisfação: no total, 990, contra 1.000 se pudesse se comprometer a não gastar. A diferença de 10 (o gasto de 50 menos a satisfação de 40) é o #emph[custo de agência], um desperdício líquido que o próprio dono paga, e que justifica seus esforços para criar contratos e mecanismos que o limitem.
 ]
 
-#strong[Fluxo de caixa livre.] Jensen (1986) argumenta que, em empresas com muito caixa e poucas oportunidades boas, os gestores tendem a reinvestir em projetos de valor negativo em vez de devolver o caixa. Se uma empresa gera R\$ 300 por ano de fluxo de caixa livre, tem custo de capital de 12% e reinveste tudo em projetos que rendem 9% em perpetuidade, cada ano de investimento gera $300 times "0,09" / "0,12" = 225$ de valor para um custo de 300: uma perda de R\$ 75 por ano. A dívida disciplina o gestor ao comprometer o caixa com juros e principal, e é uma das explicações para as aquisições alavancadas.
+#emph[Um caso particular: o fluxo de caixa livre.] Jensen (1986) argumenta que, em empresas com muito caixa e poucas oportunidades boas, os gestores tendem a reinvestir em projetos de valor negativo em vez de devolver o caixa. Se uma empresa gera R\$ 300 por ano de fluxo de caixa livre, tem custo de capital de 12% e reinveste tudo em projetos que rendem 9% em perpetuidade, cada ano de investimento gera $300 times "0,09" / "0,12" = 225$ de valor para um custo de 300: uma perda de R\$ 75 por ano. A dívida disciplina o gestor ao comprometer o caixa com juros e principal, e é uma das explicações para as aquisições alavancadas.
 
 #strong[Acionistas e credores.] Os acionistas têm retorno ilimitado e perda limitada, e podem ser tentados a transferir valor dos credores a si, por meio de projetos mais arriscados, de dividendos excessivos ou de novas dívidas com a mesma prioridade. É o problema da #emph[substituição de ativos], ligado ao modelo de Merton, em que o capital próprio é uma opção de compra sobre os ativos da empresa (Capítulo 14 do livro de Investimentos).
 
@@ -154,7 +154,7 @@ O ativo é o conjunto de recursos controlados pela empresa dos quais se esperam 
 #strong[Valor contábil e valor de mercado.] A maioria dos ativos é registrada pelo #emph[custo histórico], menos depreciação; alguns instrumentos financeiros e ativos biológicos, entre outros, são mensurados a valor justo. Ativos intangíveis gerados internamente, como marcas, carteira de clientes e capital humano, em geral não são reconhecidos, ao contrário dos adquiridos em combinações de negócios. Por isso, o PL contábil raramente coincide com o valor de mercado do capital próprio, e a razão entre os dois (preço sobre valor patrimonial, P/VPA) é o sinal de quanto o mercado vê além do que a contabilidade registra.
 
 #exemplo("a Alfa Indústria S.A.")[
-  Usaremos nos Capítulos 2 a 4 a Alfa, uma empresa industrial hipotética. Os valores estão em R\$ milhões.
+  Usaremos, dos Capítulos 2 a 11, a Alfa, uma empresa industrial hipotética. Os valores estão em R\$ milhões.
 
   #table(
     columns: (2.6fr, 1fr, 1fr, 2.6fr, 1fr, 1fr),
@@ -294,7 +294,7 @@ O gestor tem discricionariedade sobre estimativas (vida útil dos ativos, provis
 
 A análise de demonstrações transforma valores absolutos em razões comparáveis no tempo, entre empresas e em relação a referências. Três técnicas se combinam: a #strong[análise horizontal] (variação de cada conta entre períodos), a #strong[análise vertical] (cada conta como percentual da receita ou do ativo) e a #strong[análise por indicadores]. Um indicador isolado informa pouco; a interpretação exige tendência, comparação com concorrentes do mesmo setor e conhecimento do modelo de negócio.
 
-Cuidados gerais: (i) estoques (balanço) e fluxos (DRE) têm bases temporais diferentes, e o ideal é usar saldos médios quando há sazonalidade ou crescimento rápido; neste capítulo, usa-se o saldo final para simplificar. (ii) Políticas contábeis diferentes (método de custeio, vida útil, tratamento de arrendamentos) distorcem a comparação. (iii) A inflação afeta valores históricos. (iv) Indicadores têm sentido dentro de um setor: uma margem baixa não é ruim em varejo, nem uma margem alta é boa em si.
+Cuidados gerais: (i) saldos (balanço) e fluxos (DRE) têm bases temporais diferentes, e o ideal é usar saldos médios quando há sazonalidade ou crescimento rápido; neste capítulo, usa-se o saldo final para simplificar. (ii) Políticas contábeis diferentes (método de custeio, vida útil, tratamento de arrendamentos) distorcem a comparação. (iii) A inflação afeta valores históricos. (iv) Indicadores têm sentido dentro de um setor: uma margem baixa não é ruim em varejo, nem uma margem alta é boa em si.
 
 Os indicadores a seguir usam a Alfa Indústria S.A. (Capítulo 2). Convenções: ano de 365 dias; EBIT de 500, EBITDA de 620, lucro líquido de 264, receita de 2.000 e CPV de 1.200.
 
@@ -387,7 +387,7 @@ Altman (1968) estimou, por análise discriminante, uma combinação de cinco ind
 $ Z = "1,2" X_1 + "1,4" X_2 + "3,3" X_3 + "0,6" X_4 + "1,0" X_5, $
 com $X_1$ capital circulante líquido sobre ativo total; $X_2$ lucros retidos sobre ativo total; $X_3$ EBIT sobre ativo total; $X_4$ valor de mercado do patrimônio líquido sobre passivo total; e $X_5$ receita sobre ativo total. Pontuações abaixo de 1,81 indicam alto risco ("zona de perigo"), e acima de 2,99, risco baixo; entre as duas, a "zona cinzenta".
 
-Para a Alfa, com um valor de mercado hipotético de 3.600 para o capital próprio: $X_1 = 300 / 2.500 = "0,12"$, $X_2 = 400 / 2.500 = "0,16"$, $X_3 = 500 / 2.500 = "0,20"$, $X_4 = 3.600 / 1.200 = "3,0"$ e $X_5 = "0,80"$, logo $Z = "0,144" + "0,224" + "0,66" + "1,8" + "0,8" = "3,63"$: zona segura.
+Para a Alfa, com um valor de mercado hipotético de 3.600 para o capital próprio: $X_1 = 300 / 2.500 = "0,12"$, $X_2 = 400 / 2.500 = "0,16"$, $X_3 = 500 / 2.500 = "0,20"$, $X_4 = 3.600 / 1.200 = "3,0"$ e $X_5 = "0,80"$, logo $Z = "0,144" + "0,224" + "0,66" + "1,8" + "0,8" = "3,63"$: zona segura. O resultado depende do valor de mercado: com o valor contábil do patrimônio líquido (1.300), $X_4 = 1.300 / 1.200 = "1,08"$ e $Z = "2,48"$, na zona cinzenta.
 
 #atencao[
   #strong[O Z-score é um sinal de alerta, não uma sentença.] O modelo foi estimado com dados americanos de empresas industriais de capital aberto da década de 1960, e há versões posteriores para empresas não industriais e de capital fechado. O ponto de corte não vale para qualquer setor ou país; instituições financeiras exigem outros modelos. Use-o como triagem, junto com o fluxo de caixa, o perfil da dívida e a análise qualitativa.
