@@ -462,6 +462,18 @@ def fig_tabela_ir():
     B.set_xticks(range(4)); B.set_xticklabels(faixas, fontsize=8); B.set_ylim(9, 14.4); B.set_ylabel("CDB 100% do CDI, líquido (% a.a.)"); B.grid(axis="x", visible=False); B.yaxis.set_major_formatter(F(0)); titulo(B, "Líquido de um CDB (CDI = 14,65%)")
     fig.tight_layout(); salvar(fig, "fig32_tabela_ir")
 
+# ---------------- Capítulo 11: estudo de evento (CAR)
+def fig_car():
+    d = np.arange(-10, 31)
+    efi = np.where(d >= 0, 4.0, 0.0)
+    sub = np.where(d < 0, 0.0, 2.0 + 2.0 * (1 - np.exp(-d / 8.0)))
+    sob = np.where(d < 0, 0.0, 4.0 + 2.0 * np.exp(-d / 8.0))
+    fig, ax = plt.subplots(figsize=(6.3, 3.3))
+    ax.plot(d, efi, color=TEAL, label="Reação eficiente"); ax.plot(d, sub, color=AMB, label="Subreação (deriva)"); ax.plot(d, sob, color=LAR, label="Sobrerreação (reversão)")
+    ax.axvline(0, color=CINZA, ls="--", lw=1.2); rotulo(ax, 0.6, 0.2, "anúncio (dia 0)", color=ESC)
+    ax.set_xlabel("Dias em relação ao anúncio"); ax.set_ylabel("CAR (%)"); ax.yaxis.set_major_formatter(F(0)); ax.legend(loc="center right")
+    titulo(ax, "Estudo de evento: três reações a uma notícia positiva"); salvar(fig, "fig33_car")
+
 if __name__ == "__main__":
     for nome, fn in list(globals().items()):
         if nome.startswith("fig_") and callable(fn):

@@ -55,6 +55,8 @@ A teoria da utilidade esperada de von Neumann e Morgenstern (1944) mostra que, s
   O agente é #strong[avesso ao risco] se $U$ é côncava ($U'' < 0$), pois, pela desigualdade de Jensen, $bb(E)[U(W)] < U(bb(E)[W])$. O #strong[equivalente certo] $"EC"$ é o valor certo que gera a mesma utilidade que a loteria, $U("EC") = bb(E)[U(W)]$, e o #strong[prêmio de risco] é $pi_R = bb(E)[W] - "EC"$.
 ]
 
+#strong[O paradoxo de São Petersburgo.] Bernoulli (1738) propõe um jogo em que uma moeda justa é lançada até sair cara; se isso ocorre no lançamento $n$, o prêmio é $2^n$. O valor esperado é $sum_(n=1)^infinity 2^n 2^(-n) = infinity$, mas quase ninguém pagaria muito para jogar. Com utilidade logarítmica, $bb(E)[ln X] = sum_(n=1)^infinity n ln 2 / 2^n = 2 ln 2$, e o equivalente certo é $e^(2 ln 2) = 4$: um agente com $U = ln W$ paga no máximo 4 para jogar. A resolução de Bernoulli, a utilidade marginal decrescente, é o primeiro argumento histórico para a aversão ao risco.
+
 === 8.4 Medidas de aversão ao risco
 
 Arrow (1965) e Pratt (1964) definem duas medidas:
@@ -86,6 +88,10 @@ $ pi_R approx 1/2 A(W) sigma^2. $
 Assim, o critério média-variância do Capítulo 9, $U = mu_p - 1/2 A_r sigma_p^2$, é exato sob normalidade e utilidade exponencial, e uma aproximação de segunda ordem em geral (Taylor da utilidade). Fora da normalidade, momentos de ordem superior (assimetria, curtose) também importam: investidores gostam de assimetria positiva e detestam caudas esquerdas pesadas.
 
 #fig("fig10_utilidade", [Utilidade côncava (CRRA, γ = 3) e loteria 50/50 entre 50 e 150: o equivalente certo (67,1) é menor que o valor esperado (100), e a diferença é o prêmio de risco.])
+
+#exemplo("demanda por seguro")[
+  Um agente com $U = ln W$ e riqueza de 100 enfrenta 20% de chance de perder 50. Sem seguro, $"EC" = 100^("0,8") times 50^("0,2") = "87,06"$. O prêmio justo é $"0,2" times 50 = 10$, e com seguro integral o agente fica com $100 - 10 = 90 > "87,06"$: contrata. Com carregamento, o prêmio máximo que aceita pagar é $100 - "87,06" = "12,94"$, isto é, 29% acima do prêmio justo. Um agente neutro ao risco não pagaria mais que 10. Assim, a aversão ao risco explica por que existe um mercado de seguros em que o segurador cobra mais do que a perda esperada.
+]
 
 === 8.5 Dominância estocástica
 
@@ -122,6 +128,7 @@ Estimativas de aversão relativa ao risco a partir de escolhas de carteira e de 
   + Utilidade $U(W) = ln W$ e loteria 50/50 entre 80 e 120. Calcule o equivalente certo e o prêmio de risco.
   + Mostre que $U(W) = ln W$ tem aversão relativa ao risco constante igual a 1.
   + Sob CARA com $a = "0,04"$ e riqueza normal com média 100 e desvio 15, calcule o equivalente certo.
+  + Um agente com $U = ln W$ e riqueza de 200 enfrenta 10% de chance de perder 100. Calcule o prêmio justo e o prêmio máximo que aceitaria pagar por seguro integral.
   + Mostre, com as preferências típicas do paradoxo de Allais, que elas violam o axioma da independência.
 ]
 
@@ -459,6 +466,8 @@ Fama (1970) define um mercado #strong[eficiente] como aquele em que os preços r
 
 #strong[Estudos de evento (forma semiforte).] Medem a reação de preços a anúncios. O retorno anormal é $"AR"_t = R_t - bb(E)[R_t]$, em que o esperado vem de um modelo (por exemplo, o modelo de mercado, $R_t = alpha + beta R_(M t) + epsilon_t$), e o #strong[retorno anormal acumulado] é $"CAR" = sum_t "AR"_t$. Com erro-padrão diário do retorno anormal de 1,5% e retornos anormais de 1,8%, 1,2% e 1,5% nos três dias do evento, $"CAR" = "4,5%"$, e $t = "4,5" / ("1,5" sqrt(3)) = "1,73"$. Resultados clássicos: o preço reage rapidamente a anúncios de resultados, de dividendos e de fusões, em um dia ou menos nos mercados líquidos (Fama, Fisher, Jensen e Roll, 1969).
 
+#fig("fig33_car", [Retorno anormal acumulado (CAR) em torno de um anúncio, em três cenários ilustrativos: reação eficiente (o preço salta no dia 0 e não se move mais), subreação (deriva posterior) e sobrerreação (reversão). Valores hipotéticos.])
+
 #strong[Anomalias.] Os padrões não explicados pelos modelos usuais incluem:
 
 - *Momentum* (Jegadeesh e Titman, 1993): ações vencedoras nos últimos 3 a 12 meses tendem a superar as perdedoras nos meses seguintes.
@@ -468,6 +477,10 @@ Fama (1970) define um mercado #strong[eficiente] como aquele em que os preços r
 - *Efeitos de calendário* (janeiro, dia da semana), em geral menos robustos.
 
 #strong[Volatilidade excessiva e previsibilidade dos retornos.] Shiller (1981) argumenta que preços de ações oscilam mais do que seria justificado pelas mudanças nos dividendos futuros (limite de variância). Campbell e Shiller (1988) e a literatura posterior mostram que razões como dividendo/preço e lucro/preço (ajustado ao ciclo) preveem retornos de longo prazo; Cochrane (2008) interpreta o resultado como #emph[variação no tempo do prêmio de risco], em vez de ineficiência. Na prática, o poder preditivo é baixo no curto prazo e exige amostras longas.
+
+#strong[Sorte e habilidade: a taxa-base.] A representatividade leva a ver habilidade em sequências curtas de acertos. Suponha que 10% dos gestores sejam habilidosos e superem o #emph[benchmark] em cada ano com probabilidade de 70%, enquanto os demais o fazem com probabilidade de 50%. Dado que um gestor superou o #emph[benchmark] três anos seguidos, a probabilidade de que seja habilidoso é, pelo teorema de Bayes,
+$ P("habilidoso" | "3 anos") = ("0,1" times "0,7"^3) / ("0,1" times "0,7"^3 + "0,9" times "0,5"^3) = "0,0343" / ("0,0343" + "0,1125") approx "23,4%". $
+Mesmo após três anos, é mais de três vezes mais provável que seja sorte. Por isso, a persistência de desempenho se mede em amostras longas e em muitos gestores (Capítulo 16).
 
 #strong[Gestores profissionais.] A evidência indica que o gestor ativo médio não supera o #emph[benchmark] líquido de custos, o que é compatível com mercados razoavelmente eficientes (Capítulo 16). Em mercados emergentes e menos líquidos, os resultados são mistos e dependem do período, da liquidez e dos custos de transação; a eficiência pode ser menor para ativos pouco líquidos, mas a capacidade de explorar ineficiências é limitada por esses mesmos custos.
 
@@ -554,5 +567,6 @@ A divisão não é estanque. Os fatos documentados admitem três leituras: (i) #
   + O paradoxo de Grossman-Stiglitz implica que mercados são ineficientes? Explique.
   + Diferencie as explicações de risco e comportamental para o prêmio de valor.
   + Dê um exemplo de #emph[default] bem desenhado que melhora a poupança de longo prazo e explique por quê.
+  + Com 20% de gestores habilidosos (acertam o #emph[benchmark] com probabilidade de 70% ao ano) e os demais com 50%, calcule a probabilidade de que um gestor que superou o #emph[benchmark] em dois anos seguidos seja habilidoso.
 ]
 
