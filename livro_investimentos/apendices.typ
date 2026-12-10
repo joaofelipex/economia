@@ -408,7 +408,7 @@ A lista reúne as obras citadas no texto e algumas leituras de apoio, em ordem a
 
 === E.1 O Plano Real, a âncora cambial e a adoção das metas (1994 a 1999)
 
-#strong[O que aconteceu.] Antes do Plano Real, a inflação brasileira chegou a cerca de 2.500% ao ano. O plano usou uma fase de indexação universal por uma unidade de conta, a URV, e, em 1º de julho de 1994, converteu-a na nova moeda, o real, à paridade de 1 real por 1 URV. Em outubro de 1994, o governo passou a ancorar os preços no câmbio, com bandas assimétricas. Em janeiro de 1999, o Banco Central abandonou o regime de bandas, e o real passou a flutuar; em junho de 1999, adotou-se o regime de metas para a inflação (Decreto 3.088).
+#strong[O que aconteceu.] Antes do Plano Real, a inflação brasileira chegou a cerca de 2.500% em 1993 (IPCA de 2.477%, conforme a série do Banco Central) e a perto de 5.000% acumulados em 12 meses até junho de 1994. O plano usou uma fase de indexação universal por uma unidade de conta, a URV, e, em 1º de julho de 1994, converteu-a na nova moeda, o real, à paridade de 1 real por 1 URV. Em outubro de 1994, o governo passou a ancorar os preços no câmbio, com bandas assimétricas. Em janeiro de 1999, o Banco Central abandonou o regime de bandas, e o real passou a flutuar; em junho de 1999, adotou-se o regime de metas para a inflação (Decreto 3.088).
 
 #strong[Mecanismo econômico.] Uma âncora cambial tira a credibilidade do câmbio fixo e a empresta à política antiinflacionária, mas, com mobilidade de capitais, a política monetária deixa de ser independente (o #emph[trilema], Capítulo 3): para defender a banda, os juros tiveram de subir diante de choques externos, e as reservas foram consumidas. A transição ao regime de metas trocou a âncora cambial por uma âncora de expectativas, apoiada em um banco central com objetivo explícito.
 
@@ -418,7 +418,7 @@ A lista reúne as obras citadas no texto e algumas leituras de apoio, em ordem a
 
 === E.2 Sadia e Aracruz: derivativos cambiais na crise de 2008
 
-#strong[O que aconteceu.] No segundo semestre de 2008, o real, que vinha se valorizando, desvalorizou-se de forma abrupta. A Sadia registrou prejuízo líquido de R\$ 2,48 bilhões no ano, o primeiro em décadas, atribuído a perdas com derivativos e à desvalorização; a Aracruz registrou prejuízo líquido de R\$ 4,1 bilhões, com perdas em derivativos de cerca de US\$ 2,1 bilhões, segundo a imprensa econômica. Ambas tinham posições em derivativos cambiais exóticos com alavancagem assimétrica.
+#strong[O que aconteceu.] No segundo semestre de 2008, o real, que vinha se valorizando, desvalorizou-se de forma abrupta: o dólar de venda foi de R\$ 1,56 (1º de agosto) a R\$ 2,50 (5 de dezembro), alta de cerca de 60%, segundo a série do Banco Central. A Sadia registrou prejuízo líquido de R\$ 2,48 bilhões no ano, o primeiro em décadas, atribuído a perdas com derivativos e à desvalorização; a Aracruz registrou prejuízo líquido de R\$ 4,1 bilhões, com perdas em derivativos de cerca de US\$ 2,1 bilhões, segundo a imprensa econômica. Ambas tinham posições em derivativos cambiais exóticos com alavancagem assimétrica.
 
 #strong[Mecanismo econômico.] Uma exportadora com receita em dólares está #emph[comprada] em dólar e se protege vendendo dólar a termo. Contratos que embutem a venda de opções e multiplicam o nocional quando o real se desvaloriza transformam proteção em especulação: ganhos pequenos e limitados enquanto o real se valoriza, e perdas grandes quando o câmbio sobe (a distribuição de resultados de quem vende opções, Capítulo 14). Ao mesmo tempo, as chamadas de margem e o encarecimento do crédito pressionaram a liquidez (Capítulo 13).
 
@@ -428,7 +428,7 @@ A lista reúne as obras citadas no texto e algumas leituras de apoio, em ordem a
 
 === E.3 O Joesley Day (18 de maio de 2017)
 
-#strong[O que aconteceu.] Na noite de 17 de maio de 2017, divulgou-se uma gravação envolvendo o então Presidente da República. No dia seguinte, o Ibovespa caiu cerca de 8,8% (fechou em 61.597 pontos), a maior queda diária desde outubro de 2008, e o #emph[circuit breaker] foi acionado pela primeira vez desde 2008, suspendendo a negociação por 30 minutos; o dólar à vista subiu cerca de 8%.
+#strong[O que aconteceu.] Na noite de 17 de maio de 2017, divulgou-se uma gravação envolvendo o então Presidente da República. No dia seguinte, o Ibovespa caiu cerca de 8,8% (fechou em 61.597 pontos), a maior queda diária desde outubro de 2008, e o #emph[circuit breaker] foi acionado pela primeira vez desde 2008, suspendendo a negociação por 30 minutos; o dólar à vista subiu entre 8% e 9%, conforme a cotação (a de venda do Banco Central foi de R\$ 3,11 para R\$ 3,38).
 
 #strong[Mecanismo econômico.] Notícia política com efeito sobre expectativas de reformas e de juros gerou revisão abrupta de preços. Com volatilidade diária de 1,2% (valor hipotético), uma queda de 8,8% equivale a 7,3 desvios-padrão: sob a normal, a probabilidade é de cerca de $"1,1" times 10^(-13)$, ou um dia em cada 35 bilhões de anos; sob uma $t$ de Student com 4 graus de liberdade e mesma variância, é de $"2,4" times 10^(-4)$, um dia em cerca de 16 anos. As caudas pesadas (Capítulos 8 e 15) tornam esses dias parte esperada do processo.
 
@@ -469,7 +469,7 @@ A lista reúne as obras citadas no texto e algumas leituras de apoio, em ordem a
 
 === E.7 A crise de confiança de 2002 e o prêmio de risco do Brasil
 
-#strong[O que aconteceu.] No segundo semestre de 2002, a incerteza sobre o resultado da eleição presidencial e sobre a trajetória da dívida pública elevou o risco-país (EMBI) a cerca de 2.400 pontos-base entre setembro e outubro, enquanto o dólar chegou perto de R\$ 4,00. O Banco Central elevou a taxa básica, que alcançou 26,5% ao ano no início de 2003, e o risco-país e o câmbio recuaram ao longo de 2003, com a Selic caindo a 16% em seguida. Os valores variam conforme a fonte e a data; consulte as séries do Banco Central e do Ipeadata.
+#strong[O que aconteceu.] No segundo semestre de 2002, a incerteza sobre o resultado da eleição presidencial e sobre a trajetória da dívida pública elevou o risco-país (EMBI+ Brasil) a um máximo de 2.443 pontos-base em 27 de setembro, enquanto o dólar de venda chegou a R\$ 3,96 em 22 de outubro. O Banco Central elevou a taxa básica, que subiu de 22% (dezembro de 2002) a 25% e, depois, a 26,5% a partir de 20 de fevereiro de 2003; o risco-país e o câmbio recuaram ao longo de 2003, e a Selic terminou o ano em 16,5%. Valores conferidos nas séries do Banco Central (Selic meta e dólar) e do Ipeadata (EMBI+).
 
 #strong[Mecanismo econômico.] Um aumento do risco de crédito soberano eleva o #emph[spread] e a taxa exigida em toda a curva prefixada (Capítulo 6), pressiona o câmbio e encarece a dívida indexada ao dólar e à taxa básica. Com dívida elevada, a regra da sustentabilidade (Capítulo 3, seção 3.7) mostra o círculo: um juro real mais alto exige um superávit primário maior, o que alimenta a dúvida sobre a solvência. A reversão decorreu da recuperação de credibilidade (metas de inflação, superávit primário e compromisso com contratos), e não de uma mudança mecânica de juros.
 
@@ -489,7 +489,7 @@ A lista reúne as obras citadas no texto e algumas leituras de apoio, em ordem a
 
 === E.9 A pandemia e os circuit breakers de março de 2020
 
-#strong[O que aconteceu.] Em março de 2020, a pandemia de Covid-19 provocou uma queda abrupta nas bolsas mundiais. A bolsa brasileira acionou o #emph[circuit breaker] seis vezes em poucos pregões (entre 9 e 18 de março, com duas paralisações em 12 de março), e o dólar atingiu máximas históricas. O Banco Central reduziu a Selic em etapas, até 2,00% ao ano em agosto de 2020, o menor nível da série. O Ibovespa recuperou as perdas ao longo do ano e fechou 2020 em alta. A contagem exata de acionamentos varia conforme a fonte.
+#strong[O que aconteceu.] Em março de 2020, a pandemia de Covid-19 provocou uma queda abrupta nas bolsas mundiais. A bolsa brasileira acionou o #emph[circuit breaker] seis vezes em poucos pregões (entre 9 e 18 de março, com duas paralisações em 12 de março), e o dólar atingiu máximas históricas. O Banco Central reduziu a Selic em etapas, até 2,00% ao ano, em vigor a partir de 6 de agosto de 2020 (série do Banco Central), o menor nível da série até então. O Ibovespa recuperou as perdas ao longo do ano e fechou 2020 em alta. A contagem exata de acionamentos varia conforme a fonte.
 
 #strong[Mecanismo econômico.] Um choque de incerteza e de liquidez aumenta as correlações, a volatilidade e as margens exigidas (Capítulo 13); investidores alavancados são forçados a vender, o que realimenta a queda. A volatilidade deixa de ser estável e as medidas de risco calibradas em períodos calmos subestimam as perdas (Capítulo 15). A reação da política monetária mostra o canal de transmissão (Capítulo 3), e a juros reais próximos de zero, o investidor de renda fixa passou a buscar renda em ativos de maior risco (Capítulo 17).
 
