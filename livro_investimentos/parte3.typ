@@ -248,7 +248,7 @@ Com utilidade média-variância $U = mu_c - 1/2 A_r sigma_c^2$ (aqui $A_r$ é o 
 $ y^* = (mu_T - r_f) / (A_r sigma_T^2). $
 
 #exemplo("alocação ótima")[
-  Com $mu_T = "11,83%"$, $sigma_T = "15,9%"$ e $r_f = "6%"$: para $A_r = 4$, $y^* = "0,0583" / (4 times "0,0253") approx "57,7%"$ na carteira tangente e 42,3% no ativo livre de risco. Um investidor menos avesso ($A_r = 2$) teria $y^* approx 115%$, isto é, alavancaria a carteira tangente tomando emprestado à taxa livre de risco.
+  Com $mu_T = "11,83%"$, $sigma_T = "15,9%"$ e $r_f = "6%"$: para $A_r = 4$, $y^* = "0,0583" / (4 times "0,0253") approx "57,6%"$ na carteira tangente e 42,4% no ativo livre de risco. Um investidor menos avesso ($A_r = 2$) teria $y^* approx 115%$, isto é, alavancaria a carteira tangente tomando emprestado à taxa livre de risco.
 ]
 
 === 9.7 Restrições e extensões
