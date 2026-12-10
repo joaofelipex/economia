@@ -35,9 +35,14 @@
 / Assimetria de informação: Situação em que uma parte conhece algo que a outra desconhece.
 / Backtesting: Teste de um modelo de risco contra os resultados realizados.
 / Base de 252 dias: Convenção de dias úteis da renda fixa brasileira.
+/ Basileia (Acordo de): Conjunto de padrões prudenciais do Comitê de Basileia para bancos: exigências de capital, de liquidez e de alavancagem.
 / Benchmark: Referência de comparação do desempenho de uma carteira.
 / Beta: Sensibilidade do retorno de um ativo ao retorno do mercado.
+/ Black-Litterman (modelo de): Método que combina os retornos implícitos no equilíbrio de mercado com as visões do investidor, e produz estimativas mais estáveis para a otimização de carteiras.
+/ Bootstrapping: Procedimento recursivo que extrai a curva de taxas à vista a partir de preços ou taxas de títulos com cupom.
 / Capital regulatório: Capital que as instituições devem manter em proporção aos ativos ponderados pelo risco.
+/ CAR (retorno anormal acumulado): Soma dos retornos acima do esperado por um modelo, em uma janela em torno de um evento.
+/ Carry: Retorno de manter uma posição sem variação de preços: renda do ativo menos o custo de financiamento.
 / CDI: Taxa dos depósitos interbancários de um dia, referência da renda fixa privada.
 / CET: Custo Efetivo Total de um empréstimo, que inclui juros, tarifas e impostos.
 / Come-cotas: Antecipação semestral do Imposto de Renda em certos fundos, por redução do número de cotas.
@@ -47,18 +52,27 @@
 / Convexidade: Curvatura da relação preço-#emph[yield] de um título.
 / Cota: Fração do patrimônio de um fundo de investimento.
 / Covenant: Cláusula contratual que limita ações do devedor ou exige indicadores mínimos.
+/ Critério de Kelly: Regra que escolhe a fração do capital a apostar para maximizar a taxa de crescimento geométrico esperada, equivalente à utilidade logarítmica.
 / Custódia: Guarda e controle da titularidade de ativos, com processamento de eventos.
 / Delta: Sensibilidade do preço de uma opção ao preço do ativo-objeto.
 / Diversificação: Redução do risco específico pela combinação de ativos de correlação imperfeita.
 / Drawdown: Queda percentual desde o último máximo de uma série.
 / Duration: Prazo médio ponderado dos fluxos; medida de sensibilidade a juros.
 / DV01: Variação monetária do valor de uma posição para um ponto-base de variação da taxa.
+/ Efeito disposição: Tendência de vender cedo os ganhos e de carregar por muito tempo as perdas.
 / Equivalente certo: Valor certo que gera a mesma utilidade que uma loteria.
+/ Estudo de evento: Método que mede o efeito de um anúncio sobre o preço de um ativo pelos retornos anormais em torno da data do evento.
 / Expected Shortfall: Perda média nos piores casos além do VaR.
+/ Fator de desconto: Valor hoje de uma unidade monetária a receber em uma data futura.
 / FGC: Fundo Garantidor de Créditos, que cobre certos produtos bancários dentro de limites.
 / Fronteira eficiente: Conjunto de carteiras de maior retorno esperado para cada nível de risco.
 / Futuro: Contrato padronizado, negociado em bolsa, com ajuste diário e contraparte central.
+/ Gregas: Sensibilidades do preço de uma opção a seus determinantes: delta (preço do ativo), gama (variação do delta), vega (volatilidade), teta (tempo) e rô (juros).
 / Hedge: Operação para reduzir uma exposição a risco.
+/ Hiato do produto: Diferença entre o produto efetivo e o potencial, em proporção deste.
+/ Inflação implícita: Inflação que torna indiferente aplicar em um título prefixado ou em um indexado ao IPCA; inclui prêmios de risco e de liquidez.
+/ Information ratio: Razão entre o retorno ativo e o tracking error.
+/ Insider trading: Uso de informação relevante ainda não divulgada, a que se tem acesso privilegiado, para negociar valores mobiliários; é crime no Brasil.
 / IPCA: Índice Nacional de Preços ao Consumidor Amplo, medida oficial da inflação no Brasil.
 / IPS: Declaração de política de investimento, com objetivos, restrições e regras.
 / LGD: Perda dado o inadimplemento, igual a um menos a taxa de recuperação.
@@ -71,26 +85,37 @@
 / Neutralidade ao risco: Medida de probabilidade sob a qual os ativos rendem a taxa livre de risco em média.
 / Nocional: Valor de referência sobre o qual se calculam os fluxos de um derivativo.
 / Opção: Direito de comprar (call) ou vender (put) um ativo a um preço de exercício.
+/ Paradoxo de São Petersburgo: Jogo de valor esperado infinito que ninguém pagaria muito para disputar; motivou a utilidade côncava.
+/ Paridade coberta de juros: Relação de arbitragem entre câmbio à vista, câmbio a termo e os juros de duas moedas.
 / PD: Probabilidade de inadimplência em um horizonte.
 / Perda esperada: Média das perdas de crédito, igual a PD vezes LGD vezes EAD.
 / Perpetuidade: Série de fluxos que se estende indefinidamente.
 / PLD/FTP: Prevenção à lavagem de dinheiro e ao financiamento do terrorismo e da proliferação de armas.
 / Prêmio de risco: Retorno esperado acima da taxa livre de risco, em compensação pelo risco.
+/ PROER: Programa de reestruturação do sistema financeiro nacional de 1995, que apoiou a transferência de bancos em dificuldade.
 / Rating: Classificação de risco de crédito atribuída por uma agência.
 / Rebalanceamento: Restauração dos pesos-alvo de uma carteira.
+/ Regra de Taylor: Regra de política monetária que relaciona a taxa básica ao desvio da inflação em relação à meta e ao hiato do produto.
 / Risco de base: Risco de a diferença entre o preço à vista e o futuro variar.
 / Risco moral: Mudança de comportamento de uma parte após a transação, quando não observável pela outra.
 / Risco sistemático: Parcela do risco que não se elimina por diversificação.
+/ Risk parity: Alocação em que cada ativo contribui com a mesma parcela do risco da carteira.
+/ Roll-down: Valorização de um título que, com a passagem do tempo, desce a curva de juros inclinada.
 / Seleção adversa: Problema em que preços médios afastam as contrapartes de melhor qualidade.
 / Selic: Taxa básica de juros da economia, referência da política monetária.
 / Sharpe (índice de): Excesso de retorno por unidade de volatilidade.
+/ Smile de volatilidade: Padrão em que a volatilidade implícita varia com o preço de exercício, contra a hipótese de volatilidade constante de Black-Scholes.
 / Spread: Diferença entre duas taxas ou entre preços de compra e venda.
 / Suitability: Dever de adequar produtos e serviços ao perfil do cliente.
 / Swap: Contrato de troca de fluxos de caixa entre duas partes sobre um nocional.
+/ Taxa a termo: Taxa contratada hoje para um período futuro, implícita nas taxas à vista.
+/ Taxa de título ao par: Cupom que faz um título valer sua face; resume a curva em um único número por prazo.
 / Tracking error: Desvio-padrão do retorno ativo em relação ao #emph[benchmark].
+/ Trilema: Impossibilidade de ter ao mesmo tempo câmbio fixo, livre mobilidade de capitais e política monetária independente.
 / Valor terminal: Valor de um ativo após o período explícito de projeção.
 / VaR: Perda máxima esperada em um horizonte, a um nível de confiança.
 / Volatilidade: Desvio-padrão dos retornos, medida de risco total.
+/ Volatilidade implícita: Volatilidade que, inserida no modelo de Black-Scholes, reproduz o preço de mercado de uma opção.
 / WACC: Custo médio ponderado de capital de uma empresa.
 / Yield: Taxa de retorno exigida ou implícita no preço de um título.
 
