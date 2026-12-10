@@ -18,7 +18,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[Alfa Indústria S\.A\.] #h(0.4em) 13, 19, 20, 21, 22, 37, 44, 45
 
-#strong[Altman (Z-score)] #h(0.4em) 18, 22, 23, 76, 79
+#strong[Altman (Z-score)] #h(0.4em) 18, 22, 23, 76, 80
 
 #strong[análise de cenários] #h(0.4em) 37
 
@@ -68,7 +68,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[competência (regime de)] #h(0.4em) 12, 13, 16
 
-#strong[conflito entre acionistas e credores] #h(0.4em) 9, 10, 11, 50, 52, 78, 79
+#strong[conflito entre acionistas e credores] #h(0.4em) 9, 10, 11, 50, 52, 79, 80
 
 #strong[contabilidade de hedge] #h(0.4em) 67, 69, 70
 
@@ -80,7 +80,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[CPC (pronunciamentos contábeis)] #h(0.4em) 12, 16, 17, 58, 67, 69, 70
 
-#strong[cram down] #h(0.4em) 78, 79
+#strong[cram down] #h(0.4em) 78, 80
 
 #strong[crédito (política de)] #h(0.4em) 13, 14, 15, 17, 19, 23, 63, 64
 
@@ -101,7 +101,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[debêntures] #h(0.4em) 44, 52, 58, 59, 60, 61
 
-#strong[debt overhang (subinvestimento)] #h(0.4em) 51, 52, 68, 70, 76, 78, 79
+#strong[debt overhang (subinvestimento)] #h(0.4em) 51, 52, 68, 70, 76, 79, 80
 
 #strong[demonstração dos fluxos de caixa (DFC)] #h(0.4em) 9, 10, 11, 12, 14, 15, 25, 30
 
@@ -149,7 +149,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[F]
 
-#strong[falência] #h(0.4em) 48, 49, 76, 77, 78, 80
+#strong[falência] #h(0.4em) 48, 49, 76, 77, 78, 79, 80
 
 #strong[FCFE] #h(0.4em) 25, 26, 29, 42
 
@@ -279,7 +279,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[recuperação judicial] #h(0.4em) 76, 77, 78, 79, 80
 
-#strong[reestruturação] #h(0.4em) 74, 76, 78, 79
+#strong[reestruturação] #h(0.4em) 74, 76, 78, 79, 80
 
 #strong[retenção de lucros] #h(0.4em) 7, 17, 22, 27, 29, 44, 51, 54
 
@@ -318,7 +318,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[V]
 
-#strong[valor de continuidade e de liquidação] #h(0.4em) 76, 77, 79
+#strong[valor de continuidade e de liquidação] #h(0.4em) 76, 77, 79, 80
 
 #strong[valor presente líquido (VPL)] #h(0.4em) 30, 31, 32, 34, 35, 36, 37, 40
 

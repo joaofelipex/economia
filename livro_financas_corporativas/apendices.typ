@@ -207,7 +207,7 @@
   [14], [3], [Reorganização: $700 - 30 - 300 = 370$ para os quirografários: 100%, contra 85,4 na liquidação.],
   [14], [4], [Valor com o projeto $= 590 < 600$: o capital próprio vale zero e os acionistas perdem 50 ao aportar. Os credores ganham 90 de valor. Solução: credores aportam ou convertem dívida.],
   [14], [5], [A classe II rejeitou, de modo que o art. 45 não é atendido. No cram down: mais da metade do valor de todos (sim); três classes (I, III, IV: sim); mais de um terço na classe dissidente (40%: sim). Se o plano não discrimina a classe II (§2º), o juiz pode conceder.],
-  [14], [6], [Pela regra geral, 180 dias, prorrogáveis uma vez por igual período (360 dias). Sem deliberação, os credores podem propor plano alternativo (30 dias para apresentá-lo; nova suspensão de 180 dias nos termos do art. 6º, §4º-A).],
+  [14], [6], [Pela regra geral, 180 dias, prorrogáveis uma vez por igual período (360 dias). Sem deliberação, os credores podem propor plano alternativo; se não o apresentam em 30 dias, as suspensões cessam, e, se o apresentam, elas perduram por 180 dias contados do fim do prazo do §4º (art. 6º, §4º-A).],
   [14], [8], [Na votação, o credor vota na classe II até o valor do bem (400) e na classe III pelo restante (100). Na falência, recebe até 400 na classe de garantia real e 100 como quirografário.],
 )
 
