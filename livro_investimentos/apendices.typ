@@ -455,3 +455,44 @@ A lista reúne as obras citadas no texto e algumas leituras de apoio, em ordem a
 #strong[Ligações.] Capítulo 1 (corridas, risco moral), Capítulo 2 (FGC e supervisão), Capítulo 7 (crédito privado, FGC e limites), Capítulo 19 (distribuição e suitability: recomendar produtos bancários).
 
 #strong[Questões.] (1) Por que a regra por CPF e por instituição incentiva a pulverização de depósitos? (2) Como a captação de bancos com garantia do FGC pode induzir assunção excessiva de risco? (3) Que dever tem o distribuidor ao oferecer um CDB de alta taxa a um cliente com perfil conservador?
+
+
+=== E.6 O Plano Collor e o bloqueio dos ativos financeiros (1990)
+
+#strong[O que aconteceu.] Em 16 de março de 1990, o governo editou o Plano Collor, que trocou a moeda (do cruzado novo ao cruzeiro) e bloqueou, por 18 meses, os saldos de contas correntes, depósitos de poupança e outras aplicações financeiras acima de NCz\$ 50 mil, com promessa de correção mais juros de 6% ao ano e devolução em 12 parcelas. Para outras aplicações, o saque imediato ficou limitado a 20% do saldo ou NCz\$ 25 mil, o que fosse maior. As fontes divergem sobre a fração dos ativos financeiros atingida (de 70% a 80%, conforme a fonte); a base legal inclui a Lei 8.024/1990. A devolução começou antes do prazo previsto e se estendeu por 12 parcelas mensais.
+
+#strong[Mecanismo econômico.] O bloqueio reduziu de uma vez a liquidez da economia (a base ampliada de ativos financeiros) para conter a inflação, mas rompeu a confiança no direito de propriedade e no próprio sistema financeiro: é um caso extremo de #emph[risco soberano] e de risco regulatório, em que o emissor da moeda e do título altera unilateralmente as condições do contrato. Segue-se o efeito comportamental esperado (Capítulo 1): preferência por ativos reais e dólar, encurtamento de prazos e prêmios de risco elevados nos anos seguintes.
+
+#strong[Ligações.] Capítulo 1 (função do sistema financeiro, confiança e corridas), Capítulo 3 (moeda e inflação), Capítulo 7 (risco soberano), Capítulo 20 (tributação e regras que mudam depois da aplicação).
+
+#strong[Questões.] (1) Que premissa do cálculo de valor presente (Capítulo 4) é violada quando o prazo e a correção de uma aplicação são alterados por lei? (2) Como o investidor deveria considerar o #emph[risco regulatório] ao comparar um título soberano com um ativo no exterior? (3) Por que a corrida a um banco e o bloqueio de saldos são faces opostas do mesmo problema de liquidez?
+
+=== E.7 A crise de confiança de 2002 e o prêmio de risco do Brasil
+
+#strong[O que aconteceu.] No segundo semestre de 2002, a incerteza sobre o resultado da eleição presidencial e sobre a trajetória da dívida pública elevou o risco-país (EMBI) a cerca de 2.400 pontos-base entre setembro e outubro, enquanto o dólar chegou perto de R\$ 4,00. O Banco Central elevou a taxa básica, que alcançou 26,5% ao ano no início de 2003, e o risco-país e o câmbio recuaram ao longo de 2003, com a Selic caindo a 16% em seguida. Os valores variam conforme a fonte e a data; consulte as séries do Banco Central e do Ipeadata.
+
+#strong[Mecanismo econômico.] Um aumento do risco de crédito soberano eleva o #emph[spread] e a taxa exigida em toda a curva prefixada (Capítulo 6), pressiona o câmbio e encarece a dívida indexada ao dólar e à taxa básica. Com dívida elevada, a regra da sustentabilidade (Capítulo 3, seção 3.7) mostra o círculo: um juro real mais alto exige um superávit primário maior, o que alimenta a dúvida sobre a solvência. A reversão decorreu da recuperação de credibilidade (metas de inflação, superávit primário e compromisso com contratos), e não de uma mudança mecânica de juros.
+
+#strong[Ligações.] Capítulo 3 (metas, regra de Taylor, dívida e juros), Capítulo 6 (prêmio de prazo, curva prefixada), Capítulo 7 (risco soberano e spreads), Capítulo 13 (câmbio e hedge).
+
+#strong[Questões.] (1) Decomponha a elevação das taxas prefixadas em expectativa de juros curtos e prêmio de prazo (Capítulo 6). (2) Por que uma alta de juros pode, em alguns regimes, aumentar a percepção de risco soberano em vez de reduzi-la? (3) Que efeito um dólar a R\$ 4,00 teria sobre uma empresa com dívida em dólar e receita em reais?
+
+=== E.8 OGX: otimismo, avaliação e inadimplência (2013)
+
+#strong[O que aconteceu.] A OGX, empresa de petróleo do grupo de Eike Batista, abriu o capital em 2008 e captou bilhões em ações e em bônus no exterior, com base em projeções de reservas e de produção. Em 2012 e 2013, os poços entregaram produção muito abaixo da prevista. Em 30 de outubro de 2013, a OGX pediu recuperação judicial, com passivo declarado de cerca de R\$ 11 bilhões no pedido (estimativas posteriores chegam a R\$ 13 bilhões), o maior pedido do tipo na América Latina até então, segundo a imprensa da época; o processo terminou em 2017, após a conversão de dívida em ações.
+
+#strong[Mecanismo econômico.] O valor de uma empresa de exploração depende de fluxos futuros altamente incertos: a avaliação por fluxo de caixa descontado (Capítulo 12) é muito sensível à produção esperada e ao horizonte, e pequenas mudanças nessas premissas reduzem o valor a quase nada, como em uma #emph[opção] (Capítulo 14) que não vale o exercício. O caso mostra ainda o excesso de confiança e o #emph[viés de confirmação] (Capítulo 11): as projeções otimistas foram aceitas por boa parte do mercado, e o preço refletia crenças, e não dados verificáveis. Para os credores de bônus, o risco de crédito (Capítulo 7) materializou-se em uma recuperação baixa por se tratar de dívida sem garantia real de uma empresa sem receita.
+
+#strong[Ligações.] Capítulo 7 (inadimplência, recuperação), Capítulo 11 (excesso de confiança), Capítulo 12 (sensibilidade do valuation), Capítulo 19 (divulgação de projeções e dever de informar).
+
+#strong[Questões.] (1) Mostre numericamente como uma queda de 50% na produção esperada altera o valor de um projeto cujo fluxo é muito inferior à dívida. (2) Por que o capital próprio de uma empresa muito endividada se comporta como uma opção de compra (Capítulo 14)? (3) Que cuidados um analista deveria tomar com projeções de reservas não auditadas?
+
+=== E.9 A pandemia e os circuit breakers de março de 2020
+
+#strong[O que aconteceu.] Em março de 2020, a pandemia de Covid-19 provocou uma queda abrupta nas bolsas mundiais. A bolsa brasileira acionou o #emph[circuit breaker] seis vezes em poucos pregões (entre 9 e 18 de março, com duas paralisações em 12 de março), e o dólar atingiu máximas históricas. O Banco Central reduziu a Selic em etapas, até 2,00% ao ano em agosto de 2020, o menor nível da série. O Ibovespa recuperou as perdas ao longo do ano e fechou 2020 em alta. A contagem exata de acionamentos varia conforme a fonte.
+
+#strong[Mecanismo econômico.] Um choque de incerteza e de liquidez aumenta as correlações, a volatilidade e as margens exigidas (Capítulo 13); investidores alavancados são forçados a vender, o que realimenta a queda. A volatilidade deixa de ser estável e as medidas de risco calibradas em períodos calmos subestimam as perdas (Capítulo 15). A reação da política monetária mostra o canal de transmissão (Capítulo 3), e a juros reais próximos de zero, o investidor de renda fixa passou a buscar renda em ativos de maior risco (Capítulo 17).
+
+#strong[Ligações.] Capítulo 3 (política monetária), Capítulo 13 (margens e ajustes), Capítulo 15 (VaR e estresse), Capítulo 18 (circuit breaker, liquidação).
+
+#strong[Questões.] (1) Por que a correlação entre ativos de risco aumenta em crises, e o que isso faz com a diversificação (Capítulo 9)? (2) Que mudança de composição de carteira você faria diante de uma Selic de 2%, e que riscos ela traz? (3) Como as chamadas de margem podem transformar um choque de preço em um problema de liquidez?
