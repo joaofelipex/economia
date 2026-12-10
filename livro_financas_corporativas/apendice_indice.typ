@@ -130,7 +130,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[E]
 
-#strong[EBITDA] #h(0.4em) 14, 16, 17, 20, 52, 53, 59, 60
+#strong[EBITDA] #h(0.4em) 14, 16, 17, 20, 52, 53, 59, 61
 
 #strong[efeito tesoura] #h(0.4em) 63
 

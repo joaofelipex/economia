@@ -375,7 +375,7 @@ Empresas jovens, sem histórico ou garantias, dificilmente obtêm dívida; recor
   Uma #emph[startup] com valor pré-dinheiro de 40 recebe aporte de 10: o valor pós-dinheiro é 50, e o investidor fica com 20%. Os fundadores, com 100% antes, ficam com 80%. Numa segunda rodada, com valor pré-dinheiro de apenas 30 (rodada de queda, #emph[down round]) e aporte de 15, o novo investidor fica com $15/45 = "33,3%"$ e os fundadores caem a $80% times (1 - "33,3%") = "53,3%"$. A estrutura de preferências e de antidiluição determina quem absorve a queda.
 ]
 
-O capital de risco paga pelo risco com retorno esperado alto (taxas de 25% a 40% ao ano em estágios iniciais) e preços de saída em IPO ou venda estratégica. Para a empresa, o custo não é só a diluição, mas a perda de controle e a exigência de governança; o benefício é o acesso a recursos, rede e disciplina.
+O capital de risco paga pelo risco com retorno esperado alto (taxas-alvo muito superiores às do capital aberto nos estágios iniciais, em geral de dois dígitos altos ao ano; ordem de grandeza ilustrativa) e preços de saída em IPO ou venda estratégica. Para a empresa, o custo não é só a diluição, mas a perda de controle e a exigência de governança; o benefício é o acesso a recursos, rede e disciplina.
 
 === 10.5 Financiamento estruturado e projetos
 

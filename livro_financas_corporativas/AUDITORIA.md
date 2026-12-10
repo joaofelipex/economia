@@ -15,6 +15,8 @@
 - Limites de notificação ao CADE (R$ 750 milhões e R$ 75 milhões; Portaria Interministerial 994/2012) e Resolução CVM 77/2022 (existência e escopo; limite de 10% e proposta de revisão em consulta pública de 2025) conferidos por busca.
 - Myers (1977), Myers e Majluf (1984), Miller (1977), Miller e Rock (1985), Miller e Modigliani (1961), Brav et al. (2005), Froot, Scharfstein e Stein (1993), Smith e Stulz (1985), Roll (1986), Jensen e Ruback (1983) e Andrade et al. (2001) conferidos no Crossref.
 
+- Revisão numérica independente (dez/2026): script com cálculo refeito do zero para 96 valores dos Caps. 5 a 13 (VPL, TIR, payback, TIRM, IL, Fisher, CAE, cenários, opções, betas, CAPM, WACC, MM, Baumol, Miller-Orr, crédito, hedge, M&A, LBO, cascata de liquidação), cada um testado contra o texto do PDF: 96 verificações, 0 falhas. Respostas do Apêndice C dos Caps. 1 a 4 conferidas uma a uma à mão e as dos Caps. 5 a 7 recalculadas por script: todas coincidem. Respostas dos Caps. 8 a 14 recalculadas por script na redação e conferidas por presença no PDF.
+
 ## Não verificado
 - Jensen (1986), Berle e Means (1932) e Friedman (1970): dados do conhecimento do autor.
 - Numeração dos CPC e correspondência com IFRS (26, 03, 09, 06, 47, 48): do conhecimento do autor.
