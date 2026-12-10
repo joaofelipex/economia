@@ -88,7 +88,7 @@ Pontos de atenção: (i) o WACC depende da estrutura de capital, que por sua vez
     columns: (auto, auto, auto, auto, auto, auto),
     table.header([Ano], [1], [2], [3], [4], [5]),
     [Receita], [1.100,0], [1.210,0], [1.306,8], [1.385,2], [1.454,5],
-    [NOPAT], [145,2], [159,7], [172,5], [182,9], [192,0],
+    [NOPAT], [145,2], [159,7], [172,5], [182,8], [192,0],
     [Reinvestimento ($g slash "ROIC"$)], [66,7%], [66,7%], [53,3%], [40,0%], [33,3%],
     [FCFF], [48,4], [53,2], [80,5], [109,7], [128,0],
   )
@@ -108,7 +108,7 @@ Pontos de atenção: (i) o WACC depende da estrutura de capital, que por sua vez
   [14%], [6,16], [6,30], [6,45],
 )
 
-Uma variação de 2 pontos percentuais no WACC altera o valor por ação entre 30% e 50% (de 9,24 para 14,18 com WACC de 10%, ou para 6,30 com 14%), e a mesma variação em $g$ move-o em cerca de 5 a 10%. Por isso, a estimativa do custo de capital é a variável mais crítica. Resultados devem ser apresentados como #emph[faixas] e cenários, e não como um número único.
+Uma variação de 2 pontos percentuais no WACC altera o valor por ação entre cerca de 30% e 50% (de 9,24 para 14,18, ou +53%, com WACC de 10%; para 6,30, ou −32%, com 14%), e a variação de $g$ de 3% para 5% move-o em cerca de 5% a 20%, conforme o WACC. Por isso, a estimativa do custo de capital é a variável mais crítica. Resultados devem ser apresentados como #emph[faixas] e cenários, e não como um número único.
 
 #fig("fig17_ponte_ev", [Do valor da firma ao valor do capital próprio no exemplo de DCF (R\$ milhões, valores hipotéticos): 78% do valor da firma vem do valor terminal.])
 
