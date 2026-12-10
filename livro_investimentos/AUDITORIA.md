@@ -97,6 +97,8 @@ Das 135 entradas, **100 artigos foram conferidos contra o Crossref** (título, p
 
 - **Matemática dos Capítulos 12 a 16 (recálculo independente, dezembro de 2026):** exemplos e respostas recalculados por script (Gordon, crescimento em dois estágios e modelo H, WACC, fluxo de caixa descontado e tabela de sensibilidade, lucro residual, Modigliani-Miller, futuros e cobertura, DV01 do DI1, swaps, árvore binomial de dois períodos e convergência CRR, Black-Scholes, gregas e equação de Black-Scholes, volatilidade implícita, modelo de Merton, VaR paramétrico e componente, ES normal e t de Student, teste de Kupiec e zonas de Basileia, EWMA e GARCH, Dietz, TWR e TIR, Sharpe, Treynor, Jensen, M², Brinson-Fachler, custos). Divergências corrigidas: NOPAT do ano 4 no Capítulo 12 (182,8, e não 182,9) e a frase sobre a sensibilidade do valor por ação a WACC e g (que dava faixas imprecisas: +53% e −32% para WACC; 5% a 20% para g). Demais valores conferem. Recálculo do próprio autor; não substitui revisão independente. Nos exemplos de VaR, o texto usa z de 2,3263 e 1,64485 (mais casas que as exibidas).
 
+- **Matemática dos Capítulos 17 e 20 (recálculo independente, dezembro de 2026):** Merton e capital humano, retornos implícitos de Black-Litterman, paridade de risco, bônus de rebalanceamento, Kelly, CPPI, probabilidade de atingir metas, risco de sequência, diferimento de imposto, equivalência bruta de isentos, tabela regressiva, come-cotas, ações (isenção de R$ 20 mil), JCP, PGBL e as respostas do Apêndice C. Todos os valores conferem. Única mudança: o exemplo de probabilidade de meta usa retornos esperados em taxa contínua (74,8%, 77,1%, 39,3%, 1,9%); o texto agora diz isso (com retorno aritmético esperado de 9%, os valores seriam 72,2%, 73,7%, 36,2% e 1,4%). A conferência é aritmética; as alíquotas e regras de tributação são tratadas em 4.4. Recálculo do próprio autor; não substitui revisão independente.
+
 ### 4.4.1 Ainda pendente
 
 | Tema | Por que continua pendente |
@@ -106,7 +108,7 @@ Das 135 entradas, **100 artigos foram conferidos contra o Crossref** (título, p
 | ACP Contracíclico e Sistêmico (Basileia III) | Os mínimos de 8% (PR), 6% (Nível I) e 4,5% (Capital Principal) e o ACP Conservação de 2,5% foram confirmados em páginas do BCB (tradução inglesa da Resolução CMN 4.958/2021 e Resolução BCB 200/2022); os valores vigentes dos demais adicionais não foram verificados |
 | Fundos: exceções por veículo (FIP, FIDC, ETF) | Resumo baseado na Receita Federal e em fontes secundárias |
 | Regulamento do FGC e regras de captação de 2026 | Limites de R$ 250 mil e R$ 1 milhão em quatro anos confirmados em páginas do próprio FGC (sem alteração); a regra de 2026 sobre limite de captação (10 vezes o patrimônio líquido) consta só de coluna da B3 e não está no texto |
-| **Revisão por especialista humano** | Direito tributário (Cap. 20), regulação (Cap. 19) e matemática financeira (Caps. 4 a 6, 8 a 10 e 12 a 16, já recalculados por script; falta revisor independente) |
+| **Revisão por especialista humano** | Direito tributário (Cap. 20), regulação (Cap. 19) e matemática financeira (Caps. 4 a 6, 8 a 10, 12 a 17 e 20, já recalculados por script; falta revisor independente) |
 
 ### 4.5 Premissas e valores hipotéticos
 
