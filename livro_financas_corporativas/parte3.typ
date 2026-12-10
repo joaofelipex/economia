@@ -235,7 +235,7 @@ Uma decisão de estrutura de capital pode seguir seis passos: (1) estimar a capa
   + Uma empresa sem dívida gera fluxo livre de 500 por ano, perpétuo, a $r_0 = "15%"$. Emite dívida perpétua de 1.000 a 12%, com $t = "34%"$. Calcule $V_U$, $V_L$, $E$, $r_E$ e o WACC.
   + Na Proposição II sem impostos, $r_0 = "12%"$, $r_D = "8%"$ e $D/E = "0,5"$. Calcule $r_E$. Por que o WACC não muda?
   + Dívida perpétua de 400 a 10% e alíquota de 34%. Calcule o valor presente do benefício fiscal pelo fluxo descontado a 10% e confira com $t D$.
-  + Com $V_U = 2.000$, $t = "34%"$, probabilidade de dificuldades $"0,4" (D/2.000)^2$ e custo de 40% do valor (sem dívida), calcule o valor para $D = 0$; 500; 1.000; 1.500 e indique o melhor entre eles.
+  + Com $V_U = 2.000$, $t = "34%"$, probabilidade de dificuldades $"0,8" (D/2.000)^2$ e custo de 40% do valor (sem dívida), calcule o valor para $D = 0$; 500; 1.000; 1.500 e indique o melhor entre eles.
   + Uma empresa tem ativos de 600 e dívida de 700. Um projeto exige 80 de capital novo e rende valor presente de 130. Os acionistas investem? Mostre o resultado para os acionistas e para os credores.
   + Ativos atuais de 120 (bons) ou 40 (ruins), igual probabilidade. Um projeto custa 60 e vale 66. Descreva o resultado da emissão de ações: quem emite, qual a participação exigida pelos investidores e o valor para os acionistas atuais em cada caso.
   + Calcule o APV de um projeto de VPL base de 200 (sem dívida), financiado com dívida que gera valor presente de benefício fiscal de 45 e custos de emissão de 12.
