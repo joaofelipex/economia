@@ -22,7 +22,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[análise de cenários] #h(0.4em) 37
 
-#strong[análise de sensibilidade] #h(0.4em) 35, 36, 37, 39, 40, 43, 70
+#strong[análise de sensibilidade] #h(0.4em) 35, 36, 37, 39, 40, 43, 70, 84
 
 #strong[APV (valor presente ajustado)] #h(0.4em) 44, 48, 51, 52, 53
 
@@ -37,7 +37,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[balanço patrimonial] #h(0.4em) 7, 12, 15
 
-#strong[beta (alavancado e desalavancado)] #h(0.4em) 21, 36, 42, 43, 45, 46
+#strong[beta (alavancado e desalavancado)] #h(0.4em) 21, 36, 42, 43, 45, 46, 82
 
 #strong[bonificação] #h(0.4em) 54, 56
 
@@ -52,7 +52,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[canibalização] #h(0.4em) 30, 33
 
-#strong[capital de giro] #h(0.4em) 19, 63, 66
+#strong[capital de giro] #h(0.4em) 19, 63, 66, 83
 
 #strong[capital de risco (venture capital)] #h(0.4em) 58, 60, 73
 
@@ -62,7 +62,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[carga tributária (DuPont)] #h(0.4em) 20, 23
 
-#strong[ciclo financeiro] #h(0.4em) 18, 19, 23, 65
+#strong[ciclo financeiro] #h(0.4em) 18, 19, 23, 65, 82, 83
 
 #strong[ciclo operacional] #h(0.4em) 13, 18, 19, 23
 
@@ -76,7 +76,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[convexidade tributária] #h(0.4em) 67, 68, 70
 
-#strong[covenants] #h(0.4em) 9, 20, 22, 52, 53, 58, 59, 60
+#strong[covenants] #h(0.4em) 9, 20, 52, 58, 59, 60, 83, 85
 
 #strong[CPC (pronunciamentos contábeis)] #h(0.4em) 12, 16, 17, 58, 67, 69, 70
 
@@ -88,7 +88,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[custo da dívida] #h(0.4em) 22, 23, 42, 43, 44, 45, 46, 47
 
-#strong[custo de capital] #h(0.4em) 7, 8, 31, 32, 33, 35, 42, 46
+#strong[custo de capital] #h(0.4em) 7, 31, 32, 33, 35, 42, 46, 84
 
 #strong[custo do capital próprio] #h(0.4em) 8, 42, 44, 46, 48, 51, 74, 79
 
@@ -123,14 +123,14 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[dividendos] #h(0.4em) 15, 17, 43, 44, 54, 55, 56
 
-#strong[DRE (demonstração do resultado)] #h(0.4em) 12, 13, 15, 16, 17, 18
+#strong[DRE (demonstração do resultado)] #h(0.4em) 12, 13, 15, 16, 17, 18, 82
 
-#strong[DuPont] #h(0.4em) 18, 20, 21, 22, 23, 27
+#strong[DuPont] #h(0.4em) 18, 20, 21, 22, 23, 27, 82, 83
 
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[E]
 
-#strong[EBITDA] #h(0.4em) 14, 16, 17, 20, 52, 53, 59, 61
+#strong[EBITDA] #h(0.4em) 14, 16, 17, 20, 52, 53, 59, 85
 
 #strong[efeito tesoura] #h(0.4em) 63
 
@@ -142,7 +142,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[estrutura de capital] #h(0.4em) 7, 9, 21, 29, 46, 48, 50, 52
 
-#strong[estrutura-alvo] #h(0.4em) 42, 43, 44, 45, 46, 47, 51, 56
+#strong[estrutura-alvo] #h(0.4em) 42, 43, 44, 45, 46, 47, 56, 84
 
 #strong[EVA (valor econômico agregado)] #h(0.4em) 21, 23, 42, 45
 
@@ -159,7 +159,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[Fleuriet (modelo)] #h(0.4em) 63, 66
 
-#strong[fluxo de caixa livre] #h(0.4em) 9, 10, 11, 22, 25, 30, 32, 51
+#strong[fluxo de caixa livre] #h(0.4em) 9, 10, 11, 22, 25, 32, 51, 84
 
 #strong[follow-on] #h(0.4em) 58, 59
 
@@ -207,7 +207,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[M]
 
-#strong[margem de segurança] #h(0.4em) 28, 32, 35, 37, 40
+#strong[margem de segurança] #h(0.4em) 28, 32, 35, 37, 40, 84
 
 #strong[mercado de controle] #h(0.4em) 9, 10, 72
 
@@ -220,7 +220,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[NCG (necessidade de capital de giro)] #h(0.4em) 19, 21, 23, 25, 32, 33, 63, 66
 
-#strong[necessidade de financiamento externo] #h(0.4em) 25, 26, 27, 29
+#strong[necessidade de financiamento externo] #h(0.4em) 25, 26, 27, 29, 82, 83
 
 #strong[NOPAT] #h(0.4em) 21, 23, 25, 26, 29, 33
 
@@ -235,7 +235,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[orçamento de caixa] #h(0.4em) 25, 28, 29, 70
 
-#strong[orçamento de capital] #h(0.4em) 7, 30, 32, 35
+#strong[orçamento de capital] #h(0.4em) 7, 30, 32, 35, 82
 
 #strong[ordem de pagamento (falência)] #h(0.4em) 76, 78, 79, 80
 
@@ -244,7 +244,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[payback] #h(0.4em) 30, 31, 32, 33, 35
 
-#strong[payout] #h(0.4em) 26, 29, 55, 56
+#strong[payout] #h(0.4em) 26, 29, 55, 56, 83
 
 #strong[perda esperada] #h(0.4em) 51, 67, 70
 
@@ -252,15 +252,15 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[planejamento financeiro] #h(0.4em) 25, 26, 29
 
-#strong[ponto de equilíbrio] #h(0.4em) 25, 28, 29, 37, 40
+#strong[ponto de equilíbrio] #h(0.4em) 25, 28, 29, 37, 40, 84
 
-#strong[prazo médio de estocagem (PME)] #h(0.4em) 19, 23, 27
+#strong[prazo médio de estocagem (PME)] #h(0.4em) 19, 23, 27, 83
 
-#strong[prazo médio de pagamento (PMP)] #h(0.4em) 19, 23
+#strong[prazo médio de pagamento (PMP)] #h(0.4em) 19, 23, 83
 
-#strong[prazo médio de recebimento (PMR)] #h(0.4em) 19, 23, 27
+#strong[prazo médio de recebimento (PMR)] #h(0.4em) 19, 23, 27, 83
 
-#strong[prêmio de risco] #h(0.4em) 38, 42, 43, 46, 47
+#strong[prêmio de risco] #h(0.4em) 38, 42, 43, 46, 47, 83
 
 #strong[projetos excludentes] #h(0.4em) 30, 31, 32, 35
 
@@ -285,9 +285,9 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[risco-país] #h(0.4em) 42, 43, 46, 47
 
-#strong[ROA] #h(0.4em) 20, 23, 27, 29
+#strong[ROA] #h(0.4em) 20, 23, 27, 29, 83
 
-#strong[ROE] #h(0.4em) 18, 20, 21, 22, 23, 27, 29
+#strong[ROE] #h(0.4em) 20, 21, 22, 23, 27, 83
 
 #strong[ROIC] #h(0.4em) 18, 21, 22, 23, 26, 45, 46
 
@@ -296,7 +296,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[sinalização] #h(0.4em) 34, 48, 51, 52, 54, 55, 56, 63
 
-#strong[sinergias] #h(0.4em) 33, 72, 73, 74, 75
+#strong[sinergias] #h(0.4em) 72, 73, 74, 75, 85
 
 #strong[subprecificação (underpricing)] #h(0.4em) 58, 59, 60, 61
 
@@ -309,7 +309,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[tesouraria] #h(0.4em) 54, 55, 63, 66, 67, 70, 76
 
-#strong[TIR (taxa interna de retorno)] #h(0.4em) 30, 31, 32, 35, 74, 75
+#strong[TIR (taxa interna de retorno)] #h(0.4em) 30, 31, 32, 35, 74, 75, 84
 
 #strong[TIR modificada (TIRM)] #h(0.4em) 30, 31, 35
 
@@ -320,7 +320,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[valor de continuidade e de liquidação] #h(0.4em) 76, 77, 79, 80
 
-#strong[valor presente líquido (VPL)] #h(0.4em) 30, 31, 32, 34, 35, 36, 37, 40
+#strong[valor presente líquido (VPL)] #h(0.4em) 30, 31, 32, 34, 35, 37, 40, 84
 
 #strong[voto plural] #h(0.4em) 9, 10, 11
 

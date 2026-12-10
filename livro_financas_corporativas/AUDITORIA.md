@@ -1,4 +1,4 @@
-# Auditoria — Finanças Corporativas (Caps. 1 a 14)
+# Auditoria — Finanças Corporativas (Caps. 1 a 15)
 
 ## Verificado
 - Todos os exemplos numéricos e respostas dos Caps. 1 a 7 recalculados por script próprio (Caps. 8 a 14: LPA e ponto de indiferença, MM com impostos, trade-off, Myers–Majluf, Lintner, direitos de subscrição, Baumol, Miller–Orr, EOQ, hedge a termo, aquisição em caixa e ações, LBO, cascata de pagamentos; VPL, TIR, payback, TIRM, CAE, binomial e Black-Scholes, betas, WACC, subsídio).
@@ -16,6 +16,7 @@
 - Myers (1977), Myers e Majluf (1984), Miller (1977), Miller e Rock (1985), Miller e Modigliani (1961), Brav et al. (2005), Froot, Scharfstein e Stein (1993), Smith e Stulz (1985), Roll (1986), Jensen e Ruback (1983) e Andrade et al. (2001) conferidos no Crossref.
 
 - Revisão numérica independente (dez/2026): script com cálculo refeito do zero para 96 valores dos Caps. 5 a 13 (VPL, TIR, payback, TIRM, IL, Fisher, CAE, cenários, opções, betas, CAPM, WACC, MM, Baumol, Miller-Orr, crédito, hedge, M&A, LBO, cascata de liquidação), cada um testado contra o texto do PDF: 96 verificações, 0 falhas. Respostas do Apêndice C dos Caps. 1 a 4 conferidas uma a uma à mão e as dos Caps. 5 a 7 recalculadas por script: todas coincidem. Respostas do Apêndice C dos Caps. 8 a 14 recalculadas linha a linha por script independente (exercícios 1 a 9 numéricos de cada capítulo, com seus dados): coincidem todas; a revisão achou uma inconsistência, no exercício 5 do Cap. 8 (o enunciado dava probabilidade de dificuldades 0,4(D/2.000)², mas a resposta correspondia a 0,8(D/2.000)²), corrigida no enunciado.
+- Cap. 15 (estudos de caso): empresas hipotéticas; todos os valores recalculados por script independente (Beta Têxtil: ciclo, DuPont, crescimento sustentável, NFE, covenant; Gama: betas, WACC, FCFF, VPL, TIR, sensibilidades, cenários, opção de esperar; Ômega/Delta: preço máximo, LPA em ações e em caixa, alavancagem pró-forma) e conferidos no texto do PDF.
 
 ## Não verificado
 - Jensen (1986), Berle e Means (1932) e Friedman (1970): dados do conhecimento do autor.

@@ -119,7 +119,7 @@ Este livro apresenta, em registro acadêmico, a teoria e a prática das finança
 
 === Estado desta edição
 
-Esta é a primeira edição completa do plano: os Capítulos 1 a 14 estão escritos, com exercícios e respostas. Cada capítulo traz, no início, os objetivos de aprendizagem e, no fim, uma síntese e exercícios; as respostas dos exercícios numéricos estão no Apêndice C.
+Esta é a primeira edição completa do plano: os Capítulos 1 a 15 estão escritos; os Capítulos 1 a 14 trazem exercícios com respostas, e o 15 reúne estudos de caso integrados com solução comentada. Cada capítulo traz, no início, os objetivos de aprendizagem e, no fim, uma síntese e exercícios; as respostas dos exercícios numéricos estão no Apêndice C.
 
 === Como o livro está organizado
 
@@ -131,6 +131,7 @@ Esta é a primeira edição completa do plano: os Capítulos 1 a 14 estão escri
   [III], [7 a 10], [Financiamento: custo de capital (7), estrutura de capital (8), dividendos e recompras (9), fontes de financiamento (10).], [Pronta],
   [IV], [11 e 12], [Gestão financeira de curto prazo: capital de giro (11); tesouraria, crédito e hedge corporativo (12).], [Pronta],
   [V], [13 e 14], [Eventos corporativos: fusões e aquisições (13); reestruturação e insolvência (14).], [Pronta],
+  [VI], [15], [Integração: três estudos de caso que combinam diagnóstico, planejamento, orçamento de capital, custo de capital e aquisições.], [Pronta],
 )
 
 #definicao("convenção do exemplo contínuo")[A Alfa Indústria S.A. é uma empresa industrial hipotética usada nos Capítulos 2 a 11, com demonstrações que se conectam. Os valores estão em R\$ milhões, e as demonstrações do ano 1 e do ano 0 estão no Capítulo 2.]
@@ -153,5 +154,6 @@ Esta é a primeira edição completa do plano: os Capítulos 1 a 14 estão escri
 #include "livro_financas_corporativas/parte3.typ"
 #include "livro_financas_corporativas/parte4.typ"
 #include "livro_financas_corporativas/parte5.typ"
+#include "livro_financas_corporativas/parte6.typ"
 #include "livro_financas_corporativas/apendices.typ"
 #include "livro_financas_corporativas/apendice_indice.typ"
