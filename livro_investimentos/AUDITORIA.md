@@ -32,7 +32,7 @@ para os fatos institucionais, regulatórios e tributários mais sujeitos a mudan
 
 | # | Problema | Gravidade | Correção |
 |---|---|---|---|
-| 1 | Bibliografia com 28 entradas, enquanto o texto citava mais de 100 trabalhos | Alta | Apêndice D refeito: 134 entradas em ordem alfabética, com todas as citações cobertas |
+| 1 | Bibliografia com 28 entradas, enquanto o texto citava mais de 100 trabalhos | Alta | Apêndice D refeito: 135 entradas em ordem alfabética, com todas as citações cobertas |
 | 2 | Prefácio com frase quebrada ("o leitor que deseje o livro é deliberadamente conceitual…") por uma substituição automática anterior | Alta | Prefácio reescrito e ampliado (estrutura, legenda das caixas, roteiros de leitura, convenções) |
 | 3 | Prefácio dizia que a matemática financeira era "tratada de forma resumida" no Capítulo 4, que já é um capítulo completo | Média | Removido |
 | 4 | Tabela do Capítulo 2 com a última coluna esmagada; tabelas dos Capítulos 1, 6, 8, 12, 14, 16 e 18 com larguras de coluna desbalanceadas | Média | Larguras ajustadas |
@@ -73,7 +73,7 @@ Confirmados em fonte consultada: Barber e Odean (2000): 11,4%, 16,4% e 17,9%, 66
 
 ### 4.3 Bibliografia
 
-Das 134 entradas, **100 artigos foram conferidos contra o Crossref** (título, periódico, ano, volume e número). Correção feita: Sharpe (1966) é o suplemento (39(1), parte 2). As divergências restantes eram apenas de data de publicação on-line contra impressa ou de reedições. **Segunda rodada (34 restantes):** a busca por título e autor no Crossref localizou todos os títulos, em regra como reedição, relatório de trabalho ou capítulo (por exemplo, Friedman 1968, Hayek 1945, Grossman e Stiglitz 1980, Modigliani e Miller 1958, Samuelson 1965, Treynor 1965), o que confirma a existência da obra, mas não os dados do periódico original. Correção feita: título de Roll (1977) completado (parte I). Na terceira rodada, a busca por ISSN e ano confirmou no Crossref Carr e Wu (22(3), 1311–1341), Cochrane (21(4)), DeMiguel et al. (22(5)) e Harvey et al. (29(1)). Páginas oficiais confirmaram Pratt (Econometrica, 32(1), 1964, pp. 122–136, na Econometric Society), Bengen (Journal of Financial Planning, outubro de 1994) e Dupire (Risk, janeiro de 1994, compatível com 7(1)). Sem confirmação em fonte indexada ficam as entradas antigas de AER, HBR, JPM, FAJ (1986), Minneapolis Fed e os livros, cujos dados seguem de conhecimento próprio.
+Das 135 entradas, **100 artigos foram conferidos contra o Crossref** (título, periódico, ano, volume e número). Correção feita: Sharpe (1966) é o suplemento (39(1), parte 2). As divergências restantes eram apenas de data de publicação on-line contra impressa ou de reedições. **Segunda rodada (35 restantes):** a busca por título e autor no Crossref localizou todos os títulos, em regra como reedição, relatório de trabalho ou capítulo (por exemplo, Friedman 1968, Hayek 1945, Grossman e Stiglitz 1980, Modigliani e Miller 1958, Samuelson 1965, Treynor 1965), o que confirma a existência da obra, mas não os dados do periódico original. Correção feita: título de Roll (1977) completado (parte I). Na terceira rodada, a busca por ISSN e ano confirmou no Crossref Carr e Wu (22(3), 1311–1341), Cochrane (21(4)), DeMiguel et al. (22(5)) e Harvey et al. (29(1)). Páginas oficiais confirmaram Pratt (Econometrica, 32(1), 1964, pp. 122–136, na Econometric Society), Bengen (Journal of Financial Planning, outubro de 1994) e Dupire (Risk, janeiro de 1994, compatível com 7(1)). Sem confirmação em fonte indexada ficam as entradas antigas de AER, HBR, JPM, FAJ (1986), Minneapolis Fed e os livros, cujos dados seguem de conhecimento próprio.
 
 ### 4.4 Conferido em texto consolidado da Câmara (dezembro de 2026)
 
@@ -137,7 +137,7 @@ ilustrações, e não dados de mercado. Não devem ser usados como parâmetros.
 
 | Item da auditoria | Situação | Observação |
 |---|---|---|
-| Bibliografia incompleta (seção 3, item 1) | Resolvido | 134 entradas; todas as citações do texto têm entrada correspondente. Conteúdo das entradas ainda não conferido contra as obras (seção 4.3) |
+| Bibliografia incompleta (seção 3, item 1) | Resolvido | 135 entradas; todas as citações do texto têm entrada correspondente. Conteúdo das entradas ainda não conferido contra as obras (seção 4.3) |
 | Prefácio quebrado e desatualizado (itens 2 e 3) | Resolvido | Prefácio reescrito |
 | Tabelas desbalanceadas (item 4) | Resolvido | Larguras ajustadas nos Capítulos 1, 2, 6, 8, 12, 14, 16 e 18 |
 | Grafia (item 5) | Resolvido | Três correções |
@@ -147,7 +147,7 @@ ilustrações, e não dados de mercado. Não devem ser usados como parâmetros.
 | Design e tipografia | Feito | Fontes livres embutidas, capa, caixas e tabelas redesenhadas |
 | Conferência de normas e tributação (seção 4.1) | **Em grande parte feito** | Dividendos, JCP, fundos, IOF/VGBL, CVM 30 e 50, falência, LC 179 e outros conferidos em texto oficial; ver seções 4.1 e 4.4 |
 | Evidências e episódios de memória (seção 4.2) | **Em grande parte feito** | Maioria confirmada; ver seção 4.2 |
-| Conferência da bibliografia (seção 4.3) | **Parcial** | 100 de 134 entradas conferidas no Crossref; 34 só por título |
+| Conferência da bibliografia (seção 4.3) | **Parcial** | 100 de 135 entradas conferidas no Crossref; 34 só por título |
 | Revisão por especialistas (seção 6, item 2) | **Pendente** | Principalmente Capítulos 19 e 20 |
 | Índice remissivo (seção 6, item 4) | Resolvido | Apêndice F |
 | Estudos de caso brasileiros (seção 6, item 5) | Resolvido | Apêndice E, com cinco casos |

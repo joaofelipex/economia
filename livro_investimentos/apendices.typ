@@ -210,6 +210,8 @@
   [17], [5], [Individual: $"8%" - "3,125%" = "4,875%"$; carteira: $"8%" - "1,5625%" = "6,44%"$; bônus de $approx "1,56"$ p.p.],
   [17], [6], [$E_0 = 3 times 40 = 120$. Após $-"20%"$: risco $= 96$, $V = 176$, folga $16$, alvo $48$: vender $48$.],
   [17], [8], [Realizando todo ano: $"1,068"^15 = "2,68"$; pagando no fim: $1 + ("1,08"^15 - 1) times "0,85" = "2,85"$, cerca de 6,1% a mais.],
+  [17], [11], [$f^* = "0,6" - "0,4" = "20%"$, com $g = "0,6" ln "1,2" + "0,4" ln "0,8" approx "2,01%"$; segundo caso, $f^* = (2 times "0,4" - "0,6") / 2 = "10%"$.],
+  [17], [12], [$f^* = "0,08" / "0,04" = 2$; crescimento em excesso $= 2 times "0,08" - 4 times "0,04" / 2 = "8%"$; meia Kelly ($f = 1$): $"0,08" - "0,02" = "6%"$, isto é, 75% do máximo.],
   [18], [2], [Bruto $= 150$. Líquido: A recebe 10; B recebe 20; C paga 20; D paga 10. Liquidez necessária $= 30$, economia de 80%.],
   [18], [3], [$"2,326" times "1,5%" times sqrt(3) times 2.000.000 approx$ R\$ 120.864.],
   [18], [4], [Preço médio $= 32$. Grupamento 5 para 1: 60 ações a R\$ 160.],
@@ -229,7 +231,7 @@
 
 == Apêndice D --- Referências
 
-A lista reúne as obras citadas no texto e algumas leituras de apoio, em ordem alfabética. Dos 134 registros, 100 artigos foram conferidos contra a base Crossref (título, periódico, ano, volume e número); os demais (livros, relatórios e clássicos antigos) tiveram o título e o ano localizados no Crossref, em geral por reedição, e sua paginação original não foi conferida. Confira volume, ano e páginas antes de citar.
+A lista reúne as obras citadas no texto e algumas leituras de apoio, em ordem alfabética. Dos 135 registros, 100 artigos foram conferidos contra a base Crossref (título, periódico, ano, volume e número); os demais (livros, relatórios e clássicos antigos) tiveram o título e o ano localizados no Crossref, em geral por reedição, e sua paginação original não foi conferida. Confira volume, ano e páginas antes de citar.
 
 - Akerlof, G. (1970). The market for lemons: quality uncertainty and the market mechanism. #emph[Quarterly Journal of Economics], 84(3).
 - Amihud, Y.; Mendelson, H. (1986). Asset pricing and the bid-ask spread. #emph[Journal of Financial Economics], 17(2).
@@ -309,6 +311,7 @@ A lista reúne as obras citadas no texto e algumas leituras de apoio, em ordem a
 - Jensen, M. (1968). The performance of mutual funds in the period 1945-1964. #emph[Journal of Finance], 23(2).
 - Jensen, M.; Meckling, W. (1976). Theory of the firm: managerial behavior, agency costs and ownership structure. #emph[Journal of Financial Economics], 3(4).
 - Kahneman, D.; Tversky, A. (1979). Prospect theory: an analysis of decision under risk. #emph[Econometrica], 47(2).
+- Kelly, J. (1956). A new interpretation of information rate. #emph[Bell System Technical Journal], 35(4).
 - Kindleberger, C. (1978). #emph[Manias, Panics, and Crashes]. Nova York: Basic Books.
 - King, R.; Levine, R. (1993). Finance and growth: Schumpeter might be right. #emph[Quarterly Journal of Economics], 108(3).
 - Kydland, F.; Prescott, E. (1977). Rules rather than discretion: the inconsistency of optimal plans. #emph[Journal of Political Economy], 85(3).

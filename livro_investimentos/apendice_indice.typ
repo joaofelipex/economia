@@ -24,7 +24,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[assimetria de informação] #h(0.4em) 115
 
-#strong[ativo livre de risco] #h(0.4em) 53, 54, 55, 56, 59
+#strong[ativo livre de risco] #h(0.4em) 53, 54, 55, 56, 59, 105
 
 #strong[atribuição de desempenho (Brinson)] #h(0.4em) 60, 97, 100, 101, 102, 103
 
@@ -47,7 +47,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[beta] #h(0.4em) 56, 57, 58, 59, 60, 61, 70, 98
 
-#strong[Black-Litterman] #h(0.4em) 55, 103, 104, 107
+#strong[Black-Litterman] #h(0.4em) 55, 103, 104, 108
 
 #strong[Black-Scholes] #h(0.4em) 82, 85, 86, 89
 
@@ -68,7 +68,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[circuit breaker] #h(0.4em) 15
 
-#strong[come-cotas] #h(0.4em) 106, 121, 123, 125, 126
+#strong[come-cotas] #h(0.4em) 107, 121, 123, 125, 126
 
 #strong[compensação multilateral] #h(0.4em) 13, 15, 35, 80, 95, 110, 111, 114
 
@@ -82,7 +82,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[covariância] #h(0.4em) 50, 55, 56, 92, 104
 
-#strong[CPPI] #h(0.4em) 103, 105, 107, 108
+#strong[CPPI] #h(0.4em) 103, 105, 108
 
 #strong[crédito privado] #h(0.4em) 15, 38, 41, 42, 43, 101
 
@@ -105,7 +105,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[dividendos] #h(0.4em) 45, 68, 69, 77, 82, 86, 89, 124
 
-#strong[drawdown] #h(0.4em) 91, 95, 98, 101
+#strong[drawdown] #h(0.4em) 91, 95, 98, 101, 105
 
 #strong[duration] #h(0.4em) 28, 29, 30, 32, 36, 37
 
@@ -114,7 +114,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[E]
 
-#strong[efeito disposição] #h(0.4em) 64, 66, 103, 107, 108, 117, 118, 120
+#strong[efeito disposição] #h(0.4em) 64, 66, 103, 108, 117, 118, 120
 
 #strong[eficiência de mercado] #h(0.4em) 62, 65
 
@@ -162,7 +162,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[IPCA] #h(0.4em) 18, 31, 36, 37, 80, 81
 
-#strong[IPS (política de investimento)] #h(0.4em) 65, 103, 107
+#strong[IPS (política de investimento)] #h(0.4em) 65, 103, 107, 108
 
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[J]
@@ -195,7 +195,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[margem (garantia)] #h(0.4em) 76, 80, 95, 110, 111, 114
 
-#strong[Markowitz] #h(0.4em) 50, 105
+#strong[Markowitz] #h(0.4em) 50, 106
 
 #strong[meta de inflação] #h(0.4em) 13, 18
 
@@ -226,7 +226,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[paridade put-call] #h(0.4em) 82, 89
 
-#strong[PGBL e VGBL] #h(0.4em) 106, 125, 126
+#strong[PGBL e VGBL] #h(0.4em) 107, 125, 126
 
 #strong[Pix] #h(0.4em) 11, 15, 16
 
@@ -247,7 +247,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[rating] #h(0.4em) 8, 39, 40, 42, 43
 
-#strong[rebalanceamento] #h(0.4em) 31, 65, 85, 88, 104, 105, 107, 108
+#strong[rebalanceamento] #h(0.4em) 31, 65, 85, 88, 103, 104, 105, 108
 
 #strong[recuperação judicial] #h(0.4em) 38, 41
 
@@ -300,7 +300,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[U]
 
-#strong[utilidade esperada] #h(0.4em) 45, 46, 48
+#strong[utilidade esperada] #h(0.4em) 45, 46, 48, 105
 
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[V]
@@ -320,7 +320,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[WACC] #h(0.4em) 68, 69, 70, 71, 73, 74, 75
 
-#strong[wealth management (gestão patrimonial)] #h(0.4em) 103, 106, 107
+#strong[wealth management (gestão patrimonial)] #h(0.4em) 103, 107, 108
 
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[Y]

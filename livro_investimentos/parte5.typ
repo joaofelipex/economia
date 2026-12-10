@@ -359,6 +359,16 @@ A #strong[alocação tática] (TAA) desvia dos pesos estratégicos para explorar
   $V = 100$, $F = 80$ e $m = 4$: folga de 20; exposição ao risco de $4 times 20 = 80$ e 20 em renda fixa. Se o ativo de risco cai 10%, a exposição passa para 72, e $V = 92$ e a folga cai para 12. A nova exposição-alvo é $4 times 12 = 48$: vende-se 24 do ativo de risco. A estratégia vende na queda e compra na alta (dinâmica #emph[convexa], oposta à do rebalanceamento) e protege o piso desde que se consiga negociar. Se houver um salto de preço de mais de $1 / m = "25%"$ antes de ajustar, o piso é violado (#emph[gap risk]).
 ]
 
+#strong[Critério de Kelly.] Uma regra de dimensionamento de posições pergunta que fração do capital apostar em uma oportunidade favorável para maximizar a taxa de crescimento de longo prazo do patrimônio. Em uma aposta binária que paga $b$ por unidade apostada com probabilidade $p$ e perde a unidade com probabilidade $q = 1 - p$, a fração $f$ do capital que maximiza $g(f) = p ln(1 + b f) + q ln(1 - f)$ é
+$ f^* = (b p - q) / b = p - q / b. $
+Maximizar $g$ equivale a maximizar a utilidade esperada logarítmica ($gamma = 1$, Capítulo 8), e o resultado é a carteira que maximiza a taxa de crescimento geométrico esperada (Kelly, 1956). No caso contínuo, com ativo de risco de retorno esperado $mu$ e volatilidade $sigma$ e ativo livre de risco $r_f$, a fração ótima é $f^* = (mu - r_f) / sigma^2$, que é a solução de Merton com $gamma = 1$ e a carteira tangente do Capítulo 9 em escala. O crescimento esperado é $g(f) = r_f + f (mu - r_f) - f^2 sigma^2 slash 2$.
+
+#exemplo("Kelly em uma aposta e em um ativo")[
+  Em uma aposta com $p = "55%"$ e $b = 1$, $f^* = "0,55" - "0,45" = "10%"$, com crescimento de $"0,50%"$ por aposta. Apostar a metade ($f = "5%"$) rende $"0,375%"$, isto é, 75% do máximo, com risco muito menor; apostar o dobro ($f = "20%"$) rende $-"0,014%"$, isto é, crescimento nulo com risco muito maior. Para um ativo com $mu - r_f = "6%"$ e $sigma = "18%"$, $f^* = "0,06" / "0,0324" approx "1,85"$: o critério pede alavancagem de 1,85 vez o capital, e a metade de Kelly, $"0,93"$, é uma exposição moderada.
+]
+
+A curva $g(f)$ é assimétrica: o custo de apostar acima de $f^*$ é maior que o de apostar abaixo, e acima de $2 f^*$ o crescimento esperado se torna negativo. Como $mu$ e $sigma$ são estimados com erro (Capítulo 9), o excesso de confiança leva à superapostagem, e por isso se usa na prática uma fração de Kelly (em geral, metade). O critério ignora restrições de liquidez, custos e aversão a quedas profundas (o #emph[drawdown] esperado de uma carteira de Kelly é alto), e, para um investidor com aversão relativa $gamma > 1$, a fração ótima é $f^* slash gamma$.
+
 === 17.6 Gestão baseada em passivos e em metas
 
 Para fundos de pensão e seguradoras, o objetivo é financiar passivos: gestão #strong[ativo-passivo] (ALM) e #strong[LDI] (#emph[liability-driven investing]) tratam o #emph[excedente] (ativo menos passivo) como a variável de risco, e imunizam a sensibilidade a juros e à inflação (Capítulo 5). O índice de cobertura (ativos sobre passivos) mede a saúde do plano.
@@ -377,7 +387,7 @@ Para famílias, a abordagem de #strong[gestão por metas] (#emph[goals-based]) o
 
 === 17.7 Gestão patrimonial (#emph[wealth management])
 
-A gestão patrimonial de famílias é multidimensional: além da alocação,
+A gestão patrimonial de famílias é multidimensional: além da alocação, envolve:
 
 - *Planejamento tributário e uso de veículos*: previdência (PGBL e VGBL), fundos exclusivos, #emph[holdings] patrimoniais, escolha entre ativos com e sem come-cotas (Capítulo 20).
 - *Planejamento sucessório*: testamento, doações com reserva de usufruto, holding familiar; no Brasil, o imposto sobre transmissão causa mortis e doação (ITCMD) é estadual e varia por unidade da federação.
@@ -412,4 +422,6 @@ A gestão patrimonial de famílias é multidimensional: além da alocação,
   + Um ativo rende 8% ao ano por 15 anos, com imposto de 15% sobre o ganho. Compare o resultado de realizar o ganho todo ano com o de pagar o imposto uma vez no fim.
   + Explique a diferença entre capacidade e disposição de risco e dê um exemplo de cliente em que divergem.
   + Por que o rebalanceamento é uma estratégia de reversão à média e quando ele tende a perder?
+  + Calcule a fração de Kelly em uma aposta com $p = "60%"$ e $b = 1$, e em outra com $p = "40%"$ e $b = 2$, e o crescimento esperado por aposta no primeiro caso.
+  + Para um ativo com $mu - r_f = "8%"$ e $sigma = "20%"$, calcule a fração de Kelly, o crescimento esperado em excesso de $r_f$ e o da meia Kelly. Que fração do crescimento máximo a meia Kelly preserva?
 ]
