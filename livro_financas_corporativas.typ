@@ -154,3 +154,4 @@ Esta é a primeira edição completa do plano: os Capítulos 1 a 14 estão escri
 #include "livro_financas_corporativas/parte4.typ"
 #include "livro_financas_corporativas/parte5.typ"
 #include "livro_financas_corporativas/apendices.typ"
+#include "livro_financas_corporativas/apendice_indice.typ"

@@ -29,3 +29,4 @@
 - Cap. 12: limite de 30% para compensação de prejuízos fiscais (Lei 9.065/1995) citado de memória, com aviso no texto; CPC 48 (IFRS 9) como no restante do livro.
 - Cap. 13: arts. 137 e 227 a 229 da Lei 6.404, Resolução CVM 85/2022 e características da pílula de veneno brasileira citados de forma geral, sem conferência de texto; Lintner (1956) e Easterbrook (1984) não localizados no Crossref (periódico antigo).
 - Cap. 14: jurisprudência e prática da recuperação judicial não foram pesquisadas; o texto trata só da lei. O prazo máximo total do stay com plano alternativo (art. 6º §4º-A) não foi calculado por ambiguidade de redação.
+- Índice remissivo (Apêndice E): gerado automaticamente a partir das páginas do PDF por lista de termos e expressões; os números de página são físicos (iguais aos do rodapé). A lista de termos é uma escolha editorial e pode ser ampliada; não foi revista página a página.
