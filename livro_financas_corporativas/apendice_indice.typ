@@ -111,7 +111,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[desconto de duplicatas] #h(0.4em) 65
 
-#strong[desdobramento (split)] #h(0.4em) 54, 56
+#strong[desdobramento (split)] #h(0.4em) 54, 56, 57
 
 #strong[direito de preferência] #h(0.4em) 58, 59, 61
 
@@ -119,9 +119,9 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[diversificação] #h(0.4em) 8, 36, 43, 46, 67, 68, 72
 
-#strong[dividendo obrigatório] #h(0.4em) 54, 55, 56
+#strong[dividendo obrigatório] #h(0.4em) 54, 55, 56, 57, 74
 
-#strong[dividendos] #h(0.4em) 15, 17, 43, 44, 54, 55, 56
+#strong[dividendos] #h(0.4em) 15, 17, 43, 44, 54, 55, 56, 57
 
 #strong[DRE (demonstração do resultado)] #h(0.4em) 12, 13, 15, 16, 17, 18, 82
 
@@ -200,9 +200,9 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[Lei 6\.404/1976 (Lei das S\.A\.)] #h(0.4em) 7, 9, 10, 12, 54, 59, 72, 74
 
-#strong[Lintner (modelo de)] #h(0.4em) 54, 55, 56
+#strong[Lintner (modelo de)] #h(0.4em) 54, 55, 56, 57
 
-#strong[liquidez] #h(0.4em) 13, 15, 18, 22, 23, 63, 67, 76
+#strong[liquidez] #h(0.4em) 18, 23, 63, 67, 76
 
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[M]
@@ -211,7 +211,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[mercado de controle] #h(0.4em) 9, 10, 72
 
-#strong[Modigliani e Miller] #h(0.4em) 46, 48, 52, 54, 56, 66, 67, 70
+#strong[Modigliani e Miller] #h(0.4em) 46, 48, 52, 55, 56, 66, 67, 70
 
 #strong[Monte Carlo (simulação de)] #h(0.4em) 37, 40
 
@@ -244,7 +244,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[payback] #h(0.4em) 30, 31, 32, 33, 35
 
-#strong[payout] #h(0.4em) 26, 29, 55, 56, 83, 87
+#strong[payout] #h(0.4em) 26, 29, 56, 57, 83, 87
 
 #strong[perda esperada] #h(0.4em) 51, 67, 70
 
@@ -273,7 +273,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[rating] #h(0.4em) 44, 58, 59, 76
 
-#strong[recompra de ações] #h(0.4em) 7, 12, 14, 25, 54, 55, 56, 74
+#strong[recompra de ações] #h(0.4em) 7, 12, 14, 25, 54, 55, 56, 57
 
 #strong[recuperação extrajudicial] #h(0.4em) 77, 78, 86, 87
 
@@ -281,7 +281,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[reestruturação] #h(0.4em) 74, 76, 78, 79, 80, 88
 
-#strong[retenção de lucros] #h(0.4em) 7, 17, 22, 27, 29, 44, 51, 54
+#strong[retenção de lucros] #h(0.4em) 7, 17, 22, 27, 29, 44, 54, 55
 
 #strong[risco-país] #h(0.4em) 42, 43, 46, 47
 
@@ -296,7 +296,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[sinalização] #h(0.4em) 34, 48, 51, 52, 54, 55, 56, 63
 
-#strong[sinergias] #h(0.4em) 72, 73, 74, 75, 85
+#strong[sinergias] #h(0.4em) 72, 73, 75, 85
 
 #strong[subprecificação (underpricing)] #h(0.4em) 58, 59, 60, 61
 
@@ -307,7 +307,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[tag along] #h(0.4em) 10, 11, 72, 74, 75
 
-#strong[tesouraria] #h(0.4em) 54, 55, 63, 66, 67, 70, 76
+#strong[tesouraria] #h(0.4em) 54, 56, 63, 66, 67, 70, 76
 
 #strong[TIR (taxa interna de retorno)] #h(0.4em) 30, 31, 32, 35, 74, 75, 84
 

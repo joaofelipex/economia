@@ -120,7 +120,7 @@ As normas contábeis (CPC 48, equivalente ao IFRS 9) exigem que as empresas reco
 Em mercados perfeitos, a proposição de Modigliani e Miller diria que o hedge é irrelevante: os acionistas podem fazer hedge por conta própria, e o valor da empresa independe de a receita ser volátil. Mesmo assim, as empresas fazem hedge, por razões que decorrem das fricções do Capítulo 8.
 
 + #strong[Custos de dificuldades financeiras.] Reduzir a volatilidade reduz a probabilidade de insolvência, e portanto os custos esperados (Smith e Stulz, 1985).
-+ #strong[Convexidade tributária.] Se o imposto é convexo (progressivo, ou com limite de compensação de prejuízos), a empresa de lucros voláteis paga mais imposto, em média, que a de lucros estáveis. No Brasil, a compensação de prejuízos fiscais é limitada a 30% do lucro do período (Lei 9.065/1995; conferir a regra vigente), de modo que estabilizar lucros reduz impostos.
++ #strong[Convexidade tributária.] Se o imposto é convexo (progressivo, ou com limite de compensação de prejuízos), a empresa de lucros voláteis paga mais imposto, em média, que a de lucros estáveis. No Brasil, a compensação de prejuízos fiscais é limitada a 30% do lucro do período (art. 42 da Lei 8.981/1995 e art. 15 da Lei 9.065/1995; conferir a regra vigente), de modo que estabilizar lucros reduz impostos.
 + #strong[Subinvestimento.] O hedge garante caixa para financiar projetos de VPL positivo mesmo em maus cenários, evitando recorrer a capital externo caro (Froot, Scharfstein e Stein, 1993).
 + #strong[Agência e informação.] Reduz a exposição dos gestores, não diversificados, a fatores que não controlam; facilita a avaliação do desempenho, separando o resultado da gestão do resultado do mercado.
 
