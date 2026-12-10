@@ -37,7 +37,7 @@ para os fatos institucionais, regulatórios e tributários mais sujeitos a mudan
 | 3 | Prefácio dizia que a matemática financeira era "tratada de forma resumida" no Capítulo 4, que já é um capítulo completo | Média | Removido |
 | 4 | Tabela do Capítulo 2 com a última coluna esmagada; tabelas dos Capítulos 1, 6, 8, 12, 14, 16 e 18 com larguras de coluna desbalanceadas | Média | Larguras ajustadas |
 | 5 | Grafia "prevêem" (pré-acordo ortográfico), "superavaliadas", "ganho se se mover" | Baixa | Corrigidos para "preveem", "sobreavaliadas", "ganho caso se mova" |
-| 6 | Notação e glossário curtos (9 símbolos e 14 termos) frente à terminologia usada | Média | Apêndice A com 18 linhas e Apêndice B com 64 termos |
+| 6 | Notação e glossário curtos (9 símbolos e 14 termos) frente à terminologia usada | Média | Apêndice A com 18 linhas e Apêndice B com 89 termos |
 | 7 | Capítulos sem objetivos de aprendizagem | Baixa | Caixa "O que você vai aprender" no início de cada capítulo |
 | 8 | Erro de conversão de taxa mensal no Capítulo 4 (1,13 → 0,99% em vez de 1,02%) e outros erros numéricos de rascunho | Média | Corrigidos durante a redação; o texto atual foi recalculado |
 
@@ -145,7 +145,7 @@ ilustrações, e não dados de mercado. Não devem ser usados como parâmetros.
 | Prefácio quebrado e desatualizado (itens 2 e 3) | Resolvido | Prefácio reescrito |
 | Tabelas desbalanceadas (item 4) | Resolvido | Larguras ajustadas nos Capítulos 1, 2, 6, 8, 12, 14, 16 e 18 |
 | Grafia (item 5) | Resolvido | Três correções |
-| Notação e glossário (item 6) | Resolvido | 18 linhas de notação e 64 termos |
+| Notação e glossário (item 6) | Resolvido | 18 linhas de notação e 89 termos |
 | Objetivos de aprendizagem (item 7) | Resolvido | Em todos os 20 capítulos |
 | Figuras (seção 6, item 1) | Resolvido | 34 figuras; sem dados reais de mercado |
 | Design e tipografia | Feito | Fontes livres embutidas, capa, caixas e tabelas redesenhadas |
