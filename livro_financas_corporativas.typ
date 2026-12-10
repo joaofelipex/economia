@@ -119,7 +119,7 @@ Este livro apresenta, em registro acadêmico, a teoria e a prática das finança
 
 === Estado desta edição
 
-Esta é uma edição em construção. Os Capítulos 1 a 4 estão completos, com exercícios e respostas; os demais aparecem no plano abaixo e serão escritos em seguida, no mesmo padrão. Cada capítulo traz, no início, os objetivos de aprendizagem e, no fim, uma síntese e exercícios; as respostas dos exercícios numéricos estão no Apêndice C.
+Esta é uma edição em construção. Os Capítulos 1 a 7 estão completos, com exercícios e respostas; os demais aparecem no plano abaixo e serão escritos em seguida, no mesmo padrão. Cada capítulo traz, no início, os objetivos de aprendizagem e, no fim, uma síntese e exercícios; as respostas dos exercícios numéricos estão no Apêndice C.
 
 === Como o livro está organizado
 
@@ -127,13 +127,13 @@ Esta é uma edição em construção. Os Capítulos 1 a 4 estão completos, com 
   columns: (auto, auto, 1fr, auto),
   table.header([Parte], [Capítulos], [Tema], [Situação]),
   [I], [1 a 3], [A empresa, suas demonstrações e sua análise: objetivo e agência, demonstrações financeiras, indicadores e DuPont.], [Pronta],
-  [II], [4 a 6], [Planejamento e decisões de investimento: fluxo de caixa livre, planejamento e alavancagem (4); orçamento de capital (5); risco em projetos e opções reais (6).], [Cap. 4 pronto],
-  [III], [7 a 10], [Financiamento: custo de capital (7), estrutura de capital (8), dividendos e recompras (9), fontes de financiamento (10).], [Em preparação],
+  [II], [4 a 6], [Planejamento e decisões de investimento: fluxo de caixa livre, planejamento e alavancagem (4); orçamento de capital (5); risco em projetos e opções reais (6).], [Pronta],
+  [III], [7 a 10], [Financiamento: custo de capital (7), estrutura de capital (8), dividendos e recompras (9), fontes de financiamento (10).], [Cap. 7 pronto],
   [IV], [11 e 12], [Gestão financeira de curto prazo: capital de giro (11); tesouraria, crédito e hedge corporativo (12).], [Em preparação],
   [V], [13 e 14], [Eventos corporativos: fusões e aquisições (13); reestruturação e insolvência (14).], [Em preparação],
 )
 
-#definicao("convenção do exemplo contínuo")[A Alfa Indústria S.A. é uma empresa industrial hipotética usada nos Capítulos 2 a 4, com demonstrações que se conectam. Os valores estão em R\$ milhões, e as demonstrações do ano 1 e do ano 0 estão no Capítulo 2.]
+#definicao("convenção do exemplo contínuo")[A Alfa Indústria S.A. é uma empresa industrial hipotética usada nos Capítulos 2 a 7, com demonstrações que se conectam. Os valores estão em R\$ milhões, e as demonstrações do ano 1 e do ano 0 estão no Capítulo 2.]
 
 === Pré-requisitos, normas e convenções
 
@@ -150,4 +150,5 @@ Esta é uma edição em construção. Os Capítulos 1 a 4 estão completos, com 
 
 #include "livro_financas_corporativas/parte1.typ"
 #include "livro_financas_corporativas/parte2.typ"
+#include "livro_financas_corporativas/parte3.typ"
 #include "livro_financas_corporativas/apendices.typ"

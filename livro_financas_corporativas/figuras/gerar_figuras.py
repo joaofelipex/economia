@@ -130,6 +130,57 @@ def fig_equilibrio():
     ax.legend(loc="upper left"); titulo(ax, "Alavancagem operacional: resultado em função da receita")
     salvar(fig, "fig_equilibrio")
 
+# ---------------- Capítulo 5: perfil do VPL de dois projetos excludentes
+def fig_vpl_perfil():
+    def vpl(r, f): return sum(c / (1 + r) ** k for k, c in enumerate(f))
+    P = [-1000, 700, 500, 300]; Q = [-1000, 200, 500, 1000]
+    r = np.linspace(0, 0.32, 200)
+    fig, ax = plt.subplots(figsize=(6.4, 3.3))
+    ax.plot(r * 100, [vpl(x, P) for x in r], color=TEAL, label="Projeto P (fluxos mais cedo)")
+    ax.plot(r * 100, [vpl(x, Q) for x in r], color=LAR, label="Projeto Q (fluxos mais tarde)")
+    ax.axhline(0, color=CINZA, lw=1)
+    ax.axvline(18.32, color=CINZA, ls="--", lw=1); ax.text(18.8, 440, "cruzamento\n(Fisher) 18,3%", fontsize=8, color=CINZA)
+    ax.axvline(14, color=AZUL, ls=":", lw=1.2); ax.text(14.4, -170, "custo de capital\n14%", fontsize=8, color=AZUL)
+    ax.scatter([27.6, 24.6], [0, 0], color=ESC, zorder=5, s=18); ax.text(27.8, 40, "TIR de P\n27,6%", fontsize=8, color=TEAL); ax.text(21.2, -150, "TIR de Q\n24,6%", fontsize=8, color=LAR)
+    ax.set_xlabel("Taxa de desconto (% ao ano)"); ax.set_ylabel("VPL (R\\$ milhões)")
+    ax.xaxis.set_major_formatter(F(0)); ax.yaxis.set_major_formatter(F(0)); ax.legend(loc="upper right")
+    titulo(ax, "Perfil do VPL: a TIR e o VPL podem discordar")
+    salvar(fig, "fig_vpl_perfil")
+
+# ---------------- Capítulo 6: tornado de sensibilidade do VPL (projeto de expansão da Alfa)
+def fig_tornado():
+    base = 29.8
+    itens = [("Receita ±10%", -174.1, 233.8), ("Custo de caixa ±10%", -83.4, 143.1), ("Valor residual 0 a 300", -21.6, 81.3), ("Taxa de desconto 16% a 12%", -26.2, 90.7)]
+    itens.sort(key=lambda x: x[2] - x[1])
+    fig, ax = plt.subplots(figsize=(6.4, 2.9))
+    for i, (nome, lo, hi) in enumerate(itens):
+        ax.barh(i, lo - base, left=base, color=LAR, height=0.5); ax.barh(i, hi - base, left=base, color=TEAL, height=0.5)
+        ax.text(lo - 6, i, pt(lo, 0), ha="right", va="center", fontsize=8); ax.text(hi + 6, i, pt(hi, 0), ha="left", va="center", fontsize=8)
+    ax.axvline(base, color=ESC, lw=1.2); ax.text(base + 4, len(itens) - 0.45, "VPL base: 29,8", fontsize=8, color=ESC)
+    ax.set_yticks(range(len(itens))); ax.set_yticklabels([i[0] for i in itens]); ax.set_xlim(-260, 300); ax.grid(axis="y", visible=False)
+    ax.set_xlabel("VPL (R\\$ milhões)"); ax.xaxis.set_major_formatter(F(0))
+    titulo(ax, "Sensibilidade do VPL: a receita domina")
+    salvar(fig, "fig_tornado")
+
+# ---------------- Capítulo 7: custos de capital em função do endividamento (estrutura-alvo)
+def fig_wacc():
+    rf, erp, bu, t = 0.105, 0.055, 0.80, 0.34
+    w = np.linspace(0, 0.7, 200)
+    beta = bu * (1 + (1 - t) * w / (1 - w)); ke = rf + beta * erp
+    kd = rf + 0.01 + 0.17 * w ** 2
+    wacc = (1 - w) * ke + w * kd * (1 - t)
+    fig, ax = plt.subplots(figsize=(6.4, 3.3))
+    ax.plot(w * 100, ke * 100, color=LAR, label="Custo do capital próprio (Hamada)")
+    ax.plot(w * 100, kd * 100, color=AZUL, label="Custo da dívida antes do imposto")
+    ax.plot(w * 100, kd * (1 - t) * 100, color=AZUL, ls="--", label="Custo da dívida após o imposto")
+    ax.plot(w * 100, wacc * 100, color=TEAL, lw=2.6, label="WACC")
+    i = int(np.argmin(wacc)); ax.scatter([w[i] * 100], [wacc[i] * 100], color=ESC, zorder=5)
+    ax.annotate(f"mínimo: {pt(wacc[i]*100,1)}% com D/V = {pt(w[i]*100,0)}%", (w[i] * 100, wacc[i] * 100), (25, 10.5), fontsize=8.5, color=ESC, arrowprops=dict(arrowstyle="-", color=CINZA))
+    ax.set_xlabel("Dívida sobre valor da empresa, D/V (%)"); ax.set_ylabel("% ao ano")
+    ax.xaxis.set_major_formatter(F(0)); ax.yaxis.set_major_formatter(F(0)); ax.legend(loc="upper left")
+    titulo(ax, "Custo de capital e endividamento (ilustração)")
+    salvar(fig, "fig_wacc")
+
 if __name__ == "__main__":
     for nome, f in list(globals().items()):
         if nome.startswith("fig_") and callable(f):
