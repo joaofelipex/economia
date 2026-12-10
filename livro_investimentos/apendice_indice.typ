@@ -238,18 +238,18 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[Price (sistema francês)] #h(0.4em) 24, 25, 26, 28, 29
 
-#strong[probabilidade de inadimplência (PD)] #h(0.4em) 39, 40, 41, 43, 44, 90
+#strong[probabilidade de inadimplência (PD)] #h(0.4em) 39, 40, 41, 42, 43, 44, 90
 
 #strong[probabilidade neutra ao risco] #h(0.4em) 41, 86, 87, 88, 90, 91
 
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[R]
 
-#strong[rating] #h(0.4em) 8, 40, 41, 43, 44
+#strong[rating] #h(0.4em) 8, 40, 41, 44
 
 #strong[rebalanceamento] #h(0.4em) 32, 67, 87, 90, 105, 106, 107, 110
 
-#strong[recuperação judicial] #h(0.4em) 39, 42
+#strong[recuperação judicial] #h(0.4em) 39, 43
 
 #strong[regra de Taylor] #h(0.4em) 18, 20, 21, 22, 48
 
@@ -267,7 +267,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[risco operacional] #h(0.4em) 62, 115
 
-#strong[risco sistemático] #h(0.4em) 41, 57, 58, 100
+#strong[risco sistemático] #h(0.4em) 41, 42, 57, 58, 100
 
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[S]
@@ -311,7 +311,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[VaR (Value at Risk)] #h(0.4em) 63, 80, 93, 94, 95, 96, 97, 98
 
-#strong[Vasicek] #h(0.4em) 39, 40, 43
+#strong[Vasicek] #h(0.4em) 39, 40, 44
 
 #strong[volatilidade] #h(0.4em) 46, 56, 90, 91, 93, 97, 100, 106
 

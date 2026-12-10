@@ -139,6 +139,7 @@
   [7], [6], [PD de 3 anos para A $approx "3,97%"$.],
   [7], [7], [$Z = "0,06" + "0,14" + "0,165" + "0,24" + "0,90" = "1,505"$: zona de risco ($< "1,81"$).],
   [7], [8], [Perda 30: subordinada perde 30 (60%), sênior 0. Perda 80: subordinada perde 50 (100%) e sênior 30 (20%).],
+  [7], [11], [Desconto a 12%: $110 / "1,12" + 1.110 / "1,12"^2 = "R\$ 983,10"$. A 13%: R\$ 966,64. Variação de $-"1,67%"$.],
   [8], [1], [Acumulado $"0%"$; logarítmico total $0$; geométrico $"0%"$ por período.],
   [8], [2], [Retorno total $(90 + 4) / 80 - 1 = "17,5%"$; só preço $"12,5%"$.],
   [8], [3], [$"1,08" times "0,94" - 1 approx "1,52%"$ em reais.],
