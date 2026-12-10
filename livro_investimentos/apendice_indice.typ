@@ -60,7 +60,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[carry] #h(0.4em) 19, 34, 37, 79, 83, 102
 
-#strong[CDI] #h(0.4em) 25, 81, 82, 103, 125, 128
+#strong[CDI] #h(0.4em) 25, 81, 82, 103, 126, 129
 
 #strong[CDS (credit default swap)] #h(0.4em) 42, 44, 82
 
@@ -68,7 +68,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[circuit breaker] #h(0.4em) 16
 
-#strong[come-cotas] #h(0.4em) 109, 123, 125, 127, 128
+#strong[come-cotas] #h(0.4em) 109, 124, 126, 128, 129
 
 #strong[compensação multilateral] #h(0.4em) 13, 16, 36, 82, 97, 112, 113, 116
 
@@ -93,7 +93,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[D]
 
-#strong[debêntures] #h(0.4em) 8, 11, 16, 39, 42, 43, 44, 124
+#strong[debêntures] #h(0.4em) 8, 11, 16, 39, 42, 43, 44, 125
 
 #strong[delta] #h(0.4em) 86, 87, 89, 90, 91, 94, 95, 96
 
@@ -103,7 +103,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[diversificação] #h(0.4em) 8, 41, 42, 51, 52, 57, 67, 95
 
-#strong[dividendos] #h(0.4em) 46, 70, 71, 79, 84, 88, 91, 126
+#strong[dividendos] #h(0.4em) 46, 70, 71, 79, 84, 88, 91, 127
 
 #strong[drawdown] #h(0.4em) 93, 97, 100, 103, 107
 
@@ -127,13 +127,13 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[FGC] #h(0.4em) 9, 13, 15, 17, 39, 42, 43, 44
 
-#strong[FIDC] #h(0.4em) 16, 42, 44, 126
+#strong[FIDC] #h(0.4em) 16, 42, 44, 127
 
 #strong[finanças comportamentais] #h(0.4em) 63, 65, 109
 
 #strong[fronteira eficiente] #h(0.4em) 51, 53, 55, 56
 
-#strong[futuros] #h(0.4em) 25, 28, 78, 79, 80, 82, 83, 126
+#strong[futuros] #h(0.4em) 25, 28, 78, 79, 80, 82, 83, 127
 
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[G]
@@ -158,7 +158,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[informação privilegiada] #h(0.4em) 63, 117, 121, 122
 
-#strong[IOF] #h(0.4em) 25, 124, 127, 128
+#strong[IOF] #h(0.4em) 25, 125, 128, 129
 
 #strong[IPCA] #h(0.4em) 19, 32, 37, 38, 82, 83
 
@@ -167,7 +167,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[J]
 
-#strong[JCP (juros sobre capital próprio)] #h(0.4em) 76, 126, 128
+#strong[JCP (juros sobre capital próprio)] #h(0.4em) 76, 127, 129
 
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[L]
@@ -226,7 +226,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[paridade put-call] #h(0.4em) 84, 91
 
-#strong[PGBL e VGBL] #h(0.4em) 109, 127, 128
+#strong[PGBL e VGBL] #h(0.4em) 109, 128, 129
 
 #strong[Pix] #h(0.4em) 11, 14, 16, 17
 
@@ -253,13 +253,13 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[regra de Taylor] #h(0.4em) 18, 20, 21, 22, 48
 
-#strong[renda fixa] #h(0.4em) 18, 23, 24, 25, 28, 102, 105, 124
+#strong[renda fixa] #h(0.4em) 18, 23, 24, 25, 28, 102, 105, 125
 
 #strong[retorno ponderado pelo tempo (TWR)] #h(0.4em) 99, 100, 103
 
 #strong[risco de base] #h(0.4em) 78, 80, 83
 
-#strong[risco de crédito] #h(0.4em) 39, 42, 43, 82, 125
+#strong[risco de crédito] #h(0.4em) 39, 42, 43, 82, 126
 
 #strong[risco de liquidez] #h(0.4em) 96, 97, 116
 

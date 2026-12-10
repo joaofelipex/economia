@@ -225,6 +225,7 @@
   [19], [3], [$("0,95" times "0,002") / ("0,95" times "0,002" + "0,03" times "0,998") approx "5,97%"$.],
   [19], [4], [Spread $= mu times 20$: 2 (para $mu = "10%"$) e 10 (para $mu = "50%"$).],
   [19], [5], [$3 + 3 + 1 = 7$: risco alto.],
+  [19], [11], [Vantagem $= 50.000 times (26 - 20) = "R\$ 300.000"$; multa de até $3 times "R\$ 300.000" = "R\$ 900.000"$ (além da pena de reclusão de 1 a 5 anos). A multa proporcional à vantagem acompanha o ganho do infrator: tira o lucro e o desencoraja, em vez de variar com o volume negociado, que nada diz sobre o benefício obtido.],
   [20], [1], [CDB: $"14,65%" times "0,80" = "11,72%"$; LCI: $"0,92" times "14,65%" = "13,48%"$. Equivalente: $"0,92" / "0,80" = "115%"$ do CDI.],
   [20], [2], [Anual: $"1,068"^15 = "2,68"$; diferido: $1 + ("1,08"^15 - 1) times "0,85" = "2,85"$.],
   [20], [3], [Real antes: $"1,12" / "1,06" - 1 = "5,66%"$; depois: $"1,102" / "1,06" - 1 = "3,96%"$; alíquota efetiva real de 30%.],

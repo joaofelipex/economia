@@ -238,6 +238,10 @@ Mais de 98% dos alertas são falsos, o que exige recursos de análise elevados. 
   Com $mu = "20%"$: $P("compra" | V = 110) = "0,2" + "0,8" times "0,5" = "0,6"$ e $P("compra" | V = 90) = "0,4"$. Logo $P(V = 110 | "compra") = "0,6"$, e o preço de venda do formador é $E[V | "compra"] = "0,6" times 110 + "0,4" times 90 = 102$; por simetria, o preço de compra é 98. O #emph[spread] é de 4 (cerca de 4% do valor). Com $mu = "40%"$, o preço de venda sobe a 104 e o spread dobra para 8: o spread é proporcional à fração de informados, $"spread" = mu times 20$. Sem informados, o spread é zero.
 ]
 
+#mercado[
+  #strong[O caso Sadia e Perdigão.] Em 2006, a Sadia lançou uma oferta pública hostil para adquirir a Perdigão. Segundo a CVM e o Ministério Público Federal, dois executivos da Sadia, um ex-diretor de Finanças e Relações com Investidores e um ex-membro do conselho de administração, lucraram negociando ações da Perdigão na Bolsa de Nova York depois de participarem das tratativas da oferta. Em fevereiro de 2011, a 6ª Vara Federal Criminal de São Paulo os condenou por uso indevido de informação privilegiada (Lei 6.385/1976, art. 27-D), em ação penal que a CVM e o MPF descrevem como a primeira sentença condenatória por #emph[insider trading] no Brasil: penas de 1 ano e 9 meses e de 1 ano, 5 meses e 15 dias de prisão, e multas de R\$ 349 mil e R\$ 374 mil. Em 2013, a 5ª Turma do Tribunal Regional Federal da 3ª Região aumentou as penas de prisão para 2 anos, 6 meses e 10 dias e para 2 anos e 1 mês, manteve as multas e fixou dano moral coletivo de R\$ 254 mil e de R\$ 303 mil. A CVM atuou como assistente de acusação. O caso mostra que a barreira de informação (#emph[Chinese wall]) deve alcançar não só a área que negocia, mas todos os que participam da operação, inclusive administradores.
+]
+
 A conclusão: o uso de informação privilegiada #emph[reduz a liquidez] e eleva o custo de capital de todos os investidores desinformados, razão pela qual a regulação o proíbe, apesar de haver argumentos de que ele acelera a incorporação da informação nos preços (Manne, 1966). Kyle (1985) mostra, em outro modelo, como um negociador informado distribui suas ordens ao longo do tempo para ocultar sua informação.
 
 #strong[Barreiras e controles.] Barreiras de informação (#emph[Chinese walls]) entre áreas que lidam com informação privilegiada (por exemplo, banco de investimento e mesa de negociação), listas de restrição e de observação, políticas de negociação pessoal, registro de comunicações e canal de denúncias.
@@ -261,6 +265,7 @@ As sanções para infrações têm natureza administrativa (advertência, multa,
   + Distinga #emph[spoofing] de #emph[front running] e dê o dano de cada um.
   + Explique o modelo de três linhas e dê um exemplo de atribuição para cada uma, em uma gestora.
   + Por que o questionário de perfil tem limitações como medida da disposição ao risco?
+  + Um administrador compra 50.000 ações a R\$ 20 antes de um anúncio que eleva o preço a R\$ 26 e vende todas. Calcule a vantagem obtida e o teto da multa do art. 27-D da Lei 6.385/1976. Por que a multa é calculada sobre a vantagem e não sobre o valor negociado?
 ]
 
 == Capítulo 20 --- Tributação de investimentos e previdência
