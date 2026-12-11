@@ -132,7 +132,7 @@ ilustrações, e não dados de mercado. Não devem ser usados como parâmetros.
 1. **Figuras (feito).** Foram incluídas 34 figuras vetoriais (fronteira eficiente e CML, SML, curvas de juros e Nelson-Siegel, payoffs de opções, VaR e ES, ciclo de liquidação, entre outras), com os números dos exemplos do texto; o gerador está em `figuras/gerar_figuras.py`. O livro continua sem gráficos com dados reais de mercado.
 2. **Revisão por especialistas**, em especial de direito tributário (Cap. 20), regulação de mercado de capitais (Cap. 19) e matemática financeira aplicada (Caps. 4 a 6).
 3. **Conferência das 34 entradas restantes da bibliografia** (livros e clássicos antigos) e inclusão de DOI.
-4. **Índice remissivo (feito).** Apêndice G, com 127 entradas, gerado por `gerar_indice.py` a partir do PDF.
+4. **Índice remissivo (feito).** Apêndice H, com 127 entradas, gerado por `gerar_indice.py` a partir do PDF.
 5. **Estudos de caso brasileiros (feito).** Apêndice E: Plano Real e metas, Sadia e Aracruz, Joesley Day, Americanas e Banco Master com o FGC; depois, Plano Collor, crise de 2002, OGX e pandemia de 2020.
 6. **Atualização periódica** dos Capítulos 2, 3, 7, 19 e 20 (por exemplo, a cada semestre) e publicação das datas de referência.
 7. **Exercícios com dados reais**, em volume complementar, quando o autor chegar à etapa computacional.
@@ -165,10 +165,12 @@ ilustrações, e não dados de mercado. Não devem ser usados como parâmetros.
 | Evidências e episódios de memória (seção 4.2) | **Em grande parte feito** | Maioria confirmada; ver seção 4.2 |
 | Conferência da bibliografia (seção 4.3) | **Parcial** | 100 de 135 entradas conferidas no Crossref; 34 só por título |
 | Revisão por especialistas (seção 6, item 2) | **Pendente** | Principalmente Capítulos 19 e 20 |
-| Índice remissivo (seção 6, item 4) | Resolvido | Apêndice G |
+| Índice remissivo (seção 6, item 4) | Resolvido | Apêndice H |
 | Estudos de caso brasileiros (seção 6, item 5) | Resolvido | Apêndice E, com nove casos (E.6 a E.9 conferidos em busca na web; números divergem entre fontes e estão sinalizados no texto) |
 | Exercícios com dados reais (seção 6, item 7) | Adiado | Depende da etapa computacional, por decisão do autor |
 
 **Observação sobre a Selic.** O Capítulo 3 trata o nível de 13,75% (Copom de 4/11/2026) como episódio ilustrativo, sem pretensão de atualidade; por decisão editorial, não será revisado a cada reunião do Copom.
 
-- **Apêndice F, demonstrações complementares (dezembro de 2026):** Arrow-Pratt, variância da carteira igualmente ponderada, GMV de dois ativos, duration de zero cupom, perpetuidade e título ao par, Black-Scholes pela esperança neutra ao risco, retorno geométrico, VaR e ES normais e decomposição do beta. Álgebra conferida pelo autor e valores numéricos recalculados por script (volatilidades 18,2%, 17,1% e 16,4%; GMV 18% e 14,3%; g de 8,2%; VaR 4,65% e ES 5,33%; D de 2,690); sem revisão por terceiros. O índice passou a Apêndice G.
+- **Apêndice F, demonstrações complementares (dezembro de 2026):** Arrow-Pratt, variância da carteira igualmente ponderada, GMV de dois ativos, duration de zero cupom, perpetuidade e título ao par, Black-Scholes pela esperança neutra ao risco, retorno geométrico, VaR e ES normais e decomposição do beta. Álgebra conferida pelo autor e valores numéricos recalculados por script (volatilidades 18,2%, 17,1% e 16,4%; GMV 18% e 14,3%; g de 8,2%; VaR 4,65% e ES 5,33%; D de 2,690); sem revisão por terceiros. O índice passou a Apêndice G (e depois H, com os problemas avançados).
+
+- **Apêndice G, problemas avançados (dezembro de 2026):** 8 problemas com solução completa (carteira com três ativos, imunização com três zeros, bootstrapping, gregas, APT com dois fatores, futuros, decomposição de risco e alocação CRRA), todos recalculados por script independente; sem revisão por terceiros. Um erro de convexidade dos zeros cupom foi corrigido durante a conferência.

@@ -1,6 +1,6 @@
 #import "estilo.typ": *
 
-== Apêndice G --- Índice remissivo
+== Apêndice H --- Índice remissivo
 
 Os números indicam as páginas em que o termo é tratado ou usado de forma relevante (as ocorrências mais frequentes de cada termo).
 
