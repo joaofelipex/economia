@@ -10,7 +10,7 @@ Investimentos para valuation, CAPM e opções, sem repetir o conteúdo.
 - Índice remissivo (Apêndice G): compile, rode `python livro_financas_corporativas/gerar_indice.py` (lista de termos no próprio script; usa pdftotext) e compile de novo
 
 ## Estado
-Primeira edição completa: 6 partes, 15 capítulos (o 15º com quatro estudos de caso com solução comentada e 13 exercícios de revisão), exercícios e respostas, glossário e referências (109 páginas, com apêndices de demonstrações e de problemas avançados e índice remissivo de 131 termos).
+Primeira edição completa: 6 partes, 15 capítulos (o 15º com quatro estudos de caso com solução comentada e 13 exercícios de revisão), exercícios e respostas, glossário e referências (108 páginas, com apêndices de demonstrações e de problemas avançados e índice remissivo de 131 termos).
 
 ## Base
 Reaproveita a apostila 07 (`apostila_07_financas.typ`) nos capítulos de custo de capital,
