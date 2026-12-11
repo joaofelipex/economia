@@ -79,7 +79,7 @@ def main():
         ent.append((termo, [p for p, _ in top]))
     key = lambda s: unicodedata.normalize("NFKD", s.replace("\\", "")).encode("ascii", "ignore").decode().lower()
     ent.sort(key=lambda e: key(e[0]))
-    linhas = ["#import \"estilo.typ\": *", "", "== Apêndice E --- Índice remissivo", "",
+    linhas = ["#import \"estilo.typ\": *", "", "== Apêndice F --- Índice remissivo", "",
               "Os números indicam as páginas em que o termo é tratado ou usado de forma relevante (as ocorrências mais frequentes de cada termo).", "",
               "#set par(justify: false, leading: 0.55em, spacing: 0.5em, hanging-indent: 1.2em)", "#set text(size: 9.5pt)", "#columns(2, gutter: 16pt)["]
     letra = ""

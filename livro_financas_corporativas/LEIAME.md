@@ -7,10 +7,10 @@ Investimentos para valuation, CAPM e opções, sem repetir o conteúdo.
 - Capítulos: `parte1.typ` (Caps. 1 a 3), `parte2.typ` (Caps. 4 a 6), `parte3.typ` (Caps. 7 a 10), `parte4.typ` (Caps. 11 e 12), `parte5.typ` (Caps. 13 e 14), `parte6.typ` (Cap. 15, estudos de caso integrados), `apendices.typ`
 - Figuras: `figuras/gerar_figuras.py` gera os SVGs
 - Compilar: `python livro_financas_corporativas/compilar.py`
-- Índice remissivo (Apêndice E): compile, rode `python livro_financas_corporativas/gerar_indice.py` (lista de termos no próprio script; usa pdftotext) e compile de novo
+- Índice remissivo (Apêndice F): compile, rode `python livro_financas_corporativas/gerar_indice.py` (lista de termos no próprio script; usa pdftotext) e compile de novo
 
 ## Estado
-Primeira edição completa: 6 partes, 15 capítulos (o 15º com quatro estudos de caso com solução comentada e 13 exercícios de revisão), exercícios e respostas, glossário e referências (102 páginas, com índice remissivo de 131 termos).
+Primeira edição completa: 6 partes, 15 capítulos (o 15º com quatro estudos de caso com solução comentada e 13 exercícios de revisão), exercícios e respostas, glossário e referências (105 páginas, com apêndice de demonstrações e índice remissivo de 131 termos).
 
 ## Base
 Reaproveita a apostila 07 (`apostila_07_financas.typ`) nos capítulos de custo de capital,
