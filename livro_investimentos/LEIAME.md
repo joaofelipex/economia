@@ -20,4 +20,4 @@ As 34 figuras ficam em `figuras/` (SVG vetorial) e são geradas por `figuras/ger
 
 ## Índice remissivo
 
-O Apêndice F é gerado por `gerar_indice.py` a partir das páginas do PDF. Depois de qualquer mudança no texto: compile, rode `python livro_investimentos/gerar_indice.py`, compile de novo e repita até o índice parar de mudar.
+O Apêndice G é gerado por `gerar_indice.py` a partir das páginas do PDF. Depois de qualquer mudança no texto: compile, rode `python livro_investimentos/gerar_indice.py`, compile de novo e repita até o índice parar de mudar.

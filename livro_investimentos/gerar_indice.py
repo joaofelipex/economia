@@ -61,7 +61,7 @@ def main():
     ini = next(i for i, t in enumerate(pg) if "O que você vai aprender" in t)         # primeiro capítulo
     fimA = next(i for i, t in enumerate(pg) if "Apêndice A — Notação" in t and "Símbolo" in t)
     iniE = next(i for i, t in enumerate(pg) if "Apêndice E — Estudos de caso" in t)
-    fimE = next((i for i, t in enumerate(pg) if "Apêndice F — Índice" in t), len(pg))
+    fimE = next((i for i, t in enumerate(pg) if "Apêndice G — Índice" in t), len(pg))
     validas = list(range(ini, fimA)) + list(range(iniE, fimE))
     ent = []
     for termo, pats in TERMOS.items():
@@ -77,7 +77,7 @@ def main():
         ent.append((termo, [p for p, _ in top]))
     key = lambda s: unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
     ent.sort(key=lambda e: key(e[0]))
-    linhas = ["#import \"estilo.typ\": *", "", "== Apêndice F --- Índice remissivo", "",
+    linhas = ["#import \"estilo.typ\": *", "", "== Apêndice G --- Índice remissivo", "",
               "Os números indicam as páginas em que o termo é tratado ou usado de forma relevante (as ocorrências mais frequentes de cada termo).", "",
               "#set par(justify: false, leading: 0.55em, spacing: 0.5em, hanging-indent: 1.2em)", "#set text(size: 9.5pt)", "#columns(2, gutter: 16pt)["]
     letra = ""
