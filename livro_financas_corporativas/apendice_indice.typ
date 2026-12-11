@@ -26,7 +26,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[APV (valor presente ajustado)] #h(0.4em) 44, 48, 52, 53, 88
 
-#strong[aquisição alavancada (LBO)] #h(0.4em) 51, 72, 73, 74, 75
+#strong[aquisição alavancada (LBO)] #h(0.4em) 51, 72, 73, 74, 75, 89, 90, 91
 
 #strong[arrendamento (CPC 06)] #h(0.4em) 12, 16, 17, 18, 22, 58, 60
 
@@ -76,7 +76,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[convexidade tributária] #h(0.4em) 67, 68, 70
 
-#strong[covenants] #h(0.4em) 9, 20, 52, 58, 59, 60, 83, 85
+#strong[covenants] #h(0.4em) 52, 58, 59, 60, 83, 85, 92
 
 #strong[CPC (pronunciamentos contábeis)] #h(0.4em) 12, 16, 17, 58, 67, 69, 70
 
@@ -90,7 +90,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[custo de capital] #h(0.4em) 7, 31, 32, 33, 35, 42, 46, 84
 
-#strong[custo do capital próprio] #h(0.4em) 8, 42, 44, 46, 48, 52, 74, 79
+#strong[custo do capital próprio] #h(0.4em) 42, 44, 46, 48, 52, 74, 79, 91
 
 #strong[custos de dificuldades financeiras] #h(0.4em) 9, 22, 23, 36, 46, 48, 50, 76
 
@@ -121,7 +121,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[dividendo obrigatório] #h(0.4em) 54, 55, 56, 57, 74
 
-#strong[dividendos] #h(0.4em) 15, 17, 43, 44, 54, 55, 56, 57
+#strong[dividendos] #h(0.4em) 15, 17, 43, 54, 55, 56, 57, 91
 
 #strong[DRE (demonstração do resultado)] #h(0.4em) 12, 13, 15, 16, 17, 18, 82
 
@@ -161,9 +161,9 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[fluxo de caixa livre] #h(0.4em) 9, 10, 11, 22, 25, 32, 51, 84
 
-#strong[follow-on] #h(0.4em) 58, 59
+#strong[follow-on] #h(0.4em) 58, 59, 89
 
-#strong[fusão] #h(0.4em) 72, 74
+#strong[fusão] #h(0.4em) 72, 74, 90, 92
 
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[G]
@@ -177,7 +177,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[hierarquia de financiamento (pecking order)] #h(0.4em) 48, 51, 52, 53
 
-#strong[hubris] #h(0.4em) 72
+#strong[hubris] #h(0.4em) 72, 89, 90
 
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[I]
@@ -186,7 +186,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[incorporação] #h(0.4em) 72, 74
 
-#strong[IPO (oferta pública inicial)] #h(0.4em) 58, 59, 60, 61
+#strong[IPO (oferta pública inicial)] #h(0.4em) 58, 59, 60, 61, 89, 92
 
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[J]
@@ -202,7 +202,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[Lintner (modelo de)] #h(0.4em) 54, 55, 56, 57
 
-#strong[liquidez] #h(0.4em) 18, 23, 63, 67, 76
+#strong[liquidez] #h(0.4em) 18, 23, 63, 67, 76, 92
 
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[M]
@@ -211,7 +211,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[mercado de controle] #h(0.4em) 9, 10, 72
 
-#strong[Modigliani e Miller] #h(0.4em) 46, 48, 52, 55, 56, 66, 67, 70
+#strong[Modigliani e Miller] #h(0.4em) 46, 48, 52, 55, 56, 66, 67, 91
 
 #strong[Monte Carlo (simulação de)] #h(0.4em) 37, 40
 
@@ -273,11 +273,11 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[rating] #h(0.4em) 44, 58, 59, 76
 
-#strong[recompra de ações] #h(0.4em) 7, 12, 14, 25, 54, 55, 56, 57
+#strong[recompra de ações] #h(0.4em) 54, 55, 56, 57, 91
 
 #strong[recuperação extrajudicial] #h(0.4em) 77, 78, 86, 87
 
-#strong[recuperação judicial] #h(0.4em) 76, 77, 78, 79, 80, 85
+#strong[recuperação judicial] #h(0.4em) 76, 77, 78, 79, 80, 85, 90
 
 #strong[reestruturação] #h(0.4em) 74, 76, 78, 79, 80, 88
 
@@ -296,9 +296,9 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[sinalização] #h(0.4em) 34, 48, 51, 52, 54, 55, 56, 63
 
-#strong[sinergias] #h(0.4em) 72, 73, 75, 85
+#strong[sinergias] #h(0.4em) 72, 73, 75, 85, 90
 
-#strong[subprecificação (underpricing)] #h(0.4em) 58, 59, 60, 61
+#strong[subprecificação (underpricing)] #h(0.4em) 58, 59, 60, 61, 89
 
 #strong[swap] #h(0.4em) 68, 70
 
@@ -313,7 +313,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[TIR modificada (TIRM)] #h(0.4em) 30, 31, 35
 
-#strong[trade-off (teoria do)] #h(0.4em) 48, 50, 51, 52, 53
+#strong[trade-off (teoria do)] #h(0.4em) 48, 50, 51, 52, 53, 91
 
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[V]

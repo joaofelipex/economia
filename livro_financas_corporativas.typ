@@ -119,7 +119,7 @@ Este livro apresenta, em registro acadêmico, a teoria e a prática das finança
 
 === Estado desta edição
 
-Esta é a primeira edição completa do plano: os Capítulos 1 a 15 estão escritos; os Capítulos 1 a 14 trazem exercícios com respostas, e o 15 reúne estudos de caso integrados com solução comentada e exercícios de revisão. Cada capítulo traz, no início, os objetivos de aprendizagem e, no fim, uma síntese e exercícios (o 15, de natureza integradora, traz estudos de caso e exercícios de revisão, sem síntese); as respostas dos exercícios numéricos estão no Apêndice C.
+Esta é a primeira edição completa do plano: os Capítulos 1 a 16 estão escritos; os Capítulos 1 a 14 trazem exercícios com respostas, o 15 reúne estudos de caso integrados com solução comentada e exercícios de revisão, e o 16 traz casos internacionais, com fatos documentados, questões e análise. Cada capítulo traz, no início, os objetivos de aprendizagem e, no fim, uma síntese e exercícios (os Capítulos 15 e 16, de natureza integradora, trazem estudos de caso, sem síntese); as respostas dos exercícios numéricos estão no Apêndice C.
 
 === Como o livro está organizado
 
@@ -131,7 +131,7 @@ Esta é a primeira edição completa do plano: os Capítulos 1 a 15 estão escri
   [III], [7 a 10], [Financiamento: custo de capital (7), estrutura de capital (8), dividendos e recompras (9), fontes de financiamento (10).], [Pronta],
   [IV], [11 e 12], [Gestão financeira de curto prazo: capital de giro (11); tesouraria, crédito e hedge corporativo (12).], [Pronta],
   [V], [13 e 14], [Eventos corporativos: fusões e aquisições (13); reestruturação e insolvência (14).], [Pronta],
-  [VI], [15], [Integração: quatro estudos de caso que combinam diagnóstico, planejamento, orçamento de capital, custo de capital, aquisições e reestruturação.], [Pronta],
+  [VI], [15 e 16], [Integração: quatro estudos de caso hipotéticos que combinam diagnóstico, planejamento, orçamento de capital, custo de capital, aquisições e reestruturação, e cinco casos internacionais reais.], [Pronta],
 )
 
 #definicao("convenção do exemplo contínuo")[A Alfa Indústria S.A. é uma empresa industrial hipotética usada nos Capítulos 2 a 11, com demonstrações que se conectam. Os valores estão em R\$ milhões, e as demonstrações do ano 1 e do ano 0 estão no Capítulo 2.]
