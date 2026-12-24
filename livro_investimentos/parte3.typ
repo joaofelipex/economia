@@ -40,7 +40,7 @@ Para dois ativos, $"Cov"(R_i, R_j) = sigma_(i j) = rho_(i j) sigma_i sigma_j$ co
 
 #strong[Teste de normalidade.] A estatística de Jarque-Bera combina assimetria e curtose: $"JB" = n / 6 (S^2 + (K - 3)^2 / 4) tilde.op chi^2_2$ sob normalidade. Com $n = 250$ dias, $S = -"0,5"$ e $K = 5$: $"JB" = 250 / 6 times ("0,25" + 1) = "52,1"$, muito acima do valor crítico de 5,99 (5% de significância): rejeita-se a normalidade.
 
-#strong[Lognormalidade.] Se os retornos logarítmicos são normais, $r tilde.op N(m, s^2)$, os #emph[preços] são lognormais, e o retorno simples esperado é $bb(E)[1 + R] = e^(m + s^2 slash 2)$. Com $m = "8%"$ e $s = "20%"$, $bb(E)[1 + R] = e^("0,08" + "0,02") = "1,1052"$: o retorno simples esperado, de 10,5%, excede o logarítmico esperado de 8% pela metade da variância (arrasto de volatilidade, Capítulo 16).
+#strong[Lognormalidade.] Se os retornos logarítmicos são normais, $r tilde.op N(m, s^2)$, os #emph[preços] são lognormais, e o retorno simples esperado é $bb(E)[1 + R] = e^(m + s^2 slash 2)$. Com $m = "8%"$ e $s = "20%"$, $bb(E)[1 + R] = e^("0,08" + "0,02") = "1,1052"$: o retorno simples esperado é de 10,5%, ou 10% em taxa contínua, e excede o retorno logarítmico esperado, de 8%, exatamente pela metade da variância, $s^2 slash 2 = 2%$ (arrasto de volatilidade, Capítulo 16).
 
 === 8.3 Utilidade esperada
 
@@ -101,7 +101,7 @@ Uma forma de comparar loterias sem especificar $U$ é a #strong[dominância esto
 - *Segunda ordem (SSD)*: A domina B se $integral_(-infinity)^x [F_B(t) - F_A(t)] d t >= 0$ para todo $x$. Equivale a todo agente avesso ao risco ($U' > 0$, $U'' < 0$) preferir A. Uma condição suficiente é que B seja uma #emph[dispersão com preservação da média] de A (Rothschild e Stiglitz, 1970).
 
 #exemplo("dispersão com preservação da média")[
-  A paga 50 ou 150 com iguais probabilidades; B paga 40 ou 160, com a mesma média de 100, porém mais dispersa. Todo agente avesso ao risco prefere A, qualquer que seja $U$. Em A, o desvio-padrão é 50; em B, 60. A dominância média-variância concorda aqui, mas é só condição suficiente quando a utilidade não é quadrática nem os retornos são normais.
+  A paga 50 ou 150 com iguais probabilidades; B paga 40 ou 160, com a mesma média de 100, porém mais dispersa. Todo agente avesso ao risco prefere A, qualquer que seja $U$. Em A, o desvio-padrão é 50; em B, 60. O critério média-variância concorda aqui, porque as médias são iguais e A tem menor variância. Em geral, porém, os dois critérios não coincidem: fora da normalidade ou da utilidade quadrática, uma distribuição de menor variância pode não dominar outra, pois a assimetria e as caudas também contam.
 ]
 
 === 8.6 Além da utilidade esperada
@@ -174,7 +174,7 @@ O risco que se dilui é o das variâncias individuais, isto é, o risco específ
     [$sigma_p$], [30,0%], [24,2%], [18,2%], [17,1%], [16,6%], [16,4%],
   )
 
-  Metade do ganho possível obtém-se com poucos ativos; depois de algumas dezenas de ativos, o ganho adicional é pequeno. O piso de 16,4% é $sqrt(overline(c))$: é o risco que sobra quando as correlações são positivas. Estudos clássicos de ações americanas (Evans e Archer, 1968; Elton e Gruber, 1977) encontram o mesmo padrão.
+  Com dez ativos já se obtém mais de 85% da redução possível; depois de algumas dezenas, o ganho adicional é pequeno. O piso de 16,4% é $sqrt(overline(c))$: é o risco que sobra quando as correlações são positivas. Estudos clássicos de ações americanas (Evans e Archer, 1968; Elton e Gruber, 1977) encontram o mesmo padrão.
 ]
 
 #fig("fig11_diversificacao", [Volatilidade de uma carteira igualmente ponderada em função do número de ativos (σ = 30% por ativo, correlação média de 0,3).])
@@ -203,7 +203,7 @@ No caso $rho = -1$, $w_1 = sigma_2 / (sigma_1 + sigma_2)$ e $sigma_p = 0$.
     [-0,5], [66,3% / 33,7%], [9,28%], [11,35%],
   )
 
-  Para $rho = "0,3"$, $w_1 = ("0,0625" - "0,01125") / ("0,0225" + "0,0625" - "0,0225") = "0,82"$. A volatilidade de 14,3% é menor que a do ativo menos arriscado (15%), o que é impossível numa carteira de um único ativo: o ativo 2, bem mais arriscado, #emph[reduz] o risco da carteira porque suas oscilações não coincidem com as do ativo 1. Com $rho = 1$ a carteira de ativos arriscados não teria essa propriedade, e a matriz $Sigma$ seria singular (os ativos seriam redundantes).
+  Para $rho = "0,3"$, $w_1 = ("0,0625" - "0,01125") / ("0,0225" + "0,0625" - "0,0225") = "0,82"$. A volatilidade de 14,3% é menor que a do ativo menos arriscado (15%), o que é impossível numa carteira de um único ativo: o ativo 2, bem mais arriscado, #emph[reduz] o risco da carteira porque suas oscilações não coincidem com as do ativo 1. Com $rho = 1$ e sem venda a descoberto, a carteira de ativos arriscados não teria essa propriedade, e a matriz $Sigma$ seria singular (os ativos seriam redundantes).
 ]
 
 #fig("fig12_dois_ativos", [Combinações de dois ativos (μ₁ = 10%, σ₁ = 15%; μ₂ = 14%, σ₂ = 25%) para diferentes correlações. GMV: carteira de variância mínima.])
@@ -220,7 +220,7 @@ e impondo as duas restrições, obtém-se $lambda = (C m - A) / D$ e $gamma = (B
 $ sigma^2 (m) = (C m^2 - 2 A m + B) / D = C / D (m - A / C)^2 + 1 / C. $
 
 #proposicao("forma da fronteira")[
-  No plano $(sigma^2, m)$ a fronteira é uma parábola; no plano $(sigma, m)$ é a #strong[metade direita de uma hipérbole], com vértice na GMV, que tem retorno $A/C$ e variância $1/C$, e pesos $bold(w)_"MV" = Sigma^(-1) bold(1) / C$. O trecho com $m > A/C$ é a #strong[fronteira eficiente]; o trecho com $m < A/C$ é ineficiente, pois há uma carteira com mesmo risco e retorno maior.
+  No plano $(sigma^2, m)$ a fronteira é uma parábola; no plano $(sigma, m)$ é a #strong[metade direita de uma hipérbole], com vértice na GMV, que tem retorno $A/C$ e variância $1/C$, e pesos $bold(w)_"MV" = Sigma^(-1) bold(1) / C$. O trecho com $m > A/C$ é a #strong[fronteira eficiente]\; o trecho com $m < A/C$ é ineficiente, pois há uma carteira com mesmo risco e retorno maior.
 ]
 
 #proposicao("teorema dos dois fundos")[
@@ -347,7 +347,7 @@ A inclinação da curva em $M$ é a razão entre elas, e a da CML é $(mu_M - r_
 $ ((mu_i - mu_M) sigma_M) / (sigma_(i M) - sigma_M^2) = (mu_M - r_f) / sigma_M. $
 Resolvendo, $mu_i - mu_M = (mu_M - r_f)(beta_i - 1)$, ou seja, $mu_i - r_f = beta_i (mu_M - r_f)$. $square$
 
-Uma leitura equivalente: o prêmio de risco de cada ativo é proporcional à sua #emph[contribuição marginal ao risco da carteira de mercado]; como a variância do mercado é $sigma_M^2$, essa contribuição é $sigma_(i M)$, e o preço do risco, $(mu_M - r_f) / sigma_M^2$, é o mesmo para todos os ativos.
+Uma leitura equivalente: o prêmio de risco de cada ativo é proporcional à sua #emph[contribuição marginal ao risco da carteira de mercado]\; como a variância do mercado é $sigma_M^2$, essa contribuição é $sigma_(i M)$, e o preço do risco, $(mu_M - r_f) / sigma_M^2$, é o mesmo para todos os ativos.
 
 === 10.4 A Linha do Mercado de Títulos e a Linha do Mercado de Capitais
 

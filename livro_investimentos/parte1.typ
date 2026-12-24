@@ -226,7 +226,7 @@ A integração financeira exige coordenação. O Comitê de Basileia estabelece 
 
 === 3.1 Moeda, base monetária e a taxa de juros como instrumento
 
-A moeda cumpre três funções: meio de troca, unidade de conta e reserva de valor. Os #strong[agregados monetários] (M1, M2 e seguintes) medem o estoque de moeda e de ativos próximos conforme a liquidez. A #strong[base monetária] é o passivo do banco central (papel-moeda emitido e reservas dos bancos). O sistema bancário multiplica a base por meio do crédito: se o público mantém a fração $c$ da moeda em espécie e os bancos mantêm a fração $r$ dos depósitos em reservas, o #strong[multiplicador monetário] é
+A moeda cumpre três funções: meio de troca, unidade de conta e reserva de valor. Os #strong[agregados monetários] (M1, M2 e seguintes) medem o estoque de moeda e de ativos próximos conforme a liquidez. A #strong[base monetária] é o passivo do banco central (papel-moeda emitido e reservas dos bancos). O sistema bancário multiplica a base por meio do crédito: se o público mantém em espécie o equivalente à fração $c$ dos depósitos e os bancos mantêm a fração $r$ dos depósitos em reservas, o #strong[multiplicador monetário] é
 $ m = (1 + c) / (c + r). $
 Com $c = "20%"$ e $r = "15%"$, $m = "1,20" / "0,35" = "3,43"$: cada real de base gera cerca de R\$ 3,43 de meios de pagamento.
 

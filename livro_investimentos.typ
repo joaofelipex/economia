@@ -130,7 +130,7 @@ Este livro apresenta, em registro acadêmico, a teoria que sustenta as decisões
   [VI], [18 a 20], [Infraestrutura, regulação e tributação: operações, suitability e PLD, impostos e previdência.],
 )
 
-Cada capítulo traz, no início, os objetivos de aprendizagem e, no fim, uma síntese e uma lista de exercícios. As respostas dos exercícios numéricos estão no Apêndice C. Os destaques ao longo do texto seguem esta legenda:
+Cada capítulo traz, no início, os objetivos de aprendizagem e, no fim, uma síntese e uma lista de exercícios. As respostas de todos os exercícios, numéricos e conceituais, estão no Apêndice C. Os destaques ao longo do texto seguem esta legenda:
 
 #definicao("conceito")[Definição formal de um conceito-chave.]
 #proposicao("resultado")[Resultado demonstrável, em geral acompanhado de demonstração.]

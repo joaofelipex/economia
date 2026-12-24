@@ -299,8 +299,8 @@ def fig_payoffs():
     S = np.linspace(60, 140, 400); fig, axs = plt.subplots(2, 2, figsize=(6.5, 5.0), sharex=True)
     pf = [("Compra de call (K = 100, prêmio 10)", np.maximum(S - 100, 0) - 10, [110]),
           ("Straddle comprado (call e put 100; custo 16)", np.maximum(S - 100, 0) + np.maximum(100 - S, 0) - 16, [84, 116]),
-          ("Borboleta (90/100/110; custo 1)", np.maximum(S - 90, 0) - 2 * np.maximum(S - 100, 0) + np.maximum(S - 110, 0) - 1, [91, 109]),
-          ("Collar (ativo + put 95 − call 110)", (S - 100) + np.maximum(95 - S, 0) - np.maximum(S - 110, 0), [100])]
+          ("Borboleta (90/100/110; custo 2)", np.maximum(S - 90, 0) - 2 * np.maximum(S - 100, 0) + np.maximum(S - 110, 0) - 2, [92, 108]),
+          ("Collar (ativo + put 95 − call 110)", (S - 100) + np.maximum(95 - S, 0) - np.maximum(S - 110, 0) + 1, [99])]
     for ax, (tt, y, be) in zip(axs.flat, pf):
         ax.plot(S, y, color=TEAL); ax.axhline(0, color=CINZA, lw=1); ax.fill_between(S, 0, y, where=y >= 0, color=VERDE, alpha=0.15); ax.fill_between(S, 0, y, where=y < 0, color=LAR, alpha=0.15)
         for b in be: ax.plot([b], [0], "o", color=ESC, ms=4)
@@ -346,11 +346,11 @@ def fig_var():
 def fig_sharpe():
     rf = 6
     fig, ax = plt.subplots(figsize=(6.3, 3.4)); x = np.linspace(0, 25, 50)
-    pts = {"Fundo A": (10, 12, TEAL, 0.60), "Fundo B": (20, 15, LAR, 0.45), "Mercado": (15, 12, CINZA, 0.40)}
+    pts = {"Fundo A": (10, 10.8, TEAL, 0.48), "Fundo B": (20, 15, LAR, 0.45), "Mercado": (15, 12, CINZA, 0.40)}
     for n, (s, r, c, sh) in pts.items():
-        ax.plot(x, rf + sh * x, color=c, lw=1.2, ls="--", alpha=0.8); ax.plot([s], [r], "o", color=c, ms=7); rotulo(ax, s - 0.4 if n == "Fundo A" else s + 0.4, r + (0.5 if n != "Mercado" else -0.85), f"{n} (Sharpe {pt(sh,2)})", color=c, ha=("right" if n == "Fundo A" else "left"))
+        ax.plot(x, rf + sh * x, color=c, lw=1.2, ls="--", alpha=0.8); ax.plot([s], [r], "o", color=c, ms=7); rotulo(ax, s - 0.4 if n == "Fundo A" else s + 0.4, r + (0.5 if n == "Fundo A" else -0.95), f"{n} (Sharpe {pt(sh,2)})", color=c, ha=("right" if n == "Fundo A" else "left"))
     ax.plot([0], [rf], "o", color=ESC); rotulo(ax, 0.4, rf - 0.9, "taxa livre de risco", color=ESC)
-    ax.plot([15], [rf + 0.6 * 15], "^", color=TEAL); rotulo(ax, 15.4, rf + 0.6 * 15 - 0.15, "M² de A = 15%", color=TEAL)
+    ax.plot([15], [rf + 0.48 * 15], "^", color=TEAL); rotulo(ax, 14.6, rf + 0.48 * 15 + 0.55, "M² de A = 13,2%", color=TEAL, ha="right")
     ax.set_xlim(0, 25); ax.set_ylim(4, 17); ax.set_xlabel("Volatilidade (%)"); ax.set_ylabel("Retorno (%)"); ax.xaxis.set_major_formatter(F(0)); ax.yaxis.set_major_formatter(F(0))
     titulo(ax, "A inclinação da reta até cada fundo é seu índice de Sharpe"); salvar(fig, "fig23_sharpe")
 def fig_brinson():

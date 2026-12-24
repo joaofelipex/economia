@@ -44,7 +44,7 @@ A volatilidade não é constante: períodos calmos e turbulentos se agrupam (#em
 ]
 
 #atencao[
-  A regra da raiz do tempo, $sigma_h = sigma_1 sqrt(h)$, supõe retornos independentes e de mesma distribuição. Com autocorrelação ou volatilidade que varia no tempo, ela é uma aproximação, e pode subestimar o risco em horizontes longos de ativos com reversão a tendência ou, ao contrário, superestimá-lo em ativos com reversão à média.
+  A regra da raiz do tempo, $sigma_h = sigma_1 sqrt(h)$, supõe retornos independentes e de mesma distribuição. Com autocorrelação ou volatilidade que varia no tempo, ela é uma aproximação, e subestima o risco em horizontes longos quando os retornos têm autocorrelação positiva (tendência) e o superestima quando há reversão à média.
 ]
 
 === 15.3 Value at Risk
@@ -62,7 +62,7 @@ A volatilidade não é constante: períodos calmos e turbulentos se agrupam (#em
 + *Monte Carlo.* Simula milhares de cenários de fatores de risco a partir de um modelo estocástico e reavalia a carteira em cada um (#emph[full revaluation]). Adequado a instrumentos não lineares, ao custo de risco de modelo e de esforço computacional.
 
 #exemplo("VaR de dois ativos e diversificação")[
-  Carteira de R\$ 1.000.000, com 70% no ativo 1 (volatilidade anual 20%) e 30% no ativo 2 (30%), correlação de 0,4. A volatilidade da carteira é $sqrt("0,49" times "0,04" + "0,09" times "0,09" + 2 times "0,7" times "0,3" times "0,4" times "0,2" times "0,3") = "19,44%"$ ao ano, ou 1,224% ao dia. O VaR de 99% em 1 dia é $"2,326" times "1,224%" times 1.000.000 = $ R\$ 28.484. Os VaRs isolados de cada posição são R\$ 20.516 e R\$ 13.189, somando R\$ 33.706; o #strong[benefício de diversificação] é de R\$ 5.221 (15,5%).
+  Carteira de R\$ 1.000.000, com 70% no ativo 1 (volatilidade anual 20%) e 30% no ativo 2 (30%), correlação de 0,4. A volatilidade da carteira é $sqrt("0,49" times "0,04" + "0,09" times "0,09" + 2 times "0,7" times "0,3" times "0,4" times "0,2" times "0,3") = "19,44%"$ ao ano, ou 1,224% ao dia. O VaR de 99% em 1 dia é $"2,326" times "1,224%" times "1.000.000" = $ R\$ 28.484. Os VaRs isolados de cada posição são R\$ 20.516 e R\$ 13.189, somando R\$ 33.706; o #strong[benefício de diversificação] é de R\$ 5.221 (15,5%).
 ]
 
 #strong[Decomposição do risco.] Como $sigma_p$ é homogêneo de grau 1 nos pesos, o teorema de Euler dá $"VaR" = sum_i w_i dot partial "VaR" / partial w_i$. O #strong[VaR marginal] da posição $i$ é $z_alpha (Sigma bold(w))_i / sigma_p$, e o #strong[VaR componente] é $w_i$ vezes o marginal. Os VaRs componentes #emph[somam] o VaR total, ao contrário dos VaRs isolados. No exemplo, os componentes são R\$ 18.577 (65,2%) e R\$ 9.907 (34,8%): o ativo 1, com 70% do capital, responde por 65% do risco, e o ativo 2, com 30% do capital, por 35%. Os VaR marginais dizem onde reduzir risco com menor custo de retorno: a posição de maior marginal por unidade de retorno esperado.
@@ -90,7 +90,7 @@ O VaR satisfaz os três primeiros, mas #strong[não] a subaditividade em geral.
 
 O #strong[Expected Shortfall] (ES, ou CVaR) é a perda média nos piores $(1 - alpha)$ casos:
 $ "ES"_alpha = 1 / (1 - alpha) integral_alpha^1 "VaR"_u d u = bb(E)[L | L >= "VaR"_alpha]. $
-O ES é coerente. Para perdas normais com média $0$ e desvio $sigma$, $"ES"_alpha = sigma phi(z_alpha) / (1 - alpha)$: 2,063$sigma$ a 95% e 2,665$sigma$ a 99%.
+A segunda igualdade vale para distribuições contínuas. Quando há probabilidade concentrada no quantil, como no exemplo dos dois títulos, o ES se calcula pela primeira expressão, a média dos VaRs da cauda. O ES é coerente. Para perdas normais com média $0$ e desvio $sigma$, $"ES"_alpha = sigma phi(z_alpha) / (1 - alpha)$: 2,063$sigma$ a 95% e 2,665$sigma$ a 99%.
 
 #strong[Caudas gordas.] Retornos financeiros têm curtose maior que a da normal. Para uma $t$ de Student com 4 graus de liberdade, normalizada à variância 1:
 
@@ -124,7 +124,7 @@ O VaR resume o que acontece em condições #emph[normais]. Complementam-no:
 
 - *Análise de sensibilidade*: efeito de um choque unitário em um fator (DV01, delta, vega, convexidade). Útil para limites e #emph[hedge], mas não capta correlações em crise.
 - *Cenários históricos*: reaplicar variações de crises passadas (por exemplo, a crise de 2008, a de 2015 no Brasil, o choque da pandemia em março de 2020).
-- *Cenários hipotéticos*: choques plausíveis, mas sem precedente (queda do câmbio em 20% e alta de 300 pontos-base nos juros).
+- *Cenários hipotéticos*: combinações plausíveis de choques, mesmo sem precedente exato (por exemplo, alta de 20% do dólar com alta de 300 pontos-base nos juros).
 - *Teste de estresse reverso*: parte de um resultado inaceitável e identifica os cenários que o causam. Evita a "ilusão do conhecido".
 
 #strong[Risco de liquidez.] Uma perda de mercado só se realiza se a posição for vendida. Em crises, o #emph[spread] aumenta e a profundidade cai. O #strong[VaR ajustado à liquidez] soma ao VaR o custo de sair: $"LVaR" = "VaR" + 1/2 sum_i |P_i| s_i$, em que $s_i$ é o #emph[spread] relativo. Para uma posição de R\$ 1.000.000 com spread de 0,4%, o custo de saída é R\$ 2.000. O #emph[prazo de liquidação] é igual a $"posição" / ("participação" times "volume médio diário")$: uma posição de 5 milhões de ações, com volume médio de 2 milhões e participação máxima de 20% do volume, leva 12,5 dias para ser liquidada, durante os quais o preço pode se mover contra o gestor. O #strong[risco de financiamento] em fundos aparece no descasamento entre o prazo de resgate prometido e a liquidez dos ativos, e em chamadas de margem que forçam vendas em baixa.
@@ -211,22 +211,24 @@ Comparar apenas retornos é insuficiente: um gestor pode ter retorno maior simpl
   [Alfa de Jensen (1968)], [$R_p - [r_f + beta_p (R_M - r_f)]$], [Retorno em excesso do previsto pelo CAPM.],
   [$M^2$ de Modigliani], [$r_f + S_p sigma_M$], [Sharpe em unidades de retorno: retorno que a carteira teria se alavancada ou desalavancada à volatilidade do mercado.],
   [Sortino], [$(R_p - R_"mín") / sigma_"baixa"$], [Quando só o risco de queda importa; usa o desvio de baixa.],
-  [Índice de informação], [$alpha / omega = (R_p - R_B) / "TE"$], [Gestão ativa contra #emph[benchmark]; $"TE"$ é o #emph[tracking error] (desvio do retorno ativo).],
-  [Calmar], [$R_p / |"MDD"|$], [Quando o #emph[drawdown] é a medida de risco relevante (por exemplo, estratégias alternativas).],
+  [Índice de informação], [$alpha / omega = (R_p - R_B) / "TE"$], [Gestão ativa contra #emph[benchmark]\; $"TE"$ é o #emph[tracking error] (desvio do retorno ativo).],
+  [Calmar], [$R_p / abs("MDD")$], [Quando o #emph[drawdown] é a medida de risco relevante (por exemplo, estratégias alternativas).],
 )
 
 #exemplo("dois fundos")[
-  $r_f = "6%"$, mercado com retorno de 12% e volatilidade de 15%. Fundo A: retorno 12%, volatilidade 10%, beta 0,8. Fundo B: retorno 15%, volatilidade 20%, beta 1,3.
+  $r_f = "6%"$, mercado com retorno de 12% e volatilidade de 15%. Fundo A: retorno 10,8%, volatilidade 10%, beta 0,6. Fundo B: retorno 15%, volatilidade 20%, beta 1,3.
 
   #table(
     columns: (auto, auto, auto, auto, auto),
     table.header([], [Sharpe], [Treynor], [Jensen], [$M^2$]),
-    [Fundo A], [0,60], [0,075], [1,2%], [15,0%],
+    [Fundo A], [0,48], [0,080], [1,2%], [13,2%],
     [Fundo B], [0,45], [0,069], [1,2%], [12,75%],
     [Mercado], [0,40], [0,060], [0,0%], [12,0%],
   )
 
-  Os dois fundos têm o mesmo alfa de Jensen (1,2%), mas A é melhor por Sharpe e Treynor: obtém o mesmo excesso com menos risco. O $M^2$ expressa isso em retorno: A teria rendido 15% com a volatilidade do mercado, 3 pontos acima do mercado; B, 12,75%.
+  Os dois fundos têm o mesmo alfa de Jensen (1,2%), mas A é melhor por Sharpe e Treynor: obtém o mesmo alfa com menos risco. O $M^2$ expressa isso em retorno: com a volatilidade do mercado, A teria rendido 13,2%, 1,2 ponto acima do mercado, e B, 12,75%. Note que, pelo retorno bruto, a ordem seria a inversa.
+
+  #strong[Uma verificação útil.] Beta e volatilidade não são livres: como $beta = rho sigma_p slash sigma_M$ e $rho <= 1$, vale sempre $sigma_p >= |beta| sigma_M$. Aqui, $"0,6" times 15% = 9% <= 10%$ e $"1,3" times 15% = "19,5%" <= 20%$. Um relatório que mostre beta de 0,8 e volatilidade de 10% com mercado a 15% contém um erro, ou usa janelas diferentes para cada medida.
 ]
 
 #strong[Incerteza estatística.] Uma medida de desempenho estimada é uma variável aleatória. O erro-padrão do índice de Sharpe estimado com $T$ períodos é aproximadamente $sqrt((1 + S^2 / 2) / T)$ (Lo, 2002). Para um Sharpe anual de 0,5, o erro-padrão é de 0,47 com 5 anos, 0,34 com 10 e 0,24 com 20 anos de dados. Com 5 anos, a estatística $t$ é cerca de 1,05: não se pode rejeitar que o verdadeiro Sharpe seja zero. A mensagem é geral: distinguir habilidade de sorte exige amostras muito longas, e histórico curto de um fundo informa pouco.
@@ -298,7 +300,7 @@ Um bom #emph[benchmark] é (i) especificado antecipadamente, (ii) apropriado ao 
 #exercicios[
   + Um ativo sobe 30% e cai 20%. Calcule o retorno acumulado, a média aritmética e a média geométrica por período.
   + Patrimônio inicial de 200, final de 260, com aporte de 40 aos três quartos do período ($w = "0,25"$). Calcule o retorno pelo método de Dietz modificado.
-  + $r_f = "7%"$; mercado com 13% de retorno e 18% de volatilidade; fundo com 15%, 12% de volatilidade e beta 0,9. Calcule Sharpe, Treynor, alfa de Jensen e $M^2$.
+  + $r_f = "7%"$; mercado com 13% de retorno e 18% de volatilidade; fundo com 15%, 17% de volatilidade e beta 0,9. Calcule Sharpe, Treynor, alfa de Jensen e $M^2$.
   + Um fundo tem Sharpe anual estimado de 0,8 em 4 anos de dados. Calcule o erro-padrão aproximado e a estatística $t$. O que se pode concluir?
   + Um gestor tem $"IC" = "0,04"$ e faz 225 apostas independentes por ano. Qual o índice de informação esperado?
   + Em uma regressão de fatores, o alfa mensal é de 0,25% com erro-padrão de 0,15%. Calcule $t$ e interprete.
@@ -335,7 +337,7 @@ A alocação deve respeitar o #emph[menor] entre capacidade e disposição: um c
 
 Na solução de Merton para um investidor com aversão relativa ao risco constante $gamma$, a fração do #emph[patrimônio total] aplicada em ativos de risco é
 $ y^* = (mu - r_f) / (gamma sigma^2). $
-Com prêmio de risco de 5%, volatilidade de 18% e $gamma = 3$, $y^* = "51,4%"$; com $gamma = 6$, 25,7%. Se o patrimônio total é 1.000, dos quais 400 financeiros e 600 de capital humano, #emph[estável e semelhante a renda fixa], e $gamma = 6$, o risco desejado é $"0,257" times 1.000 = 257$. Como esse valor deve estar no patrimônio financeiro (400), a participação em ativos de risco é de $257 / 400 = "64,3%"$: bem maior que os 25,7% que se obtêm ao ignorar o capital humano. O capital humano estável permite mais risco no patrimônio financeiro; se fosse correlacionado com a bolsa, a conclusão se reverteria.
+Com prêmio de risco de 5%, volatilidade de 18% e $gamma = 3$, $y^* = "51,4%"$; com $gamma = 6$, 25,7%. Se o patrimônio total é 1.000, dos quais 400 financeiros e 600 de capital humano, #emph[estável e semelhante a renda fixa], e $gamma = 6$, o risco desejado é $"0,257" times 1.000 = 257$. Como esse valor deve estar no patrimônio financeiro (400), a participação em ativos de risco é de $257 / 400 = "64,3%"$: bem maior que os 25,7% que se obtêm ao ignorar o capital humano. O capital humano estável permite mais risco no patrimônio financeiro; se fosse muito correlacionado com a bolsa, já conteria parte do risco desejado, e a participação em ações no patrimônio financeiro deveria ser menor.
 
 === 17.3 Alocação estratégica
 
@@ -359,7 +361,7 @@ em que $tau$ mede a incerteza sobre o equilíbrio. Sem visões, $bold(mu)_"BL" =
 
 Com os retornos diferentes entre classes, os pesos se afastam do alvo (#emph[deriva]). Rebalancear é restaurar o alvo. Regras comuns: #strong[calendário] (trimestral, anual), #strong[bandas] (rebalancear quando uma classe desvia mais que $plus.minus 5$ pontos percentuais do alvo) ou combinação. As bandas respondem ao mercado e reduzem o número de operações.
 
-#strong[Por que rebalancear.] (i) #emph[Controle de risco]: sem rebalanceamento, a carteira vai ficando mais concentrada na classe de maior retorno e mais arriscada. (ii) #emph[Bônus de rebalanceamento]: se os ativos têm baixa correlação e volatilidade alta, vender os vencedores e comprar os perdedores aumenta o retorno geométrico. Para duas classes não correlacionadas, cada uma com retorno aritmético de 10% e volatilidade de 20%, o retorno geométrico individual é aproximadamente $"10%" - 1/2 times "4%" = "8%"$. A carteira 50/50 rebalanceada tem variância de $"0,25" times "0,04" + "0,25" times "0,04" = "0,02"$, e geométrico $approx "10%" - 1/2 times "2%" = "9%"$: um bônus de um ponto percentual por ano, decorrente da redução do arrasto de volatilidade.
+#strong[Por que rebalancear.] (i) #emph[Controle de risco]: sem rebalanceamento, a carteira vai ficando mais concentrada na classe de maior retorno e mais arriscada. (ii) #emph[Bônus de rebalanceamento]: se os ativos têm baixa correlação e volatilidade alta, vender os vencedores e comprar os perdedores aumenta o retorno geométrico. Para duas classes não correlacionadas, cada uma com retorno aritmético de 10% e volatilidade de 20%, o retorno geométrico individual é aproximadamente $"10%" - 1/2 times "4%" = "8%"$. A carteira 50/50 rebalanceada tem variância de $"0,25" times "0,04" + "0,25" times "0,04" = "0,02"$, e geométrico $approx "10%" - 1/2 times "2%" = "9%"$: um bônus de um ponto percentual por ano sobre os ativos isolados, decorrente da redução do arrasto de volatilidade. A comparação exige cuidado: contra uma carteira que começa em 50/50 e nunca é rebalanceada, que também se diversifica no início, a vantagem é menor e pode ser negativa se um dos ativos superar o outro de forma persistente.
 
 #strong[Custos.] O rebalanceamento tem custos de transação e tributários, e rende pouco quando as classes são fortemente correlacionadas ou têm tendências persistentes (#emph[momentum]). O rebalanceamento é uma estratégia de #emph[reversão à média] (vende o que subiu): em mercados com tendência, tende a perder para a carteira sem rebalanceamento; em mercados com reversão, ganha. Na prática, a tolerância à deriva deve considerar o custo e o benefício, e o rebalanceamento pode ser feito com novos aportes e resgates.
 
@@ -381,7 +383,7 @@ Maximizar $g$ equivale a maximizar a utilidade esperada logarítmica ($gamma = 1
   Em uma aposta com $p = "55%"$ e $b = 1$, $f^* = "0,55" - "0,45" = "10%"$, com crescimento de $"0,50%"$ por aposta. Apostar a metade ($f = "5%"$) rende $"0,375%"$, isto é, 75% do máximo, com risco muito menor; apostar o dobro ($f = "20%"$) rende $-"0,014%"$, isto é, crescimento nulo com risco muito maior. Para um ativo com $mu - r_f = "6%"$ e $sigma = "18%"$, $f^* = "0,06" / "0,0324" approx "1,85"$: o critério pede alavancagem de 1,85 vez o capital, e a metade de Kelly, $"0,93"$, é uma exposição moderada.
 ]
 
-A curva $g(f)$ é assimétrica: o custo de apostar acima de $f^*$ é maior que o de apostar abaixo, e acima de $2 f^*$ o crescimento esperado se torna negativo. Como $mu$ e $sigma$ são estimados com erro (Capítulo 9), o excesso de confiança leva à superapostagem, e por isso se usa na prática uma fração de Kelly (em geral, metade). O critério ignora restrições de liquidez, custos e aversão a quedas profundas (o #emph[drawdown] esperado de uma carteira de Kelly é alto), e, para um investidor com aversão relativa $gamma > 1$, a fração ótima é $f^* slash gamma$.
+A curva $g(f)$ é assimétrica: o custo de apostar acima de $f^*$ é maior que o de apostar abaixo, e acima de $2 f^*$ o crescimento esperado fica abaixo do que se obteria sem apostar ($r_f$, ou zero na aposta binária). Como $mu$ e $sigma$ são estimados com erro (Capítulo 9), o excesso de confiança leva à superapostagem, e por isso se usa na prática uma fração de Kelly (em geral, metade). O critério ignora restrições de liquidez, custos e aversão a quedas profundas (o #emph[drawdown] esperado de uma carteira de Kelly é alto), e, para um investidor com aversão relativa $gamma > 1$, a fração ótima é $f^* slash gamma$.
 
 === 17.6 Gestão baseada em passivos e em metas
 

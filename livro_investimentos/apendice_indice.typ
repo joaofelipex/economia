@@ -10,7 +10,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[A]
 
-#strong[alavancagem] #h(0.4em) 15, 61, 63, 77, 84, 85, 92
+#strong[alavancagem] #h(0.4em) 15, 61, 63, 77, 84, 85, 92, 93
 
 #strong[alfa de Jensen] #h(0.4em) 64, 103, 104, 107
 
@@ -20,7 +20,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[APT (arbitragem, precificação)] #h(0.4em) 59, 62, 63
 
-#strong[arbitragem] #h(0.4em) 62, 69, 77, 81, 85, 86, 90
+#strong[arbitragem] #h(0.4em) 62, 69, 77, 81, 85, 86, 89, 90
 
 #strong[assimetria de informação] #h(0.4em) 120
 
@@ -76,7 +76,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[contraparte central] #h(0.4em) 16, 80, 85, 115, 116, 119
 
-#strong[convexidade] #h(0.4em) 29, 30, 31, 33, 81, 87, 91, 92
+#strong[convexidade] #h(0.4em) 29, 30, 31, 32, 33, 34, 81, 87
 
 #strong[corrida bancária] #h(0.4em) 8, 9, 10, 11, 12, 45
 
@@ -107,7 +107,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[drawdown] #h(0.4em) 96, 101, 103, 106, 110
 
-#strong[duration] #h(0.4em) 29, 30, 31, 33, 38, 39
+#strong[duration] #h(0.4em) 29, 30, 31, 33, 34, 38, 39
 
 #strong[DV01] #h(0.4em) 29, 30, 33, 80, 82, 85, 99
 
@@ -152,7 +152,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[I]
 
-#strong[imunização] #h(0.4em) 29, 31, 32, 33, 110
+#strong[imunização] #h(0.4em) 29, 31, 32, 33, 111
 
 #strong[inflação implícita] #h(0.4em) 33, 34, 35, 38, 39
 
@@ -174,7 +174,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[lavagem de dinheiro] #h(0.4em) 16, 120, 121, 122, 125, 126
 
-#strong[lei fundamental da gestão ativa] #h(0.4em) 103, 106
+#strong[lei fundamental da gestão ativa] #h(0.4em) 104, 106
 
 #strong[LFT] #h(0.4em) 16, 29, 32, 33, 34
 
@@ -201,7 +201,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[Modigliani-Miller] #h(0.4em) 72, 77, 78, 79
 
-#strong[momentum] #h(0.4em) 65, 66, 69, 109
+#strong[momentum] #h(0.4em) 65, 66, 69, 110
 
 #strong[múltiplos (valuation relativo)] #h(0.4em) 15, 72, 76, 78
 

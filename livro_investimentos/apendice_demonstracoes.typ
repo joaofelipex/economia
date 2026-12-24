@@ -32,7 +32,7 @@ Com $sigma = 30%$ para todos os ativos e correlação de 0,3 ($overline("cov") =
 
 *Demonstração.* A variância é $f(w) = w^2 sigma_1^2 + (1 - w)^2 sigma_2^2 + 2 w (1 - w) rho sigma_1 sigma_2$. Derivando, $f'(w) = 2 w sigma_1^2 - 2 (1 - w) sigma_2^2 + 2 (1 - 2 w) rho sigma_1 sigma_2$. Igualando a zero e agrupando, $w (sigma_1^2 + sigma_2^2 - 2 rho sigma_1 sigma_2) = sigma_2^2 - rho sigma_1 sigma_2$. A segunda derivada, $2 (sigma_1^2 + sigma_2^2 - 2 rho sigma_1 sigma_2) = 2 "Var"(R_1 - R_2) >= 0$, garante que é um mínimo. $square$
 
-Com $sigma_1 = 25%$, $sigma_2 = 15%$ e $rho = "0,3"$ (dados do Capítulo 9): $w_1^* = "0,01125" \/ "0,0625" = 18%$, e a volatilidade mínima é de 14,3%, menor que a do ativo menos arriscado (15%).
+Com $sigma_1 = 25%$, $sigma_2 = 15%$ e $rho = "0,3"$ (dados do Capítulo 9, com os rótulos dos ativos trocados): $w_1^* = "0,01125" \/ "0,0625" = 18%$, e a volatilidade mínima é de 14,3%, menor que a do ativo menos arriscado (15%).
 
 === F.4 Duration de títulos clássicos (Capítulo 5)
 

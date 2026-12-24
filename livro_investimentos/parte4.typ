@@ -35,7 +35,7 @@ Este é o #strong[modelo de Gordon]. Ele exige $g < r$ (do contrário o valor é
 
 #strong[Crescimento sustentável.] Se a empresa retém a fração $b$ do lucro (a razão de retenção) e reinveste com retorno sobre o patrimônio $"ROE"$, o crescimento dos lucros e dividendos, a razão de pagamento constante, é
 $ g = b times "ROE". $
-Isso conecta crescimento a política de dividendos e rentabilidade: crescer sem reter lucros (ou sem captar) só é possível com ROE maior.
+Isso conecta crescimento a política de dividendos e rentabilidade: sem reter lucros nem captar recursos, o patrimônio não cresce, e o lucro só aumentaria se o ROE subisse, o que não se sustenta indefinidamente.
 
 #strong[Valor presente das oportunidades de crescimento.] O preço decompõe-se em
 $ P_0 = E_1 / r + "PVGO", $
@@ -58,11 +58,11 @@ O #strong[modelo H] aproxima um declínio linear do crescimento de $g_s$ a $g_l$
 
 O DDM tem limitações práticas: empresas que não pagam dividendos, dividendos que não refletem a capacidade de pagamento, e política de dividendos arbitrária. O FCFF é o fluxo disponível a todos os provedores de capital após o investimento necessário:
 $ "FCFF" = "EBIT" (1 - tau) + "D&A" - "CAPEX" - Delta "NWC". $
-$"EBIT"(1 - tau)$ é o #strong[NOPAT] (lucro operacional depois de impostos, sobre o caixa operacional). Os termos $"CAPEX" + Delta "NWC" - "D&A"$ formam o #strong[reinvestimento líquido]. O FCFE parte do FCFF e ajusta pelos credores: $"FCFE" = "FCFF" - "juros"(1 - tau) + Delta "dívida líquida"$.
+$"EBIT"(1 - tau)$ é o #strong[NOPAT] (lucro operacional depois de impostos, calculado como se a empresa não tivesse dívida). Os termos $"CAPEX" + Delta "NWC" - "D&A"$ formam o #strong[reinvestimento líquido]. O FCFE parte do FCFF e ajusta pelos credores: $"FCFE" = "FCFF" - "juros"(1 - tau) + Delta "dívida líquida"$.
 
 #strong[Crescimento e retorno do capital.] A taxa de crescimento do NOPAT é
 $ g = "taxa de reinvestimento" times "ROIC", quad "taxa de reinvestimento" = ("reinvestimento líquido") / "NOPAT". $
-Assim, $"FCFF" = "NOPAT" (1 - g slash "ROIC")$. Essa identidade impede a incoerência comum de projetar crescimento alto sem investimento correspondente, e dá ao valor terminal sua forma consistente.
+Assim, $"FCFF" = "NOPAT" (1 - g slash "ROIC")$. Essa identidade impede a incoerência comum de projetar crescimento alto sem investimento correspondente, e dá ao valor terminal sua forma consistente. Por simplicidade, supõe-se que o reinvestimento de cada ano financia o crescimento do próprio ano; se houver defasagem entre investir e crescer, o reinvestimento de um ano deve usar o crescimento do ano seguinte.
 
 === 12.4 O custo médio ponderado de capital
 
@@ -152,7 +152,7 @@ O EVA (#emph[economic value added]) é a versão operacional: $"EVA" = "NOPAT" -
   Em mercados perfeitos, $V_L = V_U$: o valor de uma firma alavancada é igual ao de uma firma idêntica sem dívida.
 ]
 
-#strong[Demonstração por arbitragem.] Suponha $V_L > V_U$. Um investidor que detenha uma fração $alpha$ do capital próprio da firma alavancada, $alpha E_L$, vende-a e toma emprestado $alpha D$ à taxa $r_D$ (uma alavancagem caseira), comprando uma fração $alpha$ do capital próprio da firma sem dívida. Os fluxos são iguais aos que ele recebia antes, mas o custo é $alpha V_U < alpha V_L$: obtém lucro sem risco. Por arbitragem, $V_L = V_U$. $square$
+#strong[Demonstração por arbitragem.] Suponha $V_L > V_U$. Um investidor que detenha uma fração $alpha$ do capital próprio da firma alavancada, $alpha E_L$, vende-a e toma emprestado $alpha D$ à taxa $r_D$ (uma alavancagem caseira), comprando uma fração $alpha$ do capital próprio da firma sem dívida. Os fluxos são iguais aos que ele recebia antes, mas o custo é $alpha V_U < alpha V_L$: obtém lucro sem risco. Se $V_L < V_U$, faz-se o inverso: vende-se a fração $alpha$ da firma sem dívida e compram-se $alpha E_L$ em ações e $alpha D$ em dívida da firma alavancada, o que reproduz os mesmos fluxos por $alpha V_L < alpha V_U$. Só $V_L = V_U$ elimina as duas arbitragens. $square$
 
 #proposicao("Proposição II (sem impostos)")[
   O custo do capital próprio cresce linearmente com o endividamento: $r_E = r_0 + (r_0 - r_D) D / E$. O WACC é constante e igual a $r_0$.
@@ -230,7 +230,7 @@ Um derivativo é um contrato cujo valor deriva de outro ativo ou variável (o #e
   [Liquidez e saída], [Difícil sair antes do vencimento.], [Fácil: basta fazer a operação inversa.],
 )
 
-#strong[Ajuste diário.] Ao fim de cada dia, a posição é marcada ao preço de ajuste, e a variação do dia é paga em dinheiro: quem ganhou recebe, quem perdeu paga. O contrato futuro funciona, assim, como uma série de contratos de um dia. Há #strong[margem inicial] (garantia para abrir a posição) e, em muitos sistemas, #strong[margem de manutenção]; se a garantia cai abaixo do mínimo, a chamada de margem exige novo depósito.
+#strong[Ajuste diário.] Ao fim de cada dia, a posição é marcada ao preço de ajuste, e a variação do dia é paga em dinheiro: quem ganhou recebe, quem perdeu paga. O contrato futuro funciona, assim, como uma série de contratos de um dia. Há #strong[margem inicial] (garantia para abrir a posição) e, em muitos sistemas, #strong[margem de manutenção]\; se a garantia cai abaixo do mínimo, a chamada de margem exige novo depósito.
 
 #mercado[
   Na B3, o contrato futuro de dólar comercial (DOL) tem tamanho de US\$ 50.000, cotação em reais por US\$ 1.000 e vencimento no primeiro dia útil do mês do contrato; o mini-contrato de dólar (WDO) tem 20% do tamanho (US\$ 10.000). O ajuste diário é a variação do preço multiplicada pelo número de unidades de US\$ 1.000: se o preço de ajuste vai de R\$ 5.000,00 para R\$ 5.040,00 (por US\$ 1.000), uma posição comprada em um DOL ganha $40 times 50 = $ R\$ 2.000, e em um WDO, $40 times 10 = $ R\$ 400. O contrato futuro de DI de um dia (DI1) negocia a taxa do CDI até o vencimento (Capítulo 6), e há futuros de índice de ações, de câmbio e de mercadorias agrícolas. Regras de último dia de negociação e de vencimento são ajustadas por comunicados da B3: consulte as especificações vigentes.
@@ -252,13 +252,15 @@ Para mercadorias há ainda o #emph[rendimento de conveniência] $y$ (o benefíci
 
 #exemplo("futuro de índice de ações (valores hipotéticos)")[
   Índice a 130.000 pontos, juro de 13,75% ao ano, rendimento de dividendos de 5% ao ano e prazo de 3 meses: $F_0 = 130.000 times ("1,1375" / "1,05")^("0,25") = 132.628$ pontos. A diferença para o à vista (2.628 pontos, ou 2,0%) é o custo de carregamento líquido: o juro que se deixa de ganhar menos os dividendos que se recebem.
+
+  O desconto dos dividendos vale para índices #emph[de preço], como o S&P 500 em sua versão usual. O Ibovespa é um índice de #emph[retorno total]: sua carteira teórica reinveste os proventos. Para um índice assim, $q = 0$ na fórmula, e o futuro justo seria $130.000 times "1,1375"^("0,25") = 134.255$ pontos. Usar a fórmula com dividendos em um futuro de Ibovespa subestima o preço justo.
 ]
 
 #exemplo("mercadoria com armazenagem e rendimento de conveniência")[
   $S_0 = 100$, $r = "10%"$, armazenagem $u = "2%"$ e rendimento de conveniência $y = "5%"$, prazo de 1 ano (taxas contínuas): $F_0 = 100 e^("0,10" + "0,02" - "0,05") = "107,25"$.
 ]
 
-#strong[Contango e backwardation.] A curva de preços futuros é #emph[normal] (em #strong[contango]) quando $F > S$, o que ocorre se o custo de carregamento supera o rendimento de conveniência; é #emph[invertida] (em #strong[backwardation]) quando $F < S$, em geral por escassez imediata do bem. Pela teoria da armazenagem (Kaldor, Working), o rendimento de conveniência é maior quando os estoques são baixos. Pela teoria de Keynes (#emph[normal backwardation]), os especuladores recebem um prêmio por carregar o risco de preços que os produtores querem se livrar, de modo que o preço futuro seria menor que o preço à vista esperado.
+#strong[Contango e backwardation.] A curva de preços futuros é #emph[normal] (em #strong[contango]) quando $F > S$, o que ocorre se o custo de carregamento supera o rendimento de conveniência; é #emph[invertida] (em #strong[backwardation]) quando $F < S$, em geral por escassez imediata do bem. Pela teoria da armazenagem (Kaldor, Working), o rendimento de conveniência é maior quando os estoques são baixos. Pela teoria de Keynes (#emph[normal backwardation]), os especuladores recebem um prêmio por carregar o risco de preços de que os produtores querem se livrar, de modo que o preço futuro seria menor que o preço à vista esperado.
 
 #strong[Termos de juros e de câmbio.] O preço a termo de uma taxa de juros é a taxa forward do Capítulo 6, $f_(n-1,n) = d_(n-1) / d_n - 1$. O câmbio a termo é determinado pela paridade coberta: $F = S (1 + i) / (1 + i^*)$ (Capítulo 3). Essas relações, embora aplicáveis a ativos financeiros, valem sob ausência de arbitragem e podem ser violadas na prática por custos e restrições (por exemplo, limites de balanço de bancos, restrições à venda a descoberto).
 
@@ -266,7 +268,7 @@ Para mercadorias há ainda o #emph[rendimento de conveniência] $y$ (o benefíci
 
 === 13.3 Hedge
 
-#strong[Hedge de venda e de compra.] Quem tem a receber um ativo ou uma moeda no futuro (um exportador) protege-se #emph[vendendo] futuros (hedge curto); quem tem a pagar (um importador, um devedor em dólar) protege-se #emph[comprando] (hedge longo). Um hedge perfeito elimina o risco, mas também o ganho favorável. O #strong[risco de base] é a diferença entre o preço à vista do que se protege e o preço futuro usado, que pode variar mesmo com o hedge: ocorre quando o ativo, a data ou o local do hedge não coincidem com os do contrato.
+#strong[Hedge de venda e de compra.] Quem tem a receber um ativo ou uma moeda no futuro (um exportador) protege-se #emph[vendendo] futuros (hedge curto); quem tem a pagar (um importador, um devedor em dólar) protege-se #emph[comprando] (hedge longo). Um hedge perfeito elimina o risco, mas também o ganho favorável. A #strong[base] é a diferença entre o preço à vista do que se protege e o preço futuro usado, e o #strong[risco de base] é o de essa diferença variar de forma imprevista: ocorre quando o ativo, a data ou o local do hedge não coincidem com os do contrato.
 
 #proposicao("razão de hedge de variância mínima")[
   Ao proteger a variação $Delta S$ do preço à vista com $h$ unidades de futuros, cuja variação é $Delta F$, a variância do resultado $Delta S - h Delta F$ é mínima para
@@ -277,12 +279,12 @@ Para mercadorias há ainda o #emph[rendimento de conveniência] $y$ (o benefíci
 #strong[Demonstração.] $"Var"(Delta S - h Delta F) = sigma_S^2 + h^2 sigma_F^2 - 2 h rho sigma_S sigma_F$. Derivando em $h$ e igualando a zero: $2 h sigma_F^2 - 2 rho sigma_S sigma_F = 0$. A variância mínima é $sigma_S^2 (1 - rho^2)$. $square$
 
 #exemplo("hedge de um exportador com DOL")[
-  Um exportador receberá US\$ 2.000.000 em 3 meses. A volatilidade da variação do câmbio à vista é de 4,0% e a do futuro, 4,1%, com correlação de 0,95. $h^* = "0,95" times "4,0" / "4,1" = "0,927"$. O número de contratos DOL é $2.000.000 times "0,927" / 50.000 approx 37$ posições vendidas. A fração da variância eliminada é $"0,95"^2 = "90,3%"$, e o risco residual é $"4,0%" times sqrt(1 - "0,9025") = "1,25%"$ da exposição. O hedge reduz o risco, mas não o zera.
+  Um exportador receberá US\$ 2.000.000 em 3 meses. A volatilidade da variação do câmbio à vista é de 4,0% e a do futuro, 4,1%, com correlação de 0,95. $h^* = "0,95" times "4,0" / "4,1" = "0,927"$. O número de contratos DOL é $"2.000.000" times "0,927" / 50.000 approx 37$ posições vendidas. A fração da variância eliminada é $"0,95"^2 = "90,3%"$, e o risco residual é $"4,0%" times sqrt(1 - "0,9025") = "1,25%"$ da exposição. O hedge reduz o risco, mas não o zera.
 ]
 
-#strong[Hedge de carteira de ações com futuro de índice.] O número de contratos é $N = beta V_p / V_F$, em que $V_p$ é o valor da carteira, $beta$ o seu beta em relação ao índice e $V_F$ o valor de um contrato. Para uma carteira de R\$ 10 milhões com $beta = "1,2"$ e contrato de R\$ 130.000 (valor hipotético), $N = "1,2" times 10.000.000 / 130.000 approx 92$ contratos vendidos.
+#strong[Hedge de carteira de ações com futuro de índice.] O número de contratos é $N = beta V_p / V_F$, em que $V_p$ é o valor da carteira, $beta$ o seu beta em relação ao índice e $V_F$ o valor de um contrato. Para uma carteira de R\$ 10 milhões com $beta = "1,2"$ e contrato de R\$ 130.000 (valor hipotético), $N = "1,2" times "10.000.000" / 130.000 approx 92$ contratos vendidos.
 
-#strong[Hedge de juros com DI1.] O risco de um título ou carteira é medido pelo DV01 (Capítulo 5). Para um DI1 com PU $= 100.000 / (1 + i)^n$, $n$ em anos, o DV01 do contrato é $n times "PU" / (1 + i) times "0,0001"$. Para $i = "13%"$ e $n = 2$: $"PU" = 78."314,67"$ e $"DV01" = "13,86"$ reais por contrato. Uma carteira com DV01 de R\$ 5.000 é protegida com $5.000 / "13,86" approx 361$ contratos. O hedge protege contra deslocamentos paralelos; exposições a inclinação e curvatura exigem contratos de vértices diferentes (key rate durations, Capítulo 6).
+#strong[Hedge de juros com DI1.] O risco de um título ou carteira é medido pelo DV01 (Capítulo 5). Para um DI1 com PU $= 100.000 / (1 + i)^n$, $n$ em anos, o DV01 do contrato é $n times "PU" / (1 + i) times "0,0001"$. Para $i = "13%"$ e $n = 2$: $"PU" = 78."314,67"$ e $"DV01" = "13,86"$ reais por contrato. Uma carteira com DV01 de R\$ 5.000 é protegida com $5.000 / "13,86" approx 361$ contratos, em posição comprada em taxa (que ganha quando a taxa sobe e o PU cai), se a carteira for aplicada em prefixados. O hedge protege contra deslocamentos paralelos; exposições a inclinação e curvatura exigem contratos de vértices diferentes (key rate durations, Capítulo 6).
 
 #fig("fig18_hedge", [Risco do resultado em função da razão de hedge (σS = 4,0%; σF = 4,1%; ρ = 0,95). O mínimo ocorre em h\* = 0,927.])
 
@@ -295,7 +297,7 @@ $ s = (1 - d_N) / (sum_(i=1)^N d_i), $
 em que $d_i$ são os fatores de desconto da curva. Com a curva hipotética do Capítulo 6, a taxa do swap de 3 anos é 11,41% e a de 5 anos, 11,85%.
 
 #exemplo("reavaliação de um swap")[
-  Um swap de 3 anos, nocional de R\$ 1.000.000, em que se paga 11,41% fixo e se recebe a taxa flutuante. Após 1 ano, restam 2 anos, e a taxa de swap de 2 anos passa a ser 12,50% (hipotético). O valor do swap para o pagador de taxa fixa é a diferença entre a nova taxa e a contratada, vezes o fator de anuidade: $("12,50%" - "11,41%") times (1 / "1,125" + 1 / "1,125"^2) times 1.000.000 = "0,0109" times "1,679" times 1.000.000 approx$ R\$ 18.300. Quem paga fixo ganha com a alta dos juros, como quem vendeu um título.
+  Um swap de 3 anos, nocional de R\$ 1.000.000, em que se paga 11,41% fixo e se recebe a taxa flutuante. Após 1 ano, restam 2 anos, e a taxa de swap de 2 anos passa a ser 12,50% (hipotético). O valor do swap para o pagador de taxa fixa é a diferença entre a nova taxa e a contratada, vezes o fator de anuidade: $("12,50%" - "11,41%") times (1 / "1,125" + 1 / "1,125"^2) times "1.000.000" = "0,0109" times "1,679" times "1.000.000" approx$ R\$ 18.300. Quem paga fixo ganha com a alta dos juros, como quem vendeu um título.
 ]
 
 #strong[Swaps no Brasil.] O #strong[swap DI × pré] troca o CDI acumulado por uma taxa prefixada: quem recebe pré e paga CDI ganha com a queda dos juros. O #strong[swap DI × dólar] (ou cambial) troca a variação cambial mais um cupom por uma taxa em CDI, e é o instrumento clássico de empresas com dívida em dólar. O Banco Central usa swaps cambiais, que replicam a variação cambial sem entrega de moeda, como instrumento de atuação no mercado de câmbio (Capítulo 3). O #strong[swap DI × IPCA] troca inflação por CDI. Os swaps são registrados em câmaras de compensação, e a margem e o ajuste dependem do tipo de contrato.
@@ -318,7 +320,7 @@ Os derivativos permitem transferir e dimensionar risco, mas expõem a riscos pr�
 
 - *Metallgesellschaft (1993)*: a subsidiária americana vendia contratos de longo prazo de petróleo a preço fixo e se protegia com futuros de curto prazo, rolando-os. Quando o petróleo caiu e a curva entrou em contango, os ajustes diários drenaram caixa antes de as receitas dos contratos de longo prazo chegarem, e a posição foi liquidada com perdas estimadas em cerca de 1,3 bilhão de dólares (as estimativas variam de 1,2 a 1,5 bilhão, conforme a fonte). O hedge estava economicamente justificado, mas o #emph[descasamento de liquidez] o destruiu.
 - *Orange County (1994)*: um fundo municipal alavancou uma carteira em títulos estruturados, apostando na estabilidade dos juros; a alta dos juros levou a perdas de 1,6 a 1,7 bilhão de dólares, conforme a fonte, e o condado pediu proteção do capítulo 9 da lei de falências americana em dezembro de 1994.
-- *Sadia e Aracruz (2008)*: empresas exportadoras brasileiras tiveram perdas de bilhões de reais com derivativos cambiais exóticos (a Sadia registrou prejuízo líquido de R\$ 2,48 bilhões em 2008; a Aracruz, de R\$ 4,1 bilhões, com perdas de cerca de US\$ 2,1 bilhões em derivativos, segundo a imprensa econômica) (como contratos de dólar a termo com alavancagem assimétrica), nos quais vendiam proteção cambial em troca de ganhos pequenos enquanto o real se valorizava. Com a desvalorização abrupta do real no fim de 2008, as perdas foram desproporcionais. A lição: um derivativo de proteção que embute venda de opções vira especulação.
+- *Sadia e Aracruz (2008)*: empresas exportadoras brasileiras tiveram perdas de bilhões de reais com derivativos cambiais exóticos, como contratos de dólar a termo com alavancagem assimétrica, nos quais vendiam proteção cambial em troca de ganhos pequenos enquanto o real se valorizava. A Sadia registrou prejuízo líquido de R\$ 2,48 bilhões em 2008; a Aracruz, de R\$ 4,1 bilhões, com perdas de cerca de US\$ 2,1 bilhões em derivativos, segundo a imprensa econômica (Apêndice E). Com a desvalorização abrupta do real no fim de 2008, as perdas foram desproporcionais. A lição: um derivativo de proteção que embute venda de opções vira especulação.
 - *Barings (1995)*, discutido no Capítulo 18, ilustra a falha de segregação de funções.
 
 #atencao[
@@ -368,7 +370,7 @@ $ c_T = max(S_T - K, 0), quad p_T = max(K - S_T, 0). $
 A posição do titular tem perda limitada ao prêmio e ganho potencialmente grande; a do lançador é simétrica e, no caso da call descoberta, tem perda teoricamente ilimitada. Opções são um jogo de soma zero entre comprador e lançador, antes de custos.
 
 #definicao("valor intrínseco, valor extrínseco e moneyness")[
-  O #strong[valor intrínseco] é o payoff caso fosse exercida agora: $max(S - K, 0)$ para a call. O #strong[valor extrínseco] (ou de tempo) é o prêmio menos o intrínseco; reflete a possibilidade de o payoff aumentar e é sempre não negativo para opções europeias sobre ativos sem dividendos. Uma opção está #emph[dentro do dinheiro] (ITM) se tem valor intrínseco positivo, #emph[no dinheiro] (ATM) se $S approx K$, e #emph[fora do dinheiro] (OTM) caso contrário.
+  O #strong[valor intrínseco] é o payoff caso fosse exercida agora: $max(S - K, 0)$ para a call. O #strong[valor extrínseco] (ou de tempo) é o prêmio menos o intrínseco; reflete a possibilidade de o payoff aumentar e é não negativo para opções americanas e para calls europeias sobre ativos sem dividendos. Uma put europeia muito dentro do dinheiro pode valer menos que o intrínseco, porque o titular só recebe $K$ no vencimento. Uma opção está #emph[dentro do dinheiro] (ITM) se tem valor intrínseco positivo, #emph[no dinheiro] (ATM) se $S approx K$, e #emph[fora do dinheiro] (OTM) caso contrário.
 ]
 
 #mercado[
@@ -403,18 +405,18 @@ Para a put americana, o argumento falha: o exercício antecipado pode ser ótimo
 
 === 14.3 Estratégias com opções
 
-Combinações de opções, do ativo e de renda fixa permitem construir perfis de resultado sob medida. Todos os valores abaixo são por unidade e hipotéticos, com o ativo a 100.
+Combinações de opções, do ativo e de renda fixa permitem construir perfis de resultado sob medida. Todos os valores abaixo são por unidade e hipotéticos, com o ativo a 100 e uma única tabela de prêmios, sem arbitragem entre eles: calls de 90, 100 e 110 a 17, 10 e 5; puts de 95 e 100 a 4 e 6.
 
 #table(
   columns: (1.1fr, 1.8fr, 1.5fr, 0.8fr),
   table.header([Estratégia], [Composição], [Resultado máximo / mínimo], [Ponto de equilíbrio]),
   [Compra de call], [Call $K = 100$, prêmio 10], [Ganho ilimitado / perda de 10], [110],
-  [Lançamento coberto], [Ativo + venda de call $K = 110$, prêmio 4], [Ganho de 14 / perda de até 96], [96],
-  [Put de proteção], [Ativo + compra de put $K = 95$, prêmio 3], [Ganho ilimitado / perda de 8], [103],
+  [Lançamento coberto], [Ativo + venda de call $K = 110$, prêmio 5], [Ganho de 15 / perda de até 95], [95],
+  [Put de proteção], [Ativo + compra de put $K = 95$, prêmio 4], [Ganho ilimitado / perda de 9], [104],
   [Trava de alta com calls], [Compra de call 100 (10), venda de call 110 (5)], [Ganho de 5 / perda de 5], [105],
   [#emph[Straddle] comprado], [Call 100 (10) e put 100 (6)], [Ganho ilimitado / perda de 16], [84 e 116],
-  [Borboleta com calls], [Compra de call 90 (15), venda de 2 calls 100 (10), compra de call 110 (6)], [Ganho de 9 em 100 / perda de 1], [91 e 109],
-  [#emph[Collar]], [Ativo + put 95 (3) comprada + call 110 (3) vendida], [Ganho de 10 / perda de 5], [100],
+  [Borboleta com calls], [Compra de call 90 (17), venda de 2 calls 100 (10), compra de call 110 (5)], [Ganho de 8 em 100 / perda de 2], [92 e 108],
+  [#emph[Collar]], [Ativo + put 95 (4) comprada + call 110 (5) vendida], [Ganho de 11 / perda de 4], [99],
 )
 
 A lógica econômica de cada uma: o lançamento coberto vende parte do potencial de alta em troca de renda; a put de proteção é um seguro (o prêmio é o custo); a trava limita risco e retorno e reduz o custo de uma aposta direcional; o #emph[straddle] aposta em movimento grande, independentemente do sentido (compra de #emph[volatilidade]); a borboleta aposta em estabilidade próxima de $K$; o #emph[collar] financia a proteção abrindo mão de ganhos acima de um teto.
@@ -496,7 +498,7 @@ Note que $mu$ desaparece: a taxa de retorno esperada do ativo não afeta o preç
   [Rô $rho$], [$K T e^(-r T) N(d_2)$], [Variação do preço por variação de 1 em $r$.],
 )
 
-Aqui $phi$ é a densidade normal padrão. No exemplo, $phi("0,35") = "0,3752"$, o que dá:
+Aqui $phi$ é a densidade normal padrão. Para a put, o teta é $- S phi(d_1) sigma / (2 sqrt(T)) + r K e^(-r T) N(-d_2)$, que pode ser positivo quando ela está muito dentro do dinheiro, e o rô é $-K T e^(-r T) N(-d_2)$: juros maiores reduzem o valor presente do que se recebe no exercício. Para a call do exemplo, $phi("0,35") = "0,3752"$, o que dá:
 
 #table(
   columns: (auto, auto, auto, auto, auto),
@@ -524,14 +526,14 @@ Se o modelo fosse exato, $sigma_"imp"$ seria a mesma para todos os preços de ex
 - *Efeito alavancagem*: quando o preço cai, a alavancagem financeira da empresa e a volatilidade sobem.
 - *Demanda por proteção*: investidores compram puts para proteger carteiras, elevando seus preços (Rubinstein, 1994, associa o #emph[skew] ao período posterior ao crash de 1987).
 
-Extensões que acomodam esses fatos: #strong[volatilidade local] (Dupire, 1994), em que $sigma$ é função de $S$ e $t$ calibrada ao #emph[smile]; #strong[volatilidade estocástica] (Heston, 1993), em que a própria variância segue um processo estocástico correlacionado com o ativo; e modelos com saltos (Merton, 1976). Um índice de volatilidade implícita de mercado (como o VIX nos Estados Unidos) sintetiza as volatilidades implícitas das opções do índice e é tratado como "índice de medo". Empiricamente, a volatilidade implícita tende a exceder a realizada, e essa diferença é o #emph[prêmio de risco de volatilidade], que remunera os vendedores de seguro contra choques (Carr e Wu, 2009).
+Extensões que acomodam esses fatos: #strong[volatilidade local] (Dupire, 1994), em que $sigma$ é função de $S$ e $t$ calibrada ao #emph[smile]\; #strong[volatilidade estocástica] (Heston, 1993), em que a própria variância segue um processo estocástico correlacionado com o ativo; e modelos com saltos (Merton, 1976). Um índice de volatilidade implícita de mercado (como o VIX nos Estados Unidos) sintetiza as volatilidades implícitas das opções do índice e é tratado como "índice de medo". Empiricamente, a volatilidade implícita tende a exceder a realizada, e essa diferença é o #emph[prêmio de risco de volatilidade], que remunera os vendedores de seguro contra choques (Carr e Wu, 2009).
 
 === 14.8 Opções e finanças corporativas (avançado)
 
 #strong[O capital próprio como opção.] Merton (1974) vê as ações de uma firma alavancada como uma call europeia sobre o valor dos ativos $V$, com preço de exercício igual ao valor de face da dívida $D$ que vence em $T$: se $V_T > D$, os acionistas pagam a dívida e ficam com o resto; se $V_T < D$, exercem o direito de entregar a firma aos credores (responsabilidade limitada). Assim, $E = V N(d_1) - D e^(-r T) N(d_2)$, e a dívida vale $V - E$, equivalente a um título livre de risco menos uma put vendida aos acionistas.
 
 #exemplo("capital próprio como call e probabilidade de inadimplência")[
-  $V = 100$, $D = 80$ (a vencer em 1 ano), $r = "5%"$, $sigma_V = "25%"$. Pelo modelo, $E = "25,41"$ e a dívida vale $"74,59"$. O rendimento da dívida é $80 / "74,59" - 1 = "7,26%"$ e o #emph[spread] sobre o livre de risco, 2,26 pontos percentuais. A probabilidade, sob a medida neutra ao risco, de inadimplência é $N(-d_2) = "16,7%"$ (maior que a probabilidade real, pois inclui o prêmio de risco). Aumentar $sigma_V$ eleva $E$ e reduz o valor da dívida: acionistas ganham com risco, credores perdem (o #emph[risco moral] do Capítulo 1).
+  $V = 100$, $D = 80$ (a vencer em 1 ano), $r = "5%"$, $sigma_V = "25%"$. Pelo modelo, $E = "25,41"$ e a dívida vale $"74,59"$. Como $r$ é uma taxa contínua, o rendimento da dívida deve ser medido na mesma base: $ln(80 / "74,59") = "7,01%"$, com #emph[spread] de 2,01 pontos percentuais sobre o livre de risco. A probabilidade, sob a medida neutra ao risco, de inadimplência é $N(-d_2) = "16,7%"$ (maior que a probabilidade real, pois inclui o prêmio de risco). Aumentar $sigma_V$ eleva $E$ e reduz o valor da dívida: acionistas ganham com risco, credores perdem (o #emph[risco moral] do Capítulo 1).
 ]
 
 #strong[Títulos com opções embutidas.] Um título resgatável pelo emissor (#emph[callable]) vale o título sem opção menos uma call vendida ao emissor; um título conversível vale o título comum mais uma call sobre as ações da empresa. Isso explica a duração efetiva e a convexidade negativa nas regiões em que o resgate é provável (Capítulo 5). Muitos contratos de crédito, de seguro e de investimento têm opções implícitas, e a #strong[teoria de opções reais] (Dixit e Pindyck, 1994) estende a lógica a decisões de investimento: a flexibilidade de esperar, expandir ou abandonar um projeto tem valor, o que torna a regra "invista se VPL > 0" incompleta quando há incerteza e irreversibilidade.

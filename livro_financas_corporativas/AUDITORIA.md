@@ -41,3 +41,5 @@
 - Índice remissivo (Apêndice G): gerado automaticamente a partir das páginas do PDF por lista de termos e expressões; os números de página são físicos (iguais aos do rodapé). A lista de termos é uma escolha editorial e pode ser ampliada; não foi revista página a página.
 
 - **Quadros "Erros comuns" (dezembro de 2026):** cada capítulo conceitual (Investimentos 1 a 20; Finanças Corporativas 1 a 14) ganhou, antes dos exercícios, um quadro com três erros típicos de interpretação. Conteúdo conceitual, sem números novos; redigido pelo autor, sem revisão por terceiros.
+
+- **Apêndice C completo (dezembro de 2026):** respostas sugeridas para os 31 exercícios conceituais que não tinham resposta (153 no total); ponto e vírgula suprimido após texto em destaque, corrigido. Sem revisão por terceiros. A leitura conceitual feita no Livro de Investimentos ainda não foi feita aqui.

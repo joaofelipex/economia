@@ -93,7 +93,7 @@
 / WACC: Custo médio ponderado de capital, com pesos de mercado ou de estrutura-alvo e custo da dívida após impostos.
 / Z-score de Altman: Índice composto de indicadores contábeis usado como sinal de dificuldades financeiras.
 
-== Apêndice C --- Respostas dos exercícios numéricos
+== Apêndice C --- Respostas dos exercícios
 
 #table(
   columns: (auto, auto, 1fr),
@@ -102,8 +102,12 @@
   [1], [2], [Gasta (arca com $"0,7" times 100 = 70 < 75$). Custo de agência $= 100 - 75 = 25$. Riqueza do dono: 2.000 com o compromisso; $"0,3" times 1.900 + "0,7" times 1.900 + 75 = 1.975$ sem ele.],
   [1], [3], [Seguro: acionistas 10, credores 90. Arriscado: acionistas $"0,5" times 60 = 30$ e credores $"0,5" times 90 + "0,5" times 50 = 70$. Transferência de 20 dos credores para os acionistas.],
   [1], [4], [Valor do projeto $= 400 times "0,08" / "0,10" = 320$ para um custo de 400: perda de 80 por ano de investimento, ou 20% do capital investido.],
+  [1], [5], [(i) Ignora o custo do capital próprio. (ii) Ignora o risco e o momento dos fluxos. (iii) Depende de critérios contábeis. Exemplo: um projeto que rende 9% com custo de capital de 12% aumenta o lucro e destrói valor.],
   [1], [6], [Pouco mais de 25% do capital total; tag along de 80% $times$ R\$ 10 $=$ R\$ 8,00 por ação.],
   [1], [7], [Poder de voto $= 100 / (100 + 90) = "52,6%"$, contra 10% dos fluxos de caixa.],
+  [1], [8], [(a) Acionistas e credores: o caixa que garantia a dívida sai da empresa. (b) Controladores e minoritários: o valor é desviado para a outra empresa do controlador (#emph[tunneling]). (c) Acionistas e gestores: a administração ganha com o tamanho, e o acionista paga.],
+  [1], [9], [O serviço da dívida obriga a distribuir caixa que, de outro modo, poderia financiar projetos ruins, e a captação frequente submete a gestão ao exame dos credores. O custo é a menor flexibilidade: maior probabilidade de dificuldade financeira e risco de deixar passar bons projetos.],
+  [1], [10], [(i) Aquisição hostil: preço baixo por má gestão atrai um comprador que troca a administração. (ii) Remuneração em ações e voto de investidores institucionais. No Brasil, o controle concentrado bloqueia a oferta hostil, e o conflito principal passa a ser entre controlador e minoritários.],
   [2], [1], [$"PL" = 3.000 - 600 - 1.200 = 1.200$; P/VPA $= 2.700 / 1.200 = "2,25"$.],
   [2], [2], [Lucro bruto 1.900; EBIT 900; EBITDA 1.100; LAIR 750; lucro líquido $750 times "0,66" = 495$.],
   [2], [3], [Operacional: $180 + 60 - 30 - 20 + 15 = 205$; investimento: $-90$; financiamento: $-70 + 40 = -30$; variação do caixa $= +85$.],
@@ -111,6 +115,8 @@
   [2], [5], [Licença: $1.200 times 1.000 / 1.500 = 800$; suporte: 400. Receita do ano 1: $800 + 200 = 1.000$.],
   [2], [6], [Lucro bruto de 300; caixa de $-500$; financiamento necessário de $500 + 300 = 800$ para pagar o custo e o dividendo.],
   [2], [7], [$"PL" = 800 + 150 - 60 + 100 = 990$; retenção $= 90 / 150 = "60%"$.],
+  [2], [8], [Hipóteses: vendas a prazo que ainda não foram recebidas; estoques em alta; ganhos sem caixa (valor justo, equivalência patrimonial). Alerta: razão entre caixa operacional e lucro, ao lado do prazo médio de recebimento. Se a razão fica baixa por vários períodos, a qualidade do lucro é suspeita.],
+  [2], [9], [Ele ignora a variação do capital de giro e os impostos pagos, e também o investimento necessário para manter os ativos. Uma empresa em crescimento pode ter EBITDA alto e queimar caixa.],
   [2], [10], [Valor adicionado líquido $= 1.000 - 400 - 50 = 550$.],
   [3], [1], [Corrente $"1,5"$; seca $"1,0"$; capital circulante líquido de 300.],
   [3], [2], [PMR $"40,6"$; PME $"45,6"$; PMP $"30,4"$ dias; ciclo operacional $"86,2"$ e ciclo financeiro $"55,8"$ dias.],
@@ -120,6 +126,7 @@
   [3], [6], [ROIC $"15,3%"$; EVA $= 330 - "0,12" times 2.150 = 72$; com WACC de 16%, $-14$.],
   [3], [7], [$15% + (15% - 7%) times "0,8" = "21,4%"$; com ROIC de 5%: $5% + (5% - 7%) times "0,8" = "3,4%"$.],
   [3], [8], [$Z = "0,06" + "0,112" + "0,33" + "0,72" + "1,1" = "2,32"$: zona cinzenta (entre 1,81 e 2,99).],
+  [3], [9], [Alavancagem e custo da dívida; proporção de custos fixos; estabilidade das margens em recessões; concentração de clientes; prazo dos recebíveis e idade dos estoques. Margem alta absorve melhor quedas de preço; giro alto com margem fina é mais vulnerável a pequenos aumentos de custo.],
   [3], [10], [PMR de $"54,8"$ para $"66,2"$ dias (recebíveis +45% contra vendas +20%).],
   [4], [1], [NOPAT 264; FCFF $= 264 + 50 - 110 - 30 = 174$.],
   [4], [2], [FCFE $= 174 - 60 times "0,66" + 25 = "159,4"$.],
@@ -129,6 +136,8 @@
   [4], [6], [EBIT $= 600$; GAO $= 1.200 / 600 = "2,0"$; GAF $= 600 / 400 = "1,5"$; GAT $= "3,0"$. Com +10%: EBIT $+20%$ e lucro antes do imposto $+30%$.],
   [4], [7], [Contábil $= 600 / "0,4" = 1.500$; financeiro $= 680 / "0,4" = 1.700$; de caixa $= 500 / "0,4" = 1.250$.],
   [4], [8], [Saldo antes do financiamento $= 50 + 200 - 260 = -10$; financiamento de $40 + 10 = 50$.],
+  [4], [9], [O FCFE é o caixa #emph[disponível] ao acionista; o dividendo é o que se decidiu pagar. A diferença pode formar reserva para investimentos ou recompra de ações. O risco é o excesso de caixa financiar projetos de VPL negativo.],
+  [4], [10], [Reter mais lucros (menos dividendos); emitir ações (diluição e custo de emissão); elevar a alavancagem (risco financeiro); melhorar margem ou giro (exige tempo e pode sacrificar vendas). Uma quinta saída é crescer menos.],
   [5], [1], [Payback simples $"2,71"$ anos; descontado $"3,35"$ anos; $"VPL" = "165,70"$; $"IL" = "1,207"$; $"TIR" = "20,7%"$.],
   [5], [2], [X: $"VPL" = "852,88"$, $"TIR" = "28,49%"$. Y: $"VPL" = "1.073,56"$, $"TIR" = "22,47%"$. Escolher Y (maior VPL); a taxa de Fisher é de 15,09%, e o custo de capital de 10% está abaixo dela.],
   [5], [3], [Com 10% ou 20%, o VPL é nulo. A 15%, $"VPL" = "0,19" > 0$: aceita-se com custo de capital entre 10% e 20%, ao contrário da regra usual. Fluxos com duas mudanças de sinal geram duas raízes.],
@@ -138,13 +147,17 @@
   [5], [7], [Valores presentes: X $= "958,49"$; Y $= "638,84"$. CAE de X $= "302,38"$ e de Y $= "368,10"$: escolher X.],
   [5], [8], [Taxa nominal $= "1,09" times "1,06" - 1 = "15,54%"$; $"VPL" = "127,94"$ nas duas bases (fluxos nominais: 212,00; 224,72; 238,20; 252,50).],
   [5], [9], [IL: A 0,250; B 0,225; C 0,267; D 0,220; E 0,300. Melhor combinação: C, D e E (investimento 1.000; $"VPL" = 250$). Pela ordem do IL (E, C, B), obtém-se apenas 230. A e B dão 240.],
+  [5], [10], [É simples e serve de medida de liquidez. Filtro razoável: gastos pequenos e repetitivos; empresa com forte restrição de caixa ou ambiente em que os fluxos distantes são pouco confiáveis. Perigoso: projetos longos (infraestrutura, pesquisa), cujos maiores fluxos vêm depois do corte.],
   [6], [1], [$"VPL" = "50,46"$; fluxo de equilíbrio $= 800/"3,0373" = "263,39"$; margem de segurança $= 1 - "263,39"/280 = "5,9%"$ (TIR de 14,96%).],
   [6], [2], [Valor esperado 100; $sigma = "212,13"$; probabilidade de VPL negativo $= 25%$.],
   [6], [3], [Sem teste: $"0,4" times 1.100 + "0,6" times 200 - 600 = -40$ (rejeitar). Com teste: $-30 + "0,4" times 500 = 170$. Valor líquido da informação $= 210$ (bruto $= 240$).],
   [6], [4], [$alpha_1 = "0,9478"$, $alpha_2 = "0,8984"$; equivalentes-certeza 473,91 e 449,19; valor presente de 812,85 pelas duas vias.],
+  [6], [5], [O fator de ajuste por risco se acumula a cada ano: o equivalente certo cai na proporção $[(1 + r_f) \/ (1 + k)]^t$. A hipótese é inadequada quando o risco se resolve cedo, como em um medicamento: enorme até a aprovação e moderado depois. Nesse caso, use probabilidades na fase de teste e uma taxa menor na fase comercial.],
   [6], [6], [$p = ("1,08" - "0,80")/("1,40" - "0,80") = "0,4667"$; opção de adiar $= "0,4667" times 220/"1,08" = "95,06"$, contra VPL imediato de $-100$: esperar.],
   [6], [7], [$p = ("1,10" - "0,60")/("1,50" - "0,60") = "0,5556"$; put $= "0,4444" times 100/"1,10" = "40,40"$.],
   [6], [8], [$d_1 = "0,4186"$, $d_2 = -"0,0764"$; valor da opção $= "230,81"$, contra VPL imediato de $-100$.],
+  [6], [9], [(i) As distribuições de entrada são arbitradas. (ii) As correlações entre variáveis são omitidas, o que estreita o resultado. Mitigação: calibrar com dados, testar distribuições alternativas, impor correlações e informar a sensibilidade do resultado às premissas, sem casas decimais supérfluas.],
+  [6], [10], [Condições: a incerteza é relevante e se resolve com o tempo; a empresa pode de fato agir depois da informação; a decisão é ao menos em parte irreversível. Usos indevidos: justificar um projeto de VPL negativo com uma opção "estratégica" sem prazo nem custo definidos; atribuir à empresa uma opção que os concorrentes também têm e exercerão antes.],
   [7], [1], [$"10%" + "1,2" times "6%" = "17,2%"$; com beta de 0,8, $"14,8%"$.],
   [7], [2], [$beta_U = "1,30" / (1 + "0,66" times "0,8") = "0,851"$; realavancado a 0,30: $"0,851" times (1 + "0,66" times "0,3") = "1,019"$.],
   [7], [3], [Betas desalavancados: 0,827; 0,839; 0,818; média 0,828. Realavancado a 0,50: 1,101; $r_E = "10%" + "1,101" times "5,5%" = "16,06%"$.],
@@ -164,12 +177,15 @@
   [8], [7], [Valor esperado com o projeto $= (120 + 40)/2 + 66 = 146$; fração exigida $60/146 = "41,1%"$. Empresa boa: $(1 - "0,411") times 186 = "109,6" < 120$: recusa. Empresa ruim: $"0,589" times 106 = "62,4" > 40$: emite. Só a ruim emite.],
   [8], [8], [$"APV" = 200 + 45 - 12 = 233$.],
   [8], [9], [Dívida líquida/EBITDA $= "1,5"$; cobertura $= 600/150 = "4,0"$. Com EBITDA de 560, a razão é $"2,14" > "2,0"$: o covenant é violado.],
+  [8], [10], [#emph[Trade-off]: empresas rentáveis têm mais lucro a proteger e menor risco de falência, logo deveriam dever #emph[mais]. Hierarquia: usam primeiro os lucros retidos e devem #emph[menos]. A evidência de empresas lucrativas pouco endividadas favorece a hierarquia; modelos dinâmicos de #emph[trade-off], com custos de ajuste, também podem acomodá-la.],
   [9], [1], [Total distribuído $= 200 times "1,50" = 300$; preço ex-dividendo $= 25 - "1,5" = "R$ 23,50"$. O acionista recebe R\$ 1,50 e a ação cai R\$ 1,50: riqueza inalterada.],
   [9], [2], [Ações recompradas: $300/25 = 12$; ficam 188 milhões. LPA antes: R\$ 2,00; depois: $400/188 = "R$ 2,128"$. P/L antes $= "12,5"$; depois $= "11,75"$. Preço inalterado a R\$ 25.],
   [9], [3], [$"1,00" + "0,25" times ("0,6" times 3 - 1) = "R$ 1,20"$. Com $s = 1$: $"R$ 1,80"$ (payout-alvo imediato).],
   [9], [4], [Parte própria $= 600 times "0,6" = 360$; dividendo $= 500 - 360 = 140$. Com investimento de 200: parte própria 120, dividendo 380.],
   [9], [5], [Sem dividendo: vender 100 ações ($2.000/20$). Com dividendo de R\$ 3 (3.000 no total) que não quer: reinvestir comprando ações a R\$ 20 (150 ações).],
   [9], [6], [Novo preço R\$ 30; 200 milhões de ações. Participação de 1.000 ações: 120.000 antes; 4.000 ações $times$ 30 = 120.000 depois.],
+  [9], [7], [A irrelevância vale para uma política de investimento dada e com informação igual para todos. O aumento pode revelar que a administração espera lucros maiores: o preço reage à #emph[informação], e não ao dividendo em si.],
+  [9], [8], [A favor: benefício fiscal dos juros, já que a alavancagem é baixa; disciplina sobre o caixa livre. Contra: menor folga para crises e investimentos; destruição de valor para quem permanece, se a ação for recomprada acima do valor justo. O aumento do LPA, sozinho, não é argumento.],
   [9], [9], [Mínimo $= "0,25" times 400 = 100$; com JCP de 40 imputado, faltam 60 de dividendos.],
   [9], [10], [Economia fiscal do JCP $= "0,34" times 100 = 34$; dividendo, 0. Mas o JCP é tributado na fonte do beneficiário e o dividendo tem regime próprio (que mudou); o saldo líquido depende do acionista.],
   [10], [1], [Recebe $1.000 - 25 = 975$; custo efetivo $= "13,72%"$ (contra 13% do cupom).],
@@ -178,7 +194,10 @@
   [10], [4], [Bruto 2.000; líquido $2.000 - 100 - 10 = 1.890$; subprecificação $= (44 - 40) times 50 = 200$; custo total $= (110 + 200)/2.000 = "15,5%"$.],
   [10], [5], [400 ações novas; preço ex-direitos $= (30.000 + 4.800)/2.400 = "R$ 14,50"$; valor de cada direito $= "0,50"$. Com 500 ações: exercendo, paga 1.200 por 100 ações; posição $= 600 times "14,50" - 1.200 = 7.500$. Vendendo os direitos: $500 times "14,50" + 500 times "0,50" = 7.500$. Ambos preservam a riqueza (7.500 $= 500 times 15$).],
   [10], [6], [Pós-dinheiro 30; investidor com 20%. Segunda rodada: pós $= 60$, novo investidor com 20%; primeiro investidor: $20% times 80% = 16%$.],
+  [10], [7], [Se o real se desvaloriza, a dívida em reais cresce, e a receita não acompanha. Mitigação: #emph[swap] de dólar para CDI, ou compra de dólar a termo nos vencimentos; ou, na origem, trocar a dívida por outra em reais.],
+  [10], [8], [Banco: contratação rápida, renegociação mais fácil, pouca divulgação, prazo curto e garantias. Debêntures: prazo maior e base mais ampla de credores, mas com custos fixos de emissão, exigência de informação e renegociação em assembleia. Para volumes pequenos, os custos fixos favorecem o banco.],
   [10], [9], [Taxa do período $1/"0,92" - 1 = "8,70%"$ em 60 dias; mensal $(1/"0,92")^(30/60) - 1 = "4,26%"$; anual $(1/"0,92")^(365/60) - 1 = "66,1%"$.],
+  [10], [10], [Debêntures: juros dedutíveis; ausência de diluição do controle; menor custo de seleção adversa. Ações: não criam obrigação fixa; reduzem o risco financeiro e recuperam capacidade de endividamento; são adequadas a empresas de crescimento, com ativos intangíveis e fluxo incerto.],
   [11], [1], [$"CDG" = 900 + 500 - 1.200 = 200$; $"NCG" = 800 - 350 = 450$; $T = -250$. A operação precisa de 450 e só 200 vêm de longo prazo: dependência de curto prazo.],
   [11], [2], [$C^* = sqrt(2 times 40 times 7.200/"0,08") = "2.683"$; 2,68 operações por ano; custo total $= "214,66"$.],
   [11], [3], [$z = ((3 times 30 times 640.000)/(4 times "0,0004"))^(1/3) = "3.301,9"$; retorno $= "4.301,9"$; limite superior $= "10.905,8"$.],
@@ -187,12 +206,18 @@
   [11], [6], [$Q^* = sqrt(2 times 6.400 times 80/5) = "452,5"$; $"14,1"$ pedidos; custo total $= "2.262,7"$.],
   [11], [7], [Período: $1/"0,95" - 1 = "5,26%"$; mensal $= "2,60%"$; anual (365 dias) $= "36,6%"$.],
   [11], [8], [$"PMR" = 300/3.650 times 365 = 30$ dias; liberar 100 exige reduzir o PMR em $100/10 = 10$ dias.],
+  [11], [9], [O crescimento exige pagar estoques e financiar clientes antes de receber: a necessidade de capital de giro cresce com as vendas, enquanto o lucro só vira caixa depois. Medidas: encurtar o prazo de recebimento, reduzir estoques, negociar prazo com fornecedores e contratar financiamento de longo prazo (ou limitar o crescimento).],
+  [11], [10], [Varejo sazonal: financiar com longo prazo o giro permanente e com curto prazo o pico, para não carregar caixa ocioso no resto do ano. Serviços públicos: a necessidade é estável e os ativos são longos, de modo que o curto prazo só acrescenta risco de renovação; a política conservadora é mais adequada.],
   [12], [1], [Perda esperada $= 800 times "0,04" times "0,50" = 16$; spread aproximado $= "PD" times "LGD" = "2%"$.],
   [12], [2], [$F = "5,00" times ("1,13"/"1,04")^("0,75") = "R$ 5,3211"$; receita fixada $= "R$ 26,61"$ milhões.],
   [12], [3], [Com hedge, menos sem hedge: $+"4,11"$ (câmbio de 4,50); $+"1,61"$ (5,00); $-"2,39"$ (5,80), em R\$ milhões.],
   [12], [4], [$h^* = "0,9" times "30%"/"25%" = "1,08"$; eficácia $= "81%"$; contratos: $5.000 times "1,08"/100 = 54$.],
   [12], [5], [Lucros $-300$, 300 e 100: ano 2, compensa 90, imposto $"0,34" times 210 = "71,4"$; ano 3, compensa 30, imposto $"0,34" times 70 = "23,8"$; total 95,2 e prejuízo remanescente de 180. Com 33,33 por ano: 34,0.],
+  [12], [6], [(i) Custo do #emph[hedge] maior que o benefício esperado (exposições pequenas): compare-o com os custos de dificuldade evitados. (ii) Proteger um risco já compensado por outra parte do negócio: meça a exposição #emph[líquida]. (iii) Ajustes diários que drenam caixa antes de a receita protegida chegar: reserve liquidez ou use instrumentos sem ajuste.],
+  [12], [7], [Termo: trava o câmbio de cada vencimento, sem prêmio, e elimina também o ganho. #emph[Swap]: troca principal e juros em dólar por CDI ou taxa prefixada; cobre todo o fluxo, com risco de contraparte. Opção de compra: paga-se um prêmio, limita-se a perda e conserva-se o ganho se o real se valorizar; é útil quando a exposição é incerta.],
+  [12], [8], [A empresa vendeu a termo mais dólares do que receberá. Sobre os 30% excedentes, a desvalorização do real gera perda sem receita que a compense: o #emph[hedge] virou especulação. Lição: cobrir uma fração menor da receita apenas prevista (maior nos meses próximos e nos contratos firmados) ou usar opções na parcela incerta.],
   [12], [9], [Provisão $= 6 + 10 + 20 + 30 = 66$ ($"6,9"%$ do saldo de 950).],
+  [12], [10], [Uma meta de lucro leva a tomar posições fora da exposição do negócio, com riscos que a empresa não sabe medir nem é paga para correr. Salvaguardas: limites aprovados pelo conselho, com proibição de posições sem exposição correspondente; e separação entre quem negocia, quem registra e quem mede o risco.],
   [13], [1], [Prêmio $= 750 - 600 = 150$; $"VPL" = 200 - 150 = 50$; ganho do alvo 150; valor do adquirente $= 2.000 + 600 + 200 - 750 = 2.050$.],
   [13], [2], [Preço máximo $= 600 + 200 = 800$; prêmio máximo $= 200/600 = "33,3%"$.],
   [13], [3], [Ações emitidas: $1.050/15 = 70$ milhões; combinada $= 4.200$ com 270 milhões: R\$ 15,56. Alvo: $70 times "15,56" - 900 = "+188,9"$; adquirente: $200 times "15,56" - 3.000 = "+111,1"$.],
@@ -202,13 +227,17 @@
   [13], [7], [Saída a 5 vezes: EV $= 1.200$; capital $= 600$; múltiplo $= "1,67"$; TIR $= "13,6%"$. A alavancagem amplia o efeito da queda do múltiplo.],
   [13], [8], [R\$ 1,2 bilhão supera 750 milhões, mas 60 milhões não atinge 75 milhões: não notifica. Com 90 milhões, notifica (aplicando os limites da Portaria 994/2012, a conferir).],
   [13], [9], [Fora do Novo Mercado: 80% de R\$ 20 $=$ R\$ 16,00. No Novo Mercado: 100%, R\$ 20,00.],
+  [13], [10], [Prêmio maior que as sinergias; excesso de confiança e disputa entre compradores; integração mais lenta e cara que o previsto. Salvaguardas: preço máximo fixado pelo conselho antes da negociação; avaliação independente das sinergias, com acompanhamento e cobrança depois do fechamento.],
   [14], [1], [$Z = "0,06" + "0,14" + "0,132" + "0,30" + "0,90" = "1,53"$: zona de perigo.],
   [14], [2], [Liquidação de 400: trabalhistas 30; garantia real 280; restam 90 para quirografários de $370 + 20 = 390$: 23,1% cada. Os quirografários recebem 85,4 (perda de 76,9%); o banco recebe mais 4,6.],
   [14], [3], [Reorganização: $700 - 30 - 300 = 370$ para os quirografários: 100%, contra 85,4 na liquidação.],
   [14], [4], [Valor com o projeto $= 590 < 600$: o capital próprio vale zero e os acionistas perdem 50 ao aportar. Os credores ganham 90 de valor. Solução: credores aportam ou convertem dívida.],
   [14], [5], [A classe II rejeitou, de modo que o art. 45 não é atendido. No cram down: mais da metade do valor de todos (sim); três classes (I, III, IV: sim); mais de um terço na classe dissidente (40%: sim). Se o plano não discrimina a classe II (§2º), o juiz pode conceder.],
   [14], [6], [Pela regra geral, 180 dias, prorrogáveis uma vez por igual período (360 dias). Sem deliberação, os credores podem propor plano alternativo; se não o apresentam em 30 dias, as suspensões cessam, e, se o apresentam, elas perduram por 180 dias contados do fim do prazo do §4º (art. 6º, §4º-A).],
+  [14], [7], [Fluxo: falta caixa para pagar no vencimento, embora os ativos valham mais que a dívida (uma construtora com terrenos bons e obras paradas). Estoque: a dívida supera o valor dos ativos (uma empresa cuja tecnologia ficou obsoleta). No primeiro caso, alongar prazos costuma bastar; no segundo, é preciso reduzir a dívida, o que exige distribuir perdas e, com muitos credores, um processo coletivo.],
   [14], [8], [Na votação, o credor vota na classe II até o valor do bem (400) e na classe III pelo restante (100). Na falência, recebe até 400 na classe de garantia real e 100 como quirografário.],
+  [14], [9], [Conversão: elimina o serviço da dívida e corrige o excesso de endividamento, dilui os acionistas e dá aos credores parte do ganho futuro. Alongamento com juros menores: preserva o controle e alivia o caixa, mas mantém a dívida e, se a empresa for insolvente, também o incentivo a apostar com o dinheiro dos credores e a não investir.],
+  [14], [10], [Caixa operacional abaixo do lucro (acompanhar o ciclo de caixa); dívida de curto prazo em alta (alongar antes da necessidade); folga pequena nos #emph[covenants] (projetar os índices e renegociar cedo); atraso a fornecedores (orçamento de caixa semanal); perda de margem ou de clientes importantes (rever preços, custos e concentração).],
   [15], [1], [Lucro líquido $= 800 times "0,09" = 72$; ROE $= 72/300 = "24%"$; $g^* = "0,24" times "0,6" / (1 - "0,24" times "0,6") = "16,82%"$. Com lucro de 82,8 e retenção de 49,68: $"NFE" = "0,15" times 640 - "0,15" times 120 - "49,68" = "28,32"$. Como 15% é menor que 16,82%, a retenção cresce mais que proporcionalmente ao ativo e a necessidade de dívida nova é menor que a proporcional: a alavancagem cai.],
   [15], [2], [$beta_U = "1,2"/(1 + "0,66" times "0,5") = "0,902"$; $beta_L = "0,902" times (1 + "0,66" times "0,25") = "1,051"$; $r_E = "9%" + "1,051" times "6%" = "15,31%"$; $D/V = "20%"$; $"WACC" = "0,8" times "15,31%" + "0,2" times "11%" times "0,66" = "13,70%"$. $"VPL" = "53,31"$; $"TIR" = "18,03%"$; fluxo de equilíbrio $= "144,58"$; margem de segurança $= "9,6%"$.],
   [15], [3], [$V_L = 4.000 + "0,34" times 1.500 = 4.510$; $E = 3.010$; $r_E = "14%" + ("14%" - "10%") times "0,66" times 1.500/3.010 = "15,32%"$; $"WACC" = "14%" times (1 - "0,34" times 1.500/4.510) = "12,42%"$. Pelo APV, $4.000 + 510 - 150 = 4.360$.],
@@ -220,6 +249,8 @@
   [15], [9], [$Z = "0,12" + "0,07" + "0,198" + "0,48" + "0,70" = "1,568"$: zona de perigo (abaixo de 1,81). O Z é um indicador de alerta, que não mede o valor de continuidade nem de liquidação, não distingue crise de liquidez de insolvência estrutural e não define a estrutura da solução.],
   [15], [10], [Razão atual $= 1.500/600 = "2,5"$. EBITDA mínimo $= 1.500/3 = 500$: queda tolerável de $1 - 500/600 = "16,7%"$. Dívida adicional com EBITDA constante $= 3 times 600 - 1.500 = 300$.],
   [15], [11], [$"ROIC" = 240/2.000 = "12%"$; $"EVA" = 240 - "0,14" times 2.000 = -40$. Crescer 20% em capital (400) com o mesmo ROIC acrescenta $400 times (12% - 14%) = -8$ por ano: o EVA passa a $-48$. O crescimento destrói valor, pois o ROIC é menor que o custo de capital.],
+  [15], [12], [Recompra com dívida: o LPA sobe se o rendimento do lucro (o inverso do P/L) superar o custo líquido da dívida; o valor muda apenas pelo benefício fiscal e pelos custos de dificuldade; o risco do acionista aumenta. Aquisição em ações: o LPA sobe se o P/L da compradora for maior que o implícito no preço pago; o valor só aumenta se as sinergias superarem o prêmio; o risco depende do negócio combinado. LPA e valor divergem quando o LPA sobe apenas por aritmética, sem ganho de fluxo de caixa. As duas propostas juntas ainda se contradizem: recomprar supõe ação barata, e pagar com ações supõe o contrário.],
+  [15], [13], [Um exemplo: projeto de 1.000 que gera 110 por ano, em perpetuidade. Com o WACC da empresa, de 10%, o VPL é $110 \/ "0,10" - 1.000 = +100$: aceitar. Com o custo do projeto, mais arriscado, de 13%, é $110 \/ "0,13" - 1.000 = -154$: rejeitar. O erro contamina também o limite de endividamento e a meta de retorno do gestor. Detecta-se comparando o beta usado com o de empresas do setor #emph[do projeto] e, depois, na revisão pós-investimento. Se o erro fosse omitir 100 de capital de giro inicial, o próprio ganho de 100 desapareceria.],
 )
 
 == Apêndice D --- Referências
@@ -257,7 +288,7 @@ As referências de periódicos abaixo foram conferidas por título, autores, vol
 - Shleifer, A.; Vishny, R. W. (1997). A survey of corporate governance. #emph[The Journal of Finance], 52(2), 737--783.
 - Trigeorgis, L. (1996). #emph[Real Options: Managerial Flexibility and Strategy in Resource Allocation]. Cambridge, MA: MIT Press.
 
-#strong[Livros-texto de referência geral] (edições a conferir): Brealey, Myers e Allen, #emph[Principles of Corporate Finance]; Ross, Westerfield e Jaffe, #emph[Corporate Finance]; Berk e DeMarzo, #emph[Corporate Finance]; Damodaran, #emph[Corporate Finance: Theory and Practice]. Foram usados como pano de fundo conceitual; este livro não os reproduz.
+#strong[Livros-texto de referência geral] (edições a conferir): Brealey, Myers e Allen, #emph[Principles of Corporate Finance]\; Ross, Westerfield e Jaffe, #emph[Corporate Finance]\; Berk e DeMarzo, #emph[Corporate Finance]\; Damodaran, #emph[Corporate Finance: Theory and Practice]. Foram usados como pano de fundo conceitual; este livro não os reproduz.
 
 #strong[Normas citadas]
 

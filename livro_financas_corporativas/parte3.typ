@@ -195,7 +195,7 @@ A teoria explica por que setores com ativos tangíveis e fluxos estáveis (energ
 
 O Capítulo 1 mostrou os conflitos entre acionistas e credores. Eles afetam a estrutura de capital em ambos os sentidos.
 
-#strong[Custos de agência da dívida.] Com muita dívida, os acionistas têm incentivos a (i) #emph[substituir ativos] por projetos mais arriscados (Capítulo 1) e (ii) #emph[deixar de investir] em projetos de VPL positivo cujo benefício iria sobretudo aos credores, o problema do #strong[subinvestimento] (ou #emph[debt overhang]; Myers, 1977).
+#strong[Custos de agência da dívida.] Com muita dívida, os acionistas têm incentivos a (i) #emph[substituir ativos] por projetos mais arriscados (Capítulo 1) e (ii) #emph[deixar de investir] em projetos de VPL positivo cujo benefício iria sobretudo aos credores, o problema do #strong[subinvestimento] (ou #emph[debt overhang]\; Myers, 1977).
 
 #exemplo("subinvestimento")[
   Uma empresa tem ativos que valem 800 e dívida de 900, vence em breve: o capital próprio, que é uma opção, vale (quase) zero. Surge um projeto que exige 100 de capital novo, financiado pelos acionistas, e gera valor presente de 150 (VPL de 50). Com o projeto, o valor da empresa passa a 950; os credores recebem 900 e o capital próprio fica com 50. Os acionistas gastam 100 para obter 50 e, racionalmente, recusam, embora o projeto crie valor. O benefício de 150 vai, em sua maior parte, para os credores: 100 de redução da perda esperada deles, e 50 para os acionistas.

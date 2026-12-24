@@ -145,7 +145,7 @@ Os quatro casos ligam o diagnóstico ao valor. No primeiro, uma empresa lucrativ
 
 === 15.6 Exercícios de revisão
 
-Os exercícios a seguir combinam capítulos diferentes; os números estão em R\$ milhões, com alíquota de 34%, e as respostas dos itens numéricos estão no Apêndice C.
+Os exercícios a seguir combinam capítulos diferentes; os números estão em R\$ milhões, com alíquota de 34%, e as respostas estão no Apêndice C.
 
 #exercicios[
   + (Capítulos 3 e 4.) Uma empresa tem receita de 800, ativo de 640, passivos espontâneos de 120 (ativo e passivos espontâneos proporcionais às vendas), patrimônio líquido de 300, margem líquida de 9% e payout de 40%. Calcule a necessidade de financiamento externo para crescer 15%, o ROE e a taxa de crescimento sustentável. O crescimento de 15% está acima ou abaixo da sustentável? O que isso diz sobre o endividamento?

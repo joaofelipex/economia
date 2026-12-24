@@ -61,7 +61,7 @@ Para um fluxo de $n$ pagamentos, o valor futuro é $"VF" = C ((1 + i)^n - 1) / i
 
 Em um empréstimo, cada prestação é a soma de #strong[juros] sobre o saldo devedor e #strong[amortização] do principal. Os dois sistemas mais usados são:
 
-- *Sistema Price (ou francês)*: prestações #emph[iguais]; os juros são decrescentes e a amortização, crescente. A prestação é $"PMT" = P i / (1 - (1 + i)^(-n))$.
+- *Sistema Price (ou francês)*: prestações #emph[iguais]\; os juros são decrescentes e a amortização, crescente. A prestação é $"PMT" = P i / (1 - (1 + i)^(-n))$.
 - *Sistema de Amortização Constante (SAC)*: amortização constante, $P / n$; prestações #emph[decrescentes], pois os juros diminuem com o saldo.
 
 #exemplo("Price versus SAC")[
@@ -191,7 +191,7 @@ A convexidade é sempre positiva para títulos sem opções embutidas, aumenta c
   No título anterior, $C_x = "8,42"$. Para uma alta de 1 ponto percentual do #emph[yield]: variação exata de $-"2,395%"$; aproximação por duration de $-"2,436%"$; aproximação com convexidade de $-"2,394%"$. Para uma variação de 3 pontos, o erro da aproximação linear é bem maior e a convexidade passa a ser essencial.
 ]
 
-#strong[Duration efetiva.] Quando os fluxos dependem das taxas (títulos com opção de resgate antecipado, pré-pagamento de recebíveis), a fórmula acima não vale. Usa-se a #emph[duration efetiva], estimada por reavaliar o título após pequenos choques para cima e para baixo: $D_"ef" = (P_- - P_+) / (2 P_0 Delta y)$. Para títulos com opção de venda de volta ao emissor, a convexidade pode ficar #emph[negativa] à medida que os juros caem.
+#strong[Duration efetiva.] Quando os fluxos dependem das taxas (títulos com opção de resgate antecipado, pré-pagamento de recebíveis), a fórmula acima não vale. Usa-se a #emph[duration efetiva], estimada por reavaliar o título após pequenos choques para cima e para baixo: $D_"ef" = (P_- - P_+) / (2 P_0 Delta y)$. Para títulos que o emissor pode resgatar antecipadamente (#emph[callable]), a convexidade pode ficar #emph[negativa] à medida que os juros caem: o resgate provável limita a alta do preço. Já a opção de venda de volta ao emissor (#emph[putable]) pertence ao investidor, limita a queda e aumenta a convexidade.
 
 #fig("fig06_preco_yield", [Preço do título de 3 anos com cupom de 10% em função do yield. A reta tangente em 12% é a aproximação por duration; a curva tracejada inclui a convexidade.])
 
@@ -245,7 +245,7 @@ No Brasil, preços e taxas de títulos públicos seguem a convenção de dias ú
   Fluxos em fração do VNA: cupom de 2,9563% aos 126 du e 102,9563% aos 252 du. Com taxa real de 7% a.a.: cotação $= "0,029563" / "1,07"^("0,5") + "1,029563" / "1,07" = "0,99079"$, e $"PU" = 4.000 times "0,99079" = $ R\$ 3.963,15. Como a taxa real de 7% supera o cupom de 6%, o título negocia com deságio.
 ]
 
-#strong[Sensibilidade a fatores.] O LTN e o NTN-F são sensíveis à taxa prefixada; o NTN-B, à taxa real; o #emph[spread] entre ambas (a #emph[inflação implícita]) mede a inflação que torna indiferente aplicar em um ou no outro:
+#strong[Sensibilidade a fatores.] A LTN e a NTN-F são sensíveis à taxa prefixada; a NTN-B, à taxa real; o #emph[spread] entre ambas (a #emph[inflação implícita]) mede a inflação que torna indiferente aplicar em um ou no outro:
 $ (1 + "taxa prefixada") = (1 + "taxa real")(1 + "inflação implícita"). $
 Com prefixado de 13% e taxa real de 6,5%, a inflação implícita é $"1,13" / "1,065" - 1 = "6,10%"$ ao ano. Já a LFT tem duration próxima de zero na prática, pois o VNA se ajusta diariamente à taxa curta.
 
@@ -328,7 +328,7 @@ $ y(tau) = beta_0 + beta_1 (1 - e^(-tau slash lambda)) / (tau slash lambda) + be
 Cada termo tem interpretação econômica (Diebold e Li, 2006):
 
 - $beta_0$: o #strong[nível] de longo prazo, pois $y(infinity) = beta_0$.
-- $beta_1$: a #strong[inclinação]; $y(0) = beta_0 + beta_1$ é a taxa de curto prazo. Com $beta_1 < 0$, a curva é crescente.
+- $beta_1$: a #strong[inclinação]\; $y(0) = beta_0 + beta_1$ é a taxa de curto prazo. Com $beta_1 < 0$, a curva é crescente.
 - $beta_2$: a #strong[curvatura], que gera uma corcova ou um vale em prazos intermediários.
 - $lambda$: determina o prazo em que a curvatura é máxima.
 
@@ -384,7 +384,7 @@ com $i$ a taxa do contrato e $d$ os dias úteis até o vencimento. Para $d = 252
 $ f = [(1 + i_2)^(d_2 slash 252) / (1 + i_1)^(d_1 slash 252)]^(252 slash (d_2 - d_1)) - 1. $
 Por exemplo, com 14,0% para 126 du e 13,5% para 252 du, $f = "13,00%"$ ao ano para o segundo semestre. A curva está #emph[invertida] (13,5% abaixo de 14,0%), e o mercado precifica queda dos juros: a taxa para o segundo semestre é menor que a dos seis primeiros meses.
 
-#strong[Curva de juros real e inflação implícita.] A curva dos títulos IPCA+ (taxa real por prazo) e a curva prefixada determinam, via equação de Fisher, a inflação implícita para cada prazo (Capítulo 5). A inflação implícita inclui também um prêmio de risco de inflação e de liquidez, e por isso não é uma previsão pura. A Anbima divulga curvas diárias prefixada, IPCA e de #emph[breakeven]; consulte a metodologia vigente.
+#strong[Curva de juros real e inflação implícita.] A curva dos títulos IPCA+ (taxa real por prazo) e a curva prefixada determinam, via equação de Fisher, a inflação implícita para cada prazo (Capítulo 5). A inflação implícita inclui também um prêmio de risco de inflação e de liquidez, e por isso não é uma previsão pura. A Anbima divulga curvas diárias prefixada, IPCA e de #emph[breakeven]\; consulte a metodologia vigente.
 
 #atencao[
   Uma taxa a termo não é uma previsão do que a taxa será. É uma taxa #emph[implícita] em preços de hoje e inclui o prêmio de prazo. Tratar a taxa a termo como previsão puramente de política monetária ignora a evidência de que $theta_n$ varia no tempo.
@@ -437,7 +437,7 @@ em que:
 Há ainda o #strong[prazo] (maturidade), pois a probabilidade acumulada cresce com ele. A inadimplência é definida por um critério objetivo: em bancos, atraso superior a 90 dias; em títulos, falha no pagamento de principal ou juros (ou, ainda, reestruturação, recuperação judicial ou falência).
 
 #exemplo("perda esperada")[
-  Debênture de R\$ 1.000.000, PD de 2% ao ano e recuperação de 40% (LGD de 60%): $"PE" = "0,02" times "0,60" times 1.000.000 = $ R\$ 12.000 por ano, ou 1,2% da exposição.
+  Debênture de R\$ 1.000.000, PD de 2% ao ano e recuperação de 40% (LGD de 60%): $"PE" = "0,02" times "0,60" times "1.000.000" = $ R\$ 12.000 por ano, ou 1,2% da exposição.
 ]
 
 #strong[Perda esperada e inesperada.] A perda esperada é um custo previsível e deve ser coberta por #emph[provisões] e #emph[preços] (spreads). A #strong[perda inesperada] (UL) é a variabilidade em torno da esperada, e o #strong[capital econômico] é o colchão para cobrir perdas extremas, a um nível de confiança elevado. Em carteiras de crédito, a distribuição de perdas é #emph[assimétrica] e de #emph[cauda longa]: muitos anos de perdas pequenas, e poucos de perdas severas, quando os defaults se concentram porque dependem de um fator comum (o ciclo econômico).
@@ -511,7 +511,7 @@ Um spread de 300 pontos-base com recuperação de 40% implica $lambda = "3%" / "
 
 #strong[Garantias e cláusulas.] #emph[Garantias reais] (alienação fiduciária de imóveis e de ações, cessão fiduciária de recebíveis) e #emph[fidejussórias] (aval, fiança) aumentam a recuperação. #emph[Covenants] são obrigações contratuais, financeiras (por exemplo, dívida líquida sobre EBITDA abaixo de um limite, ou índice de cobertura do serviço da dívida acima de um mínimo) ou de conduta (restrições a dividendos, à venda de ativos ou a novo endividamento). Seu descumprimento pode causar #emph[vencimento antecipado]. O #emph[agente fiduciário] representa os debenturistas, e a #emph[assembleia de debenturistas] delibera sobre waivers e reestruturações.
 
-#strong[Recuperação em caso de inadimplência.] A recuperação judicial (Lei 11.101/2005, com alterações da Lei 14.112/2020) é o processo pelo qual uma empresa em crise negocia um plano com seus credores sob supervisão judicial, com suspensão das execuções por prazo limitado. Na falência, a ordem de pagamento prioriza, nessa sequência, créditos trabalhistas (limitados a 150 salários mínimos por credor) e de acidentes de trabalho, créditos com garantia real (até o valor do bem), créditos tributários, créditos com privilégio especial e geral e, só então, os quirografários (sem garantia; seguidos por multas e créditos subordinados), conforme o art. 83 da Lei 11.101/2005, na redação da Lei 14.112/2020. A posição do credor, portanto, depende #emph[da garantia e da classe] em que se enquadra, e a recuperação de credores sem garantia é historicamente baixa e lenta.
+#strong[Recuperação em caso de inadimplência.] A recuperação judicial (Lei 11.101/2005, com alterações da Lei 14.112/2020) é o processo pelo qual uma empresa em crise negocia um plano com seus credores sob supervisão judicial, com suspensão das execuções por prazo limitado. Na falência, a ordem de pagamento prioriza, nessa sequência, créditos trabalhistas (limitados a 150 salários mínimos por credor) e de acidentes de trabalho, créditos com garantia real (até o valor do bem), créditos tributários e, depois deles, os quirografários (sem garantia), classe que desde a Lei 14.112/2020 absorve também os antigos créditos com privilégio especial e geral (art. 83, § 6º); multas e créditos subordinados vêm em seguida, conforme o art. 83 da Lei 11.101/2005, na redação da Lei 14.112/2020. A posição do credor, portanto, depende #emph[da garantia e da classe] em que se enquadra, e a recuperação de credores sem garantia é historicamente baixa e lenta.
 
 #strong[Fundo Garantidor de Créditos.] O FGC cobre, até R\$ 250 mil por CPF ou CNPJ e por instituição, com limite global de R\$ 1 milhão a cada quatro anos (limites vigentes na data de redação), depósitos e alguns títulos bancários (como CDB, LC, LCI, LCA e poupança). #strong[Não] cobre debêntures, CRI, CRA, ações, cotas de fundos nem títulos públicos. Em 2026, o CMN endureceu as regras de captação de bancos com a garantia do FGC, segundo as fontes consultadas. O FGC reduz a necessidade de o depositante avaliar o risco do banco até o limite, e, por isso, pode gerar #emph[risco moral]: o banco paga a taxa e capta recursos, e o investidor busca a taxa maior sem avaliar a solidez, razão pela qual a regra de captação é objeto de supervisão.
 
