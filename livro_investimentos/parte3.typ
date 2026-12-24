@@ -416,7 +416,7 @@ em que SMB (small minus big) é o retorno de uma carteira comprada em empresas p
 - *Cinco fatores* (Fama e French, 2015): adicionam rentabilidade (RMW) e investimento (CMA).
 
 #exemplo("retorno esperado por fatores (valores hipotéticos)")[
-  $r_f = "6%"$; prêmios: mercado 5%, SMB 2%, HML 4%. Ação com $b = "1,1"$, $s = "0,4"$, $h = "0,3"$: retorno esperado $= "6%" + "1,1" times "5%" + "0,4" times "2%" + "0,3" times "4%" = "13,5%"$. Um CAPM que ignorasse tamanho e valor daria apenas $6% + 5,5% = 11,5%$; os dois pontos adicionais correspondem a exposição a fatores de risco ou de características remuneradas.
+  $r_f = "6%"$; prêmios: mercado 5%, SMB 2%, HML 4%. Ação com $b = "1,1"$, $s = "0,4"$, $h = "0,3"$: retorno esperado $= "6%" + "1,1" times "5%" + "0,4" times "2%" + "0,3" times "4%" = "13,5%"$. Um CAPM que ignorasse tamanho e valor daria apenas $6% + "5,5%" = "11,5%"$; os dois pontos adicionais correspondem a exposição a fatores de risco ou de características remuneradas.
 ]
 
 #strong[Interpretação.] Há duas leituras. A #emph[racional]: SMB e HML compensam risco não diversificável (por exemplo, risco de dificuldades financeiras). A #emph[comportamental]: refletem erros sistemáticos de precificação. O debate permanece; e a escolha da leitura tem consequência prática sobre a persistência esperada dos prêmios.

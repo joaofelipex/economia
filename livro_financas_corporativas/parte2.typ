@@ -53,7 +53,7 @@ O planejamento financeiro projeta as demonstrações para um cenário de vendas 
     [Passivo mais PL antes do financiamento externo], [2.500], [2.698,4],
   )
 
-  O lucro líquido projetado é $"0,132" times 2.400 = "316,8"$, e o retido, $"316,8" times "0,5" = "158,4"$. A diferença entre os ativos necessários e as fontes é $3.000 - "2.698,4" = "301,6"$. A forma direta é a mesma: $"NFE" = Delta "Ativo" - Delta "Passivos espontâneos" - "Lucro retido" = 500 - 40 - "158,4" = "301,6"$. Se a NFE for financiada por dívida, o endividamento sobre o PL sobe de 0,77 para $1.301,6 / 1.458,4 = "0,89"$ (e o juro adicional reduzirá o lucro projetado, o que cria uma circularidade que se resolve por iteração).
+  O lucro líquido projetado é $"0,132" times 2.400 = "316,8"$, e o retido, $"316,8" times "0,5" = "158,4"$. A diferença entre os ativos necessários e as fontes é $3.000 - "2.698,4" = "301,6"$. A forma direta é a mesma: $"NFE" = Delta "Ativo" - Delta "Passivos espontâneos" - "Lucro retido" = 500 - 40 - "158,4" = "301,6"$. Se a NFE for financiada por dívida, o endividamento sobre o PL sobe de 0,77 para $"1.301,6" / "1.458,4" = "0,89"$ (e o juro adicional reduzirá o lucro projetado, o que cria uma circularidade que se resolve por iteração).
 ]
 
 As alavancas para fechar a NFE são: reter mais lucro, emitir ações, endividar-se mais, aumentar a eficiência do capital de giro (reduzir PMR e PME), alugar em vez de comprar ativos ou desacelerar o crescimento.
@@ -67,6 +67,8 @@ Como a NFE depende do crescimento, é útil saber até onde a empresa cresce sem
 
 Para a Alfa, com ROA de 10,56%, ROE de 20,31% e $b = "50%"$: $g_"int" = "5,28%" / "94,72%" = "5,6%"$ e $g^* = "10,15%" / "89,85%" = "11,3%"$. Esse último valor coincide com o crescimento observado do PL (132 sobre 1.168). Uma empresa que quer crescer 20%, como no exemplo, está acima da taxa sustentável e precisa alterar a política financeira: aumentar o endividamento sobre o PL (e o risco), reter mais, melhorar a margem e o giro ou captar capital.
 
+A taxa de crescimento interno, por essa fórmula, supõe que todo o ativo novo é financiado pela retenção, sem contar as fontes espontâneas (fornecedores e obrigações operacionais) que a NFE da Seção 4.2 desconta. Com elas, a NFE da Alfa é nula a um crescimento de cerca de 6,1%, um pouco acima dos 5,6%. As duas medidas respondem à mesma pergunta com hipóteses diferentes, e convém dizer qual foi usada.
+
 A relação mostra por que o ROE é uma limitação do crescimento: $g^*$ depende da margem, do giro, da alavancagem e da retenção, os mesmos fatores do DuPont (Capítulo 3).
 
 === 4.4 Alavancagem operacional e financeira
@@ -77,7 +79,7 @@ O #strong[grau de alavancagem operacional] (GAO) mede quanto o EBIT varia em pro
 $ "GAO" = ("Margem de contribuição") / "EBIT" = 900 / 500 = "1,8". $
 Um aumento de 10% nas vendas eleva o EBIT em 18%; uma queda de 10% o reduz em 18%. O #strong[grau de alavancagem financeira] (GAF) mede quanto o lucro antes do imposto varia em proporção à variação do EBIT:
 $ "GAF" = "EBIT" / ("EBIT" - "Juros líquidos") = 500 / 400 = "1,25". $
-O #strong[grau de alavancagem total] é o produto: $"GAT" = "GAO" times "GAF" = "2,25"$. Um aumento de 10% na receita eleva o lucro antes do imposto (e o líquido, com alíquota proporcional) em 22,5%: com a receita em 2.200, a contribuição é $0,45 times 2.200 = 990$, o EBIT é 590 (+18%) e o lucro antes do imposto é $590 - 100 = 490$ (+22,5%).
+O #strong[grau de alavancagem total] é o produto: $"GAT" = "GAO" times "GAF" = "2,25"$. Um aumento de 10% na receita eleva o lucro antes do imposto (e o líquido, com alíquota proporcional) em 22,5%: com a receita em 2.200, a contribuição é $"0,45" times 2.200 = 990$, o EBIT é 590 (+18%) e o lucro antes do imposto é $590 - 100 = 490$ (+22,5%).
 
 #proposicao("alavancagem e risco")[
   A alavancagem operacional e a financeira ampliam, nas duas direções, a variação das vendas sobre o lucro. Uma empresa com muitos custos fixos (alavancagem operacional alta) deve manter dívida moderada, pois o risco do acionista é o produto dos dois efeitos. Quanto mais cíclica a receita, mais prudente deve ser a combinação.
@@ -87,7 +89,9 @@ Os #strong[pontos de equilíbrio] são os níveis de receita em que o resultado 
 
 - *Contábil*: $"custos fixos" / "margem de contribuição percentual" = 400 / "0,45" = "888,9"$.
 - *Financeiro*: cobre também os juros: $(400 + 100) / "0,45" = "1.111,1"$.
-- *De caixa*: exclui a depreciação, que não é saída de caixa: $(400 - 120) / "0,45" = "622,2"$.
+- *De caixa*: exclui a depreciação, que não é saída de caixa: $(400 - 120) / "0,45" = "622,2"$. Não inclui os juros; com eles, o caixa se equilibra em $(400 - 120 + 100) / "0,45" = "844,4"$.
+
+A terminologia varia: parte da literatura brasileira de custos chama de #emph[financeiro] o ponto que exclui a depreciação (aqui, o de caixa) e de #emph[econômico] o que acrescenta aos custos fixos o retorno exigido sobre o capital próprio. Ao comparar fontes, confira o que entra no numerador, e não o nome.
 
 Com receita de 2.000, a Alfa tem folga de 55,6% sobre o equilíbrio contábil, o que mede a #emph[margem de segurança] operacional.
 
@@ -168,7 +172,7 @@ O VPL mede, em reais de hoje, quanto o projeto acrescenta ao valor da empresa de
   A TIR é a taxa $"TIR"$ que anula o VPL: $sum_(t=0)^n F_t \/ (1 + "TIR")^t = 0$. A regra: aceitar o projeto se $"TIR" > r$.
 ]
 
-A TIR é a taxa de retorno anual composta que o projeto rende sobre o capital que permanece investido; é atraente por ser um número fácil de comunicar e comparável ao custo de capital. #strong[Payback simples] é o tempo necessário para que os fluxos acumulados recuperem o investimento; o #strong[payback descontado] faz o mesmo com os fluxos descontados a $r$. O #strong[índice de lucratividade] (IL) é o valor presente dos fluxos futuros dividido pelo investimento, $"IL" = (sum_(t=1)^n F_t \/ (1 + r)^t) / (-F_0)$; vale mais que 1 quando o VPL é positivo. A #strong[TIR modificada] (TIRM) corrige uma suposição implícita da TIR, a de que os fluxos intermediários são reinvestidos à própria TIR: leva-se cada fluxo positivo ao valor futuro na data final, à taxa de reinvestimento (em geral o custo de capital), e calcula-se a taxa que iguala esse valor futuro ao investimento inicial.
+A TIR é a taxa de retorno anual composta que o projeto rende sobre o capital que permanece investido; é atraente por ser um número fácil de comunicar e comparável ao custo de capital. #strong[Payback simples] é o tempo necessário para que os fluxos acumulados recuperem o investimento; o #strong[payback descontado] faz o mesmo com os fluxos descontados a $r$. O #strong[índice de lucratividade] (IL) é o valor presente dos fluxos futuros dividido pelo investimento, $"IL" = (sum_(t=1)^n F_t \/ (1 + r)^t) / (-F_0)$; vale mais que 1 quando o VPL é positivo. A #strong[TIR modificada] (TIRM) responde a outra pergunta: quanto rende ao ano o investimento #emph[inicial], até o fim do projeto, contando o que se ganha com os fluxos intermediários. A TIR só responde a essa pergunta se os fluxos puderem ser reinvestidos à própria TIR, o que em geral é otimista; como retorno sobre o capital ainda investido, ela não depende de reinvestimento. Para calcular a TIRM, leva-se cada fluxo positivo ao valor futuro na data final, à taxa de reinvestimento (em geral o custo de capital), e calcula-se a taxa que iguala esse valor futuro ao investimento inicial.
 
 #exemplo("as cinco medidas de um projeto (R$ milhões)")[
   Investimento de 1.000 e fluxos de 300, 400, 500 e 600 nos anos 1 a 4, com custo de capital de 14%.
@@ -327,7 +331,7 @@ O #strong[gráfico de tornado] (Figura 7) ordena as barras pela amplitude: a rec
 
 A #strong[análise de cenários] varia premissas conjuntamente, em cenários coerentes, com probabilidades. Para a expansão da Alfa, suponha um cenário pessimista (receita de 720 e custos de caixa de 520; probabilidade 25%), um base (receita de 900 e custos de 500; 50%) e um otimista (receita de 1.080 e custos de 480; 25%). Os VPLs são $-"423,32"$; 29,85 e 483,01. O VPL esperado, 29,85, coincide com o base porque o fluxo é linear nas premissas e os cenários são simétricos; o desvio-padrão é de 320,44, enorme perante o valor esperado, e há probabilidade de 25% de perda (no cenário pessimista, de 423). Com assimetrias entre cenários (mais comuns na prática: os maus cenários costumam ser piores que os bons são favoráveis), o VPL esperado difere do VPL do caso base.
 
-A #strong[análise de equilíbrio] procura o valor de uma variável que anula o VPL, o #emph[ponto de equilíbrio do VPL] (diferente do ponto de equilíbrio contábil do Capítulo 4, que usa o lucro). No projeto da Alfa, o VPL se anula com receita de 886,83 por ano (uma queda de apenas 1,5% sobre a premissa), com custo de caixa de 513,17 (aumento de 2,6%) ou com TIR de 15,04%. Esses números dizem que o projeto aprovado com a premissa central não tem margem de segurança: erros pequenos de projeção revertem a decisão.
+A #strong[análise de equilíbrio] procura o valor de uma variável que anula o VPL, o #emph[ponto de equilíbrio do VPL] (diferente do ponto de equilíbrio contábil do Capítulo 4, que usa o lucro). No projeto da Alfa, o VPL se anula com receita de 886,83 por ano (uma queda de apenas 1,5% sobre a premissa), com custo de caixa de 513,17 (aumento de 2,6%) ou com taxa de desconto de 15,04% (a própria TIR). Esses números dizem que o projeto aprovado com a premissa central não tem margem de segurança: erros pequenos de projeção revertem a decisão.
 
 === 6.3 Simulação de Monte Carlo
 
@@ -350,7 +354,7 @@ $ V = sum_t (alpha_t E[F_t]) / (1 + r_f)^t = sum_t E[F_t] / (1 + r)^t. $
 A igualdade vale quando $alpha_t = ((1 + r_f)/(1 + r))^t$: a taxa ajustada constante equivale a um fator de certeza que decai à taxa constante: o risco aumenta com o tempo.
 
 #exemplo("equivalência entre as duas abordagens")[
-  Fluxos esperados de 300 nos anos 1 a 3, $r = "14%"$ e $r_f = "10%"$. Os fatores são $alpha_1 = "1,10"/"1,14" = "0,9649"$, $alpha_2 = "0,9311"$ e $alpha_3 = "0,8984"$, e os equivalentes-certeza são 289,47; 279,32 e 269,52. O valor presente é de 696,49 nas duas formas. Se, em vez disso, o risco estiver concentrado no primeiro ano (por exemplo, a incerteza se resolve na entrada do produto), com fatores 0,95; 0,92 e 0,90, o valor é de 690,05, e não há taxa constante que o represente com fidelidade.
+  Fluxos esperados de 300 nos anos 1 a 3, $r = "14%"$ e $r_f = "10%"$. Os fatores são $alpha_1 = "1,10"/"1,14" = "0,9649"$, $alpha_2 = "0,9311"$ e $alpha_3 = "0,8984"$, e os equivalentes-certeza são 289,47; 279,32 e 269,52. O valor presente é de 696,49 nas duas formas. Se, em vez disso, o risco estiver concentrado no primeiro ano (por exemplo, a aceitação do produto se revela na entrada e depois os fluxos são seguros), o fator cai uma vez e não volta a cair: com 0,90 nos três anos, o valor é $300 times "0,90" times "2,4869" = "671,45"$. As taxas ajustadas equivalentes seriam de 22,2% para o fluxo do ano 1, 15,95% para o do ano 2 e 13,9% para o do ano 3: nenhuma taxa única descreve esse perfil de risco, e a taxa alta que serve ao primeiro ano puniria demais os fluxos distantes.
 ]
 
 A prática de somar um "adicional de risco" à taxa para projetos de risco maior é aceitável como aproximação, mas só se esse adicional reflete o risco #emph[sistemático]. Somar prêmios arbitrários de "conservadorismo" a taxas e, ao mesmo tempo, usar fluxos pessimistas, conta o mesmo risco duas vezes.
@@ -375,7 +379,7 @@ O exemplo omite o custo de esperar (os fluxos que se perdem ou que a concorrênc
   A empresa pode, ao final do ano 1, expandir em 50% a escala do projeto de valor 1.000 mediante investimento adicional de 600. O valor do projeto cai a 700 ou sobe a 1.300 ($r_f = "10%"$, $p = ("1,10" - "0,7")/("1,3" - "0,7") = "0,6667"$). A expansão acrescenta $"0,5" times V - 600$ se positivo: $"0,5" times 1.300 - 600 = 50$ no estado favorável e nada no desfavorável. A opção vale $"0,6667" times 50/"1,10" = "30,30"$.
 ]
 
-Quando o horizonte é longo e a volatilidade pode ser estimada, o modelo de Black-Scholes-Merton (Livro de Investimentos, Capítulo 14) é uma aproximação. Com valor presente dos fluxos $V = 900$, investimento $I = 1.000$, prazo de dois anos, volatilidade de 30% ao ano e taxa contínua de 9,53% ao ano (equivalente a 10% efetivos), a opção de investir vale 184,67; se esperar custa 5% ao ano do valor do projeto (dividendo implícito), a opção cai para 131,86. Mesmo assim, é bem maior que o VPL imediato de $-100$.
+Quando o horizonte é longo e a volatilidade pode ser estimada, o modelo de Black-Scholes-Merton (Livro de Investimentos, Capítulo 14) é uma aproximação. Com valor presente dos fluxos $V = 900$, investimento $I = 1.000$, prazo de dois anos, volatilidade de 30% ao ano e taxa contínua de 9,53% ao ano (equivalente a 10% efetivos), a opção de investir vale 184,67; se esperar custa 5% ao ano do valor do projeto (dividendo implícito), a opção cai para 131,86. Mesmo assim, é bem maior que o VPL imediato de $-100$. O modelo supõe que a decisão só possa ser tomada no fim dos dois anos (opção europeia). Quando esperar tem custo e a empresa pode investir a qualquer momento antes disso, a oportunidade vale pelo menos tanto, e o cálculo pede um modelo de opção americana, como o binomial com vários períodos.
 
 #atencao[
   A teoria de opções reais é poderosa e frequentemente mal usada. Os cuidados principais: (i) a opção precisa ser #emph[real e exercível], com direitos assegurados (concessões, patentes, terrenos, contratos), não uma esperança vaga de "flexibilidade"; (ii) o valor da opção depende da volatilidade, que dificilmente se observa para projetos reais; (iii) muitas opções "embutidas" são exercidas por terceiros (concorrentes) e perdem valor; (iv) somar opções sem exame de interações superestima o valor; (v) o método não substitui boas premissas de fluxo de caixa. Use-o para decidir #emph[quando] investir e para valorizar a flexibilidade, não para justificar VPLs negativos.

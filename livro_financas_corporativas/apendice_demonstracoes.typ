@@ -56,7 +56,7 @@ Se $beta_D > 0$, o mesmo cálculo dá $beta_L = beta_U + (beta_U - beta_D)(1 - t
 === E.5 Crescimento sustentável (Capítulo 4)
 
 #proposicao("taxa de crescimento sustentável")[
-  Se a empresa retém a fração $b$ do lucro líquido $L$, mantém a razão dívida/patrimônio e não emite ações, o maior crescimento dos ativos e das vendas compatível com essa estrutura é $g^* = b "ROE" / (1 - b "ROE")$, com $"ROE" = L \/ "PL"_1$ medido sobre o patrimônio final.
+  Se a empresa retém a fração $b$ do lucro líquido $L$, mantém a razão dívida/patrimônio e o giro do ativo e não emite ações, o maior crescimento dos ativos e das vendas compatível com essa estrutura é $g^* = b "ROE" / (1 - b "ROE")$, com $"ROE" = L \/ "PL"_1$ medido sobre o patrimônio final.
 ]
 
 *Demonstração.* Com a mesma estrutura de capital, ativo, dívida e patrimônio crescem à mesma taxa $g$. O patrimônio só aumenta pela retenção: $"PL"_1 - "PL"_0 = b L$. Logo $g = b L \/ "PL"_0 = b L \/ ("PL"_1 - b L) = b "ROE" \/ (1 - b "ROE")$. $square$

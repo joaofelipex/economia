@@ -149,7 +149,7 @@ As demonstrações financeiras são o principal meio pelo qual a empresa presta 
 )
 
 #mercado[
-  #strong[Normas contábeis.] Desde a Lei 11.638/2007, a contabilidade brasileira converge às normas internacionais (IFRS). O Comitê de Pronunciamentos Contábeis (CPC) emite os pronunciamentos, que a CVM e o Conselho Federal de Contabilidade tornam obrigatórios para seus regulados. Os pronunciamentos mais relevantes aqui são o CPC 26 (apresentação das demonstrações, correspondente ao IAS 1), o CPC 03 (fluxos de caixa, IAS 7), o CPC 09 (valor adicionado), o CPC 06 (arrendamentos, IFRS 16), o CPC 47 (receita de contratos com clientes, IFRS 15) e o CPC 48 (instrumentos financeiros, IFRS 9). A numeração e as revisões mudam com o tempo; confira a versão vigente no CPC.
+  #strong[Normas contábeis.] Desde a Lei 11.638/2007, a contabilidade brasileira converge às normas internacionais (IFRS). O Comitê de Pronunciamentos Contábeis (CPC) emite os pronunciamentos, que a CVM e o Conselho Federal de Contabilidade tornam obrigatórios para seus regulados. Os pronunciamentos mais relevantes aqui são o CPC 26 (apresentação das demonstrações, correspondente ao IAS 1; substituído pelo CPC 51, correspondente ao IFRS 18, nos exercícios iniciados a partir de 1º de janeiro de 2027, conforme a Resolução CVM 237/2025), o CPC 03 (fluxos de caixa, IAS 7), o CPC 09 (valor adicionado), o CPC 06 (arrendamentos, IFRS 16), o CPC 47 (receita de contratos com clientes, IFRS 15) e o CPC 48 (instrumentos financeiros, IFRS 9). A numeração e as revisões mudam com o tempo; confira a versão vigente no CPC.
 ]
 
 === 2.2 O balanço patrimonial
@@ -202,7 +202,7 @@ A DRE segue o #strong[regime de competência]: receitas são reconhecidas quando
   A depreciação do ano foi de 120 (80 no CPV e 40 nas despesas operacionais), o que dá um EBITDA de $500 + 120 = 620$. Os dividendos foram de 132 (50% do lucro).
 ]
 
-O #strong[EBIT] (lucro antes de juros e impostos) mede o resultado operacional; o #strong[EBITDA] soma a depreciação e a amortização e aproxima o caixa operacional antes de impostos e de investimentos. O EBITDA #emph[não] é uma medida contábil definida em norma: cada empresa o calcula à sua maneira, e há quem o tome como medida de caixa, o que ignora investimentos e capital de giro. A Resolução CVM 156/2022 disciplina a divulgação voluntária do LAJIDA (EBITDA) e do LAJIR (EBIT) pelas companhias abertas: exige a reconciliação com os números das demonstrações, a identificação de medidas ajustadas como tais e a consistência entre períodos.
+O #strong[EBIT] (lucro antes de juros e impostos) mede o resultado operacional; o #strong[EBITDA] soma a depreciação e a amortização e aproxima o caixa operacional antes de impostos, de investimentos e da variação do capital de giro. O EBITDA #emph[não] é uma medida contábil definida em norma: cada empresa o calcula à sua maneira, e há quem o tome como medida de caixa, o que ignora investimentos e capital de giro. A Resolução CVM 156/2022 disciplina a divulgação voluntária do LAJIDA (EBITDA) e do LAJIR (EBIT) pelas companhias abertas: exige a reconciliação com os números das demonstrações, a identificação de medidas ajustadas como tais e a consistência entre períodos.
 
 === 2.4 A demonstração dos fluxos de caixa
 
@@ -233,7 +233,7 @@ O #strong[método indireto] parte do lucro líquido e o ajusta por itens que nã
     [#strong[Variação do caixa] (344 − 220 − 74)], [#strong[50]],
   )
 
-  O saldo de caixa passa de 100 para 150, o que concilia com o balanço. Neste exemplo, os juros pagos estão dentro do lucro líquido e, portanto, no caixa operacional; as normas permitem classificá-los também como atividade de financiamento, desde que a política seja consistente.
+  O saldo de caixa passa de 100 para 150, o que concilia com o balanço. Neste exemplo, os juros pagos estão dentro do lucro líquido e, portanto, no caixa operacional; até os exercícios de 2026, as normas permitem classificá-los também como atividade de financiamento, desde que a política seja consistente. Com o CPC 51 (IFRS 18), a partir de 2027, a opção deixa de existir para as empresas não financeiras: os juros pagos passam às atividades de financiamento. Na Alfa, isso elevaria o caixa operacional sem que nada mudasse no negócio, o que mostra o cuidado necessário ao comparar períodos e empresas.
 ]
 
 A DFC mostra o que a DRE esconde: a Alfa lucrou 264 e gerou 344 de caixa operacional (acima do lucro, porque a depreciação de 120 não é saída de caixa, menos 40 de aumento do capital de giro); desse caixa, 220 foram investidos e 132 distribuídos. Uma empresa pode ter lucro e quebrar por falta de caixa (se os recebíveis e os estoques crescem mais que a capacidade de financiá-los) ou ter prejuízo e gerar caixa (se a depreciação é alta e o giro é eficiente).

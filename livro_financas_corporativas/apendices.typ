@@ -28,7 +28,7 @@
   [$"CDG"$, $T$], [Capital de giro e saldo de tesouraria (modelo Fleuriet)],
   [$"PD"$, $"LGD"$, $"EAD"$], [Probabilidade de inadimplência, perda dada a inadimplência e exposição na inadimplência],
   [$S$], [Valor presente das sinergias de uma aquisição],
-  [$D$, $E$], [Dívida (líquida, quando indicado) e patrimônio líquido],
+  [$D$, $E$], [Dívida (líquida, quando indicado) e capital próprio, a valores de mercado salvo indicação],
 )
 
 == Apêndice B --- Glossário
@@ -67,7 +67,7 @@
 / Lote econômico: Quantidade de compra que minimiza a soma dos custos de pedir e de manter estoques.
 / Método indireto: Forma de apresentar o fluxo de caixa operacional a partir do lucro líquido, com ajustes.
 / NCG: Necessidade de capital de giro: recursos permanentemente aplicados no ciclo operacional.
-/ Necessidade de financiamento externo: Recursos que faltam para sustentar o crescimento planejado, depois do lucro retido.
+/ Necessidade de financiamento externo: Recursos que faltam para sustentar o crescimento planejado, depois das fontes espontâneas e do lucro retido.
 / NOPAT: Lucro operacional após impostos, sem efeito da estrutura de capital.
 / Novo Mercado: Segmento de listagem da B3 com regras de governança além das da lei.
 / Opção real: Direito, sem obrigação, de adiar, expandir, reduzir ou abandonar um investimento real; acrescenta valor ao VPL tradicional.
@@ -108,7 +108,7 @@
   [1], [8], [(a) Acionistas e credores: o caixa que garantia a dívida sai da empresa. (b) Controladores e minoritários: o valor é desviado para a outra empresa do controlador (#emph[tunneling]). (c) Acionistas e gestores: a administração ganha com o tamanho, e o acionista paga.],
   [1], [9], [O serviço da dívida obriga a distribuir caixa que, de outro modo, poderia financiar projetos ruins, e a captação frequente submete a gestão ao exame dos credores. O custo é a menor flexibilidade: maior probabilidade de dificuldade financeira e risco de deixar passar bons projetos.],
   [1], [10], [(i) Aquisição hostil: preço baixo por má gestão atrai um comprador que troca a administração. (ii) Remuneração em ações e voto de investidores institucionais. No Brasil, o controle concentrado bloqueia a oferta hostil, e o conflito principal passa a ser entre controlador e minoritários.],
-  [2], [1], [$"PL" = 3.000 - 600 - 1.200 = 1.200$; P/VPA $= 2.700 / 1.200 = "2,25"$.],
+  [2], [1], [$"PL" = 3.000 - 600 - 1.200 = 1.200$; P/VPA $= 2.700 / 1.200 = "2,25"$. O mercado paga 2,25 vezes o valor contábil: espera retornos acima do custo de capital ou vê ativos que o balanço não registra (marca, carteira de clientes, conhecimento).],
   [2], [2], [Lucro bruto 1.900; EBIT 900; EBITDA 1.100; LAIR 750; lucro líquido $750 times "0,66" = 495$.],
   [2], [3], [Operacional: $180 + 60 - 30 - 20 + 15 = 205$; investimento: $-90$; financiamento: $-70 + 40 = -30$; variação do caixa $= +85$.],
   [2], [4], [Passivo $= 200 times (1 - "1,12"^(-4)) / "0,12" = "607,47"$; depreciação $"151,87"$; juros $"72,90"$ (despesa de 224,76 contra aluguel de 200); EBITDA sobe 200.],
@@ -117,8 +117,8 @@
   [2], [7], [$"PL" = 800 + 150 - 60 + 100 = 990$; retenção $= 90 / 150 = "60%"$.],
   [2], [8], [Hipóteses: vendas a prazo que ainda não foram recebidas; estoques em alta; ganhos sem caixa (valor justo, equivalência patrimonial). Alerta: razão entre caixa operacional e lucro, ao lado do prazo médio de recebimento. Se a razão fica baixa por vários períodos, a qualidade do lucro é suspeita.],
   [2], [9], [Ele ignora a variação do capital de giro e os impostos pagos, e também o investimento necessário para manter os ativos. Uma empresa em crescimento pode ter EBITDA alto e queimar caixa.],
-  [2], [10], [Valor adicionado líquido $= 1.000 - 400 - 50 = 550$.],
-  [3], [1], [Corrente $"1,5"$; seca $"1,0"$; capital circulante líquido de 300.],
+  [2], [10], [Valor adicionado líquido $= 1.000 - 400 - 50 = 550$. A DVA mostra como essa riqueza se reparte entre empregados, governo, credores e acionistas; a DRE trata os três primeiros como despesas e só destaca a parte dos acionistas.],
+  [3], [1], [Corrente $"1,5"$; seca $"1,0"$; capital circulante líquido de 300. Os ativos circulantes cobrem as obrigações de curto prazo mesmo sem os estoques, mas sem folga: tudo depende de os recebíveis entrarem em dia.],
   [3], [2], [PMR $"40,6"$; PME $"45,6"$; PMP $"30,4"$ dias; ciclo operacional $"86,2"$ e ciclo financeiro $"55,8"$ dias.],
   [3], [3], [Dívida líquida/EBITDA $= 900 / 600 = "1,5"$; dívida/PL $= "1,33"$; cobertura por EBIT $= "3,0"$ e por EBITDA $= "4,0"$.],
   [3], [4], [Margem $"8%"$; giro $"1,2"$; multiplicador $"2,5"$; ROE $"24%"$; ROA $"9,6%"$.],
@@ -127,7 +127,7 @@
   [3], [7], [$15% + (15% - 7%) times "0,8" = "21,4%"$; com ROIC de 5%: $5% + (5% - 7%) times "0,8" = "3,4%"$.],
   [3], [8], [$Z = "0,06" + "0,112" + "0,33" + "0,72" + "1,1" = "2,32"$: zona cinzenta (entre 1,81 e 2,99).],
   [3], [9], [Alavancagem e custo da dívida; proporção de custos fixos; estabilidade das margens em recessões; concentração de clientes; prazo dos recebíveis e idade dos estoques. Margem alta absorve melhor quedas de preço; giro alto com margem fina é mais vulnerável a pequenos aumentos de custo.],
-  [3], [10], [PMR de $"54,8"$ para $"66,2"$ dias (recebíveis +45% contra vendas +20%).],
+  [3], [10], [PMR de $"54,8"$ para $"66,2"$ dias (recebíveis +45% contra vendas +20%). Hipóteses: a empresa alongou o prazo para vender mais; ou os clientes estão atrasando. Uma terceira é a concentração de vendas a prazo no fim do ano, para cumprir metas.],
   [4], [1], [NOPAT 264; FCFF $= 264 + 50 - 110 - 30 = 174$.],
   [4], [2], [FCFE $= 174 - 60 times "0,66" + 25 = "159,4"$.],
   [4], [3], [FCFF $= 280 + 50 times "0,66" - 120 = 193$.],
@@ -141,7 +141,7 @@
   [5], [1], [Payback simples $"2,71"$ anos; descontado $"3,35"$ anos; $"VPL" = "165,70"$; $"IL" = "1,207"$; $"TIR" = "20,7%"$.],
   [5], [2], [X: $"VPL" = "852,88"$, $"TIR" = "28,49%"$. Y: $"VPL" = "1.073,56"$, $"TIR" = "22,47%"$. Escolher Y (maior VPL); a taxa de Fisher é de 15,09%, e o custo de capital de 10% está abaixo dela.],
   [5], [3], [Com 10% ou 20%, o VPL é nulo. A 15%, $"VPL" = "0,19" > 0$: aceita-se com custo de capital entre 10% e 20%, ao contrário da regra usual. Fluxos com duas mudanças de sinal geram duas raízes.],
-  [5], [4], [$"TIR" = "21,86%"$; valor futuro a 8% $= "1.802,44"$ e $"TIRM" = ("1.802,44"/1.000)^(1/4) - 1 = "15,87%"$. A TIR supõe reinvestimento a 21,86%.],
+  [5], [4], [$"TIR" = "21,86%"$; valor futuro a 8% $= "1.802,44"$ e $"TIRM" = ("1.802,44"/1.000)^(1/4) - 1 = "15,87%"$. A TIR é o retorno sobre o capital ainda investido no projeto; os 1.000 iniciais só renderiam 21,86% ao ano até o fim se os fluxos fossem reinvestidos a essa taxa. A 8%, rendem 15,87%.],
   [5], [5], [Depreciação 150; $"FCFF" = (500 - 250) times "0,66" + "0,34" times 150 = 216$; $"VPL" = 216 times "3,0373" - 600 = "56,07"$.],
   [5], [6], [Custo de oportunidade do terreno $= 300 - "0,34" times 200 = 232$; $"VPL" = 780 - 400 - 232 = 148$. Com o valor contábil: $780 - 400 - 100 = 280$ (errado).],
   [5], [7], [Valores presentes: X $= "958,49"$; Y $= "638,84"$. CAE de X $= "302,38"$ e de Y $= "368,10"$: escolher X.],
@@ -174,7 +174,7 @@
   [8], [4], [Benefício fiscal anual $= "0,34" times "0,10" times 400 = "13,6"$; a $10%$, perpétuo: $"13,6"/"0,10" = 136 = t D$.],
   [8], [5], [Valores: 2.000; 2.130; 2.180; 2.150. O melhor entre os testados é $D = 1.000$ (benefício fiscal 340 menos custo esperado de 160 em $D = 1.000$).],
   [8], [6], [Valor com o projeto $= 600 + 130 = 730$; capital próprio $= 730 - 700 = 30$, para um aporte de 80: perda de 50. Os acionistas não investem. Os credores passam de 600 a 700 (ganho de 100). Solução: credores participam do aporte ou convertem dívida.],
-  [8], [7], [Valor esperado com o projeto $= (120 + 40)/2 + 66 = 146$; fração exigida $60/146 = "41,1%"$. Empresa boa: $(1 - "0,411") times 186 = "109,6" < 120$: recusa. Empresa ruim: $"0,589" times 106 = "62,4" > 40$: emite. Só a ruim emite.],
+  [8], [7], [Valor esperado com o projeto $= (120 + 40)/2 + 66 = 146$; fração exigida $60/146 = "41,1%"$. Empresa boa: $(1 - "0,411") times 186 = "109,6" < 120$: recusa. Empresa ruim: $"0,589" times 106 = "62,4" > 40$: emite. Só a ruim emite. Sabendo disso, os investidores passam a exigir $60/106 = "56,6%"$; a ruim ainda emite (fica com 46, contra 40), e o VPL de 6 da boa se perde.],
   [8], [8], [$"APV" = 200 + 45 - 12 = 233$.],
   [8], [9], [Dívida líquida/EBITDA $= "1,5"$; cobertura $= 600/150 = "4,0"$. Com EBITDA de 560, a razão é $"2,14" > "2,0"$: o covenant é violado.],
   [8], [10], [#emph[Trade-off]: empresas rentáveis têm mais lucro a proteger e menor risco de falência, logo deveriam dever #emph[mais]. Hierarquia: usam primeiro os lucros retidos e devem #emph[menos]. A evidência de empresas lucrativas pouco endividadas favorece a hierarquia; modelos dinâmicos de #emph[trade-off], com custos de ajuste, também podem acomodá-la.],
@@ -182,7 +182,7 @@
   [9], [2], [Ações recompradas: $300/25 = 12$; ficam 188 milhões. LPA antes: R\$ 2,00; depois: $400/188 = "R$ 2,128"$. P/L antes $= "12,5"$; depois $= "11,75"$. Preço inalterado a R\$ 25.],
   [9], [3], [$"1,00" + "0,25" times ("0,6" times 3 - 1) = "R$ 1,20"$. Com $s = 1$: $"R$ 1,80"$ (payout-alvo imediato).],
   [9], [4], [Parte própria $= 600 times "0,6" = 360$; dividendo $= 500 - 360 = 140$. Com investimento de 200: parte própria 120, dividendo 380.],
-  [9], [5], [Sem dividendo: vender 100 ações ($2.000/20$). Com dividendo de R\$ 3 (3.000 no total) que não quer: reinvestir comprando ações a R\$ 20 (150 ações).],
+  [9], [5], [Sem dividendo: vender 100 ações ($2.000/20$). Com dividendo de R\$ 3 (3.000 no total) que não quer: reinvestir comprando ações ao preço ex-dividendo de R\$ 17 (cerca de 176 ações). Nos dois casos a riqueza continua em 20.000.],
   [9], [6], [Novo preço R\$ 30; 200 milhões de ações. Participação de 1.000 ações: 120.000 antes; 4.000 ações $times$ 30 = 120.000 depois.],
   [9], [7], [A irrelevância vale para uma política de investimento dada e com informação igual para todos. O aumento pode revelar que a administração espera lucros maiores: o preço reage à #emph[informação], e não ao dividendo em si.],
   [9], [8], [A favor: benefício fiscal dos juros, já que a alavancagem é baixa; disciplina sobre o caixa livre. Contra: menor folga para crises e investimentos; destruição de valor para quem permanece, se a ação for recomprada acima do valor justo. O aumento do LPA, sozinho, não é argumento.],
@@ -299,5 +299,5 @@ As referências de periódicos abaixo foram conferidas por título, autores, vol
 - Lei 9.249, de 26 de dezembro de 1995, art. 9º (juros sobre capital próprio); Lei Complementar 224/2025 (conforme conferido no Livro de Investimentos).
 - Receita Federal: Instrução Normativa RFB 1.700/2017, Anexo III (taxas de depreciação fiscal; conferir a versão vigente).
 - Comitê de Pronunciamentos Contábeis: CPC 03, CPC 06, CPC 09, CPC 26, CPC 47 e CPC 48 (numeração e correspondência com as normas internacionais conforme o conhecimento do autor; conferir a versão vigente).
-- Comissão de Valores Mobiliários: Resolução CVM 156/2022 (medidas não contábeis: LAJIDA e LAJIR).
+- Comissão de Valores Mobiliários: Resolução CVM 156/2022 (medidas não contábeis: LAJIDA e LAJIR); Resolução CVM 237/2025 (CPC 51, correspondente ao IFRS 18).
 - B3: Regulamento do Novo Mercado (versão vigente).
