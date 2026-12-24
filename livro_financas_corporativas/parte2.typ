@@ -118,6 +118,13 @@ O plano financeiro é anual; o #strong[orçamento de caixa] organiza as entradas
   O FCFF é o NOPAT mais a depreciação, menos o investimento e o aumento do capital de giro, e é o caixa disponível a credores e acionistas; o FCFE desconta juros após impostos e soma a captação líquida. O plano financeiro pelo percentual das vendas calcula a necessidade de financiamento externo, a diferença entre o aumento dos ativos e o das fontes espontâneas e do lucro retido. As taxas de crescimento interno e sustentável mostram até onde a empresa cresce sem novos recursos ou sem alterar a estrutura de capital. A alavancagem operacional (custos fixos) e a financeira (juros) ampliam a variação do lucro; os pontos de equilíbrio contábil, financeiro e de caixa medem a folga. O orçamento de caixa antecipa a falta e a sobra de caixa ao longo do ano.
 ]
 
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Incluir juros e amortização no fluxo de caixa livre da firma: o custo do capital já está na taxa de desconto.
+  - Esquecer a variação da necessidade de capital de giro e o investimento de reposição.
+  - Planejar um crescimento acima do sustentável sem identificar de onde virá o financiamento externo; e confundir alavancagem operacional com financeira.
+]
+
 #exercicios[
   + EBIT de 400, alíquota de 34%, depreciação de 50, investimento em imobilizado de 110 e aumento da NCG de 30. Calcule o NOPAT e o FCFF.
   + Com o FCFF do exercício anterior, juros de 60 antes do imposto (alíquota de 34%) e captação líquida de dívida de 25, calcule o FCFE.
@@ -266,6 +273,13 @@ A boa prática de orçamento de capital inclui: premissas explícitas e document
   O orçamento de capital avalia investimentos pelos fluxos de caixa livres incrementais, descontados ao custo de capital. O VPL mede a riqueza criada, é aditivo e é o critério de referência. A TIR dá uma margem de segurança, mas pode contradizer o VPL em projetos de escalas ou perfis temporais diferentes, e pode ser múltipla ou inexistente com fluxos não convencionais; o payback e o IL são auxiliares. Os fluxos devem ser incrementais, após impostos, incluir o capital de giro, o valor residual e os custos de oportunidade, e excluir custos irrecuperáveis e juros. Projetos de vidas diferentes comparam-se pelo custo anual equivalente; fluxos e taxa devem estar na mesma base, nominal ou real; sob racionamento, maximiza-se o VPL total dentro do orçamento.
 ]
 
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Escolher entre projetos excludentes pela TIR, sem comparar o VPL ou o projeto incremental.
+  - Incluir custos afundados ou esquecer custos de oportunidade e canibalização.
+  - Misturar fluxos reais com taxa nominal, ou descontar a depreciação sem considerar que o escudo fiscal é fixado em valores históricos.
+]
+
 #exercicios[
   + Investimento de 800 e fluxos de 250, 300, 350 e 400 nos anos 1 a 4, com custo de capital de 12%. Calcule o payback simples, o payback descontado, o VPL, o índice de lucratividade e a TIR (por tentativa, com precisão de um décimo de ponto percentual).
   + Dois projetos excludentes, com custo de capital de 10%: X investe 2.000 e rende 900 por ano durante quatro anos; Y investe 2.000 e rende 4.500 de uma vez ao final do ano 4. Calcule VPL e TIR de cada um, indique qual escolher e explique.
@@ -373,6 +387,13 @@ Para decidir sob incerteza, combinam-se as ferramentas: a análise de sensibilid
 
 #resumo[
   A avaliação de projetos incertos deve responder a quanto o VPL depende das premissas e quanto vale a possibilidade de reagir. A sensibilidade identifica as premissas dominantes (no exemplo, a receita), os cenários e a simulação medem a dispersão, e o ponto de equilíbrio do VPL mostra a margem de segurança. As árvores de decisão resolvem investimentos em etapas de trás para frente, e informação só tem valor se puder mudar a decisão. A taxa ajustada ao risco equivale ao equivalente-certeza quando o risco cresce à taxa constante no tempo. As opções reais (adiar, abandonar, expandir) acrescentam valor ao VPL tradicional e explicam por que, em condições de incerteza e irreversibilidade, esperar pode ser melhor que investir com VPL positivo; seu uso exige direitos exercíveis e estimativas honestas de volatilidade.
+]
+
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Somar prêmios arbitrários de conservadorismo à taxa e usar fluxos pessimistas ao mesmo tempo: o risco é contado duas vezes.
+  - Supor que qualquer flexibilidade é uma opção real: ela precisa ser exercível e ter direitos assegurados.
+  - Fazer a sensibilidade variando uma premissa por vez quando as variáveis se movem juntas.
 ]
 
 #exercicios[

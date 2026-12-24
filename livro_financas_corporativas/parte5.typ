@@ -74,6 +74,13 @@ Além disso, a operação demanda #strong[due diligence] (financeira, fiscal, tr
   Aquisições criam valor quando as sinergias superam o prêmio; os acionistas do alvo costumam ficar com a maior parte do ganho, e os do adquirente ganham pouco ou perdem, em linha com a evidência. O VPL em caixa é sinergia menos prêmio; pagando em ações, divide-se também o risco das sinergias. O LPA pode subir ou cair conforme os P/Ls, mas não mede valor. A LBO combina dívida e disciplina para retorno do capital próprio, e depende do múltiplo de saída e do serviço da dívida. Defesas contra ofertas hostis podem proteger ou entrincheirar. No Brasil, os pontos centrais são o tag along (art. 254-A), as OPAs (Resolução CVM 215/2024), o direito de recesso e a notificação ao CADE.
 ]
 
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Aprovar uma aquisição porque o LPA sobe: o critério é sinergia contra prêmio.
+  - Pagar ao alvo, pelo prêmio, as sinergias que ainda não existem, sem custos de integração.
+  - Esquecer a regulação: tag along, OPA, direito de recesso e notificação ao CADE.
+]
+
 #exercicios[
   + Adquirente de valor 2.000 e alvo de valor 600. O alvo é comprado por 750 em caixa, e as sinergias valem 200. Calcule o prêmio, o VPL do adquirente, o ganho do alvo e o valor da empresa combinada após pagar o preço.
   + Qual o preço máximo que o adquirente do exercício anterior pode pagar? E o prêmio máximo em porcentagem do valor de mercado do alvo?
@@ -155,6 +162,13 @@ A melhor reestruturação é a que não precisa ser feita. As práticas de preve
 
 #resumo[
   A insolvência pode ser de fluxo (liquidez) ou de estoque (valor); a primeira se resolve com renegociação, e a segunda exige reduzir dívidas ou mudar o negócio. A decisão fundamental é entre continuidade e liquidação, comparando seus valores, e a ordem de prioridade dos credores (art. 83 da Lei 11.101/2005) define quem recebe em cada cenário. A recuperação judicial suspende cobranças por 180 dias (prorrogáveis uma vez), exige plano em 60 dias, vota-se em classes (art. 45), admite aprovação forçada (art. 58, §1º) e, desde a Lei 14.112/2020, admite financiamento do devedor em recuperação (art. 69-A) e plano alternativo dos credores. Os conflitos entre acionistas e credores (substituição de ativos, subinvestimento) agravam-se nas dificuldades, e a conversão de dívida em capital realinha incentivos. Prevenir é mais barato que reestruturar.
+]
+
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Confundir crise de liquidez com insolvência estrutural: a primeira se resolve com prazo, a segunda exige reduzir dívidas ou mudar o negócio.
+  - Decidir sem comparar valor de continuidade e valor de liquidação.
+  - Ignorar a ordem de pagamento e as regras de votação por classes, que definem o poder de cada credor.
 ]
 
 #exercicios[

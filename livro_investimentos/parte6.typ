@@ -111,6 +111,13 @@ Uma #strong[falha de liquidação] ocorre quando uma das partes não entrega o a
   Uma operação percorre negociação, compensação, liquidação e custódia, com riscos próprios. A entrega contra pagamento elimina o risco de principal, a contraparte central reduz o risco de contraparte e a compensação multilateral economiza liquidez (92% no exemplo). Eventos corporativos, cotização de fundos e conciliação independente são as principais fontes de erro operacional, e controles de segregação, dupla conferência e trilha de auditoria as principais defesas. Os grandes episódios de perda operacional decorreram mais de falhas de controle do que de risco de mercado.
 ]
 
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Confundir negociação com liquidação: o negócio está fechado, mas a entrega e o pagamento ocorrem depois, com risco de contraparte.
+  - Tratar a conciliação como formalidade: é o controle que detecta erros e fraudes antes que virem perdas.
+  - Confundir custódia com propriedade: o custodiante guarda os ativos, que seguem pertencendo ao investidor.
+]
+
 #exercicios[
   + Explique por que a entrega contra pagamento elimina o risco de principal, e por que isso não elimina o risco de liquidez.
   + Quatro participantes têm as obrigações: A deve 50 a B; B deve 30 a C; C deve 40 a A; D deve 20 a A; C deve 10 a D. Calcule o total bruto, o líquido por participante e a economia de liquidez.
@@ -254,6 +261,13 @@ As sanções para infrações têm natureza administrativa (advertência, multa,
   A regulação responde a falhas de mercado com transparência, conduta, prudência e integridade. A CVM e o Banco Central dividem competências, e a autorregulação complementa. Papéis distintos (gestor, administrador, distribuidor, consultor) têm deveres distintos. O suitability exige perfil, classificação de produtos, verificação e alerta, com limites práticos; conflitos de interesse exigem gestão ativa. A PLD/FTP se organiza em torno do risco, do KYC, do monitoramento e da comunicação ao COAF, e a taxa-base explica por que a maioria dos alertas é falsa. Informação privilegiada encarece a liquidez, como mostra o spread de Glosten-Milgrom, e a governança em três linhas dá efetividade ao conjunto.
 ]
 
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Tratar o suitability como formulário a preencher: o objetivo é adequar o produto ao perfil, à situação e ao conhecimento do cliente.
+  - Fazer a prevenção à lavagem de dinheiro só no cadastro: o monitoramento é contínuo.
+  - Equiparar perfil de risco à tolerância declarada: a capacidade de suportar perdas e o horizonte também contam.
+]
+
 #exercicios[
   + Diferencie a recomendação feita por consultor da venda de produto por distribuidor, em termos de dever e de conflito de interesse.
   + Um investidor de R\$ 800 mil em ativos financeiros pode ser classificado como qualificado ou profissional, nos limites citados? E um com R\$ 2 milhões?
@@ -382,6 +396,13 @@ A tributação de investimentos no Brasil foi alterada de forma intensa recentem
 
 #resumo[
   O imposto reduz o retorno, e o diferimento e a inflação importam: com inflação de 5%, a alíquota nominal de 15% equivale a 30% de alíquota real. A renda fixa segue a tabela regressiva; as aplicações isentas, mantidas até a data de referência, exigem comparação com a taxa bruta equivalente e atenção ao risco de mudança. O come-cotas antecipa o imposto, e fundos fechados e exclusivos passaram a tê-lo. Ações têm isenção mensal para vendas até R\$ 20 mil, 15% e 20% (day trade); dividendos passaram a ter retenção acima de R\$ 50 mil por mês; JCP, 17,5%. O PGBL oferece diferimento e dedução, e o benefício depende do diferencial de alíquotas. Dada a instabilidade das normas, a verificação em fontes oficiais é parte do processo de decisão.
+]
+
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Comparar a rentabilidade bruta de produtos com tributações diferentes: a comparação correta é pelo retorno líquido.
+  - Ignorar efeitos como o come-cotas e o prazo de resgate na rentabilidade final.
+  - Tratar as regras tributárias como estáveis: mudam com frequência, e o capítulo é datado.
 ]
 
 #exercicios[

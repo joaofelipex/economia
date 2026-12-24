@@ -115,6 +115,13 @@ O custo de capital liga a finança corporativa à avaliação de ativos. Uma emp
   O custo de capital é o custo de oportunidade dos provedores de capital e depende do risco dos fluxos, não da fonte. O custo do capital próprio vem do CAPM, com taxa livre de risco e prêmio de risco coerentes em moeda e base com os fluxos; o beta de comparáveis é desalavancado, tem a média tomada e é realavancado à estrutura-alvo; o risco-país e a moeda exigem consistência. O custo da dívida é o rendimento exigido hoje, líquido do escudo fiscal quando há lucro tributável, e ajustado por custos de emissão e subsídios. O WACC pondera os custos por pesos de mercado ou de estrutura-alvo, e vale para projetos de risco médio; para negócios diferentes, usa-se o método do comparável puro. A taxa é uma estimativa, não uma medida precisa.
 ]
 
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Usar pesos contábeis em vez de pesos de mercado ou de estrutura-alvo.
+  - Usar o custo da dívida passada em vez do custo marginal atual.
+  - Aplicar o WACC da empresa a projetos de risco diferente, ou misturar moedas e bases entre fluxo e taxa.
+]
+
 #exercicios[
   + Taxa livre de risco de 10%, prêmio de risco de mercado de 6% e beta de 1,2. Calcule o custo do capital próprio. Qual seria o custo com beta de 0,8?
   + Uma empresa tem beta de 1,30 com $D/E = "0,80"$ e alíquota de 34%. Desalavanque o beta e realavanque para $D/E = "0,30"$.
@@ -230,6 +237,13 @@ Uma decisão de estrutura de capital pode seguir seis passos: (1) estimar a capa
   Em mercados perfeitos, a estrutura de capital não afeta o valor (Modigliani e Miller), e a dívida aumenta o custo do capital próprio na proporção do risco adicional. A dívida amplia o lucro por ação acima do ponto de indiferença, sem criar valor por isso. Com impostos, os juros dedutíveis geram um benefício de $t D$ para dívida perpétua, atenuado pelos impostos pessoais; os custos de dificuldades financeiras (diretos e indiretos) e os de agência da dívida (substituição de ativos, subinvestimento) limitam o benefício, e a teoria do trade-off prevê um máximo interior. A dívida também disciplina gestores. Com informação assimétrica, emitir ações sinaliza sobrevalorização, o que sustenta a hierarquia de financiamento. O APV avalia financiamento e projeto separadamente. Na prática, define-se uma faixa de endividamento líquido sobre o EBITDA, com atenção a covenants, prazos e moedas.
 ]
 
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Argumentar que a dívida é mais barata sem considerar que ela eleva o custo do capital próprio.
+  - Tomar um LPA mais alto como sinal de mais valor: o risco aumentou na mesma medida.
+  - Supor que o benefício fiscal existe sempre: ele exige lucro tributável e desaparece com custos de dificuldades.
+]
+
 #exercicios[
   + Capital de 2.000, financiado só por ações (200 ações) ou com 800 de dívida a 10% (120 ações). Alíquota de 34%. Calcule o ponto de indiferença do EBIT e os LPAs de cada plano com EBIT de 400.
   + Uma empresa sem dívida gera fluxo livre de 500 por ano, perpétuo, a $r_0 = "15%"$. Emite dívida perpétua de 1.000 a 12%, com $t = "34%"$. Calcule $V_U$, $V_L$, $E$, $r_E$ e o WACC.
@@ -304,6 +318,13 @@ As pesquisas com diretores financeiros (Brav, Graham, Harvey e Michaely, 2005) m
 
 #resumo[
   Os acionistas recebem dividendos, JCP e recompras. Em mercados perfeitos, a política de dividendos é irrelevante (Modigliani e Miller 1961): o preço cai pelo dividendo, e o acionista cria seu próprio fluxo. Impostos, sinalização, agência e clientelas fazem a política importar. Recompra e dividendo são equivalentes em valor total, e a recompra eleva o LPA por efeito aritmético, sem criar valor; as diferenças práticas são flexibilidade, tributação e incentivos. Dividendos seguem o padrão de Lintner (ajuste lento a um payout-alvo); a política residual maximiza o uso do capital, mas gera volatilidade. Bonificações e desdobramentos não alteram o valor. No Brasil, vigoram o dividendo obrigatório, o JCP e as regras da CVM para recompras.
+]
+
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Tratar a recompra como criação de valor: ela eleva o LPA por efeito aritmético, sem criar valor por si.
+  - Dizer que o dividendo é "mais seguro" que o ganho de capital sem um argumento de sinalização, impostos ou agência.
+  - Ignorar as regras legais de dividendo mínimo e de aquisição das próprias ações.
 ]
 
 #exercicios[
@@ -387,6 +408,13 @@ Cinco critérios resumem a escolha. #strong[Casamento de prazos:] financiar ativ
 
 #resumo[
   As fontes de financiamento incluem lucros retidos, crédito bancário, bancos de fomento, debêntures e notas comerciais, securitização, arrendamento, ações e capital de risco. A dívida se define por prazo, remuneração, garantias, covenants e opções embutidas; o custo efetivo é a taxa interna dos fluxos líquidos, e os covenants limitam a capacidade de endividamento tanto quanto o custo. A emissão de ações envolve bookbuilding, comissões e subprecificação, e as ofertas com preferência protegem da diluição, cujo valor se calcula pelo preço ex-direitos. O capital de risco se avalia pelo valor pré e pós-dinheiro, com diluição nas rodadas. A escolha equilibra prazo, moeda, custo, flexibilidade e disponibilidade.
+]
+
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Comparar custos nominais de fontes diferentes sem calcular o custo efetivo, com comissões e tributos.
+  - Escolher uma fonte sem olhar covenants e garantias, que podem limitar mais que o custo.
+  - Descasar prazo, moeda e indexador entre ativo e passivo; e esquecer o custo implícito da subprecificação em ofertas de ações.
 ]
 
 #exercicios[

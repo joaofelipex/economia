@@ -97,6 +97,13 @@ A inovação reduz custos e amplia o acesso, mas também cria riscos novos. No B
   O sistema financeiro realiza seis funções: pagamentos, agregação, transferência no tempo e no espaço, gestão de risco, produção de preços e tratamento de incentivos. Intermediários existem por escala, monitoramento delegado e transformação de liquidez; esta última gera fragilidade (corridas, com limiar de 28% no exemplo), que o seguro de depósitos e o emprestador de última instância mitigam ao custo de risco moral. Seleção adversa (Akerlof) e risco moral explicam garantias, contratos, racionamento de crédito e regulação de transparência. A liquidez tem três dimensões e tem preço. Crises financeiras motivam a regulação.
 ]
 
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Tratar o intermediário como mera ponte de recursos: ele cria informação (monitoramento) e transforma prazos e liquidez, e é daí que vêm tanto o valor quanto a fragilidade.
+  - Achar que o seguro de depósitos elimina o risco do sistema: ele evita a corrida, mas cria risco moral, e por isso vem com regulação prudencial.
+  - Confundir falta de liquidez com insolvência numa corrida bancária: um banco solvente pode quebrar se todos sacarem ao mesmo tempo.
+]
+
 #exercicios[
   + Associe cada instrumento à função (de Merton e Bodie) que desempenha: seguro de vida, depósito à vista, ação listada em bolsa, contrato futuro de dólar.
   + No exemplo da corrida bancária, recalcule o limiar $f$ se o projeto liquidado antes rendesse 0,80 em vez de 0,70. O que acontece com a fragilidade?
@@ -188,6 +195,13 @@ A integração financeira exige coordenação. O Comitê de Basileia estabelece 
 
 #resumo[
   O SFN separa normatização (CMN), supervisão (BCB, CVM, Susep, Previc) e operação (bancos, gestoras, corretoras, seguradoras). O BCB tem autonomia legal, com mandato fixo e objetivo primário de estabilidade de preços, ancorado na inconsistência temporal. Bancos sujeitam-se a capital (10,5% do RWA no exemplo de Basileia III) e liquidez; o FGC protege depósitos até limites. A B3 concentra infraestrutura de mercado; o Tesouro emite a dívida pública; o sistema de pagamentos inclui o Pix. A coordenação internacional define padrões que a regulação local incorpora.
+]
+
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Confundir os papéis: o Conselho Monetário Nacional normatiza, o Banco Central supervisiona instituições bancárias e a CVM regula o mercado de valores mobiliários.
+  - Supor que a autorregulação (ANBIMA, B3) tem força de lei: ela vincula os associados e complementa, mas não substitui, a regulação estatal.
+  - Acreditar que a cobertura do Fundo Garantidor de Créditos vale para qualquer produto e qualquer valor: há tipos de ativos cobertos e limites por titular.
 ]
 
 #exercicios[
@@ -307,6 +321,13 @@ A estrutura a termo (Capítulo 6) sintetiza expectativas de política monetária
 
 #resumo[
   O banco central controla a taxa de juros de curto prazo, e não a quantidade de moeda. A equação de Fisher relaciona juros nominal, real e inflação; a CIP liga juros e câmbio a termo, e a UIP não se confirma empiricamente. O regime de metas contínuas do Brasil fixa 3% com tolerância de 1,5 ponto e se apoia na credibilidade e na autonomia do BCB. O modelo IS-Phillips-regra de Taylor resume a transmissão, com o princípio de Taylor ($phi_pi > 1$) como condição de estabilidade. A transmissão tem defasagens longas, e o câmbio e a política fiscal condicionam o resultado. A curva de juros incorpora as expectativas.
+]
+
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Confundir a meta da Selic com a taxa efetivamente negociada, ou com o CDI: são taxas próximas, mas distintas.
+  - Tratar juro real como observável: o ex-ante depende da inflação esperada, e o ex-post só se conhece depois.
+  - Esperar efeito imediato de uma mudança da taxa básica: a transmissão da política monetária opera com defasagens longas e variáveis.
 ]
 
 #exercicios[

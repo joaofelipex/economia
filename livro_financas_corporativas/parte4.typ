@@ -79,6 +79,13 @@ A gestão de giro é integrada: o #strong[ciclo financeiro] (Capítulo 3) resume
   O capital de giro equilibra liquidez e rentabilidade. O modelo Fleuriet separa o capital de giro (recursos de longo prazo disponíveis para a operação), a NCG (necessidade) e o saldo de tesouraria (a diferença), e o saldo negativo persistente indica dependência de crédito de curto prazo e risco. O financiamento do giro varia entre conservador, agressivo e de casamento de prazos. O caixa se dimensiona por Baumol (fluxo constante) e Miller e Orr (fluxo aleatório). A política de crédito é um investimento incremental avaliado por contribuição, custo financeiro e perdas; descontos por antecipação têm taxas efetivas altas. O lote econômico minimiza o custo de pedir e de manter estoques. O custo de financiamentos de curto prazo deve ser comparado em taxas efetivas na mesma base.
 ]
 
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Tratar a NCG como estática: ela cresce com as vendas, e o saldo de tesouraria pode piorar mesmo com lucro.
+  - Aceitar descontos por pagamento antecipado, ou recusá-los, sem calcular a taxa efetiva anual.
+  - Afrouxar o prazo de crédito avaliando só os clientes novos: a mudança vale para todos os clientes.
+]
+
 #exercicios[
   + Patrimônio líquido de 900, exigível de longo prazo de 500, ativo permanente de 1.200, ativos cíclicos de 800, passivos cíclicos de 350. Calcule o capital de giro (CDG), a NCG e o saldo de tesouraria, e interprete.
   + Necessidade anual de caixa de 7.200, custo de 40 por operação e taxa de 8% ao ano. Calcule o lote ótimo de resgate de Baumol, o número de operações por ano e o custo total.
@@ -162,6 +169,13 @@ A tesouraria e a gestão de crédito são partes do mesmo processo de proteção
 
 #resumo[
   A tesouraria administra caixa, liquidez, crédito e riscos de mercado, como centro de proteção e não de lucro. O risco de crédito de clientes mede-se pela perda esperada (PD, LGD e EAD) e entra na provisão pelo CPC 48. Apesar da irrelevância de Modigliani e Miller, as empresas fazem hedge para reduzir custos de dificuldades financeiras, a convexidade tributária (com o limite brasileiro de compensação de prejuízos), o subinvestimento e problemas de agência. As exposições (transacional, econômica e de conversão) são protegidas com termos, futuros, swaps e opções; o termo cambial fixa a receita e o preço do prazo vem do diferencial de juros. A razão de hedge de variância mínima mede o hedge imperfeito. Boa governança de hedge exige objetivos claros, limites, segregação de funções e contabilidade de hedge.
+]
+
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Fazer hedge com objetivo de ganho: ele deve reduzir risco, não criar nova exposição.
+  - Ler o carregamento do termo cambial como lucro do hedge: é o preço do prazo.
+  - Supor hedge perfeito sem calcular a correlação e o risco de base, ou ignorar a contabilidade de hedge, que muda a volatilidade do resultado.
 ]
 
 #exercicios[

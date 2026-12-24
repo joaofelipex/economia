@@ -118,6 +118,13 @@ Estimativas de aversão relativa ao risco a partir de escolhas de carteira e de 
   Retornos simples agregam-se entre ativos e logarítmicos no tempo; retornos reais e em moeda compõem-se multiplicativamente. Retornos reais têm caudas pesadas, volatilidade agrupada e assimetria, o que questiona a normalidade (Jarque-Bera). A utilidade esperada, sob os axiomas de von Neumann-Morgenstern, representa preferências; a concavidade gera aversão ao risco, medida por $A(W)$ e $R(W)$; sob normalidade e CARA, o equivalente certo é exatamente $mu - 1/2 a sigma^2$. A dominância estocástica ordena loterias sem especificar $U$. O paradoxo de Allais e o quebra-cabeça do prêmio de risco mostram os limites do modelo-base.
 ]
 
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Confundir média aritmética com média geométrica: a segunda é a que descreve o crescimento composto da riqueza, e é menor quanto maior a volatilidade.
+  - Tratar o desvio-padrão como o único risco: caudas, assimetria e liquidez também importam.
+  - Somar retornos simples em vários períodos: eles se compõem, enquanto os retornos logarítmicos se somam.
+]
+
 #exercicios[
   + Um ativo cai 20% e depois sobe 25%. Calcule o retorno acumulado, o logarítmico total e o retorno geométrico por período.
   + Uma ação paga dividendo de 4, e o preço sobe de 80 para 90. Calcule o retorno total e o retorno só de preço.
@@ -273,6 +280,13 @@ Respostas práticas: restringir pesos; usar estimativas de equilíbrio como pont
   A variância de uma carteira é determinada principalmente pelas covariâncias, e a diversificação elimina o risco específico, mas não o comum. A fronteira eficiente é uma hipérbole no plano $(sigma, mu)$ e vale o teorema dos dois fundos. Com um ativo livre de risco, a fronteira é uma reta (CML) de inclinação igual ao maior Sharpe, a carteira de risco ótima é a tangente para todos, e a aversão ao risco determina apenas a fração alocada a ela. O erro de estimação limita a aplicação direta, e a regra $1/n$ é um #emph[benchmark] exigente.
 ]
 
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Tratar retornos esperados estimados como se fossem conhecidos: o otimizador amplifica os erros de estimação e produz carteiras extremas.
+  - Acreditar que a diversificação elimina todo o risco: ela elimina o idiossincrático, não o sistemático.
+  - Supor que correlações são estáveis: em crises elas costumam subir justamente quando a diversificação é mais necessária.
+]
+
 #exercicios[
   + Calcule a volatilidade de uma carteira 50/50 de dois ativos com $sigma = "20%"$ e $rho = "0,5"$.
   + Mostre que, com $rho = -1$, é possível obter variância zero. Quais os pesos se $sigma_1 = "10%"$ e $sigma_2 = "30%"$?
@@ -423,6 +437,13 @@ O alfa de um fundo é o intercepto da regressão sobre os fatores relevantes, e 
   O risco de um ativo decompõe-se em sistemático e idiossincrático, e só o primeiro é remunerado no CAPM, cuja relação $bb(E)[R_i] - r_f = beta_i (bb(E)[R_M] - r_f)$ decorre da tangência da carteira de mercado à CML. O beta se estima por regressão, exige cuidados de janela, índice e alavancagem, e a crítica de Roll limita a testabilidade da teoria. O APT deriva uma relação linear com vários fatores por ausência de arbitragem; os modelos de Fama-French dão-lhe conteúdo empírico. Alfas devem ser avaliados com rigor estatístico.
 ]
 
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Confundir beta com volatilidade: o beta mede a sensibilidade ao fator de mercado, não o risco total.
+  - Usar um beta estimado em janela curta e com um índice inadequado como se fosse preciso.
+  - Interpretar um alfa positivo como habilidade sem testar significância e sem ajustar a todos os fatores de risco.
+]
+
 #exercicios[
   + Calcule o beta de um ativo com $sigma_i = "30%"$, $sigma_M = "20%"$ e $rho = "0,6"$.
   + Para $beta = "1,4"$, $r_f = "6%"$ e prêmio de mercado de 5%, qual o retorno esperado do CAPM?
@@ -554,6 +575,13 @@ A divisão não é estanque. Os fatos documentados admitem três leituras: (i) #
 
 #resumo[
   A eficiência é uma hipótese conjunta com um modelo de retornos esperados, com três formas. A evidência é mista: reação rápida a anúncios e dificuldade de o gestor médio superar o mercado, mas também anomalias (momentum, valor, deriva pós-anúncio), volatilidade excessiva e previsibilidade de longo prazo, interpretadas por variação no prêmio de risco ou por erros de precificação. Limites à arbitragem (risco de financiamento e de investidores irracionais) permitem a persistência de desvios, e Grossman-Stiglitz mostra que a eficiência plena é impossível. A teoria do prospecto (ponto de referência, aversão à perda, ponderação de probabilidades) e os vieses (excesso de confiança, disposição, ancoragem) explicam comportamentos de investidores. Na prática, convém combinar bom desenho de processos com cautela perante a promessa de superar o mercado.
+]
+
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Entender eficiência como "preços sempre corretos" ou "ninguém ganha": significa que não há ganho anormal sistemático depois de custos e risco.
+  - Ver todo desvio como irracionalidade: ele pode ser prêmio de risco ainda não modelado.
+  - Confiar em backtests sem corrigir pela mineração de dados: testar muitas regras garante achar uma que funcionou no passado.
 ]
 
 #exercicios[

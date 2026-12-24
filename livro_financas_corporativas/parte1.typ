@@ -105,6 +105,13 @@ Uma #strong[relação de agência] existe quando uma parte (o #emph[principal]) 
   As finanças corporativas tratam de investimento, financiamento, distribuição e capital de giro, quatro decisões ligadas ao balanço. O critério é o valor presente líquido dos fluxos de caixa, que corrige tempo e risco, ao contrário do lucro contábil. A separação entre propriedade e controle gera custos de agência: entre acionistas e gestores (benefícios privados, fluxo de caixa livre), entre acionistas e credores (substituição de ativos) e entre controladores e minoritários. Os mecanismos de governança, como conselho, remuneração, dívida, mercado de controle, auditoria e proteção legal, reduzem esses custos. No Brasil, a Lei das S.A. e os segmentos da B3 tratam de tipos de ação, tag along e conselhos independentes.
 ]
 
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Dizer que o objetivo é maximizar o lucro: o critério é o valor da empresa, que considera o risco e o tempo dos fluxos.
+  - Confundir os conflitos de agência: acionistas e gestores, acionistas e credores, e controlador e minoritários têm incentivos e remédios diferentes.
+  - Acreditar que a existência formal de conselho e comitês garante governança: o que importa é a independência de quem decide.
+]
+
 #exercicios[
   + Um projeto custa R\$ 2.000 e gera R\$ 240 por ano em perpetuidade. A empresa o financiaria com dívida a 9% ao ano; o custo de capital do projeto, ajustado ao risco, é de 14%. Calcule o acréscimo anual de lucro antes de impostos e o VPL. O projeto deve ser aceito?
   + O dono de uma empresa que vale R\$ 2.000 sem benefícios privados vende 30% a investidores externos. Um gasto de R\$ 100 em benefícios privados dá a ele satisfação de R\$ 75 e reduz o valor da empresa em R\$ 100. Ele gastará? Calcule o custo de agência e a riqueza do dono com e sem o compromisso de não gastar.
@@ -269,6 +276,13 @@ O gestor tem discricionariedade sobre estimativas (vida útil dos ativos, provis
   As companhias abertas apresentam balanço, DRE, DFC, DMPL, DVA e notas, sob normas convergentes às internacionais (CPC/IFRS). O balanço é a posição em uma data, e o ativo iguala passivo mais PL; custo histórico e intangíveis não reconhecidos fazem o valor contábil se afastar do de mercado. A DRE segue o regime de competência; EBIT e EBITDA são medidas intermediárias, e o EBITDA, não definido em norma, deve ser reconciliado. A DFC, pelo método indireto, ajusta o lucro por itens que não são caixa e pelas variações do capital de giro, e mostra o que a DRE não mostra: se a empresa gera caixa. As demonstrações se conectam pelo PL e pelo caixa. Arrendamentos aumentam EBITDA e dívida, e a receita reconhece-se por obrigação de desempenho cumprida.
 ]
 
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Confundir lucro com caixa: a competência reconhece receitas e despesas em momento diferente do caixa.
+  - Tratar o EBITDA como fluxo de caixa: ele ignora investimentos, capital de giro, impostos e juros.
+  - Não ler as notas explicativas, onde estão as políticas contábeis, as contingências e os arrendamentos.
+]
+
 #exercicios[
   + Uma empresa tem ativo total de R\$ 3.000 e passivo circulante de 600. O passivo não circulante é de 1.200. Calcule o patrimônio líquido. Se o valor de mercado do capital próprio é de R\$ 2.700, calcule o P/VPA e comente.
   + Receita líquida de 5.000, CPV de 3.100, despesas operacionais (incluindo depreciação de 200) de 1.000, despesas financeiras líquidas de 150 e alíquota de 34%. Calcule lucro bruto, EBIT, EBITDA, LAIR e lucro líquido.
@@ -407,6 +421,13 @@ Um roteiro mínimo de análise combina as ferramentas deste capítulo:
 
 #resumo[
   A análise de demonstrações combina análise horizontal, vertical e por indicadores, sempre com tendência, referência setorial e cuidado com as políticas contábeis. A liquidez mede a capacidade de pagar o curto prazo; os prazos médios e a NCG medem o ciclo financeiro e a necessidade de capital de giro; o endividamento e a cobertura medem solvência. A decomposição de DuPont separa o ROE em margem, giro e alavancagem (e, em cinco fatores, carga tributária e de juros). O ROIC isola o desempenho operacional, e o EVA o confronta com o custo de capital; o ROE é igual ao ROIC mais o efeito da alavancagem, positivo apenas se o ROIC supera o custo da dívida após impostos. O Z-score de Altman é um sinal de alerta de dificuldades financeiras, com limites.
+]
+
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Comparar índices entre setores com estruturas diferentes sem cuidado.
+  - Calcular índices de prazo com saldo final em empresas sazonais ou em forte crescimento.
+  - Ler o ROE sem decompô-lo: um ROE alto pode vir de alavancagem, e não de operação; e usar o Z de Altman como veredito, quando é um indicador.
 ]
 
 #exercicios[

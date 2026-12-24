@@ -149,6 +149,13 @@ No Brasil, a estrutura de gerenciamento de riscos e de capital de instituições
   O risco tem várias faces (mercado, crédito, liquidez, operacional, modelo). A volatilidade é variável no tempo, e EWMA e GARCH a estimam. O VaR é um quantil de perdas, calculado por métodos paramétrico, histórico e Monte Carlo; o VaR componente decompõe o risco da carteira, e a regra da raiz do tempo é uma aproximação. O VaR não é coerente (viola a subaditividade) e ignora a cauda, o que motiva o Expected Shortfall. O backtesting (Kupiec, zonas de Basileia, Christoffersen) valida o modelo; os testes de estresse e o risco de liquidez cobrem o que ele não vê. A governança dá efetividade à medição.
 ]
 
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Ler o VaR como a pior perda possível: ele é o limiar excedido com uma probabilidade pequena, e nada diz sobre o tamanho das perdas além dele.
+  - Supor normalidade dos retornos em carteiras com opções ou crédito, onde as caudas são pesadas.
+  - Somar VaRs de carteiras: a soma ignora diversificação, e o VaR não é subaditivo em geral.
+]
+
 #exercicios[
   + Para uma carteira de R\$ 5.000.000 e volatilidade diária de 0,9%, calcule o VaR paramétrico de 99% em um dia e em dez dias.
   + Com $lambda = "0,94"$, volatilidade diária anterior de 1,5% e retorno de +2,0%, calcule a volatilidade EWMA do dia seguinte.
@@ -281,6 +288,13 @@ Um bom #emph[benchmark] é (i) especificado antecipadamente, (ii) apropriado ao 
   Retornos devem ser comparados em base geométrica, e o TWR isola a habilidade do gestor do timing dos fluxos do cliente. Sharpe, Treynor, Jensen, $M^2$, Sortino, índice de informação e Calmar respondem a perguntas distintas. As medidas são estimadas com erro: com poucos anos de dados, não se distingue habilidade de sorte, e a evidência sugere que o gestor ativo médio não supera o #emph[benchmark] líquido de custos. A lei fundamental relaciona IR a habilidade e amplitude. A atribuição de Brinson separa alocação, seleção e interação, e exige cuidado para vários períodos. Benchmarks adequados e custos completam a avaliação.
 ]
 
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Comparar Sharpes de gestores sem usar o mesmo período e a mesma frequência, ou com retornos de ativos ilíquidos suavizados.
+  - Escolher o benchmark depois do fato ou um benchmark inadequado ao mandato.
+  - Ignorar o viés de sobrevivência: fundos que fecharam saem das amostras e inflam as médias.
+]
+
 #exercicios[
   + Um ativo sobe 30% e cai 20%. Calcule o retorno acumulado, a média aritmética e a média geométrica por período.
   + Patrimônio inicial de 200, final de 260, com aporte de 40 aos três quartos do período ($w = "0,25"$). Calcule o retorno pelo método de Dietz modificado.
@@ -409,6 +423,13 @@ A gestão patrimonial de famílias é multidimensional: além da alocação, env
 
 #resumo[
   A alocação é a decisão de maior impacto sobre variabilidade e nível de retorno. Ela deve partir de um perfil que combine capacidade e disposição, considere o capital humano e traduza-se em uma política escrita. A alocação estratégica depende de premissas incertas; Black-Litterman, paridade de risco e variância mínima atenuam a sensibilidade a elas. Rebalancear controla risco e, com ativos pouco correlacionados, aumenta o retorno geométrico; CPPI é a estratégia convexa oposta. A gestão por passivos e por metas reposiciona o risco em termos do que importa ao investidor (financiar o passivo, atingir a meta). Na gestão patrimonial, tributação, sucessão, proteção, custos e comportamento têm peso comparável ao da alocação.
+]
+
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Confundir alocação estratégica, de longo prazo, com alocação tática, de curto prazo.
+  - Rebalancear sem considerar custos e tributos, ou nunca rebalancear.
+  - Projetar retornos passados como esperados e esquecer o passivo e o horizonte do investidor.
 ]
 
 #exercicios[

@@ -109,6 +109,13 @@ O desconto exponencial, em que o fator por período é constante, implica #emph[
   O dinheiro tem valor no tempo por preferência temporal, risco e inflação, e só se comparam valores na mesma data. Em regime composto, taxas equivalentes (e não proporcionais) é que se comparam; o desconto por fora oculta uma taxa efetiva maior. A base de 252 dias úteis rege a renda fixa brasileira. Anuidades e perpetuidades sustentam financiamentos e avaliações; Price e SAC distribuem juros e amortização de formas distintas, com custo total menor no SAC. O VPL é a regra de decisão consistente; a TIR pode ter múltiplas raízes, supõe reinvestimento à própria taxa e pode ordenar mal projetos exclusivos. O desconto hiperbólico explica comportamentos inconsistentes.
 ]
 
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Comparar taxas em bases diferentes (nominal e efetiva; 252 e 365 dias; mensal e anual) sem convertê-las antes.
+  - Multiplicar a taxa mensal por 12 em vez de compor.
+  - Usar a TIR sem verificar fluxos não convencionais e a hipótese implícita de reinvestimento à própria TIR.
+]
+
 #exercicios[
   + Converta 18% a.a. em taxa mensal equivalente e em taxa contínua.
   + Calcule a taxa efetiva anual de uma taxa nominal de 24% ao ano capitalizada mensalmente.
@@ -250,6 +257,13 @@ Com prefixado de 13% e taxa real de 6,5%, a inflação implícita é $"1,13" / "
   O preço de um título é o valor presente de seus fluxos. As propriedades de Malkiel descrevem a relação preço-#emph[yield]. A duration de Macaulay é o prazo médio ponderado e, ajustada por $(1 + y)$, é a semielasticidade do preço; o DV01 a converte em unidades monetárias. A convexidade corrige a aproximação linear e é desejável. Redington demonstra que a imunização exige valor igual, duration igual e convexidade maior no ativo, mas só vale para choques paralelos. Os títulos públicos brasileiros (LTN, NTN-F, NTN-B, LFT) diferem no risco de taxa prefixada, taxa real e Selic.
 ]
 
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Usar a duration como medida exata para grandes choques: ela é uma aproximação linear, e a convexidade corrige o erro de segunda ordem.
+  - Interpretar o yield to maturity como retorno garantido: ele supõe reinvestimento à mesma taxa e manutenção até o vencimento.
+  - Confundir o valor na curva com o valor de mercado: a marcação a mercado muda o resultado antes do vencimento.
+]
+
 #exercicios[
   + Calcule o preço de uma LTN de 252 dias úteis a 13% a.a. (face R\$ 1.000) e de uma de 126 dias úteis a 12% a.a.
   + Mostre que a duration de um zero cupom de $n$ anos é $n$ e a de uma perpetuidade é $(1 + y) / y$. Qual a duration de uma perpetuidade com $y = "8%"$?
@@ -378,6 +392,13 @@ Por exemplo, com 14,0% para 126 du e 13,5% para 252 du, $f = "13,00%"$ ao ano pa
 
 #resumo[
   Fatores de desconto, taxas à vista e taxas a termo descrevem a mesma curva e se relacionam por não arbitragem; a taxa à vista é a média geométrica das taxas a termo. O bootstrapping recupera a curva à vista a partir de títulos com cupom, e modelos paramétricos (Nelson-Siegel, Svensson) a suavizam. A forma da curva combina expectativas e prêmio de prazo, que varia no tempo, o que rejeita a hipótese pura das expectativas. Três fatores (nível, inclinação, curvatura) resumem seus movimentos, e as key rate durations estendem a duration. No Brasil, o DI futuro ancora a curva prefixada, e o par prefixado e IPCA+ dá a inflação implícita.
+]
+
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Ler a taxa a termo como previsão da taxa futura: ela contém também prêmio de prazo.
+  - Descontar fluxos de um título com o yield de outro de cupom diferente: o preço correto vem da curva à vista.
+  - Interpolar ou extrapolar a curva sem verificar a ausência de arbitragem entre os vértices.
 ]
 
 #exercicios[
@@ -516,6 +537,13 @@ Bancos reconhecem perdas esperadas em suas demonstrações: o modelo de #strong[
 
 #resumo[
   A perda esperada é $"PD" times "LGD" times "EAD"$; a perda inesperada, que depende da correlação, determina o capital. O modelo de Vasicek mostra como pequenas correlações multiplicam as perdas no cenário adverso (a perda inesperada pode ser várias vezes a esperada). A PD estima-se por históricos e migração, intensidades, escores e modelos estruturais (Merton). Spreads compensam perda esperada e prêmios de risco e de liquidez; o CDS transfere o risco. No Brasil, o crédito privado inclui CDB, LCI e LCA, debêntures, CRI, CRA e FIDC, com garantias, covenants, subordinação e ordem de credores; o FGC protege só produtos bancários dentro de limites. O mercado é cíclico, a distribuição de retorno é assimétrica e a análise de crédito não se delega a ratings.
+]
+
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Confundir spread de crédito com perda esperada: o spread paga também risco de liquidez e prêmio de risco, além de PD vezes LGD.
+  - Tratar o rating como garantia: é uma opinião sobre a probabilidade de inadimplência, e muda.
+  - Ignorar subordinação e garantias: duas dívidas da mesma emissora podem ter recuperações muito diferentes.
 ]
 
 #exercicios[

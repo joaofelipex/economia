@@ -182,6 +182,13 @@ Dívida infinita não é ótima: ela aumenta os custos esperados de dificuldades
   O valor de uma ação é o valor presente de dividendos, FCFE ou FCFF, com taxa e moeda consistentes. O modelo de Gordon liga valor a $(r - g)$, e $g = b times "ROE"$ mostra que crescimento só cria valor se o retorno superar o custo do capital (PVGO). O FCFF e o WACC permitem avaliar a firma, mas o valor terminal, sensível ao WACC e ao retorno incremental na perpetuidade, domina o resultado. Múltiplos são o modelo de desconto reescrito e devem ser ajustados por crescimento e retorno. O lucro residual é equivalente ao DDM com outra distribuição temporal. Modigliani-Miller mostra que, sem fricções, a estrutura de capital é irrelevante; impostos criam benefício fiscal e custos de dificuldades financeiras o limitam.
 ]
 
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Misturar bases: fluxo da firma com taxa do acionista, fluxo real com taxa nominal.
+  - Deixar o valor terminal dominar o resultado sem testar a taxa de crescimento perpétuo, que não pode superar o crescimento da economia.
+  - Comparar múltiplos sem ajustar a crescimento, risco e estrutura de capital, ou contar o caixa duas vezes.
+]
+
 #exercicios[
   + Calcule o preço pelo modelo de Gordon com $D_1 = "3,00"$, $r = "12%"$ e $g = "5%"$.
   + Uma empresa tem ROE de 20% e distribui 40% do lucro. Qual a taxa de crescimento sustentável? Se $r = "14%"$ e $E_1 = "5,00"$, qual o preço e qual a parcela do preço que é PVGO?
@@ -320,6 +327,13 @@ Os derivativos permitem transferir e dimensionar risco, mas expõem a riscos pr�
 
 #resumo[
   Termo e futuro fixam hoje o preço de uma transação futura; o futuro é padronizado, tem ajuste diário e contraparte central. O preço a termo decorre do custo de carregamento por arbitragem (cash-and-carry), com rendimentos, armazenagem e rendimento de conveniência. O hedge de variância mínima usa $h^* = rho sigma_S / sigma_F$, e o risco de base permanece; o DV01 dimensiona o hedge de juros com DI1. O swap de juros tem taxa fixa igual à taxa de título ao par da curva, e vale a diferença entre taxas, vezes a anuidade; swaps no Brasil (DI × pré, DI × dólar, DI × IPCA) transformam exposições. Alavancagem e chamadas de margem tornam a liquidez de financiamento um risco central, como mostram Metallgesellschaft e Sadia e Aracruz.
+]
+
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Ler o preço a termo como expectativa do preço futuro: ele é fixado por arbitragem de carregamento.
+  - Ignorar o ajuste diário e a margem: um hedge correto pode gerar risco de liquidez.
+  - Supor hedge perfeito sem medir o risco de base e a correlação entre o ativo e o contrato.
 ]
 
 #exercicios[
@@ -531,6 +545,13 @@ Extensões que acomodam esses fatos: #strong[volatilidade local] (Dupire, 1994),
 
 #resumo[
   Sem modelo, a ausência de arbitragem fornece limites de preço, a paridade put-call e a prova de que a call americana sem dividendos não se exerce antes. O modelo binomial precifica por replicação e probabilidade neutra ao risco, sem depender da probabilidade real, e trata opções americanas. Black-Scholes-Merton obtém a EDP por hedge instantâneo e a fórmula como esperança descontada sob $Q$; as gregas medem sensibilidades e se relacionam por $Theta + 1/2 sigma^2 S^2 Gamma + r S Delta = r V$. O #emph[smile] da volatilidade implícita mostra as limitações da lognormalidade. A teoria de opções ilumina também o capital próprio alavancado, títulos com opções embutidas e decisões de investimento.
+]
+
+#atencao[
+  #strong[Erros comuns neste capítulo.]
+  - Confundir o prêmio da opção com uma probabilidade de ganho, ou o delta com a probabilidade exata de exercício.
+  - Usar a volatilidade histórica no lugar da implícita (ou vice-versa) sem dizer qual hipótese está em jogo.
+  - Subestimar o risco do vendedor de opções: a perda é limitada para o comprador e potencialmente ilimitada para o vendedor a descoberto.
 ]
 
 #exercicios[
