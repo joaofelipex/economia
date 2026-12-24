@@ -78,7 +78,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[convexidade] #h(0.4em) 29, 30, 31, 33, 81, 87, 91, 92
 
-#strong[corrida bancária] #h(0.4em) 8, 9, 10, 11, 12, 44
+#strong[corrida bancária] #h(0.4em) 8, 9, 10, 11, 12, 45
 
 #strong[covariância] #h(0.4em) 52, 57, 59, 97, 109
 

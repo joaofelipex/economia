@@ -54,7 +54,7 @@ $ "VP" = C_1 / (i - g) quad "(perpetuidade crescente)", quad "VP" = C_1 / (i - g
 Para um fluxo de $n$ pagamentos, o valor futuro é $"VF" = C ((1 + i)^n - 1) / i$. Essas fórmulas sustentam a avaliação de financiamentos, de títulos com cupons e, no caso crescente, da avaliação de ações pelo modelo de Gordon (Capítulo 12).
 
 #exemplo("prestação de um financiamento")[
-  Valor presente de uma anuidade de R\$ 500 por mês, durante 24 meses, a 1% ao mês: $500 times (1 - "1,01"^(-24)) / "0,01" = $ R\$ 10.621,74. Inversamente, uma dívida de R\$ 20.000 em 24 prestações mensais a 1,5% ao mês exige prestação de $20.000 times "0,015" / (1 - "1,015"^(-24)) = $ R\$ 998,48.
+  Valor presente de uma anuidade de R\$ 500 por mês, durante 24 meses, a 1% ao mês: $500 times (1 - "1,01"^(-24)) / "0,01" = $ R\$ 10.621,69. Inversamente, uma dívida de R\$ 20.000 em 24 prestações mensais a 1,5% ao mês exige prestação de $20.000 times "0,015" / (1 - "1,015"^(-24)) = $ R\$ 998,48.
 ]
 
 === 4.5 Sistemas de amortização
@@ -455,7 +455,7 @@ $ "WCDR" = N((N^(-1)("PD") + sqrt(rho) N^(-1)(q)) / sqrt(1 - rho)). $
 Esta é a base do requisito de capital do #emph[Internal Ratings-Based] de Basileia: o capital é $K = "LGD" times ("WCDR" - "PD")$ (a perda inesperada, descontada a esperada, em um cenário de 99,9%).
 
 #exemplo("perda inesperada versus esperada")[
-  $"PD" = "2%"$, $rho = "0,15"$ e $"LGD" = "60%"$. Para $q = "99,9%"$, $N^(-1)(q) = "3,09"$ e $N^(-1)("PD") = -"2,05"$: $"WCDR" = N((-"2,05" + "0,387" times "3,09") / "0,922") = N(-"0,929") = "17,6%"$. A perda esperada é $"2%" times "60%" = "1,2%"$ da carteira; no cenário de 99,9%, a taxa de inadimplência salta de 2% para 17,6%, e o capital exigido é $"0,60" times ("17,6%" - "2%") = "9,4%"$: oito vezes a perda esperada. A causa é a correlação: sem ela, a taxa de inadimplência da carteira ficaria próxima de 2%.
+  $"PD" = "2%"$, $rho = "0,15"$ e $"LGD" = "60%"$. Para $q = "99,9%"$, $N^(-1)(q) = "3,09"$ e $N^(-1)("PD") = -"2,05"$: $"WCDR" = N((-"2,05" + "0,387" times "3,09") / "0,922") = N(-"0,929") = "17,6%"$. A perda esperada é $"2%" times "60%" = "1,2%"$ da carteira; no cenário de 99,9%, a taxa de inadimplência salta de 2% para 17,6%, e o capital exigido é $"0,60" times ("17,6%" - "2%") = "9,4%"$: cerca de oito vezes a perda esperada. A causa é a correlação: sem ela, a taxa de inadimplência da carteira ficaria próxima de 2%.
 ]
 
 #strong[Concentração.] Mesmo com muitos devedores, a concentração em um setor, emissor ou região eleva a probabilidade de perdas simultâneas. Para uma carteira de 20 emissores, cada um com PD de 2% e independentes, a probabilidade de três ou mais defaults é 0,7%; com correlação positiva, ela é maior. Limites por emissor, setor e garantidor, e testes de estresse com defaults simultâneos, são ferramentas essenciais.
@@ -476,7 +476,7 @@ Esta é a base do requisito de capital do #emph[Internal Ratings-Based] de Basil
 
 #strong[O modelo de Merton.] O capital próprio é uma call sobre os ativos da firma (Capítulo 14). A #strong[distância ao default] é
 $ "DD" = (ln(V / D) + (mu - sigma_V^2 / 2) T) / (sigma_V sqrt(T)), $
-e a PD no mundo real é $N(-"DD")$. Com $V = 100$, $D = 80$, $sigma_V = "25%"$, $mu = "10%"$ e $T = 1$: $"DD" = "1,17"$ e a $"PD" = N(-"1,17") = "12,1%"$. Sob a medida neutra ao risco, a probabilidade é $N(-d_2) = "16,7%"$ (Capítulo 14), maior que a real: ela embute o prêmio de risco.
+e a PD no mundo real é $N(-"DD")$. Com $V = 100$, $D = 80$, $sigma_V = "25%"$, $mu = "10%"$ e $T = 1$: $"DD" = "1,17"$ e a $"PD" = N(-"1,17") = "12,1%"$. Sob a medida neutra ao risco, com taxa livre de risco de 5% no lugar de $mu$, a probabilidade é $N(-d_2) = "16,7%"$ (Capítulo 14), maior que a real: ela embute o prêmio de risco.
 
 === 7.4 Precificação de dívida arriscada e spreads
 
@@ -511,7 +511,7 @@ Um spread de 300 pontos-base com recuperação de 40% implica $lambda = "3%" / "
 
 #strong[Garantias e cláusulas.] #emph[Garantias reais] (alienação fiduciária de imóveis e de ações, cessão fiduciária de recebíveis) e #emph[fidejussórias] (aval, fiança) aumentam a recuperação. #emph[Covenants] são obrigações contratuais, financeiras (por exemplo, dívida líquida sobre EBITDA abaixo de um limite, ou índice de cobertura do serviço da dívida acima de um mínimo) ou de conduta (restrições a dividendos, à venda de ativos ou a novo endividamento). Seu descumprimento pode causar #emph[vencimento antecipado]. O #emph[agente fiduciário] representa os debenturistas, e a #emph[assembleia de debenturistas] delibera sobre waivers e reestruturações.
 
-#strong[Recuperação em caso de inadimplência.] A recuperação judicial (Lei 11.101/2005, com alterações da Lei 14.112/2020) é o processo pelo qual uma empresa em crise negocia um plano com seus credores sob supervisão judicial, com suspensão das execuções por prazo limitado. Na falência, a ordem de pagamento prioriza, nessa sequência, créditos trabalhistas (limitados a 150 salários mínimos por credor) e de acidentes de trabalho, créditos com garantia real (até o valor do bem), créditos tributários e, por fim, os quirografários (sem garantia), conforme o art. 83 da Lei 11.101/2005, na redação da Lei 14.112/2020. A posição do credor, portanto, depende #emph[da garantia e da classe] em que se enquadra, e a recuperação de credores sem garantia é historicamente baixa e lenta.
+#strong[Recuperação em caso de inadimplência.] A recuperação judicial (Lei 11.101/2005, com alterações da Lei 14.112/2020) é o processo pelo qual uma empresa em crise negocia um plano com seus credores sob supervisão judicial, com suspensão das execuções por prazo limitado. Na falência, a ordem de pagamento prioriza, nessa sequência, créditos trabalhistas (limitados a 150 salários mínimos por credor) e de acidentes de trabalho, créditos com garantia real (até o valor do bem), créditos tributários, créditos com privilégio especial e geral e, só então, os quirografários (sem garantia; seguidos por multas e créditos subordinados), conforme o art. 83 da Lei 11.101/2005, na redação da Lei 14.112/2020. A posição do credor, portanto, depende #emph[da garantia e da classe] em que se enquadra, e a recuperação de credores sem garantia é historicamente baixa e lenta.
 
 #strong[Fundo Garantidor de Créditos.] O FGC cobre, até R\$ 250 mil por CPF ou CNPJ e por instituição, com limite global de R\$ 1 milhão a cada quatro anos (limites vigentes na data de redação), depósitos e alguns títulos bancários (como CDB, LC, LCI, LCA e poupança). #strong[Não] cobre debêntures, CRI, CRA, ações, cotas de fundos nem títulos públicos. Em 2026, o CMN endureceu as regras de captação de bancos com a garantia do FGC, segundo as fontes consultadas. O FGC reduz a necessidade de o depositante avaliar o risco do banco até o limite, e, por isso, pode gerar #emph[risco moral]: o banco paga a taxa e capta recursos, e o investidor busca a taxa maior sem avaliar a solidez, razão pela qual a regra de captação é objeto de supervisão.
 
