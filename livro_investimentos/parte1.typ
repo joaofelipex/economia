@@ -140,7 +140,7 @@ O Sistema Financeiro Nacional (SFN) é o conjunto de instituições, normas e in
   [Infraestrutura], [B3; câmaras de compensação; depositária central; sistema de pagamentos], [Negociação, registro, depósito central, compensação e liquidação (Capítulo 18).],
 )
 
-#strong[A autonomia do Banco Central.] A Lei Complementar 179/2021 estabelece a autonomia do Banco Central: o presidente e os diretores têm mandatos fixos, o do presidente de quatro anos, que começa no terceiro ano do mandato do Presidente da República, e os dos diretores escalonados, com dois diretores iniciando mandato a cada ano (a diretoria tem nove membros, e é admitida uma recondução); a exoneração só ocorre nas hipóteses previstas em lei. O objetivo fundamental é assegurar a estabilidade de preços, e, sem prejuízo dele, zelar pela estabilidade e a eficiência do sistema financeiro, suavizar as flutuações do nível de atividade e fomentar o pleno emprego. A razão econômica é a #emph[inconsistência temporal]: governos têm incentivo a inflar a economia no curto prazo, e uma autoridade monetária com horizonte e mandato independentes ancora as expectativas de inflação (Kydland e Prescott, 1977; Rogoff, 1985). A lei foi questionada no Supremo Tribunal Federal (ADI 6.696); confira o estado da ação.
+#strong[A autonomia do Banco Central.] A Lei Complementar 179/2021 estabelece a autonomia do Banco Central: o presidente e os diretores têm mandatos fixos, o do presidente de quatro anos, que começa em 1º de janeiro do terceiro ano do mandato do Presidente da República, e os dos diretores escalonados, com dois diretores iniciando mandato a cada ano (a diretoria tem nove membros, e é admitida uma recondução); a exoneração só ocorre nas hipóteses previstas em lei. O objetivo fundamental é assegurar a estabilidade de preços, e, sem prejuízo dele, zelar pela estabilidade e a eficiência do sistema financeiro, suavizar as flutuações do nível de atividade e fomentar o pleno emprego. A razão econômica é a #emph[inconsistência temporal]: governos têm incentivo a inflar a economia no curto prazo, e uma autoridade monetária com horizonte e mandato independentes ancora as expectativas de inflação (Kydland e Prescott, 1977; Rogoff, 1985). A lei foi questionada no Supremo Tribunal Federal (ADI 6.696); confira o estado da ação.
 
 #fig("fig02_sfn", [Estrutura do Sistema Financeiro Nacional: órgãos normativos, entidades supervisoras, operadores e infraestrutura de mercado.])
 
@@ -208,7 +208,7 @@ A integração financeira exige coordenação. O Comitê de Basileia estabelece 
   + Por que é desejável que o gestor, o custodiante e o administrador de um fundo sejam funções separadas?
   + Um banco tem RWA de R\$ 5.000. Qual o capital mínimo total (8%) e com colchão de conservação (10,5%)? Qual a alavancagem implícita sobre o RWA para o capital com colchão?
   + Qual a razão econômica para a autonomia do Banco Central e a inconsistência temporal que ela mitiga?
-  + Um fundo gira sua carteira em 150% ao ano e o custo por operação é de 0,25%. Estime o custo anual de negociação (usando a mesma lógica do exemplo do texto).
+  + Um fundo gira sua carteira em 150% ao ano (giro como no exemplo: 100% equivale a uma compra e uma venda integrais da carteira) e o custo por operação é de 0,25%. Estime o custo anual de negociação (usando a mesma lógica do exemplo do texto).
   + Descreva a diferença entre mercado primário e secundário e dê dois exemplos de instrumento em cada um no mercado brasileiro.
   + Por que a integração vertical da infraestrutura de mercado traz eficiência e risco, ao mesmo tempo?
   + Quais ativos o FGC cobre e quais não cobre? Por que a cobertura por limite é um instrumento contra o risco moral?
@@ -277,7 +277,7 @@ Aqui $y_t$ é o hiato do produto, $pi^*$ a meta, $sigma$ a sensibilidade da dema
   Para que a regra de política produza um equilíbrio determinado e estável da inflação, a reação à inflação deve ser maior que um: $phi_pi > 1$. Com $phi_pi < 1$, um aumento da inflação eleva o juro nominal menos que um para um, o juro #emph[real] cai, a demanda sobe e a inflação sobe ainda mais.
 ]
 
-A regra de Taylor (1993), na forma $i_t = r^* + pi_t + alpha (pi_t - pi^*) + beta y_t$ (com $phi_pi = 1 + alpha$), com $alpha = beta = "0,5"$, resume bem a conduta de vários bancos centrais.
+A regra de Taylor (1993), na forma $i_t = r^* + pi_t + alpha (pi_t - pi^*) + gamma y_t$ (com $phi_pi = 1 + alpha$ e $phi_y = gamma$), com $alpha = gamma = "0,5"$, resume bem a conduta de vários bancos centrais.
 
 #exemplo("regra de Taylor com valores hipotéticos")[
   $r^* = "5%"$, $pi^* = "3%"$, inflação de 4,5%, hiato do produto nulo, $alpha = "0,5"$: $i = 5 + "4,5" + "0,5" times ("4,5" - 3) = "10,25%"$. Se a Selic efetiva fosse 13,75%, o desvio seria de 3,5 pontos acima da prescrição da regra, sinal de política mais restritiva do que a regra simples sugere, ou de $r^*$ mais alto que o suposto. A regra é uma referência de calibragem: o Copom também considera expectativas, hiato, cenário externo e o balanço de riscos, e $r^*$ é incerto (o resultado é sensível a ele).

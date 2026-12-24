@@ -176,3 +176,5 @@ ilustrações, e não dados de mercado. Não devem ser usados como parâmetros.
 - **Apêndice G, problemas avançados (dezembro de 2026):** 8 problemas com solução completa (carteira com três ativos, imunização com três zeros, bootstrapping, gregas, APT com dois fatores, futuros, decomposição de risco e alocação CRRA), todos recalculados por script independente; sem revisão por terceiros. Um erro de convexidade dos zeros cupom foi corrigido durante a conferência.
 
 - **Quadros "Erros comuns" (dezembro de 2026):** cada capítulo conceitual (Investimentos 1 a 20; Finanças Corporativas 1 a 14) ganhou, antes dos exercícios, um quadro com três erros típicos de interpretação. Conteúdo conceitual, sem números novos; redigido pelo autor, sem revisão por terceiros.
+
+- **Segunda leitura, Parte I (Capítulos 1 a 3):** cálculos refeitos (limiar da corrida, Fisher, CIP, Taylor, Gordon, superávit primário) sem divergência; CMN e mandatos do BCB conferidos. Ajustes: símbolo γ na regra de Taylor (evitava conflito com β da curva de Phillips), data de início do mandato do presidente do BCB, definição de giro no exercício 2.
