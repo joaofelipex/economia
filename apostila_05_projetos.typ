@@ -1132,10 +1132,26 @@ O primeiro termo penaliza o ciclo; o segundo penaliza mudanças na
 inclinação da tendência. O parâmetro $lambda$ controla o trade-off:
 $lambda arrow.r 0$ faz a tendência seguir os dados perfeitamente;
 $lambda arrow.r oo$ força uma tendência linear. O valor $lambda = 14400$
-do script é a convenção de Hodrick e Prescott (1997) para dados
-#strong[mensais] (para trimestrais, a convenção é $lambda = 1600$\; para
-anuais, $lambda = 100$) --- um detalhe frequentemente esquecido que muda
+do script é uma convenção comum para dados #strong[mensais] (Hodrick e
+Prescott, 1997, propuseram $lambda = 1600$ para trimestrais, e
+$lambda = 100$ é comum para anuais; Ravn e Uhlig, 2002, sugerem 129.600
+para mensais e 6,25 para anuais) --- um detalhe frequentemente esquecido que muda
 substancialmente o resultado se aplicado com o $lambda$ errado.
+
+#strong[PIB real ou nominal?] O hiato pode ser calculado com os dois. Se
+o PIB efetivo e o potencial usam o mesmo nível de preços $P_t$, o preço
+se cancela e o percentual é idêntico:
+
+$ frac(P_t Y_t - P_t Y_t^(*), P_t Y_t^(*)) = frac(Y_t - Y_t^(*), Y_t^(*)) $
+
+Na prática o potencial é estimado, e os dois números se separam. Aplicado
+ao PIB nominal, o filtro extrai a tendência de $P_t Y_t$, e o hiato
+nominal passa a incluir também o desvio dos #emph[preços] em relação à
+sua própria tendência. O hiato real mede só a quantidade produzida. A
+regra de Taylor usa o real, porque a inflação já entra na equação como
+variável separada. O script calcula os dois e estima a regra com cada um.
+O PIB real é representado pelo IBC-Br, uma aproximação mensal do PIB
+feita pelo Banco Central.
 
 #strong[Uma ressalva conhecida.] O filtro HP sofre de viés de borda
 (#emph[end-point bias]): a tendência estimada nos últimos períodos da
@@ -1168,25 +1184,34 @@ Copom realmente tinha em mãos.
 
 ```python
 from bcb import sgs
+import numpy as np
 import pandas as pd
 import statsmodels.api as sm
 import matplotlib.pyplot as plt
+from statsmodels.tsa.filters.hp_filter import hpfilter
+from statsmodels.tsa.seasonal import STL
 
-# SELIC % a.a., média mensal (4189), IPCA acum 12m (13522), PIB (4380)
+# SELIC % a.a., média mensal (4189), IPCA acumulado em 12 meses (13522)
+# PIB real: IBC-Br com ajuste sazonal (24364) | PIB nominal: R$ milhões (4380)
 # Não use a 11: ela é a Selic diária, em % ao dia
 selic = sgs.get({"SELIC": 4189}, start="2005-01-01")
 ipca_acum = sgs.get({"IPCA_ACUM": 13522}, start="2005-01-01")
-pib = sgs.get({"PIB": 4380}, start="2005-01-01")
+pib_real = sgs.get({"PIB_REAL": 24364}, start="2005-01-01")
+pib_nom = sgs.get({"PIB_NOM": 4380}, start="2005-01-01")
 
-df = pd.merge(selic, ipca_acum, on="Date")
-df = pd.merge(df, pib, on="Date").dropna()
-df.columns = ["selic", "ipca_acum", "pib"]
+df = pd.concat([selic, ipca_acum, pib_real, pib_nom], axis=1).dropna()
+df.columns = ["selic", "ipca_acum", "pib_real", "pib_nom"]
 
-# Hiato do produto (desvio da tendência)
-# Usando filtro HP
-from statsmodels.tsa.filters.hp_filter import hpfilter
-cycle, trend = hpfilter(df["pib"], lamb=14400)
-df["hiato"] = cycle
+# O PIB nominal vem sem ajuste sazonal: tire a sazonalidade antes do filtro
+log_real = np.log(df["pib_real"])
+log_nom = np.log(df["pib_nom"])
+log_nom = log_nom - STL(log_nom, period=12, robust=True).fit().seasonal
+
+# Hiato em % = 100 x (log do PIB - tendência HP do log)
+df["hiato_real"] = 100 * hpfilter(log_real, lamb=14400)[0]
+df["hiato_nom"] = 100 * hpfilter(log_nom, lamb=14400)[0]
+print(df[["hiato_real", "hiato_nom"]].describe().round(2))
+print("Correlação:", round(df["hiato_real"].corr(df["hiato_nom"]), 2))
 
 # SELIC defasada (suavização)
 df["selic_lag1"] = df["selic"].shift(1)
@@ -1194,13 +1219,16 @@ df["selic_lag1"] = df["selic"].shift(1)
 df = df.dropna()
 
 # Regra de Taylor: SELIC = β₀ + β₁*inflação + β₂*hiato
-X = sm.add_constant(df[["ipca_acum", "hiato"]])
 y = df["selic"]
+modelos = {}
+for hiato in ["hiato_real", "hiato_nom"]:
+    X = sm.add_constant(df[["ipca_acum", hiato]])
+    modelos[hiato] = sm.OLS(y, X).fit()
+    print(f"\nREGRA DE TAYLOR - BRASIL ({hiato})")
+    print("=" * 40)
+    print(modelos[hiato].summary())
 
-modelo = sm.OLS(y, X).fit()
-print("REGRAS DE TAYLOR - BRASIL")
-print("=" * 40)
-print(modelo.summary())
+modelo = modelos["hiato_real"]   # a regra de Taylor usa o hiato real
 
 # SELIC prevista vs real
 df["selic_prevista"] = modelo.fittedvalues
@@ -1217,8 +1245,51 @@ fig.tight_layout()
 fig.savefig("regra_taylor.png", dpi=150)
 plt.close()
 
-print("\n📈 Gráfico salvo: regra_taylor.png")
+# Os dois hiatos lado a lado
+fig, ax = plt.subplots(figsize=(12, 5))
+ax.plot(df.index, df["hiato_real"], label="Hiato real (IBC-Br)", color="navy")
+ax.plot(df.index, df["hiato_nom"], label="Hiato nominal", color="darkorange")
+ax.axhline(0, color="gray", linewidth=0.8)
+ax.legend()
+ax.set_title("Hiato do produto: PIB real e PIB nominal")
+ax.set_ylabel("% da tendência")
+ax.grid(True, alpha=0.3)
+fig.tight_layout()
+fig.savefig("hiatos.png", dpi=150)
+plt.close()
+
+print("\n📈 Gráficos salvos: regra_taylor.png e hiatos.png")
 ```
+
+=== Como ler o resultado
+<como-ler-o-resultado-4>
+Com dados de janeiro de 2005 a outubro de 2026, baixados em dezembro de
+2026:
+
+#figure(
+  align(center)[#table(
+    columns: 4,
+    align: (left, center, center, center),
+    table.header([Hiato usado], [Coeficiente da inflação], [Coeficiente do hiato (p-valor)], [R²]),
+    table.hline(),
+    [Real (IBC-Br)], [0,51], [−0,08 (0,49)], [0,08],
+    [Nominal], [0,48], [0,12 (0,30)], [0,08],
+  )]
+  , kind: table
+  )
+
+Os dois hiatos andam juntos (correlação de 0,76), mas não são iguais: as
+diferenças refletem os preços e o fato de o IBC-Br ser só uma aproximação
+do PIB. Nos dois casos, o coeficiente do hiato não se distingue de zero e
+a conclusão sobre a inflação é a mesma.
+
+O coeficiente da inflação ficou #strong[abaixo de 1]. Isso não prova que
+o Copom viola o Princípio de Taylor. A regressão explica só 8% da
+variação da SELIC, supõe juro neutro e meta constantes por duas décadas e
+ignora a suavização. O Durbin-Watson próximo de zero (0,01) mostra
+resíduos muito autocorrelacionados, e por isso os erros-padrão e os
+p-valores acima não são confiáveis. O desafio a seguir trata da
+suavização.
 
 === Desafio
 <desafio-4>
@@ -1887,7 +1958,9 @@ sete projetos, os textos originais (ou os manuais que os resumem) são:
 - #strong[Projeto 5 (Regra de Taylor, filtro HP):] Taylor, J. (1993).
   "Discretion versus Policy Rules in Practice". #emph[Carnegie-Rochester
   Conference Series]. Hodrick, R. & Prescott, E. (1997). "Postwar U.S.
-  Business Cycles: An Empirical Investigation". Orphanides, A. (2001).
+  Business Cycles: An Empirical Investigation". Ravn, M. & Uhlig, H.
+  (2002). "On Adjusting the Hodrick-Prescott Filter for the Frequency of
+  Observations". Orphanides, A. (2001).
   "Monetary Policy Rules Based on Real-Time Data".
 - #strong[Projeto 6 (Crise cambial, EMP):] Girton, L. & Roper, D.
   (1977). "A Monetary Model of Exchange Market Pressure". Eichengreen,

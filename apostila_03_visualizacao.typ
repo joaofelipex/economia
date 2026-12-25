@@ -541,13 +541,20 @@ from bcb import sgs
 import matplotlib.pyplot as plt
 
 ipca = sgs.get({"IPCA": 433}, start="2015-01-01")
+meta = sgs.get({"META": 13521}, start="2015-01-01")   # meta de cada ano, % a.a.
+
+# A meta mudou no período (4,5% até 2018; 3,0% desde 2024).
+# Repetimos a meta do ano em cada mês e a convertemos em taxa mensal equivalente.
+meta_mensal = meta["META"].reindex(ipca.index, method="ffill")
+meta_mensal = ((1 + meta_mensal / 100) ** (1 / 12) - 1) * 100
 
 fig, ax = plt.subplots(figsize=(13, 5))
 
-ax.plot(ipca.index, ipca["IPCA"], color="crimson", linewidth=1.3)
+ax.plot(ipca.index, ipca["IPCA"], color="crimson", linewidth=1.3, label="IPCA no mês")
 
-# Linha de referência: a meta de inflação mensal implícita (~0.29% a.m. equivale a 3.5% a.a.)
-ax.axhline(0.29, color="gray", linestyle="--", linewidth=1, label="Meta implícita (~3,5% a.a.)")
+# Linha de referência em degraus: o ritmo mensal compatível com a meta de cada ano
+ax.step(meta_mensal.index, meta_mensal, where="post", color="gray", linestyle="--",
+        linewidth=1, label="Ritmo mensal da meta de cada ano")
 
 ax.set_title("IPCA Mensal — Da Crise de 2015-16 à Retomada de 2021", fontsize=13, fontweight="bold")
 ax.set_ylabel("Variação mensal (%)")
@@ -560,9 +567,10 @@ O raciocínio de design: o título #strong[não é genérico] ("IPCA
 2015-2026") --- ele já entrega a interpretação que o gráfico deve
 confirmar visualmente, funcionando como uma "legenda de jornal" que
 orienta a leitura (voltaremos a esse ponto no Capítulo 11, sobre
-storytelling). A linha de referência horizontal (`axhline`) dá ao leitor
+storytelling). A linha de referência em degraus (`step`) dá ao leitor
 uma régua contra a qual comparar cada mês, sem precisar decorar o valor
-da meta. A cor vermelha reforça a leitura de "tema de alerta"
+da meta. Uma linha reta esconderia que a meta caiu de 4,5% para 3,0% ao
+ano no período. A cor vermelha reforça a leitura de "tema de alerta"
 (inflação), consistente com a Seção 2.4. Nenhuma dessas escolhas altera
 os dados --- mas todas alteram a velocidade e a direção com que o leitor
 os interpreta, o que é exatamente o papel de um gráfico bem desenhado.
