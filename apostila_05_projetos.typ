@@ -176,13 +176,18 @@ principais indicadores.
     table.header([Variável], [Código BCB],),
     table.hline(),
     [IPCA (mensal)], [433],
-    [SELIC (meta)], [11],
+    [SELIC (% a.a., média mensal)], [4189],
     [Desemprego], [24369],
-    [Câmbio (USD)], [1],
+    [Câmbio (USD, média mensal)], [3698],
     [PIB mensal], [4380],
   )]
   , kind: table
   )
+
+Todas as séries da tabela são mensais, para que cada linha do painel
+compare o mesmo período. Cuidado com os códigos: a série 11, que também
+aparece como "Selic", é a taxa #strong[diária], em % #strong[ao dia], e
+não pode ser comparada com a inflação de 12 meses.
 
 === Fundamentação teórica
 <fundamentação-teórica>
@@ -298,9 +303,9 @@ import matplotlib.ticker as ticker
 # 1. BAIXAR DADOS
 codigos = {
     "IPCA": 433,
-    "SELIC": 11,
+    "SELIC": 4189,       # % ao ano, média mensal
     "DESEMPREGO": 24369,
-    "CAMBIO": 1,
+    "CAMBIO": 3698,      # média mensal
     "PIB": 4380
 }
 
@@ -321,14 +326,15 @@ print("=" * 60)
 print("RELATÓRIO MACROECONÔMICO - BRASIL")
 print("=" * 60)
 
-ultimos = dados.tail(1)
+# Último mês em que todos os indicadores já foram divulgados
+ultimos = dados.dropna().tail(1)
 print(f"\n📅 Referência: {ultimos.index[0].date()}")
 print(f"\n📍 INFLAÇÃO")
 print(f"   IPCA mensal: {ultimos['IPCA'].values[0]:.2f}%")
 print(f"   IPCA acum. 12m: {ultimos['IPCA_ACUM'].values[0]:.2f}%")
 
 print(f"\n📍 JUROS")
-print(f"   SELIC: {ultimos['SELIC'].values[0]:.2f}%")
+print(f"   SELIC: {ultimos['SELIC'].values[0]:.2f}% a.a.")
 print(f"   Juro real: {ultimos['JURO_REAL'].values[0]:.2f}%")
 
 print(f"\n📍 MERCADO DE TRABALHO")
@@ -341,21 +347,20 @@ print(f"   USD/BRL: {ultimos['CAMBIO'].values[0]:.2f}")
 fig, axes = plt.subplots(3, 2, figsize=(14, 10))
 axes = axes.flatten()
 
-titulos = [
-    ("IPCA (mensal)", "crimson"),
-    ("SELIC", "navy"),
-    ("IPCA Acum. 12m", "darkred"),
-    ("Desemprego", "darkgreen"),
-    ("Câmbio (USD/BRL)", "purple"),
-    ("Juro Real", "orange")
+paineis = [
+    ("IPCA", "IPCA (mensal, %)", "crimson"),
+    ("SELIC", "SELIC (% a.a.)", "navy"),
+    ("IPCA_ACUM", "IPCA Acum. 12m (%)", "darkred"),
+    ("DESEMPREGO", "Desemprego (%)", "darkgreen"),
+    ("CAMBIO", "Câmbio (USD/BRL)", "purple"),
+    ("JURO_REAL", "Juro Real (p.p.)", "orange")
 ]
 
-for ax, (titulo, cor), (_, serie) in zip(axes, titulos, dados[titulos]):
-    ax.plot(dados.index, serie, color=cor, linewidth=1.2)
+for ax, (coluna, titulo, cor) in zip(axes, paineis):
+    ax.plot(dados.index, dados[coluna], color=cor, linewidth=1.2)
     ax.set_title(titulo, fontsize=12, fontweight="bold")
     ax.grid(True, alpha=0.3)
 
-fig.delaxes(axes[5])  # remove último (vazio)
 fig.tight_layout()
 fig.savefig("dashboard_macro.png", dpi=200, bbox_inches="tight")
 plt.close()
@@ -1083,7 +1088,7 @@ e do produto em relação ao seu potencial:
 
 $ i_t = r^(*) + pi_t + phi.alt_pi\(pi_t - pi^(*)\)+ phi.alt_y thin\(y_t - y_t^(*)\) $
 
-onde $i_t$ é a taxa de juros nominal de curto prazo (a SELIC), $r^(*)$ é
+onde $i_t$ é a taxa de juros nominal de curto prazo (a SELIC, em % ao ano), $r^(*)$ é
 a taxa de juros real de equilíbrio ("neutra"), $pi_t$ é a inflação
 corrente (ou esperada) e $pi^(*)$ a meta, $y_t - y_t^(*)$ é o hiato do
 produto (PIB efetivo menos potencial, em %), e $phi.alt_pi$, $phi.alt_y$
@@ -1093,14 +1098,16 @@ não derivados de otimização formal, mas como regra simples que descrevia
 bem o Fed da época.
 
 #strong[O Princípio de Taylor.] Para a regra estabilizar a inflação
-(evitar espirais auto-realizáveis), o banco central precisa reagir
-#emph[mais que proporcionalmente] a desvios da inflação:
-$phi.alt_pi > 1$. A intuição: se $phi.alt_pi < 1$, a SELIC nominal sobe
-menos que a própria inflação quando esta se acelera --- o juro
-#strong[real] cai, estimulando ainda mais demanda e realimentando a
-inflação (instabilidade). Com $phi.alt_pi > 1$, o juro real sobe quando
-a inflação sobe, contendo a demanda. Esse resultado é conhecido como
-#strong[Princípio de Taylor].
+(evitar espirais auto-realizáveis), o banco central precisa mover o juro
+nominal #emph[mais que um para um] com a inflação. Na notação acima, o
+coeficiente total sobre $pi_t$ é $1 + phi.alt_pi$, de modo que a
+condição é $1 + phi.alt_pi > 1$, isto é, $phi.alt_pi > 0$. A intuição:
+se o coeficiente total for menor que 1, a SELIC nominal sobe menos que a
+própria inflação quando esta se acelera --- o juro #strong[real] cai,
+estimulando ainda mais demanda e realimentando a inflação
+(instabilidade). Com o coeficiente total maior que 1, o juro real sobe
+quando a inflação sobe, contendo a demanda. Esse resultado é conhecido
+como #strong[Princípio de Taylor].
 
 #strong[Suavização da taxa de juros.] Bancos centrais raramente saltam
 para o nível "ótimo" segundo a regra --- movem-se gradualmente, em
@@ -1165,8 +1172,9 @@ import pandas as pd
 import statsmodels.api as sm
 import matplotlib.pyplot as plt
 
-# SELIC (11), IPCA acum 12m (13522), PIB (4380)
-selic = sgs.get({"SELIC": 11}, start="2005-01-01")
+# SELIC % a.a., média mensal (4189), IPCA acum 12m (13522), PIB (4380)
+# Não use a 11: ela é a Selic diária, em % ao dia
+selic = sgs.get({"SELIC": 4189}, start="2005-01-01")
 ipca_acum = sgs.get({"IPCA_ACUM": 13522}, start="2005-01-01")
 pib = sgs.get({"PIB": 4380}, start="2005-01-01")
 
@@ -1203,7 +1211,7 @@ ax.plot(df.index, df["selic_prevista"], label="SELIC prevista (Taylor)",
         color="crimson", linestyle="--", linewidth=1.5)
 ax.legend()
 ax.set_title("Regra de Taylor - Brasil")
-ax.set_ylabel("SELIC (%)")
+ax.set_ylabel("SELIC (% a.a.)")
 ax.grid(True, alpha=0.3)
 fig.tight_layout()
 fig.savefig("regra_taylor.png", dpi=150)
@@ -1364,8 +1372,8 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 
-# Câmbio (1) e Reservas (3546)
-cambio = sgs.get({"CAMBIO": 1}, start="2000-01-01")
+# Câmbio médio mensal (3698) e Reservas (3546), ambos mensais
+cambio = sgs.get({"CAMBIO": 3698}, start="2000-01-01")
 reservas = sgs.get({"RESERVAS": 3546}, start="2000-01-01")
 
 df = pd.merge(cambio, reservas, on="Date").dropna()
@@ -1377,7 +1385,7 @@ df["cambio_var"] = df["cambio"].pct_change() * 100
 # Índice de Pressão Cambial (EMP)
 # Combina desvalorização cambial + perda de reservas
 df["reservas_var"] = df["reservas"].pct_change() * 100
-df["emp"] = df["cambio_var"] - df["reservas_var"] / df["reservas"].std()
+df["emp"] = df["cambio_var"] - df["reservas_var"] / df["reservas_var"].std()
 
 # Identificar crises: EMP > 2 desvios padrão
 threshold = df["emp"].mean() + 2 * df["emp"].std()
@@ -1734,8 +1742,9 @@ anterior) e só então avance para o próximo. Se travar, revisite o
 capítulo indicado entre parênteses antes de espiar qualquer solução de
 terceiros.
 
-+ #strong[Fisher exato vs.~aproximado em série longa.] Baixe a SELIC e o
-  IPCA acumulado em 12 meses via `bcb.sgs` desde 2000. Calcule o juro
++ #strong[Fisher exato vs.~aproximado em série longa.] Baixe a SELIC em %
+  ao ano (série 4189) e o IPCA acumulado em 12 meses (série 13522) via
+  `bcb.sgs` desde 2000. Calcule o juro
   real pela aproximação simples (`selic - ipca`) e pela fórmula exata de
   Fisher (Apostila 1, Capítulo 5) para toda a série. Plote a diferença
   entre as duas ao longo do tempo --- em quais períodos (alta ou baixa

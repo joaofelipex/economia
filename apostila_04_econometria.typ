@@ -2474,10 +2474,14 @@ print(f"ADF (série diferenciada) p-valor: {result_diff[1]:.4f}")
 estacionária. Se não for, diferencie e teste novamente. Interprete o
 resultado economicamente.
 
-#strong[Solução comentada:]
+#strong[Solução comentada:] usamos a série 4189 do SGS (Selic em % ao ano,
+média mensal). Atenção ao código: a série 11, que também aparece como
+"Selic", é a taxa #strong[diária], em % #strong[ao dia] (um número da
+ordem de 0,05), e não serve como taxa anual.
 
 ```python
-selic = sgs.get({"selic": 11}, start="2000-01-01").dropna()
+# 4189 = Selic em % ao ano (média mensal); a 11 é a Selic diária, em % ao dia
+selic = sgs.get({"selic": 4189}, start="2000-01-01").dropna()
 
 result_nivel = adfuller(selic["selic"])
 print(f"Selic (nível) — p-valor ADF: {result_nivel[1]:.4f}")
@@ -2495,8 +2499,8 @@ períodos em patamares específicos definidos pela política monetária, sem
 reverter rapidamente a uma média fixa de longo prazo (o Banco Central
 muda a meta e a série "persiste" no novo patamar por vários meses ou
 anos, um comportamento consistente com não estacionariedade em amostras
-finitas). Já a série #strong[diferenciada] (a variação da Selic reunião
-a reunião) tende a ser estacionária, porque reflete decisões de ajuste
+finitas). Já a série #strong[diferenciada] (a variação da Selic de um mês
+para o outro) tende a ser estacionária, porque reflete decisões de ajuste
 que não se acumulam indefinidamente na mesma direção --- o Copom sobe e
 desce a taxa ao longo dos ciclos, então $Delta upright("Selic")$ oscila
 em torno de zero, sem tendência de longo prazo.
@@ -2620,8 +2624,10 @@ ambas as séries serem $I\(1\)$.
 ```python
 from statsmodels.tsa.stattools import coint
 
-cambio = sgs.get({"cambio": 1}, start="2000-01-01")
-selic = sgs.get({"selic": 11}, start="2000-01-01")
+# As duas séries na mesma frequência (mensal): 3698 = câmbio médio do mês,
+# 4189 = Selic em % ao ano
+cambio = sgs.get({"cambio": 3698}, start="2000-01-01")
+selic = sgs.get({"selic": 4189}, start="2000-01-01")
 df_ci = pd.merge(cambio, selic, on="Date").dropna()
 
 score, pvalue, _ = coint(df_ci.iloc[:, 0], df_ci.iloc[:, 1])
@@ -2645,7 +2651,7 @@ from statsmodels.tsa.api import VAR
 
 pib = sgs.get({"pib": 4380}, start="2005-01-01")
 ipca = sgs.get({"ipca": 433}, start="2005-01-01")
-selic = sgs.get({"selic": 11}, start="2005-01-01")
+selic = sgs.get({"selic": 4189}, start="2005-01-01")  # % ao ano, mensal
 
 df_var = pd.merge(pib, ipca, on="Date")
 df_var = pd.merge(df_var, selic, on="Date").dropna()
@@ -2685,7 +2691,7 @@ Se sim, diz-se que "$x$ Granger-causa $y$".
 ```python
 from statsmodels.tsa.stattools import grangercausalitytests
 
-gc = grangercausalitytests(df_var[["ipca", "selic"]], maxlag=6, verbose=False)
+gc = grangercausalitytests(df_var[["ipca", "selic"]], maxlag=6)
 
 for lag in range(1, 7):
     p = gc[lag][0]["ssr_ftest"][1]
@@ -2714,13 +2720,13 @@ mecanismo de transmissão da política monetária).
 
 ```python
 print("SELIC -> IPCA")
-gc_selic_ipca = grangercausalitytests(df_var[["ipca", "selic"]], maxlag=6, verbose=False)
+gc_selic_ipca = grangercausalitytests(df_var[["ipca", "selic"]], maxlag=6)
 for lag in range(1, 7):
     p = gc_selic_ipca[lag][0]["ssr_ftest"][1]
     print(f"  Lag {lag}: p = {p:.4f}")
 
 print("\nIPCA -> SELIC")
-gc_ipca_selic = grangercausalitytests(df_var[["selic", "ipca"]], maxlag=6, verbose=False)
+gc_ipca_selic = grangercausalitytests(df_var[["selic", "ipca"]], maxlag=6)
 for lag in range(1, 7):
     p = gc_ipca_selic[lag][0]["ssr_ftest"][1]
     print(f"  Lag {lag}: p = {p:.4f}")
@@ -2934,7 +2940,8 @@ inelástica.
 
 === Exercício 15 --- Teste ADF em duas séries diferentes
 <exercício-15-teste-adf-em-duas-séries-diferentes>
-Baixe a série da Selic e a série do câmbio (BCB). Rode o teste ADF em
+Baixe a série da Selic (SGS 4189, % ao ano) e a série do câmbio (SGS
+3698, média mensal). Rode o teste ADF em
 nível para as duas. Diferencie cada uma e rode o ADF novamente. Reporte
 qual(is) série(s) precisou(aram) de diferenciação para ficar
 estacionária.
@@ -2960,7 +2967,8 @@ escolhendo a combinação de menor AIC.
 
 === Exercício 19 --- Modelo VAR e Função Impulso-Resposta
 <exercício-19-modelo-var-e-função-impulso-resposta>
-Monte um DataFrame com PIB, IPCA e Selic mensais (BCB). Estime um `VAR`
+Monte um DataFrame com PIB, IPCA e Selic mensais (SGS 4380, 433 e 4189).
+Estime um `VAR`
 com `maxlags=6` e `ic="aic"`. Plote a função impulso-resposta
 (`resultado.irf(12).plot()`) e descreva, em texto, o que acontece com o
 PIB após um choque na Selic.

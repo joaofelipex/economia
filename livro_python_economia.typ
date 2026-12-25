@@ -2497,7 +2497,7 @@ forecast = resultado.forecast(df.values[-resultado.k_ar:], steps=6)
 ```python
 from statsmodels.tsa.stattools import grangercausalitytests
 
-gc = grangercausalitytests(df[["y", "x"]], maxlag=6, verbose=False)
+gc = grangercausalitytests(df[["y", "x"]], maxlag=6)
 for lag in range(1, 7):
     p = gc[lag][0]["ssr_ftest"][1]
     print(f"Lag {lag}: p={p:.4f} {'Causa' if p < 0.05 else 'Não causa'}")
