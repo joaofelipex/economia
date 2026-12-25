@@ -1731,7 +1731,7 @@ Se o banco mantém uma fração $r$ de reservas (voluntárias e compulsórias), 
 
 === Concentração bancária (HHI)
 
-O *índice de Herfindahl-Hirschman* mede a concentração de mercado: $"HHI" = sum s_i^2$, com $s_i$ as participações em pontos percentuais. Com cinco bancos de participações 30%, 25%, 20%, 15% e 10%: $"HHI" = 900 + 625 + 400 + 225 + 100 = 2.250$. Valores acima de aproximadamente 1.800 indicam mercado concentrado em padrões de defesa da concorrência.
+O *índice de Herfindahl-Hirschman* mede a concentração de mercado: $"HHI" = sum s_i^2$, com $s_i$ as participações em pontos percentuais. Com cinco bancos de participações 30%, 25%, 20%, 15% e 10%: $"HHI" = 900 + 625 + 400 + 225 + 100 = 2.250$. Pelo critério usual do Cade, 2.250 indica concentração moderada (de 1.500 a 2.500); há critérios mais rígidos, como o das diretrizes dos EUA de 2023, que chamam de altamente concentrado o mercado acima de 1.800.
 
 === Cobertura do FGC
 
@@ -2204,9 +2204,9 @@ Imagine um zero cupom indexado ao IPCA (como uma NTN-B Principal) de *10 anos*, 
 === Nível 4 — Isento ou tributado no longo prazo
 
 Uma *debênture incentivada* paga *IPCA + 6,0%*, isenta de IR. O Tesouro IPCA+ (tributado) paga *IPCA + 7,5%*. Com IPCA de 5% e prazo acima de 720 dias (IR de 15%):
-- *Tesouro:* retorno nominal bruto $"1,075" times "1,05" - 1 = "12,875"\%$; após IR sobre o rendimento: $"12,875"\% times "0,85" approx "10,94"\%$; em termos reais, $"1,1094" / "1,05" - 1 approx "5,66"\%$.
+- *Tesouro:* retorno nominal bruto $"1,075" times "1,05" - 1 = "12,875"\%$; o IR de 15% incide sobre o ganho acumulado, no resgate, e por isso a taxa líquida depende do prazo. Em 3 anos, ela é $(1 + ("1,12875"^3 - 1) times "0,85")^(1 / 3) - 1 approx "11,13"\%$ ao ano (5,84% reais); em 10 anos, cerca de 11,63% (6,31% reais).
 - *Debênture incentivada:* retorno nominal $"1,06" times "1,05" - 1 = "11,30"\%$; real $= "6,0"\%$.
-A debênture rende mais do que o Tesouro depois do IR (6,0% contra 5,66% reais), mas carrega *risco de crédito e menor liquidez*, que o investidor deve avaliar antes de aceitar o prêmio.
+Até cerca de 5 anos, a debênture rende mais que o Tesouro depois do IR; em prazos maiores, o diferimento do imposto dá vantagem ao Tesouro. A debênture ainda carrega *risco de crédito e menor liquidez*.
 
 == Casos Reais
 
@@ -2352,9 +2352,9 @@ Os dados acima são resumos de fatos amplamente noticiados; valores e datas deve
 
 *Passo 1 — Retornos brutos (252 dias úteis).* CDB 105%: $(1 + "1,05" times "TDI")^(252) - 1 = "14,38"\%$; LCI 92%: $"12,49"\%$; Tesouro Selic ($approx$ 100% do CDI): $"13,65"\%$.
 
-*Passo 2 — Retornos líquidos.* *CDB:* $"14,38"\% times "0,825" = "11,86"\%$ (R\$ 111.863). *LCI:* $"12,49"\%$ (R\$ 112.493, isenta). *Tesouro Selic:* $"13,65"\% times "0,825" - "0,20"\% = "11,06"\%$ (R\$ 111.061).
+*Passo 2 — Retornos líquidos.* *CDB:* $"14,38"\% times "0,825" = "11,86"\%$ (R\$ 111.863). *LCI:* $"12,49"\%$ (R\$ 112.493, isenta). *Tesouro Selic:* $"13,65"\% times "0,825" - "0,18"\% = "11,08"\%$ (R\$ 111.081; a custódia de 0,20% só incide sobre o que excede R\$ 10.000).
 
-*Passo 3 — Ranking e riscos.* LCI (12,49%) > CDB (11,86%) > Tesouro Selic (11,06%) em retorno líquido. Mas: a *LCI* tem carência e liquidez menor (resgate só no vencimento), risco de crédito do banco coberto pelo FGC até R\$ 250 mil; o *CDB* depende do banco emissor e das condições de resgate; o *Tesouro Selic* tem *risco soberano* e liquidez diária (D+0 ou D+1) sem perda relevante. A diferença de 1,4 ponto entre LCI e Tesouro Selic é o *prêmio* por aceitar carência e risco bancário. Se a LCI fosse emitida a partir de 2027, com retenção de 5%, renderia $"12,49"\% times "0,95" = "11,87"\%$, praticamente o mesmo que o CDB: a vantagem desapareceria.
+*Passo 3 — Ranking e riscos.* LCI (12,49%) > CDB (11,86%) > Tesouro Selic (11,08%) em retorno líquido. Mas: a *LCI* tem carência e liquidez menor (resgate só no vencimento), risco de crédito do banco coberto pelo FGC até R\$ 250 mil; o *CDB* depende do banco emissor e das condições de resgate; o *Tesouro Selic* tem *risco soberano* e liquidez diária (D+0 ou D+1) sem perda relevante. A diferença de 1,4 ponto entre LCI e Tesouro Selic é o *prêmio* por aceitar carência e risco bancário. Se a LCI fosse emitida a partir de 2027, com retenção de 5%, renderia $"12,49"\% times "0,95" = "11,87"\%$, praticamente o mesmo que o CDB: a vantagem desapareceria.
 
 *Passo 4 — Decisão.* Para *reserva de emergência*, o Tesouro Selic ou um CDB com liquidez diária tem prioridade apesar do retorno líquido menor, pela liquidez e segurança. Para uma *meta com data* de 12 meses, a LCI com vencimento na data é a melhor escolha líquida. Para valores acima do limite do FGC, *diversifique* instituições (conglomerados).
 
@@ -4025,7 +4025,7 @@ Os resumos acima são fatos amplamente noticiados; confira valores e datas em fo
 16. $10.000.000 times ("0,1365" - "0,13") = "R$" 65.000$ a favor de quem recebe CDI.
 
 *Nível 3*
-17. Monte uma carteira com $Delta$ ações e dívida $B$ que replica o payoff da Call: $Delta S u + B (1 + r) = C_u$ e $Delta S d + B (1 + r) = C_d$. Subtraindo, $Delta = (C_u - C_d) / (S (u - d))$. O valor da Call é $Delta S - B$, o que leva à fórmula com probabilidade neutra ao risco.
+17. Monte uma carteira com $Delta$ ações e dívida $B$ que replica o payoff da Call: $Delta S u + B (1 + r) = C_u$ e $Delta S d + B (1 + r) = C_d$. Subtraindo, $Delta = (C_u - C_d) / (S (u - d))$. O valor da Call é $Delta S + B$ (aqui $B < 0$: é o dinheiro tomado emprestado), o que leva à fórmula com probabilidade neutra ao risco.
 18. *Delta 0,60:* o prêmio sobe cerca de R\$ 0,60 por R\$ 1 na ação; *gama 0,086:* o delta sobe 0,086 por R\$ 1; *teta:* perde cerca de R\$ 0,014 por dia pelo tempo; *vega 0,058:* ganha R\$ 0,058 por ponto de volatilidade.
 19. Equilíbrios: $30 - "3,59" = "26,41"$ e $30 + "3,59" = "33,59"$.
 20. Exposição de R\$ 500.000 sobre R\$ 20.000: *alavancagem de 25 vezes*; prejuízo $100.000 times "0,15" = "R$" 15.000$ (75% da margem).
@@ -4269,7 +4269,7 @@ Com PL de 8% do ativo ($L = "12,5"$), uma perda de 8% do ativo elimina o capital
 
 === Custo do parcelado "sem juros"
 
-Se o preço à vista é $V$ e o parcelado é $n$ parcelas de $P$ (sem juros, $n P$ igual ao preço cheio), o desconto à vista $d$ implica uma taxa implícita $i$ tal que $V (1 - d) = P (1 - (1 + i)^(-n)) / i$. Para um produto de R\$ 1.000 à vista com desconto de 10% (R\$ 900) ou 10 parcelas de R\$ 100: $i = "1,96"\%$ ao mês ($"26,3"\%$ ao ano). Com desconto de 5% (R\$ 950): $"0,94"\%$ ao mês ($"11,9"\%$ ao ano).
+Se o preço cheio é $V = n P$ (em $n$ parcelas de $P$ sem juros), um desconto à vista $d$ implica uma taxa implícita $i$ tal que $V (1 - d) = P (1 - (1 + i)^(-n)) / i$. Para um produto de R\$ 1.000 à vista com desconto de 10% (R\$ 900) ou 10 parcelas de R\$ 100: $i = "1,96"\%$ ao mês ($"26,3"\%$ ao ano). Com desconto de 5% (R\$ 950): $"0,94"\%$ ao mês ($"11,9"\%$ ao ano).
 
 === Taxas do cartão e do cheque especial
 
@@ -4501,7 +4501,7 @@ O crédito se divide em *livre* (taxas pactuadas entre as partes) e *direcionado
 
 *Situação.* Um banco avalia um empréstimo de *R\$ 500.000 por 24 meses* a uma pequena empresa, com garantia de recebíveis. *Custo de captação:* CDI de 13,65% ao ano. *Perda esperada anual:* PD de 3% e LGD de 45% (garantia de recebíveis), logo $"EL" = "1,35"\%$. *Custos operacionais:* 1,5%. *Margem desejada, já com os tributos sobre ela:* 2,0%.
 
-*Passo 1 — Taxa mínima.* $"13,65"\% + "1,35"\% + "1,5"\% + "2,0"\% = "18,5"\%$ ao ano (aproximação por soma; uma conta composta daria valor semelhante), equivalente a $"1,185"^(1 / 12) - 1 = "1,4246"\%$ ao mês, ou *CDI + 4,85% ao ano* de spread.
+*Passo 1 — Taxa mínima.* $"13,65"\% + "1,35"\% + "1,5"\% + "2,0"\% = "18,5"\%$ ao ano (aproximação por soma; compondo os fatores, seriam 19,25%), equivalente a $"1,185"^(1 / 12) - 1 = "1,4246"\%$ ao mês, ou *CDI + 4,27% ao ano*, pois $"1,1365" times "1,0427" approx "1,185"$.
 
 *Passo 2 — Parcela (Price).* $P = 500.000 times "0,014246" / (1 - "1,014246"^(-24)) = "R$" "24.743,94"$; total pago de R\$ 593.854,49, com juros de R\$ 93.854,49.
 
@@ -5080,7 +5080,7 @@ Venda por R\$ 800.000 de imóvel adquirido por R\$ 500.000: ganho de R\$ 300.000
 === Preço de futuros de commodities
 
 $ F = S (1 + r + u - y)^T $
-Com ouro à vista a US\$ 2.000, juros de 4% e armazenagem de 0,5%: $F_(1) = 2.000 times "1,045" = 2.090$; o futuro de um ano é *2,5%* acima do spot: contango. Quando $y > r + u$ (escassez), o futuro cai abaixo do spot: backwardation.
+Com ouro à vista a US\$ 2.000, juros de 4% e armazenagem de 0,5%: $F_(1) = 2.000 times "1,045" = 2.090$; o futuro de um ano é *4,5%* acima do spot: contango. Quando $y > r + u$ (escassez), o futuro cai abaixo do spot: backwardation.
 
 === Prêmio de seguro
 
@@ -5848,7 +5848,7 @@ No Brasil, a *Lei 14.478/2022* criou o marco legal das prestadoras de serviços 
   [Tributação de aplicações no exterior], [Lei 14.754/2023],
   [DCBE e câmbio], [Lei 14.286/2021 e normas do Banco Central],
   [BDRs], [Normas da CVM e da B3],
-  [Criptoativos], [Lei 14.478/2022; normas do Banco Central e da Receita Federal (por exemplo, IN 1.888/2019)],
+  [Criptoativos], [Lei 14.478/2022; normas do Banco Central e da Receita Federal (por exemplo, IN 2.291/2025, da DeCripto, que substituiu a IN 1.888/2019 em julho de 2026)],
   [IR de ganhos em cripto], [Normas da Receita Federal],
 )
 
@@ -6055,7 +6055,7 @@ Um mesmo índice pode ser acessado por *ETFs domiciliados em países diferentes*
 
 === Exemplo: dividendos de um ETF americano
 
-Um investidor com US\$ 100.000 em um ETF americano com *dividend yield* de 2% recebe US\$ 2.000 por ano, com *retenção de 30%* (US\$ 600) na fonte, ficando com *US\$ 1.400*. No Brasil, a apuração anual de aplicações no exterior (Lei 14.754/2023) tributa os rendimentos a 15%, ou US\$ 300, com *compensação do imposto pago no exterior* até esse limite; como o imposto retido (US\$ 600) supera o devido (US\$ 300), não há imposto adicional, mas *o excesso de US\$ 300 não é recuperado*, de modo que o *custo total efetivo sobre o dividendo é de 30%*, em vez de 15%. Em um fundo com retenção de 15%, os mesmos dividendos renderiam *US\$ 1.700* líquidos. As regras de compensação, os limites e a forma de declarar devem ser conferidos na legislação e nas orientações da Receita.
+Um investidor com US\$ 100.000 em um ETF americano com *dividend yield* de 2% recebe US\$ 2.000 por ano, com *retenção de 30%* (US\$ 600) na fonte, ficando com *US\$ 1.400*. No Brasil, a apuração anual de aplicações no exterior (Lei 14.754/2023) tributa os rendimentos a 15%, ou US\$ 300, com *compensação do imposto pago no exterior* até esse limite; como o imposto retido (US\$ 600) supera o devido (US\$ 300), não há imposto adicional, mas *o excesso de US\$ 300 não é recuperado*, de modo que o *custo total efetivo sobre o dividendo é de 30%*, em vez de 15%. Em um fundo no exterior que sofra retenção de 15%, chegariam ao fundo *US\$ 1.700*, ainda antes do IR brasileiro; se distribuídos, pagariam 15% no Brasil, e o imposto retido do fundo em regra não gera crédito para o cotista, o que deixaria cerca de US\$ 1.445. As regras de compensação, os limites e a forma de declarar devem ser conferidos na legislação e nas orientações da Receita.
 
 === Custos de manutenção em 20 anos
 
@@ -6105,7 +6105,7 @@ Comparar o *VET* entre corretoras e bancos, *evitar remessas pequenas e frequent
   [C (crise global)], [−20%], [+15%], [−8,0%], [−1,6%],
 )
 
-*Interpretação.* No cenário A, o dólar fraco consome quase todo o ganho do ativo. No B, o dólar forte amplifica. No C, uma crise global derruba a bolsa, mas o dólar sobe frente ao real: *a queda de 20% vira 8% em reais*, o que ilustra o *amortecimento cambial*. Para a carteira total, a alocação de 20% limitou a perda a 1,6% no cenário C.
+*Interpretação.* No cenário A, o dólar fraco consome quase todo o ganho do ativo. No B, o dólar forte amplifica. No C, uma crise global derruba a bolsa, mas o dólar sobe frente ao real: *a queda de 20% vira 8% em reais*, o que ilustra o *amortecimento cambial*. No cenário C, a fatia externa de 20% tira 1,6 ponto do resultado da carteira total; falta somar os 80% aplicados no Brasil, que numa crise global também tendem a cair.
 
 *Custos e tributação.* Um ETF de custo de 0,1% ao ano, spread de câmbio de 0,5% e IOF reduzem o retorno; os ganhos são tributados a *15%* (ETF na B3, sem isenção de R\$ 20 mil; conta internacional com apuração anual conforme a Lei 14.754/2023). *Sucessão:* ativos diretamente nos EUA acima de um valor baixo podem sofrer imposto de herança americano para não residentes; considere esse risco.
 
@@ -6351,7 +6351,7 @@ Com os dados da Alfa, FCO $= 80 + 50 - 20 - 10 + 10 = 110$; FCI $= -80$; FCF $= 
 
 === Nível 3 — Lendo os indicadores
 
-Alfa: liquidez corrente de 1,77 e dívida líquida/EBITDA de 1,45x indicam *folga*; cobertura de juros de 5x é confortável; ROE de 17,4% parece bom, mas o ROIC de 13,2% ficou próximo do WACC; as contas a receber crescem mais que o ativo e que a receita, o que pede atenção. FCL de R\$ 30 milhões cobre os dividendos (R\$ 20 milhões) com sobra pequena.
+Alfa: liquidez corrente de 1,77 e dívida líquida/EBITDA de 1,45x indicam *folga*; cobertura de juros de 5x é confortável; ROE de 17,4% parece bom, mas o ROIC de 13,2% ficou próximo do WACC; as contas a receber crescem mais que o ativo e que os estoques, o que pede atenção. FCL de R\$ 30 milhões cobre os dividendos (R\$ 20 milhões) com sobra pequena.
 
 === Nível 4 — Sinais de alerta e qualidade
 
@@ -6534,7 +6534,7 @@ A estrutura de custos fixos e variáveis determina quanto o lucro responde a mud
 
 *Passo 1 — Prazo de recebimento.* $"PMR"_1 = 150 / 1.000 times 360 = 54$ dias; $"PMR"_2 = 210 / 1.100 times 360 = 69$ dias: aumento de 15 dias. As vendas crescem 10%, mas as contas a receber crescem 40%.
 
-*Passo 2 — Lucro versus caixa.* A conversão de lucro em caixa cai de $90 / 80 = 112\%$ para $20 / 95 = 21\%$. Os *accruals* $(95 - 20) / 1.000 = "7,5"\%$ do ativo (aproximado) são *altos e positivos*: o lucro não vira dinheiro.
+*Passo 2 — Lucro versus caixa.* A conversão de lucro em caixa cai de $90 / 80 = 112\%$ para $20 / 95 = 21\%$. Os *accruals* (lucro líquido menos FCO), $95 - 20 = 75$, ou 79% do lucro, são *altos e positivos*: o lucro não vira dinheiro.
 
 *Passo 3 — Hipóteses.* *(i)* Concessão de *prazos maiores* para impulsionar vendas; *(ii)* *reconhecimento antecipado* de receita; *(iii)* *aumento da inadimplência* ainda não provisionado; *(iv)* mudança no mix de clientes. Cada uma tem implicações distintas para o valuation e o risco de crédito.
 
@@ -7019,7 +7019,7 @@ A teoria moderna nasceu com *Modigliani e Miller* (1958), que mostraram, em merc
   [Alavancagem financeira e operacional], [Efeito da dívida e dos custos fixos sobre o retorno e o risco],
   [Payout], [Parcela do lucro distribuída],
   [Dividendos, JCP e recompra], [Formas de devolver caixa aos acionistas],
-  [IPO, follow-on e oferta restrita], [Oferta inicial, oferta subsequente e oferta a investidores profissionais],
+  [IPO, follow-on e rito automático], [Oferta inicial, oferta subsequente e oferta a investidores profissionais],
   [Bookbuilding e lote suplementar (green shoe)], [Coleta de intenções de compra e opção para estabilização do preço],
   [Lock-up], [Período em que acionistas ficam proibidos de vender],
   [Fusão, incorporação, cisão e OPA], [Reorganizações e oferta pública de aquisição],
@@ -7067,7 +7067,7 @@ A empresa pode *distribuir* (dividendos, JCP), *recomprar ações* ou *reter* os
   [7. Pós-oferta], [Período de silêncio, divulgação de resultados e fim do lock-up],
 )
 
-*Primária:* a empresa emite novas ações e recebe os recursos; *secundária:* acionistas vendem; *mista:* ambas. O *follow-on* é uma nova oferta da companhia já listada. As *ofertas restritas* são dirigidas a investidores profissionais, com regras simplificadas. Custos típicos incluem comissões dos coordenadores (uma porcentagem do volume), taxas de registro e despesas com assessores.
+*Primária:* a empresa emite novas ações e recebe os recursos; *secundária:* acionistas vendem; *mista:* ambas. O *follow-on* é uma nova oferta da companhia já listada. Ofertas destinadas só a *investidores profissionais* podem seguir o *rito de registro automático* da Resolução CVM 160, que substituiu o antigo regime de esforços restritos (ICVM 476). Custos típicos incluem comissões dos coordenadores (uma porcentagem do volume), taxas de registro e despesas com assessores.
 
 === Fusões, aquisições e reorganizações
 
@@ -7328,7 +7328,7 @@ O *preço de corte* é o *maior preço* para o qual a demanda acumulada cobre a 
 
 === Desconto de estreia
 
-Se a ação abrir a R\$ 21,28 no primeiro dia, uma alta de 12% sobre o preço da oferta, a emissora e os vendedores *deixaram de captar* cerca de R\$ 1.824 milhões em relação ao preço de fechamento do primeiro dia: o *underpricing*. Ele é interpretado como *compensação* aos investidores por assumirem o risco de uma empresa nova e informação limitada, e como *incentivo* a revelar sua demanda verdadeira, mas é um *custo real* para quem vende. Um preço de corte muito alto, em contraste, arrisca um *início de negociação abaixo do preço* e a necessidade de *estabilização* (lote suplementar). Os números são ilustrativos.
+Se a ação fechar a R\$ 21,28 no primeiro dia, uma alta de 12% sobre o preço da oferta, a emissora e os vendedores *deixaram de captar* cerca de R\$ 1.824 milhões em relação ao preço de fechamento do primeiro dia: o *underpricing*. Ele é interpretado como *compensação* aos investidores por assumirem o risco de uma empresa nova e informação limitada, e como *incentivo* a revelar sua demanda verdadeira, mas é um *custo real* para quem vende. Um preço de corte muito alto, em contraste, arrisca um *início de negociação abaixo do preço* e a necessidade de *estabilização* (lote suplementar). Os números são ilustrativos.
 
 == Estrutura Ótima de Capital: o WACC Mínimo em uma Tabela
 
@@ -8620,7 +8620,7 @@ A *probabilidade de perda* cai com o prazo (de 34,5% em 1 ano para 1,4% em 30 an
 
 *Passo 1 — Modelo de impacto.* Um modelo comum estima o custo de impacto como $"Custo" approx k times sigma times sqrt(Q / "ADV")$ com $k approx "0,1"$ (calibração ilustrativa). Executar tudo em *um dia*: $"0,1" times 2\% times sqrt("0,2") = "0,089"\%$, ou *R\$ 4.472* sobre R\$ 5 milhões, além do spread e das taxas.
 
-*Passo 2 — Fatiando em 3 dias.* Com $Q / "ADV"$ de $"0,2" / 3 = "6,7"\%$ por dia: $"0,1" times 2\% times sqrt("0,067") = "0,052"\%$, ou *R\$ 2.582*: *redução de 42%* no custo de impacto. Em troca, o gestor assume *risco de preço* por três dias: o desvio-padrão do preço em 3 dias é de $2\% times sqrt(3) = "3,5"\%$, bem maior que a economia de 0,04 ponto. Se a ação sobe 3% durante a execução, o custo é de R\$ 150.000: *o risco de preço supera o ganho de reduzir o impacto*.
+*Passo 2 — Fatiando em 3 dias.* Com $Q / "ADV"$ de $"0,2" / 3 = "6,7"\%$ por dia: $"0,1" times 2\% times sqrt("0,067") = "0,052"\%$, ou *R\$ 2.582*: *redução de 42%* no custo de impacto. Em troca, o gestor assume *risco de preço* por três dias: o desvio-padrão do preço em 3 dias é de $2\% times sqrt(3) = "3,5"\%$, bem maior que a economia de 0,04 ponto. Se a ação sobe 3% durante a execução, o custo pode chegar a R\$ 150.000: *o risco de preço supera o ganho de reduzir o impacto*.
 
 *Passo 3 — Escolha da estratégia.* Para ordens *informadas* (o gestor tem uma tese de curto prazo), executar rápido (_arrival price_) pode compensar. Para ordens *não informadas* (rebalanceamento), usar *VWAP* ou *TWAP*, *ordens limitadas*, *iceberg*, ou *leilão de fechamento*. A meta é minimizar *custo total = impacto + risco de preço + custo de oportunidade*.
 
@@ -8828,7 +8828,7 @@ Capital de R\$ 50.000; risco de 1% por operação. Compra a R\$ 20,00 com stop e
 
 === Nível 3 — Avaliação de uma estratégia
 
-Uma estratégia de cruzamento de médias teve 100 operações: 38 vencedoras (ganho médio de R\$ 900) e 62 perdedoras (perda média de R\$ 450). Expectativa $= "0,38" times 900 - "0,62" times 450 = 342 - 279 = +63$ por operação; antes de custos de R\$ 40: $+23$. O *drawdown máximo* foi de 18%. Com 100 operações, o intervalo de confiança da expectativa é amplo; um teste fora da amostra e a análise de sensibilidade a custos são necessários antes de usar capital real.
+Uma estratégia de cruzamento de médias teve 100 operações: 38 vencedoras (ganho médio de R\$ 900) e 62 perdedoras (perda média de R\$ 450). Expectativa $= "0,38" times 900 - "0,62" times 450 = 342 - 279 = +63$ por operação antes de custos; descontados os custos de R\$ 40, $+23$. O *drawdown máximo* foi de 18%. Com 100 operações, o intervalo de confiança da expectativa é amplo; um teste fora da amostra e a análise de sensibilidade a custos são necessários antes de usar capital real.
 
 === Nível 4 — Day trade alavancado: um cenário de risco
 
@@ -8966,7 +8966,7 @@ A correção mais simples exige, em cada teste, o nível $alpha / N$. Para mante
 
 === O melhor Sharpe do acaso
 
-Se $N$ estratégias sem vantagem são testadas em $T$ anos, o índice de Sharpe anualizado estimado de cada uma tem desvio de cerca de $1/sqrt(T)$ em torno de zero, e o *máximo* esperado entre elas é de aproximadamente $ sqrt(2 ln N) / sqrt(T) $. Com $T = 5$ anos: entre 10 estratégias, o melhor Sharpe esperado por puro acaso é cerca de *0,96*; entre 100, cerca de *1,36*; entre 1.000, cerca de *1,66*. Portanto um Sharpe de 1,36 em 5 anos, obtido depois de testar 100 variações, não diferencia a estratégia do ruído. Já um Sharpe de 0,5 de uma regra única, definida antes dos dados, tem estatística t de $"0,5" times sqrt(5) = "1,12"$, também insuficiente para concluir algo; e um Sharpe de 0,8 tem t de $"0,8" times sqrt(5) = "1,79"$, ainda abaixo de 2.
+Se $N$ estratégias sem vantagem são testadas em $T$ anos, o índice de Sharpe anualizado estimado de cada uma tem desvio de cerca de $1/sqrt(T)$ em torno de zero, e o *máximo* esperado entre elas cresce com $N$ e fica abaixo do limite $ sqrt(2 ln N) / sqrt(T) $. Com $T = 5$ anos: entre 10 estratégias, independentes, o melhor Sharpe esperado por puro acaso é cerca de *0,69*; entre 100, cerca de *1,12*; entre 1.000, cerca de *1,45*. Portanto um Sharpe de 1,12 em 5 anos, obtido depois de testar 100 variações, é o que o acaso entrega; mesmo 1,36 ainda teria cerca de 11% de chance de surgir por sorte. Já um Sharpe de 0,5 de uma regra única, definida antes dos dados, tem estatística t de $"0,5" times sqrt(5) = "1,12"$, também insuficiente para concluir algo; e um Sharpe de 0,8 tem t de $"0,8" times sqrt(5) = "1,79"$, ainda abaixo de 2.
 
 === Boas práticas de validação
 
@@ -9209,7 +9209,7 @@ O *informe de rendimentos* de bancos e corretoras e o relatório da B3 ajudam na
   [JCP], [Lei 9.249/1995],
   [Previdência privada], [Lei 11.053/2004; Lei 9.250/1995],
   [Fundos fechados, exclusivos e exterior], [Lei 14.754/2023],
-  [Criptoativos], [Instruções normativas da Receita Federal (IN 1.888/2019 e, para a DeCripto, IN 2.291/2025)],
+  [Criptoativos], [Instruções normativas da Receita Federal (IN 2.291/2025, da DeCripto, que substituiu a IN 1.888/2019 em julho de 2026)],
   [Reforma da renda (isenção e dividendos)], [Lei 15.270/2025 (conferida na Receita): isenção até R\$ 5.000 por mês com redutor até R\$ 7.350, retenção de 10% sobre dividendos acima de R\$ 50 mil por mês por pagadora e regime anual de altas rendas acima de R\$ 600 mil],
 )
 
@@ -9245,7 +9245,7 @@ Como o IR incide sobre o ganho *nominal* (inclusive a parcela que é só inflaç
 
 === Nível 1 — Tesouro Selic com IR e custódia
 
-Você aplica *R\$ 10.000* no Tesouro Selic e, após *400 dias*, o rendimento bruto é de *R\$ 600*. O prazo está na faixa de 361 a 720 dias: IR de 17,5% $= "R$" 105$. A taxa de custódia da B3 de 0,20% ao ano sobre R\$ 10.000 é de R\$ 20 (aproximadamente, para um ano). Líquido do rendimento: $600 - 105 - 20 = "R$" 475$, ou *4,75% sobre o capital* no período.
+Você aplica *R\$ 10.000* no Tesouro Selic e, após *400 dias*, o rendimento bruto é de *R\$ 600*. O prazo está na faixa de 361 a 720 dias: IR de 17,5% $= "R$" 105$. No Tesouro Selic, a B3 não cobra custódia sobre os primeiros R\$ 10.000 por CPF, só sobre o excedente, aqui desprezível. Líquido do rendimento: $600 - 105 = "R\$" 495$, ou *4,95% sobre o capital* no período.
 
 === Nível 2 — Venda de ações no mês
 
@@ -9266,7 +9266,7 @@ Um investidor compara, para um prazo de *800 dias* (IR de 15%), um CDB de *105% 
 #tabela(
   columns: (auto, 1.7fr, 1.4fr),
   header: ([Episódio], [O que aconteceu], [Lição tributária]),
-  [Brasil, 2004], [A Lei 11.033 criou a tabela regressiva e isentou LCI, LCA, CRI e CRA para pessoa física, estimulando o mercado de crédito privado e imobiliário], [Isenções podem direcionar capital e criar produtos],
+  [Brasil, 2004], [A Lei 11.033 criou a tabela regressiva e isentou LCI, CRI e letras hipotecárias para pessoa física (LCA e CRA entraram em 2006, pela Lei 11.311), estimulando o mercado de crédito privado e imobiliário], [Isenções podem direcionar capital e criar produtos],
   [Brasil, 2012], [A regra de remuneração da poupança mudou quando a meta Selic ficou em 8,5% ao ano ou menos (Lei 12.703/2012: nesse caso, TR mais 70% da meta Selic; acima disso, TR mais 0,5% ao mês, conforme o texto da lei lido na Câmara dos Deputados)], [Regras de produtos se adaptam ao ciclo de juros],
   [Brasil, 2023], [A Lei 14.754 passou a tributar fundos fechados e exclusivos com come-cotas e criou regras para investimentos no exterior], [Estruturas de planejamento podem perder o benefício por mudança de lei],
   [Brasil, 2025], [Uma medida provisória (MP 1.303/2025) propôs tributar de forma mais uniforme LCI, LCA, FIIs e outros e perdeu a vigência em 8/10/2025, sem votação (registro do Congresso Nacional: prazo esgotado, art. 62, §§ 7º e 11, da Constituição); a isenção foi mantida até a Lei 15.588/2026, descrita abaixo], [Propostas de mudança geram incerteza; acompanhe o processo legislativo],
@@ -9409,9 +9409,9 @@ Além do imposto de renda, o investidor precisa conhecer a *reforma do consumo*,
   columns: (auto, 1.8fr),
   header: ([Ano], [O que acontece]),
   [2026], [Ano de teste e calibragem: *CBS de 0,9% e IBS de 0,1%*, sem obrigação de recolher para quem informar corretamente os tributos nos documentos fiscais],
-  [2027], [Cobrança da *CBS*, extinção de *PIS e Cofins* e início do *Imposto Seletivo*; o IBS permanece em alíquotas simbólicas],
+  [2027], [Cobrança da *CBS*, extinção de *PIS e Cofins* e início do *Imposto Seletivo*; o *IPI* passa a ter alíquota zero, com exceções ligadas à Zona Franca de Manaus; o IBS permanece em alíquotas simbólicas],
   [2029 a 2032], [Redução gradual de *ICMS e ISS* e aumento progressivo do *IBS* (10%, 20%, 30% e 40% da transição, respectivamente)],
-  [2033], [*ICMS, IPI e ISS* extintos; novo modelo vigente por inteiro],
+  [2033], [*ICMS e ISS* extintos; novo modelo vigente por inteiro],
 )
 
 As fontes divergem sobre os detalhes das alíquotas de 2027 e 2028; confira os textos oficiais antes de usar qualquer percentual. Efeitos práticos para o investidor: *margens* de setores que hoje têm tributação cumulativa ou benefícios podem mudar; *créditos tributários* mais amplos tendem a reduzir o custo em cadeia; *FIIs, fundos e operações financeiras* têm regimes específicos e tratamentos que dependem da regulamentação em curso. Esta seção não detalha alíquotas finais, que ainda dependem de definições e de regulamentação posterior.
@@ -9424,7 +9424,7 @@ As fontes divergem sobre os detalhes das alíquotas de 2027 e 2028; confira os t
 
 === O benefício do PGBL em números
 
-A dedução de aportes ao PGBL reduz o imposto devido na declaração (no modelo completo) e adia a tributação para o resgate. Considere um contribuinte com alíquota marginal de 27,5% que aporta R\$ 24.000 por ano por 20 anos, com retorno de 8% ao ano. A dedução devolve (como redução do imposto) R\$ 6.600 por ano, de modo que o *custo líquido* anual do aporte é de R\$ 17.400. O saldo ao fim de 20 anos é de cerca de *R\$ 1.098.287*. Pela tabela regressiva (alíquota de 10% para recursos com mais de 10 anos de acumulação; as contribuições mais recentes pagam mais), o imposto no resgate é de cerca de R\$ 109.829 e o valor líquido, de cerca de *R\$ 988.458*. Aplicando os mesmos *R\$ 17.400* por ano em um investimento comum (renda fixa) com o mesmo retorno bruto e imposto de 15% sobre os ganhos no fim, o valor líquido é de cerca de *R\$ 729.019*: o PGBL termina *36% acima* (ou o investimento comum, 26% abaixo). O ganho vem de dois efeitos: a *dedução* (aporta-se R\$ 24.000 com custo de R\$ 17.400) e o *diferimento* do imposto. Se, na retirada, a alíquota fosse de 27,5% (tabela progressiva), o líquido do PGBL cairia a cerca de R\$ 796.258, ainda acima do investimento comum, mas com uma vantagem muito menor. O benefício *diminui* com alíquota marginal baixa e para quem não declara no modelo completo.
+A dedução de aportes ao PGBL reduz o imposto devido na declaração (no modelo completo) e adia a tributação para o resgate. Considere um contribuinte com alíquota marginal de 27,5% que aporta R\$ 24.000 por ano por 20 anos, com retorno de 8% ao ano. A dedução devolve (como redução do imposto) R\$ 6.600 por ano, de modo que o *custo líquido* anual do aporte é de R\$ 17.400. O saldo ao fim de 20 anos é de cerca de *R\$ 1.098.287*. Pela tabela regressiva (alíquota de 10% para recursos com mais de 10 anos de acumulação; as contribuições mais recentes pagam mais), o imposto no resgate é de cerca de R\$ 166.431 (alíquota efetiva de 15,2%, pois cada aporte paga pelo seu próprio prazo) e o valor líquido, de cerca de *R\$ 931.856*. Aplicando os mesmos *R\$ 17.400* por ano em um investimento comum (renda fixa) com o mesmo retorno bruto e imposto de 15% sobre os ganhos no fim, o valor líquido é de cerca de *R\$ 729.019*: o PGBL termina *28% acima* (ou o investimento comum, 22% abaixo). O ganho vem de dois efeitos: a *dedução* (aporta-se R\$ 24.000 com custo de R\$ 17.400) e o *diferimento* do imposto. Se, na retirada, a alíquota fosse de 27,5% (tabela progressiva), o líquido do PGBL cairia a cerca de R\$ 796.258, ainda acima do investimento comum, mas com uma vantagem muito menor. O benefício *diminui* com alíquota marginal baixa e para quem não declara no modelo completo.
 
 === Ordem de resgates e escolha de produtos
 
@@ -9486,7 +9486,7 @@ O *custo* (taxa de administração e de custódia) e o *imposto* explicam as dif
   - Renda fixa: tabela regressiva (22,5% a 15%) sobre o rendimento; IOF até o 29º dia; LCI, LCA, CRI e CRA isentos para PF se emitidos até 2026 e com retenção de 5% a partir de 2027; debêntures incentivadas com alíquota zero.
   - Renda variável: swing 15% (isento até R\$ 20 mil de vendas em ações), day trade 20%; DARF até o último dia útil do mês seguinte; prejuízos compensam dentro do mesmo grupo.
   - Fundos: come-cotas antecipa o IR; fundos de ações têm 15% no resgate; previdência tem tabelas regressiva e progressiva.
-  - Exterior (15%) e criptoativos têm regras e declarações próprias; JCP tem 17,5% retido na fonte (desde 2026); a tributação de dividendos está em transição.
+  - Exterior (15%) e criptoativos têm regras e declarações próprias; JCP tem 17,5% retido na fonte (desde 2026); desde 2026, dividendos acima de R\$ 50 mil por mês, de uma mesma empresa a uma pessoa física, têm 10% retidos na fonte (Lei 15.270/2025).
   - Na declaração, bens vão ao custo de aquisição; guarde informes e relatórios, e confirme sempre a legislação vigente.
 ]
 
@@ -9788,7 +9788,7 @@ Para acumular um montante $F$ em $n$ meses com retorno real mensal $i$ e aportes
 
 === O custo de adiar
 
-Se o mesmo objetivo for perseguido em 20 anos (240 meses), em vez de 30, o aporte sobe para *R\$ 4.329 por mês*, ou *2,17 vezes* o valor anterior. Os dez anos adicionais de acumulação inicial valem mais que o dobro do esforço mensal, porque o juro composto trabalha mais nos primeiros anos do que nos últimos.
+Se o mesmo objetivo for perseguido em 20 anos (240 meses), em vez de 30, o aporte sobe para *R\$ 4.329 por mês*, ou *2,17 vezes* o valor anterior. Os dez anos adicionais de acumulação inicial valem mais que o dobro do esforço mensal, porque os aportes feitos no começo rendem juros por mais tempo.
 
 === Quanto é preciso ter para se sustentar
 
@@ -10007,7 +10007,7 @@ O *controle* pertence a quem tem a maioria dos votos nas deliberações e o pode
 - *Aumento de capital:* por subscrição de novas ações; os acionistas têm *direito de preferência*.
 - *Incorporação, fusão e cisão:* alteram a estrutura; exigem aprovação em assembleia e podem gerar *direito de retirada*.
 - *OPA:* para aquisição de controle, cancelamento de registro, saída do segmento, entre outras situações.
-- *Conferência (nesta sessão, no texto consolidado da Lei 6.404/1976 publicado pela Câmara dos Deputados):* o *art. 254-A* da Lei 6.404/1976 condiciona a alienação de controle de companhia aberta à OPA dos acionistas com voto a *preço mínimo de 80%* do valor pago por ação do bloco de controle; a *Resolução CVM 215* disciplina a OPA obrigatória por alienação de controle. No mesmo texto foram conferidos o *art. 202* (dividendo obrigatório: parcela fixada no estatuto ou, se omisso, metade do lucro líquido ajustado), o *art. 15, § 2º* (ações preferenciais sem voto limitadas a 50% do total) e o *art. 135* (quórum de 2/3 do capital votante, em primeira convocação, para reforma do estatuto, conforme redação da Lei 14.195/2021). A *Resolução CVM 215/2024* (texto consolidado com a Res. CVM 230/25, publicado pela CVM) foi lida em parte: o art. 4º classifica como *OPA obrigatórias* a de cancelamento de registro, a por aumento de participação e a por alienação de controle, e, nas alienações com pagamento em dinheiro, o preço da OPA deve ser *ao menos 80% do preço pago ao controlador, atualizado pela taxa Selic* desde o pagamento ao controlador até a liquidação financeira da OPA. Como a lei e a regulamentação mudam, confira a redação vigente.
+- *Conferência (nesta sessão, no texto consolidado da Lei 6.404/1976 publicado pela Câmara dos Deputados):* o *art. 254-A* da Lei 6.404/1976 condiciona a alienação de controle de companhia aberta à OPA dos acionistas com voto a *preço mínimo de 80%* do valor pago por ação do bloco de controle; a *Resolução CVM 215* disciplina a OPA obrigatória por alienação de controle. No mesmo texto foram conferidos o *art. 202* (dividendo obrigatório: parcela fixada no estatuto ou, se omisso, metade do lucro líquido ajustado), o *art. 15, § 2º* (ações preferenciais sem voto limitadas a 50% do total) e o *art. 135* (quórum de *instalação*, em primeira convocação, de 2/3 do total de votos das ações com direito a voto, para reforma do estatuto, conforme redação da Lei 14.195/2021). A *Resolução CVM 215/2024* (texto consolidado com a Res. CVM 230/25, publicado pela CVM) foi lida em parte: o art. 4º classifica como *OPA obrigatórias* a de cancelamento de registro, a por aumento de participação e a por alienação de controle, e, nas alienações com pagamento em dinheiro, o preço da OPA deve ser *ao menos 80% do preço pago ao controlador, atualizado pela taxa Selic* desde o pagamento ao controlador até a liquidação financeira da OPA. Como a lei e a regulamentação mudam, confira a redação vigente.
 - *Fechamento de capital:* exige OPA a preço justo.
 - *Ofertas públicas de distribuição:* reguladas pela CVM.
 
@@ -10064,7 +10064,7 @@ O *IBGC* (Instituto Brasileiro de Governança Corporativa) recomenda *transparê
 
 === Controle e porcentagem de capital
 
-Em uma companhia com 50% das ações ordinárias (votantes) e 50% preferenciais (sem voto), *basta mais de 25% do capital total* (isto é, mais de 50% das ordinárias) para controlar as votações; a diferença entre *direito de voto* e *direito econômico* é a chave da estrutura. Com 25% do capital total, o controlador controla 100% do negócio na prática, mas só tem 25% do fluxo de caixa.
+Em uma companhia com 50% das ações ordinárias (votantes) e 50% preferenciais (sem voto), *basta mais de 25% do capital total* (isto é, mais de 50% das ordinárias) para controlar as votações; a diferença entre *direito de voto* e *direito econômico* é a chave da estrutura. Com pouco mais de 25% do capital total, o controlador controla 100% do negócio na prática, mas só tem 25% do fluxo de caixa.
 
 === Diluição em aumento de capital
 
@@ -10210,7 +10210,7 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 16. Apenas ações ordinárias e tag along de 100%, além de free float mínimo e conselho com independentes.
 
 *Nível 3*
-17. *Controle político:* poder de voto; *controle econômico:* participação nos fluxos de caixa. Com PN sem voto, o controlador pode ter 25% do capital e 51% do voto, separando o poder do investimento (o que cria riscos de agência).
+17. *Controle político:* poder de voto; *controle econômico:* participação nos fluxos de caixa. Com PN sem voto, o controlador pode ter pouco mais de 25% do capital e a maioria dos votos, separando o poder do investimento (o que cria riscos de agência).
 18. Quando o preço de emissão é menor que o valor por ação antes da emissão: $P_("novo") = (V + n S) / (N + n)$ cai abaixo de $P$ se $S < P$; quem não subscreve perde $N times (P - P_("novo"))$; se $S = P$, não há diluição.
 19. A *judicial* usa juiz e suspensão das execuções; vincula todos pela maioria por classe; é mais lenta e cara. A *extrajudicial* é um acordo negociado fora do processo e levado à homologação do juiz: sem quórum, vincula só quem aderiu; com a adesão de mais da metade dos créditos de cada espécie abrangida, obriga *todos* os credores dessas espécies (art. 163 da Lei 11.101/2005, redação da Lei 14.112/2020).
 20. Os administradores têm deveres de diligência e lealdade e podem responder por danos causados por culpa ou dolo, violação da lei ou do estatuto; a ação de responsabilidade pode ser proposta por acionistas; a aprovação de contas não elimina responsabilidade por fraude ou simulação.
@@ -10590,7 +10590,7 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 11. KYC, abordagem baseada em risco, monitoramento, comunicação ao COAF, políticas e treinamento.
 12. $p = G / S = 100\%$ (com sanção igual ao ganho, só a detecção certa dissuade); com $p = 20\%$, a sanção precisa ser de $5 times$ o ganho.
 13. $400.000 / 8.000 = 50$ vezes a renda: alerta; exige análise e, se não explicado, comunicação ao COAF.
-14. Advertência, multa, inabilitação, suspensão, proibição de atuar, cassação e termo de compromisso.
+14. Advertência, multa, inabilitação, suspensão, proibição de atuar e cassação (o termo de compromisso não é sanção).
 15. Acordo para encerrar o processo mediante correção da conduta e pagamento, sem confissão.
 16. $"1,04"^(12) - 1 = "60,1"\%$ ao ano.
 
@@ -10823,7 +10823,7 @@ Uma queda $p$ exige uma alta $x = 1 / (1 - p) - 1$ para recuperar. A tabela abai
   columns: (auto, auto, auto),
   header: ([Episódio], [Queda], [Alta para recuperar]),
   [S&P 1929–32], [−86%], [+614%],
-  [Nasdaq 2000–02], [−78%], [+255%],
+  [Nasdaq 2000–02], [−78%], [+355%],
   [Bitcoin 2021–22], [−77%], [+335%],
   [Ibovespa 2008], [−60%], [+150%],
   [S&P 2007–09], [−57%], [+133%],
@@ -11179,7 +11179,7 @@ Os problemas abaixo combinam conceitos de vários capítulos e usam os números 
 
 *Passo 3 — Estresse.* Cenário de crise (ações −40%, exterior em reais −8% por queda externa amenizada pelo dólar, IPCA+ longo −8% por marcação a mercado): perda de $39 times "0,40" + 26 times "0,08" + 65 times "0,08" = "22,9"$ mil, ou *11,4%* do patrimônio. A *reserva* e a *meta de 3 anos* (R\$ 70.000, 35%) estão protegidas por serem de baixa volatilidade e de vencimento definido: o investidor *não precisa vender na baixa*.
 
-*Passo 4 — Tributação e custos.* IR regressivo na renda fixa (isenção na LCI/LCA); 15% sobre ganhos em ações/ETFs (com a regra de R\$ 20 mil apenas para ações); exterior conforme a regra vigente; taxa de custódia do Tesouro e taxas de fundos. Rebalancear com *aportes* sempre que possível.
+*Passo 4 — Tributação e custos.* IR regressivo na renda fixa (LCI/LCA isentas se emitidas até 2026; 5% nas emissões posteriores); 15% sobre ganhos em ações/ETFs (com a regra de R\$ 20 mil apenas para ações); exterior conforme a regra vigente; taxa de custódia do Tesouro e taxas de fundos. Rebalancear com *aportes* sempre que possível.
 
 *Passo 5 — Revisão e riscos.* *Seguros* (vida e invalidez, se houver dependentes); *verificação de FGC* (cada conglomerado até R\$ 250.000); *rebalanceamento anual* ou por limiar de 5 pontos; *revisão* a cada mudança de vida; *diário de decisões*. Reavaliar o *risco de concentração* em um único emissor ou em um único país.
 

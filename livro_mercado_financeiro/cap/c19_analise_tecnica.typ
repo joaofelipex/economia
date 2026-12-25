@@ -180,7 +180,7 @@ Capital de R\$ 50.000; risco de 1% por operação. Compra a R\$ 20,00 com stop e
 
 === Nível 3 — Avaliação de uma estratégia
 
-Uma estratégia de cruzamento de médias teve 100 operações: 38 vencedoras (ganho médio de R\$ 900) e 62 perdedoras (perda média de R\$ 450). Expectativa $= 0,38 times 900 - 0,62 times 450 = 342 - 279 = +63$ por operação; antes de custos de R\$ 40: $+23$. O *drawdown máximo* foi de 18%. Com 100 operações, o intervalo de confiança da expectativa é amplo; um teste fora da amostra e a análise de sensibilidade a custos são necessários antes de usar capital real.
+Uma estratégia de cruzamento de médias teve 100 operações: 38 vencedoras (ganho médio de R\$ 900) e 62 perdedoras (perda média de R\$ 450). Expectativa $= 0,38 times 900 - 0,62 times 450 = 342 - 279 = +63$ por operação antes de custos; descontados os custos de R\$ 40, $+23$. O *drawdown máximo* foi de 18%. Com 100 operações, o intervalo de confiança da expectativa é amplo; um teste fora da amostra e a análise de sensibilidade a custos são necessários antes de usar capital real.
 
 === Nível 4 — Day trade alavancado: um cenário de risco
 
@@ -318,7 +318,7 @@ A correção mais simples exige, em cada teste, o nível $alpha / N$. Para mante
 
 === O melhor Sharpe do acaso
 
-Se $N$ estratégias sem vantagem são testadas em $T$ anos, o índice de Sharpe anualizado estimado de cada uma tem desvio de cerca de $1/sqrt(T)$ em torno de zero, e o *máximo* esperado entre elas é de aproximadamente $ sqrt(2 ln N) / sqrt(T) $. Com $T = 5$ anos: entre 10 estratégias, o melhor Sharpe esperado por puro acaso é cerca de *0,96*; entre 100, cerca de *1,36*; entre 1.000, cerca de *1,66*. Portanto um Sharpe de 1,36 em 5 anos, obtido depois de testar 100 variações, não diferencia a estratégia do ruído. Já um Sharpe de 0,5 de uma regra única, definida antes dos dados, tem estatística t de $0,5 times sqrt(5) = 1,12$, também insuficiente para concluir algo; e um Sharpe de 0,8 tem t de $0,8 times sqrt(5) = 1,79$, ainda abaixo de 2.
+Se $N$ estratégias sem vantagem são testadas em $T$ anos, o índice de Sharpe anualizado estimado de cada uma tem desvio de cerca de $1/sqrt(T)$ em torno de zero, e o *máximo* esperado entre elas cresce com $N$ e fica abaixo do limite $ sqrt(2 ln N) / sqrt(T) $. Com $T = 5$ anos: entre 10 estratégias, independentes, o melhor Sharpe esperado por puro acaso é cerca de *0,69*; entre 100, cerca de *1,12*; entre 1.000, cerca de *1,45*. Portanto um Sharpe de 1,12 em 5 anos, obtido depois de testar 100 variações, é o que o acaso entrega; mesmo 1,36 ainda teria cerca de 11% de chance de surgir por sorte. Já um Sharpe de 0,5 de uma regra única, definida antes dos dados, tem estatística t de $0,5 times sqrt(5) = 1,12$, também insuficiente para concluir algo; e um Sharpe de 0,8 tem t de $0,8 times sqrt(5) = 1,79$, ainda abaixo de 2.
 
 === Boas práticas de validação
 

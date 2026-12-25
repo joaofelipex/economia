@@ -144,7 +144,7 @@ Venda por R\$ 800.000 de imóvel adquirido por R\$ 500.000: ganho de R\$ 300.000
 === Preço de futuros de commodities
 
 $ F = S (1 + r + u - y)^T $
-Com ouro à vista a US\$ 2.000, juros de 4% e armazenagem de 0,5%: $F_(1) = 2.000 times 1,045 = 2.090$; o futuro de um ano é *2,5%* acima do spot: contango. Quando $y > r + u$ (escassez), o futuro cai abaixo do spot: backwardation.
+Com ouro à vista a US\$ 2.000, juros de 4% e armazenagem de 0,5%: $F_(1) = 2.000 times 1,045 = 2.090$; o futuro de um ano é *4,5%* acima do spot: contango. Quando $y > r + u$ (escassez), o futuro cai abaixo do spot: backwardation.
 
 === Prêmio de seguro
 

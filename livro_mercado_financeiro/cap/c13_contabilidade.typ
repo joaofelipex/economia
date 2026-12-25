@@ -218,7 +218,7 @@ Com os dados da Alfa, FCO $= 80 + 50 - 20 - 10 + 10 = 110$; FCI $= -80$; FCF $= 
 
 === Nível 3 — Lendo os indicadores
 
-Alfa: liquidez corrente de 1,77 e dívida líquida/EBITDA de 1,45x indicam *folga*; cobertura de juros de 5x é confortável; ROE de 17,4% parece bom, mas o ROIC de 13,2% ficou próximo do WACC; as contas a receber crescem mais que o ativo e que a receita, o que pede atenção. FCL de R\$ 30 milhões cobre os dividendos (R\$ 20 milhões) com sobra pequena.
+Alfa: liquidez corrente de 1,77 e dívida líquida/EBITDA de 1,45x indicam *folga*; cobertura de juros de 5x é confortável; ROE de 17,4% parece bom, mas o ROIC de 13,2% ficou próximo do WACC; as contas a receber crescem mais que o ativo e que os estoques, o que pede atenção. FCL de R\$ 30 milhões cobre os dividendos (R\$ 20 milhões) com sobra pequena.
 
 === Nível 4 — Sinais de alerta e qualidade
 
@@ -401,7 +401,7 @@ A estrutura de custos fixos e variáveis determina quanto o lucro responde a mud
 
 *Passo 1 — Prazo de recebimento.* $"PMR"_1 = 150 / 1.000 times 360 = 54$ dias; $"PMR"_2 = 210 / 1.100 times 360 = 69$ dias: aumento de 15 dias. As vendas crescem 10%, mas as contas a receber crescem 40%.
 
-*Passo 2 — Lucro versus caixa.* A conversão de lucro em caixa cai de $90 / 80 = 112\%$ para $20 / 95 = 21\%$. Os *accruals* $(95 - 20) / 1.000 = 7,5\%$ do ativo (aproximado) são *altos e positivos*: o lucro não vira dinheiro.
+*Passo 2 — Lucro versus caixa.* A conversão de lucro em caixa cai de $90 / 80 = 112\%$ para $20 / 95 = 21\%$. Os *accruals* (lucro líquido menos FCO), $95 - 20 = 75$, ou 79% do lucro, são *altos e positivos*: o lucro não vira dinheiro.
 
 *Passo 3 — Hipóteses.* *(i)* Concessão de *prazos maiores* para impulsionar vendas; *(ii)* *reconhecimento antecipado* de receita; *(iii)* *aumento da inadimplência* ainda não provisionado; *(iv)* mudança no mix de clientes. Cada uma tem implicações distintas para o valuation e o risco de crédito.
 

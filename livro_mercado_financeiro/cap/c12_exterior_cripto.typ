@@ -113,7 +113,7 @@ No Brasil, a *Lei 14.478/2022* criou o marco legal das prestadoras de serviços 
   [Tributação de aplicações no exterior], [Lei 14.754/2023],
   [DCBE e câmbio], [Lei 14.286/2021 e normas do Banco Central],
   [BDRs], [Normas da CVM e da B3],
-  [Criptoativos], [Lei 14.478/2022; normas do Banco Central e da Receita Federal (por exemplo, IN 1.888/2019)],
+  [Criptoativos], [Lei 14.478/2022; normas do Banco Central e da Receita Federal (por exemplo, IN 2.291/2025, da DeCripto, que substituiu a IN 1.888/2019 em julho de 2026)],
   [IR de ganhos em cripto], [Normas da Receita Federal],
 )
 
@@ -320,7 +320,7 @@ Um mesmo índice pode ser acessado por *ETFs domiciliados em países diferentes*
 
 === Exemplo: dividendos de um ETF americano
 
-Um investidor com US\$ 100.000 em um ETF americano com *dividend yield* de 2% recebe US\$ 2.000 por ano, com *retenção de 30%* (US\$ 600) na fonte, ficando com *US\$ 1.400*. No Brasil, a apuração anual de aplicações no exterior (Lei 14.754/2023) tributa os rendimentos a 15%, ou US\$ 300, com *compensação do imposto pago no exterior* até esse limite; como o imposto retido (US\$ 600) supera o devido (US\$ 300), não há imposto adicional, mas *o excesso de US\$ 300 não é recuperado*, de modo que o *custo total efetivo sobre o dividendo é de 30%*, em vez de 15%. Em um fundo com retenção de 15%, os mesmos dividendos renderiam *US\$ 1.700* líquidos. As regras de compensação, os limites e a forma de declarar devem ser conferidos na legislação e nas orientações da Receita.
+Um investidor com US\$ 100.000 em um ETF americano com *dividend yield* de 2% recebe US\$ 2.000 por ano, com *retenção de 30%* (US\$ 600) na fonte, ficando com *US\$ 1.400*. No Brasil, a apuração anual de aplicações no exterior (Lei 14.754/2023) tributa os rendimentos a 15%, ou US\$ 300, com *compensação do imposto pago no exterior* até esse limite; como o imposto retido (US\$ 600) supera o devido (US\$ 300), não há imposto adicional, mas *o excesso de US\$ 300 não é recuperado*, de modo que o *custo total efetivo sobre o dividendo é de 30%*, em vez de 15%. Em um fundo no exterior que sofra retenção de 15%, chegariam ao fundo *US\$ 1.700*, ainda antes do IR brasileiro; se distribuídos, pagariam 15% no Brasil, e o imposto retido do fundo em regra não gera crédito para o cotista, o que deixaria cerca de US\$ 1.445. As regras de compensação, os limites e a forma de declarar devem ser conferidos na legislação e nas orientações da Receita.
 
 === Custos de manutenção em 20 anos
 
@@ -370,7 +370,7 @@ Comparar o *VET* entre corretoras e bancos, *evitar remessas pequenas e frequent
   [C (crise global)], [−20%], [+15%], [−8,0%], [−1,6%],
 )
 
-*Interpretação.* No cenário A, o dólar fraco consome quase todo o ganho do ativo. No B, o dólar forte amplifica. No C, uma crise global derruba a bolsa, mas o dólar sobe frente ao real: *a queda de 20% vira 8% em reais*, o que ilustra o *amortecimento cambial*. Para a carteira total, a alocação de 20% limitou a perda a 1,6% no cenário C.
+*Interpretação.* No cenário A, o dólar fraco consome quase todo o ganho do ativo. No B, o dólar forte amplifica. No C, uma crise global derruba a bolsa, mas o dólar sobe frente ao real: *a queda de 20% vira 8% em reais*, o que ilustra o *amortecimento cambial*. No cenário C, a fatia externa de 20% tira 1,6 ponto do resultado da carteira total; falta somar os 80% aplicados no Brasil, que numa crise global também tendem a cair.
 
 *Custos e tributação.* Um ETF de custo de 0,1% ao ano, spread de câmbio de 0,5% e IOF reduzem o retorno; os ganhos são tributados a *15%* (ETF na B3, sem isenção de R\$ 20 mil; conta internacional com apuração anual conforme a Lei 14.754/2023). *Sucessão:* ativos diretamente nos EUA acima de um valor baixo podem sofrer imposto de herança americano para não residentes; considere esse risco.
 

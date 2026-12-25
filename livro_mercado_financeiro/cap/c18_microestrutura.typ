@@ -388,7 +388,7 @@ A *probabilidade de perda* cai com o prazo (de 34,5% em 1 ano para 1,4% em 30 an
 
 *Passo 1 — Modelo de impacto.* Um modelo comum estima o custo de impacto como $"Custo" approx k times sigma times sqrt(Q / "ADV")$ com $k approx 0,1$ (calibração ilustrativa). Executar tudo em *um dia*: $0,1 times 2\% times sqrt(0,2) = 0,089\%$, ou *R\$ 4.472* sobre R\$ 5 milhões, além do spread e das taxas.
 
-*Passo 2 — Fatiando em 3 dias.* Com $Q / "ADV"$ de $0,2 / 3 = 6,7\%$ por dia: $0,1 times 2\% times sqrt(0,067) = 0,052\%$, ou *R\$ 2.582*: *redução de 42%* no custo de impacto. Em troca, o gestor assume *risco de preço* por três dias: o desvio-padrão do preço em 3 dias é de $2\% times sqrt(3) = 3,5\%$, bem maior que a economia de 0,04 ponto. Se a ação sobe 3% durante a execução, o custo é de R\$ 150.000: *o risco de preço supera o ganho de reduzir o impacto*.
+*Passo 2 — Fatiando em 3 dias.* Com $Q / "ADV"$ de $0,2 / 3 = 6,7\%$ por dia: $0,1 times 2\% times sqrt(0,067) = 0,052\%$, ou *R\$ 2.582*: *redução de 42%* no custo de impacto. Em troca, o gestor assume *risco de preço* por três dias: o desvio-padrão do preço em 3 dias é de $2\% times sqrt(3) = 3,5\%$, bem maior que a economia de 0,04 ponto. Se a ação sobe 3% durante a execução, o custo pode chegar a R\$ 150.000: *o risco de preço supera o ganho de reduzir o impacto*.
 
 *Passo 3 — Escolha da estratégia.* Para ordens *informadas* (o gestor tem uma tese de curto prazo), executar rápido (_arrival price_) pode compensar. Para ordens *não informadas* (rebalanceamento), usar *VWAP* ou *TWAP*, *ordens limitadas*, *iceberg*, ou *leilão de fechamento*. A meta é minimizar *custo total = impacto + risco de preço + custo de oportunidade*.
 

@@ -33,7 +33,7 @@ A teoria moderna nasceu com *Modigliani e Miller* (1958), que mostraram, em merc
   [Alavancagem financeira e operacional], [Efeito da dívida e dos custos fixos sobre o retorno e o risco],
   [Payout], [Parcela do lucro distribuída],
   [Dividendos, JCP e recompra], [Formas de devolver caixa aos acionistas],
-  [IPO, follow-on e oferta restrita], [Oferta inicial, oferta subsequente e oferta a investidores profissionais],
+  [IPO, follow-on e rito automático], [Oferta inicial, oferta subsequente e oferta a investidores profissionais],
   [Bookbuilding e lote suplementar (green shoe)], [Coleta de intenções de compra e opção para estabilização do preço],
   [Lock-up], [Período em que acionistas ficam proibidos de vender],
   [Fusão, incorporação, cisão e OPA], [Reorganizações e oferta pública de aquisição],
@@ -81,7 +81,7 @@ A empresa pode *distribuir* (dividendos, JCP), *recomprar ações* ou *reter* os
   [7. Pós-oferta], [Período de silêncio, divulgação de resultados e fim do lock-up],
 )
 
-*Primária:* a empresa emite novas ações e recebe os recursos; *secundária:* acionistas vendem; *mista:* ambas. O *follow-on* é uma nova oferta da companhia já listada. As *ofertas restritas* são dirigidas a investidores profissionais, com regras simplificadas. Custos típicos incluem comissões dos coordenadores (uma porcentagem do volume), taxas de registro e despesas com assessores.
+*Primária:* a empresa emite novas ações e recebe os recursos; *secundária:* acionistas vendem; *mista:* ambas. O *follow-on* é uma nova oferta da companhia já listada. Ofertas destinadas só a *investidores profissionais* podem seguir o *rito de registro automático* da Resolução CVM 160, que substituiu o antigo regime de esforços restritos (ICVM 476). Custos típicos incluem comissões dos coordenadores (uma porcentagem do volume), taxas de registro e despesas com assessores.
 
 === Fusões, aquisições e reorganizações
 
@@ -342,7 +342,7 @@ O *preço de corte* é o *maior preço* para o qual a demanda acumulada cobre a 
 
 === Desconto de estreia
 
-Se a ação abrir a R\$ 21,28 no primeiro dia, uma alta de 12% sobre o preço da oferta, a emissora e os vendedores *deixaram de captar* cerca de R\$ 1.824 milhões em relação ao preço de fechamento do primeiro dia: o *underpricing*. Ele é interpretado como *compensação* aos investidores por assumirem o risco de uma empresa nova e informação limitada, e como *incentivo* a revelar sua demanda verdadeira, mas é um *custo real* para quem vende. Um preço de corte muito alto, em contraste, arrisca um *início de negociação abaixo do preço* e a necessidade de *estabilização* (lote suplementar). Os números são ilustrativos.
+Se a ação fechar a R\$ 21,28 no primeiro dia, uma alta de 12% sobre o preço da oferta, a emissora e os vendedores *deixaram de captar* cerca de R\$ 1.824 milhões em relação ao preço de fechamento do primeiro dia: o *underpricing*. Ele é interpretado como *compensação* aos investidores por assumirem o risco de uma empresa nova e informação limitada, e como *incentivo* a revelar sua demanda verdadeira, mas é um *custo real* para quem vende. Um preço de corte muito alto, em contraste, arrisca um *início de negociação abaixo do preço* e a necessidade de *estabilização* (lote suplementar). Os números são ilustrativos.
 
 == Estrutura Ótima de Capital: o WACC Mínimo em uma Tabela
 

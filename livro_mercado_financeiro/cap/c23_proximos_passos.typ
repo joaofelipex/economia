@@ -69,7 +69,7 @@ Os problemas abaixo combinam conceitos de vários capítulos e usam os números 
 
 *Passo 3 — Estresse.* Cenário de crise (ações −40%, exterior em reais −8% por queda externa amenizada pelo dólar, IPCA+ longo −8% por marcação a mercado): perda de $39 times 0,40 + 26 times 0,08 + 65 times 0,08 = 22,9$ mil, ou *11,4%* do patrimônio. A *reserva* e a *meta de 3 anos* (R\$ 70.000, 35%) estão protegidas por serem de baixa volatilidade e de vencimento definido: o investidor *não precisa vender na baixa*.
 
-*Passo 4 — Tributação e custos.* IR regressivo na renda fixa (isenção na LCI/LCA); 15% sobre ganhos em ações/ETFs (com a regra de R\$ 20 mil apenas para ações); exterior conforme a regra vigente; taxa de custódia do Tesouro e taxas de fundos. Rebalancear com *aportes* sempre que possível.
+*Passo 4 — Tributação e custos.* IR regressivo na renda fixa (LCI/LCA isentas se emitidas até 2026; 5% nas emissões posteriores); 15% sobre ganhos em ações/ETFs (com a regra de R\$ 20 mil apenas para ações); exterior conforme a regra vigente; taxa de custódia do Tesouro e taxas de fundos. Rebalancear com *aportes* sempre que possível.
 
 *Passo 5 — Revisão e riscos.* *Seguros* (vida e invalidez, se houver dependentes); *verificação de FGC* (cada conglomerado até R\$ 250.000); *rebalanceamento anual* ou por limiar de 5 pontos; *revisão* a cada mudança de vida; *diário de decisões*. Reavaliar o *risco de concentração* em um único emissor ou em um único país.
 

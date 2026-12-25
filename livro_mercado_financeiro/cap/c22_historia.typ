@@ -138,7 +138,7 @@ Uma queda $p$ exige uma alta $x = 1 / (1 - p) - 1$ para recuperar. A tabela abai
   columns: (auto, auto, auto),
   header: ([Episódio], [Queda], [Alta para recuperar]),
   [S&P 1929–32], [−86%], [+614%],
-  [Nasdaq 2000–02], [−78%], [+255%],
+  [Nasdaq 2000–02], [−78%], [+355%],
   [Bitcoin 2021–22], [−77%], [+335%],
   [Ibovespa 2008], [−60%], [+150%],
   [S&P 2007–09], [−57%], [+133%],

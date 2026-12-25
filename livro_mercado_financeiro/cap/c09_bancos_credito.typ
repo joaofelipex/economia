@@ -151,7 +151,7 @@ Com PL de 8% do ativo ($L = 12,5$), uma perda de 8% do ativo elimina o capital. 
 
 === Custo do parcelado "sem juros"
 
-Se o preço à vista é $V$ e o parcelado é $n$ parcelas de $P$ (sem juros, $n P$ igual ao preço cheio), o desconto à vista $d$ implica uma taxa implícita $i$ tal que $V (1 - d) = P (1 - (1 + i)^(-n)) / i$. Para um produto de R\$ 1.000 à vista com desconto de 10% (R\$ 900) ou 10 parcelas de R\$ 100: $i = 1,96\%$ ao mês ($26,3\%$ ao ano). Com desconto de 5% (R\$ 950): $0,94\%$ ao mês ($11,9\%$ ao ano).
+Se o preço cheio é $V = n P$ (em $n$ parcelas de $P$ sem juros), um desconto à vista $d$ implica uma taxa implícita $i$ tal que $V (1 - d) = P (1 - (1 + i)^(-n)) / i$. Para um produto de R\$ 1.000 à vista com desconto de 10% (R\$ 900) ou 10 parcelas de R\$ 100: $i = 1,96\%$ ao mês ($26,3\%$ ao ano). Com desconto de 5% (R\$ 950): $0,94\%$ ao mês ($11,9\%$ ao ano).
 
 === Taxas do cartão e do cheque especial
 
@@ -383,7 +383,7 @@ O crédito se divide em *livre* (taxas pactuadas entre as partes) e *direcionado
 
 *Situação.* Um banco avalia um empréstimo de *R\$ 500.000 por 24 meses* a uma pequena empresa, com garantia de recebíveis. *Custo de captação:* CDI de 13,65% ao ano. *Perda esperada anual:* PD de 3% e LGD de 45% (garantia de recebíveis), logo $"EL" = 1,35\%$. *Custos operacionais:* 1,5%. *Margem desejada, já com os tributos sobre ela:* 2,0%.
 
-*Passo 1 — Taxa mínima.* $13,65\% + 1,35\% + 1,5\% + 2,0\% = 18,5\%$ ao ano (aproximação por soma; uma conta composta daria valor semelhante), equivalente a $1,185^(1 / 12) - 1 = 1,4246\%$ ao mês, ou *CDI + 4,85% ao ano* de spread.
+*Passo 1 — Taxa mínima.* $13,65\% + 1,35\% + 1,5\% + 2,0\% = 18,5\%$ ao ano (aproximação por soma; compondo os fatores, seriam 19,25%), equivalente a $1,185^(1 / 12) - 1 = 1,4246\%$ ao mês, ou *CDI + 4,27% ao ano*, pois $"1,1365" times "1,0427" approx "1,185"$.
 
 *Passo 2 — Parcela (Price).* $P = 500.000 times 0,014246 / (1 - 1,014246^(-24)) = "R\$" 24.743,94$; total pago de R\$ 593.854,49, com juros de R\$ 93.854,49.
 

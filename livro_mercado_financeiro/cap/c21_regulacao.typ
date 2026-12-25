@@ -274,7 +274,7 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 11. KYC, abordagem baseada em risco, monitoramento, comunicação ao COAF, políticas e treinamento.
 12. $p = G / S = 100\%$ (com sanção igual ao ganho, só a detecção certa dissuade); com $p = 20\%$, a sanção precisa ser de $5 times$ o ganho.
 13. $400.000 / 8.000 = 50$ vezes a renda: alerta; exige análise e, se não explicado, comunicação ao COAF.
-14. Advertência, multa, inabilitação, suspensão, proibição de atuar, cassação e termo de compromisso.
+14. Advertência, multa, inabilitação, suspensão, proibição de atuar e cassação (o termo de compromisso não é sanção).
 15. Acordo para encerrar o processo mediante correção da conduta e pagamento, sem confissão.
 16. $1,04^(12) - 1 = 60,1\%$ ao ano.
 

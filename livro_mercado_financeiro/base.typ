@@ -882,9 +882,9 @@ Imagine um zero cupom indexado ao IPCA (como uma NTN-B Principal) de *10 anos*, 
 === Nível 4 — Isento ou tributado no longo prazo
 
 Uma *debênture incentivada* paga *IPCA + 6,0%*, isenta de IR. O Tesouro IPCA+ (tributado) paga *IPCA + 7,5%*. Com IPCA de 5% e prazo acima de 720 dias (IR de 15%):
-- *Tesouro:* retorno nominal bruto $"1,075" times "1,05" - 1 = "12,875"\%$; após IR sobre o rendimento: $"12,875"\% times "0,85" approx "10,94"\%$; em termos reais, $"1,1094" / "1,05" - 1 approx "5,66"\%$.
+- *Tesouro:* retorno nominal bruto $"1,075" times "1,05" - 1 = "12,875"\%$; o IR de 15% incide sobre o ganho acumulado, no resgate, e por isso a taxa líquida depende do prazo. Em 3 anos, ela é $(1 + ("1,12875"^3 - 1) times "0,85")^(1 / 3) - 1 approx "11,13"\%$ ao ano (5,84% reais); em 10 anos, cerca de 11,63% (6,31% reais).
 - *Debênture incentivada:* retorno nominal $"1,06" times "1,05" - 1 = "11,30"\%$; real $= "6,0"\%$.
-A debênture rende mais do que o Tesouro depois do IR (6,0% contra 5,66% reais), mas carrega *risco de crédito e menor liquidez*, que o investidor deve avaliar antes de aceitar o prêmio.
+Até cerca de 5 anos, a debênture rende mais que o Tesouro depois do IR; em prazos maiores, o diferimento do imposto dá vantagem ao Tesouro. A debênture ainda carrega *risco de crédito e menor liquidez*.
 
 == Casos Reais
 
@@ -2658,7 +2658,7 @@ O *informe de rendimentos* de bancos e corretoras e o relatório da B3 ajudam na
   [JCP], [Lei 9.249/1995],
   [Previdência privada], [Lei 11.053/2004; Lei 9.250/1995],
   [Fundos fechados, exclusivos e exterior], [Lei 14.754/2023],
-  [Criptoativos], [Instruções normativas da Receita Federal (IN 1.888/2019 e, para a DeCripto, IN 2.291/2025)],
+  [Criptoativos], [Instruções normativas da Receita Federal (IN 2.291/2025, da DeCripto, que substituiu a IN 1.888/2019 em julho de 2026)],
   [Reforma da renda (isenção e dividendos)], [Lei de 2025, a confirmar (por exemplo, Lei 15.270/2025)],
 )
 
@@ -2694,7 +2694,7 @@ Como o IR incide sobre o ganho *nominal* (inclusive a parcela que é só inflaç
 
 === Nível 1 — Tesouro Selic com IR e custódia
 
-Você aplica *R\$ 10.000* no Tesouro Selic e, após *400 dias*, o rendimento bruto é de *R\$ 600*. O prazo está na faixa de 361 a 720 dias: IR de 17,5% $= "R$" 105$. A taxa de custódia da B3 de 0,20% ao ano sobre R\$ 10.000 é de R\$ 20 (aproximadamente, para um ano). Líquido do rendimento: $600 - 105 - 20 = "R$" 475$, ou *4,75% sobre o capital* no período.
+Você aplica *R\$ 10.000* no Tesouro Selic e, após *400 dias*, o rendimento bruto é de *R\$ 600*. O prazo está na faixa de 361 a 720 dias: IR de 17,5% $= "R$" 105$. No Tesouro Selic, a B3 não cobra custódia sobre os primeiros R\$ 10.000 por CPF, só sobre o excedente, aqui desprezível. Líquido do rendimento: $600 - 105 = "R\$" 495$, ou *4,95% sobre o capital* no período.
 
 === Nível 2 — Venda de ações no mês
 
@@ -2715,7 +2715,7 @@ Um investidor compara, para um prazo de *800 dias* (IR de 15%), um CDB de *105% 
 #tabela(
   columns: (auto, 1.7fr, 1.4fr),
   header: ([Episódio], [O que aconteceu], [Lição tributária]),
-  [Brasil, 2004], [A Lei 11.033 criou a tabela regressiva e isentou LCI, LCA, CRI e CRA para pessoa física, estimulando o mercado de crédito privado e imobiliário], [Isenções podem direcionar capital e criar produtos],
+  [Brasil, 2004], [A Lei 11.033 criou a tabela regressiva e isentou LCI, CRI e letras hipotecárias para pessoa física (LCA e CRA entraram em 2006, pela Lei 11.311), estimulando o mercado de crédito privado e imobiliário], [Isenções podem direcionar capital e criar produtos],
   [Brasil, 2012], [A regra de remuneração da poupança mudou quando a meta Selic ficou em 8,5% ao ano ou menos (Lei 12.703/2012: nesse caso, TR mais 70% da meta Selic; acima disso, TR mais 0,5% ao mês, conforme o texto da lei lido na Câmara dos Deputados)], [Regras de produtos se adaptam ao ciclo de juros],
   [Brasil, 2023], [A Lei 14.754 passou a tributar fundos fechados e exclusivos com come-cotas e criou regras para investimentos no exterior], [Estruturas de planejamento podem perder o benefício por mudança de lei],
   [Brasil, 2025], [Uma medida provisória (MP 1.303/2025) propôs tributar de forma mais uniforme LCI, LCA, FIIs e outros e perdeu a vigência sem ser votada], [Propostas de mudança geram incerteza; acompanhe o processo legislativo],
@@ -2828,7 +2828,7 @@ Os resumos acima são fatos amplamente noticiados; confirme texto legal, datas e
   - Renda fixa: tabela regressiva (22,5% a 15%) sobre o rendimento; IOF até o 29º dia; LCI, LCA, CRI e CRA isentos para PF se emitidos até 2026 e com retenção de 5% a partir de 2027; debêntures incentivadas com alíquota zero.
   - Renda variável: swing 15% (isento até R\$ 20 mil de vendas em ações), day trade 20%; DARF até o último dia útil do mês seguinte; prejuízos compensam dentro do mesmo grupo.
   - Fundos: come-cotas antecipa o IR; fundos de ações têm 15% no resgate; previdência tem tabelas regressiva e progressiva.
-  - Exterior (15%) e criptoativos têm regras e declarações próprias; JCP tem 17,5% retido na fonte (desde 2026); a tributação de dividendos está em transição.
+  - Exterior (15%) e criptoativos têm regras e declarações próprias; JCP tem 17,5% retido na fonte (desde 2026); desde 2026, dividendos acima de R\$ 50 mil por mês, de uma mesma empresa a uma pessoa física, têm 10% retidos na fonte (Lei 15.270/2025).
   - Na declaração, bens vão ao custo de aquisição; guarde informes e relatórios, e confirme sempre a legislação vigente.
 ]
 

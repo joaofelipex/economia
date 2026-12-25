@@ -355,7 +355,7 @@ Os resumos acima são fatos amplamente noticiados; confira valores e datas em fo
 16. $10.000.000 times (0,1365 - 0,13) = "R\$" 65.000$ a favor de quem recebe CDI.
 
 *Nível 3*
-17. Monte uma carteira com $Delta$ ações e dívida $B$ que replica o payoff da Call: $Delta S u + B (1 + r) = C_u$ e $Delta S d + B (1 + r) = C_d$. Subtraindo, $Delta = (C_u - C_d) / (S (u - d))$. O valor da Call é $Delta S - B$, o que leva à fórmula com probabilidade neutra ao risco.
+17. Monte uma carteira com $Delta$ ações e dívida $B$ que replica o payoff da Call: $Delta S u + B (1 + r) = C_u$ e $Delta S d + B (1 + r) = C_d$. Subtraindo, $Delta = (C_u - C_d) / (S (u - d))$. O valor da Call é $Delta S + B$ (aqui $B < 0$: é o dinheiro tomado emprestado), o que leva à fórmula com probabilidade neutra ao risco.
 18. *Delta 0,60:* o prêmio sobe cerca de R\$ 0,60 por R\$ 1 na ação; *gama 0,086:* o delta sobe 0,086 por R\$ 1; *teta:* perde cerca de R\$ 0,014 por dia pelo tempo; *vega 0,058:* ganha R\$ 0,058 por ponto de volatilidade.
 19. Equilíbrios: $30 - 3,59 = 26,41$ e $30 + 3,59 = 33,59$.
 20. Exposição de R\$ 500.000 sobre R\$ 20.000: *alavancagem de 25 vezes*; prejuízo $100.000 times 0,15 = "R\$" 15.000$ (75% da margem).

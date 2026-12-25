@@ -205,7 +205,7 @@ Se o banco mantém uma fração $r$ de reservas (voluntárias e compulsórias), 
 
 === Concentração bancária (HHI)
 
-O *índice de Herfindahl-Hirschman* mede a concentração de mercado: $"HHI" = sum s_i^2$, com $s_i$ as participações em pontos percentuais. Com cinco bancos de participações 30%, 25%, 20%, 15% e 10%: $"HHI" = 900 + 625 + 400 + 225 + 100 = 2.250$. Valores acima de aproximadamente 1.800 indicam mercado concentrado em padrões de defesa da concorrência.
+O *índice de Herfindahl-Hirschman* mede a concentração de mercado: $"HHI" = sum s_i^2$, com $s_i$ as participações em pontos percentuais. Com cinco bancos de participações 30%, 25%, 20%, 15% e 10%: $"HHI" = 900 + 625 + 400 + 225 + 100 = 2.250$. Pelo critério usual do Cade, 2.250 indica concentração moderada (de 1.500 a 2.500); há critérios mais rígidos, como o das diretrizes dos EUA de 2023, que chamam de altamente concentrado o mercado acima de 1.800.
 
 === Cobertura do FGC
 

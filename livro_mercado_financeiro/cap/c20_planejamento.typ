@@ -284,7 +284,7 @@ Para acumular um montante $F$ em $n$ meses com retorno real mensal $i$ e aportes
 
 === O custo de adiar
 
-Se o mesmo objetivo for perseguido em 20 anos (240 meses), em vez de 30, o aporte sobe para *R\$ 4.329 por mês*, ou *2,17 vezes* o valor anterior. Os dez anos adicionais de acumulação inicial valem mais que o dobro do esforço mensal, porque o juro composto trabalha mais nos primeiros anos do que nos últimos.
+Se o mesmo objetivo for perseguido em 20 anos (240 meses), em vez de 30, o aporte sobe para *R\$ 4.329 por mês*, ou *2,17 vezes* o valor anterior. Os dez anos adicionais de acumulação inicial valem mais que o dobro do esforço mensal, porque os aportes feitos no começo rendem juros por mais tempo.
 
 === Quanto é preciso ter para se sustentar
 

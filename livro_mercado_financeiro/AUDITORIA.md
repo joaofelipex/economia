@@ -30,6 +30,13 @@ O livro usa quatro capítulos de `base.typ` (Renda Fixa, Renda Variável, Fundos
 | Intervalo de confiança | Definição errada | Definição frequentista |
 | Regras e fatos datados | Tesouro Direto só em D+1, CPA-10/CPA-20/CEA, seguros no Código Civil, inflação de 1990 a 1994, casos JBS, Banco Santos e PanAmericano | Atualizados |
 
+## Segunda revisão
+
+Uma segunda leitura independente, dos mesmos capítulos, achou outros erros, também corrigidos. Os principais: o imposto do PGBL calculado
+como se todo aporte tivesse mais de 10 anos; o Sharpe máximo esperado por acaso acima do valor correto; Tesouro IPCA+ contra debênture sem
+contar o diferimento do IR; a custódia do Tesouro Selic cobrada onde há isenção; o gabarito da árvore binomial com o sinal trocado; e um
+*spread* sobre o CDI calculado por subtração.
+
 ## O que ainda depende de conferência
 
 - Nenhum especialista humano revisou o livro.
