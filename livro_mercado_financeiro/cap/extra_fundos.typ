@@ -1,11 +1,11 @@
 
 == Estudo de Caso Resolvido: Escolhendo entre Três Fundos
 
-*Situação.* CDI de 13,65% ao ano. Três fundos de longo prazo, com tributação de 15% (ignore o come-cotas para simplificar). *Fundo X (referenciado DI):* retorno bruto de 13,65%, taxa de administração de 0,30%. *Fundo Y (multimercado):* retorno bruto de 16,0%, taxa de administração de 2,0% e *performance de 20% sobre o que superar o CDI*. *Fundo Z (renda fixa crédito privado):* retorno bruto de 15,5%, taxa de 1,0%.
+*Situação.* CDI de 13,65% ao ano. Três fundos de longo prazo, em uma aplicação de mais de 720 dias, com tributação de 15% (retornos em base anual; ignore o come-cotas para simplificar). *Fundo X (referenciado DI):* retorno bruto de 13,65%, taxa de administração de 0,30%. *Fundo Y (multimercado):* retorno bruto de 16,0%, taxa de administração de 2,0% e *performance de 20% sobre o que superar o CDI*. *Fundo Z (renda fixa crédito privado):* retorno bruto de 15,5%, taxa de 1,0%.
 
 *Passo 1 — Retorno após taxas.* X: $1,1365 times (1 - 0,003) - 1 = 13,31\%$. Y: após adm.: $1,16 times 0,98 - 1 = 13,68\%$; a performance incide sobre $13,68\% - 13,65\% = 0,03\%$: $20\% times 0,03\% approx 0,006\%$; retorno de 13,67%. Z: $1,155 times 0,99 - 1 = 14,35\%$.
 
-*Passo 2 — Retorno após IR de 15%.* X: $13,31\% times 0,85 = 11,31\%$; Y: $11,62\%$; Z: $12,19\%$. Comparando com um CDB de 100% do CDI líquido de IR (17,5% para 365 dias; $13,65\% times 0,825 = 11,26\%$): X rende *quase o mesmo* que o CDB (+0,05 ponto); Y, +0,36 ponto; Z, +0,93 ponto.
+*Passo 2 — Retorno após IR de 15%.* X: $13,31\% times 0,85 = 11,31\%$; Y: $11,62\%$; Z: $12,19\%$. Comparando com um CDB de 100% do CDI no mesmo prazo, também com IR de 15% ($13,65\% times 0,85 = 11,60\%$): X rende *menos* que o CDB (−0,29 ponto, por causa da taxa); Y, quase o mesmo (+0,02 ponto); Z, +0,59 ponto. Compare sempre com a mesma alíquota: usar 17,5% no CDB e 15% no fundo daria uma vantagem falsa ao fundo.
 
 *Passo 3 — Ajuste a risco.* Z tem *risco de crédito* (perdas com calote e marcação a mercado) que X não tem; Y tem *risco de mercado* e depende da gestão: o *excesso* de retorno de Y e Z sobre X (0,3 a 0,9 ponto) deve ser comparado com a *volatilidade, o drawdown máximo, a liquidez* e a *consistência* ao longo do tempo. A *performance mínima* de Y mostra que, após a taxa de 2%, o gestor quase não superou o CDI: o fundo *cobra caro por pouco*.
 

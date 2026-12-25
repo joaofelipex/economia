@@ -265,7 +265,7 @@ Os principais pronunciamentos brasileiros têm equivalentes nas normas internaci
   header: ([Episódio], [O que aconteceu], [Lição]),
   [EUA, 2001 — Enron], [Uso de entidades de propósito específico para esconder dívidas e inflar lucros levou à quebra e à extinção da Arthur Andersen], [Complexidade, partes relacionadas e conflito de interesse na auditoria],
   [Itália, 2003 — Parmalat], [Fraude bilionária com ativos e caixa inexistentes], [Confirme caixa e ativos em fontes independentes],
-  [Brasil, 2010 — PanAmericano], [Fraude contábil em carteira de crédito levou à intervenção do FGC], [Auditoria e governança em instituições financeiras],
+  [Brasil, 2010 — PanAmericano], [Fraude contábil em carteiras de crédito cedidas abriu um rombo bilionário, coberto com empréstimo do FGC ao controlador; o banco foi vendido em seguida], [Auditoria e governança em instituições financeiras],
   [Brasil, 2023 — Americanas], [Inconsistências contábeis de cerca de R\$ 20 bilhões relacionadas a operações de risco sacado e fornecedores levaram à recuperação judicial], [Dívida fora do balanço e passivos operacionais exigem análise cuidadosa],
   [Alemanha, 2020 — Wirecard], [A empresa de pagamentos relatou caixa de bilhões de euros que não existia e faliu], [Verifique caixa e a qualidade da auditoria],
   [Mundo, 2007–2008], [Instrumentos financeiros complexos e avaliações a valor justo ilíquido geraram perdas bilionárias], [Mensuração a valor justo e risco de modelo],

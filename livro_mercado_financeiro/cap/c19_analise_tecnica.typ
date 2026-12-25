@@ -19,7 +19,7 @@ A *análise técnica (ou gráfica)* estuda o comportamento histórico de *preço
 
 === Como surgiu
 
-Os primeiros registros são os *gráficos de velas* usados por comerciantes de arroz no Japão (séc. XVIII, atribuídos a Munehisa Homma). *Charles Dow* (fim do séc. XIX) formulou a *Teoria de Dow*, base da análise de tendências; *Ralph Elliott* (1930s) propôs as ondas; *Welles Wilder* (1978) criou o IFR (RSI) e o ATR; *John Bollinger* e *Gerald Appel* (MACD) populaneram as bandas e o oscilador. O avanço computacional levou ao *trading sistemático* e ao *backtesting*.
+Os primeiros registros são os *gráficos de velas* usados por comerciantes de arroz no Japão (séc. XVIII, atribuídos a Munehisa Homma). *Charles Dow* (fim do séc. XIX) formulou a *Teoria de Dow*, base da análise de tendências; *Ralph Elliott* (1930s) propôs as ondas; *Welles Wilder* (1978) criou o IFR (RSI) e o ATR; *John Bollinger* e *Gerald Appel* (MACD) popularizaram as bandas e o oscilador. O avanço computacional levou ao *trading sistemático* e ao *backtesting*.
 
 === Terminologia completa
 
@@ -194,7 +194,7 @@ Um operador com R\$ 20.000 de capital opera mini contratos de índice com alavan
   [Japão, séc. XVIII], [Os candles nasceram no mercado de arroz de Osaka], [A leitura de preços tem origem prática e antiga],
   [EUA, 1987 e 2010], [Quedas abruptas ("Black Monday" e "Flash Crash") revelaram os limites de stops e de liquidez], [Stops podem executar longe do preço esperado],
   [EUA, 2021 — GameStop], [Movimentos coordenados em redes sociais geraram volatilidade extrema], [Padrões técnicos não valem em eventos extremos],
-  [Brasil, 2017 — JBS e circuit breakers], [Quedas fortes e interrupções na B3], [Gaps e circuit breakers],
+  [Brasil, 2017 — JBS e circuit breakers], [Queda forte em 18 de maio, com interrupção do pregão na B3], [Gaps e circuit breakers],
   [Brasil, Estudos sobre day trade em futuros], [Levantamentos indicaram que a grande maioria dos operadores perde dinheiro, especialmente os que persistem por longos períodos], [Estatisticamente, o day trade é difícil],
   [Mundo, 1998 — LTCM], [A confiança em modelos e a alavancagem causaram a quase falência], [Risco de ruína e alavancagem],
   [Mundo, 1990–2020 — Estudos de momentum], [Séries de pesquisa documentaram momentum em ações e em outras classes], [Tendências existem, mas com reversões abruptas],
@@ -346,7 +346,7 @@ Cada operação tem um *risco inicial* (a distância da entrada ao stop, vezes a
 
 === A amostra é pequena demais
 
-Dez operações *não dizem quase nada*. O desvio padrão dos resultados é de cerca de $1,9R$, o erro padrão da expectativa é de $1,9 / sqrt(10) approx 0,61R$, e a estatística $t$ é de cerca de $0,5 / 0,61 = 0,82$, longe do 2 que seria necessário para confiar. Uma expectativa de $+0,5R$ medida em dez operações é *indistinguível de zero*; são necessárias *dezenas a centenas de operações* para estimar a expectativa com alguma segurança, e mesmo assim o mercado muda. Por isso o diário deve registrar *todas* as operações (inclusive as ruins), com *motivo de entrada*, *saída*, *R-múltiplo* e *erros de execução*, e a avaliação deve ser periódica e honesta.
+Dez operações *não dizem quase nada*. O desvio padrão dos resultados é de cerca de $2,0R$, o erro padrão da expectativa é de $2,0 / sqrt(10) approx 0,64R$, e a estatística $t$ é de cerca de $0,5 / 0,64 = 0,78$, longe do 2 que seria necessário para confiar. Uma expectativa de $+0,5R$ medida em dez operações é *indistinguível de zero*; são necessárias *dezenas a centenas de operações* para estimar a expectativa com alguma segurança, e mesmo assim o mercado muda. Por isso o diário deve registrar *todas* as operações (inclusive as ruins), com *motivo de entrada*, *saída*, *R-múltiplo* e *erros de execução*, e a avaliação deve ser periódica e honesta.
 
 === Boas práticas do diário
 

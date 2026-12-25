@@ -32,7 +32,7 @@ A estatística financeira moderna nasce com *Bachelier* (1900, passeio aleatóri
   [Covariância e correlação], [Medidas de movimento conjunto],
   [Distribuição normal], [Curva simétrica em sino; regra 68-95-99,7],
   [Assimetria e curtose], [Falta de simetria; peso das caudas],
-  [Intervalo de confiança], [Faixa em que o parâmetro verdadeiro está, com certa probabilidade],
+  [Intervalo de confiança], [Faixa calculada por um método que, em amostras repetidas, contém o parâmetro verdadeiro na proporção indicada (por exemplo, 95% das vezes)],
   [Teste de hipótese e estatística t], [Avalia se um efeito difere de zero além do acaso],
   [Regressão, beta e R²], [Relação linear; sensibilidade; proporção explicada],
   [VaR], [Perda máxima em um horizonte, com certo nível de confiança],
@@ -336,17 +336,17 @@ Considere um banco (R\$ milhões) com HQLA de R\$ 180 e as seguintes fontes de r
 #tabela(
   columns: (1.6fr, auto, auto, auto),
   header: ([Fonte], [Saldo], [Taxa de fuga], [Saída em 30 dias]),
-  [Varejo estavel], [R\$ 400], [5%], [R\$ 20,0],
-  [Varejo menos estavel], [R\$ 200], [10%], [R\$ 20,0],
+  [Varejo estável], [R\$ 400], [5%], [R\$ 20,0],
+  [Varejo menos estável], [R\$ 200], [10%], [R\$ 20,0],
   [Atacado operacional], [R\$ 300], [25%], [R\$ 75,0],
-  [Atacado nao operacional], [R\$ 250], [40%], [R\$ 100,0],
+  [Atacado não operacional], [R\$ 250], [40%], [R\$ 100,0],
 )
 
 As saídas totais são de R\$ 215,0 milhões. As entradas esperadas de R\$ 60 milhões respeitam o teto de 75% das saídas (R\$ 161,2 milhões). As *saídas líquidas* são de 215,0 − 60 = R\$ 155,0 milhões, e o $"LCR" = 180 / 155,0 =$ *116%*, acima do mínimo de 100%. Se os HQLA perderem 10% do valor (por exemplo, porque os títulos públicos caíram), o LCR cai a 105%, *ainda acima* do mínimo, mas com a folga reduzida de 16 para 5 pontos percentuais (e uma queda adicional de 5% nos HQLA já o levaria abaixo de 100%): o índice é sensível ao *valor de mercado* dos ativos líquidos e ao *comportamento* dos depositantes.
 
 === Limites e complementos
 
-O LCR cobre 30 dias; o *NSFR (índice de financiamento estável líquido)* compara o *financiamento estável disponível* com o *necessário* em horizonte de um ano, para limitar o descasamento estrutural de prazos. Em crises recentes (como a de pequenos bancos regionais em 2023), a velocidade das retiradas por meios digitais superou as hipóteses dos modelos, o que levou a rever as *taxas de fuga* e o monitoramento em tempo real. A regulamentação brasileira de liquidez deve ser conferida nas normas vigentes do CMN e do Banco Central. Os números do exemplo são ilustrativos.
+O LCR cobre 30 dias; o *NSFR (índice de financiamento estável líquido)* compara o *financiamento estável disponível* com o *necessário* em horizonte de um ano, para limitar o descasamento estrutural de prazos. Em crises recentes (como a dos bancos regionais americanos em 2023), a velocidade das retiradas por meios digitais superou as hipóteses dos modelos, o que levou a rever as *taxas de fuga* e o monitoramento em tempo real. A regulamentação brasileira de liquidez deve ser conferida nas normas vigentes do CMN e do Banco Central. Os números do exemplo são ilustrativos.
 
 == Diversificação e seus Limites: Quando a Correlação Sobe na Crise
 

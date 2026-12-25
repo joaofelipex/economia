@@ -127,7 +127,7 @@ Os *meses de vencimento* usam letras: F (jan), G (fev), H (mar), J (abr), K (mai
 
 O PU de um DI é o valor presente de R\$ 100.000 à taxa negociada:
 $ "PU" = 100.000 / (1 + i)^("du" / 252) $
-Com $i = 13,70\%$ e 300 dias úteis, $"PU" = 85.825,93$; a $13,71\%$, $85.816,94$. A variação de um centésimo de ponto percentual na taxa altera o PU em cerca de *R\$ 8,99 por contrato* (*DV01*). Quem *compra* DI (aposta na queda da taxa) lucra quando a taxa cai, pois o PU sobe; quem *vende* lucra quando a taxa sobe.
+Com $i = 13,70\%$ e 300 dias úteis, $"PU" = 85.825,93$; a $13,71\%$, $85.816,94$. A variação de um centésimo de ponto percentual na taxa altera o PU em cerca de *R\$ 8,99 por contrato* (*DV01*). O DI é negociado em *taxa*: quem *compra* DI fica comprado em taxa e lucra quando a taxa sobe (o PU cai); quem *vende* lucra quando a taxa cai. Em termos de PU, as pontas se invertem: comprar taxa equivale a vender PU.
 
 === Preço justo de um futuro
 
@@ -183,7 +183,7 @@ Call comprada de strike R\$ 30 e prêmio de R\$ 2: ação a R\$ 36 dá lucro de 
 
 === Nível 2 — Hedge e DI
 
-Uma empresa tem *dívida de R\$ 10 milhões a CDI + 1%* e teme alta de juros. Ela *vende DI futuro* (ou contrata swap em que paga prefixado e recebe CDI): se o CDI subir, perde na dívida e ganha no derivativo. O *exportador* com receita de US\$ 1.000.000 em seis meses vende 20 contratos de dólar; se o dólar cair, perde na receita e ganha nos futuros; se subir, o contrário: o resultado fica em torno do preço travado.
+Uma empresa tem *dívida de R\$ 10 milhões a CDI + 1%* e teme alta de juros. Ela *compra taxa no DI futuro* (ou contrata swap em que paga prefixado e recebe CDI): se o CDI subir, perde na dívida e ganha no derivativo. O *exportador* com receita de US\$ 1.000.000 em seis meses vende 20 contratos de dólar; se o dólar cair, perde na receita e ganha nos futuros; se subir, o contrário: o resultado fica em torno do preço travado.
 
 === Nível 3 — Estratégias com opções
 
@@ -359,7 +359,7 @@ Os resumos acima são fatos amplamente noticiados; confira valores e datas em fo
 18. *Delta 0,60:* o prêmio sobe cerca de R\$ 0,60 por R\$ 1 na ação; *gama 0,086:* o delta sobe 0,086 por R\$ 1; *teta:* perde cerca de R\$ 0,014 por dia pelo tempo; *vega 0,058:* ganha R\$ 0,058 por ponto de volatilidade.
 19. Equilíbrios: $30 - 3,59 = 26,41$ e $30 + 3,59 = 33,59$.
 20. Exposição de R\$ 500.000 sobre R\$ 20.000: *alavancagem de 25 vezes*; prejuízo $100.000 times 0,15 = "R\$" 15.000$ (75% da margem).
-21. Dívida a CDI + spread: vende-se DI futuro ou contrata-se swap em que paga prefixado e recebe CDI; o CDI recebido compensa o pago na dívida, e resta o custo prefixado.
+21. Dívida a CDI + spread: compra-se taxa no DI futuro (posição que ganha com a alta dos juros) ou contrata-se swap em que paga prefixado e recebe CDI; o CDI recebido compensa o pago na dívida, e resta o custo prefixado.
 22. Porque, dado o modelo, o prêmio de mercado corresponde a uma única volatilidade; cotar a volatilidade é cotar o preço, e compara-se entre opções de strikes e prazos diferentes.
 
 

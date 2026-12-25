@@ -84,7 +84,7 @@ O modelo de *Hyman Minsky* (a "hipótese da instabilidade financeira") descreve 
 
 === O Brasil: inflação, planos e estabilização
 
-Entre 1964 e 1994, o Brasil usou *correção monetária* para conviver com a inflação, e a inflação chegou a mais de *80% ao mês* em 1990 e 1994. Seguiram-se *planos de estabilização*: *Cruzado* (1986, congelamento de preços), *Bresser* (1987), *Verão* (1989), *Collor I e II* (1990–1991, com bloqueio de ativos financeiros) e o *Real* (1994). O *Real* combinou desindexação (URV), âncora cambial e ajustes fiscais; em 1999, o país adotou o *tripé macroeconômico* (câmbio flutuante, metas de inflação e meta fiscal), com a *Lei de Responsabilidade Fiscal* (2000). Desde então, o país atravessou o *"risco Lula" de 2002*, a *crise de 2008*, o ciclo de commodities, a *recessão de 2014–2016*, a *pandemia de 2020* e o ciclo de alta da Selic em 2021–2025.
+Entre 1964 e 1994, o Brasil usou *correção monetária* para conviver com a inflação, e a inflação passou de *80% ao mês* em março de 1990 (IPCA de 82,39%) e chegou a *47,43%* em junho de 1994, último mês antes do real (série 433 do Banco Central, consultada em dezembro de 2026). Seguiram-se *planos de estabilização*: *Cruzado* (1986, congelamento de preços), *Bresser* (1987), *Verão* (1989), *Collor I e II* (1990–1991, com bloqueio de ativos financeiros) e o *Real* (1994). O *Real* combinou desindexação (URV), âncora cambial e ajustes fiscais; em 1999, o país adotou o *tripé macroeconômico* (câmbio flutuante, metas de inflação e meta fiscal), com a *Lei de Responsabilidade Fiscal* (2000). Desde então, o país atravessou o *"risco Lula" de 2002*, a *crise de 2008*, o ciclo de commodities, a *recessão de 2014–2016*, a *pandemia de 2020* e o ciclo de alta da Selic em 2021–2025.
 
 === Quedas máximas de episódios selecionados (aproximadas)
 
@@ -178,7 +178,7 @@ Ações caem 50% em uma crise. Com retorno de recuperação de 10% ao ano, o tem
 
 === Nível 3 — Hiperinflação e correção monetária
 
-Em 1993, a inflação mensal chegou a quase 40%. Uma poupança de R\$ 1.000 em uma conta sem correção perderia $1 - 1 / 1,40 = 28,6\%$ do poder de compra em um mês; com correção monetária de 40%, o valor real fica estável. Uma família com renda fixa e sem acesso a aplicações indexadas sofria o *imposto inflacionário*: quem tinha acesso ao sistema bancário se protegia melhor.
+Em dezembro de 1993, o IPCA mensal foi de 36,84%; use 40% como número redondo. Uma poupança de R\$ 1.000 em uma conta sem correção perderia $1 - 1 / 1,40 = 28,6\%$ do poder de compra em um mês; com correção monetária de 40%, o valor real fica estável. Uma família com renda fixa e sem acesso a aplicações indexadas sofria o *imposto inflacionário*: quem tinha acesso ao sistema bancário se protegia melhor.
 
 === Nível 4 — Lições para um plano de investimentos
 
@@ -189,7 +189,7 @@ Um investidor de 45 anos com patrimônio de R\$ 1.000.000 planeja resistir a uma
 #tabela(
   columns: (auto, 1.7fr, 1.4fr),
   header: ([Episódio], [O que aconteceu], [Lição]),
-  [Brasil, 1990 — Plano Collor], [Bloqueio de ativos financeiros por 18 meses; a poupança e contas foram retidas], [Risco institucional existe; reserva fora do alcance de choques é difícil],
+  [Brasil, 1990 — Plano Collor], [Bloqueio, por 18 meses, dos saldos de contas e poupança acima de 50 mil cruzados novos], [Risco institucional existe; reserva fora do alcance de choques é difícil],
   [Brasil, 1995 — Proer], [Reestruturação de bancos para evitar corrida bancária], [Estabilidade tem custo fiscal e risco moral],
   [Argentina, 2001], [Calote de cerca de US\$ 95 bilhões, fim da conversibilidade e "corralito"], [Câmbio fixo e dívida em dólar; restrições a saques],
   [Mundo, 2008 — Lehman e AIG], [A quebra e os resgates mostraram o risco sistêmico], [Alavancagem e interconexão],
@@ -338,7 +338,7 @@ O fundo *Long-Term Capital Management* (LTCM), que tinha entre seus sócios ganh
 
 === Enron (2001): fraude contábil e governança
 
-A Enron, gigante de energia dos Estados Unidos, usou entidades fora do balanço para esconder dívidas e inflar resultados, e entrou em falência em dezembro de 2001, junto com a dissolução de sua auditora. A resposta regulatória foi a *Lei Sarbanes-Oxley* (2002), que reforçou a *responsabilidade dos executivos* sobre as demonstrações, a *independência da auditoria* e os *controles internos*. A lição para o investidor (vista no capítulo de contabilidade): *lucro sem caixa* e estruturas complexas fora do balanço são sinais de alerta.
+A Enron, gigante de energia dos Estados Unidos, usou entidades fora do balanço para esconder dívidas e inflar resultados, e entrou em falência em dezembro de 2001; sua auditora, a Arthur Andersen, encerrou as atividades no ano seguinte. A resposta regulatória foi a *Lei Sarbanes-Oxley* (2002), que reforçou a *responsabilidade dos executivos* sobre as demonstrações, a *independência da auditoria* e os *controles internos*. A lição para o investidor (vista no capítulo de contabilidade): *lucro sem caixa* e estruturas complexas fora do balanço são sinais de alerta.
 
 === Madoff (2008): a pirâmide que parecia retorno estável
 
@@ -399,7 +399,7 @@ O componente de bolha *não distribui fluxos*: só se realiza se houver um compr
 
 *Passo 2 — Alocação mais conservadora.* Com 30% em ações e 70% em renda fixa: $300.000 times (-55\%) + 700.000 times 10\% = -165.000 + 70.000 = -95.000$ (*−9,5%*); a recuperação exige $1 / 0,905 - 1 = 10,5\%$. A perda é *cerca de um terço* da carteira de 60% em ações.
 
-*Passo 3 — Comportamento.* O investidor com 60% em ações que *vende no fundo* realiza a perda de 29% e, quando o mercado se recupera, fica de fora; o investidor que *mantém* e *aporta* recompra a preços baixos. Um *retiro obrigatório* (por exemplo, necessidade de caixa de R\$ 100.000) em plena queda força a venda de R\$ 100.000 *a preços deprimidos*, destruindo parte do valor futuro: por isso, *reserva de liquidez* separada é a defesa mais barata.
+*Passo 3 — Comportamento.* O investidor com 60% em ações que *vende no fundo* realiza a perda de 29% e, quando o mercado se recupera, fica de fora; o investidor que *mantém* e *aporta* recompra a preços baixos. Um *resgate forçado* (por exemplo, necessidade de caixa de R\$ 100.000) em plena queda força a venda de R\$ 100.000 *a preços deprimidos*, destruindo parte do valor futuro: por isso, *reserva de liquidez* separada é a defesa mais barata.
 
 *Passo 4 — Lições.* *(i)* A *alocação* (não a seleção de ativos) determina o tamanho da perda; *(ii)* a *diversificação funciona* em crises quando inclui ativos de qualidade (títulos soberanos); *(iii)* *rebalancear* na queda (vender renda fixa que subiu e comprar ações baratas) é difícil emocionalmente, mas historicamente recompensado; *(iv)* o *horizonte* importa: quem precisa do dinheiro em 2 anos não deve ter 60% em ações.
 

@@ -19,7 +19,7 @@
 
 === Como surgiram
 
-Os seguros marítimos surgiram em cidades italianas e em Londres (_Lloyd's_, 1688); os fundos imobiliários (REITs) nasceram nos EUA em 1960 e, no Brasil, os FIIs foram criados pela *Lei 8.668/1993*. Os contratos de futuros agrícolas remontam ao século XIX em Chicago. O Brasil estruturou o *Sistema Financeiro Imobiliário (SFI)* em 1997 (Lei 9.514), a *CPR* em 1994 e as letras do agronegócio em 2004. A agenda ESG ganhou força a partir de 2004 (relatório "Who Cares Wins") e dos Acordos de Paris (2015).
+Os seguros marítimos surgiram em cidades italianas e em Londres (_Lloyd's_, 1688); os fundos imobiliários (REITs) nasceram nos EUA em 1960 e, no Brasil, os FIIs foram criados pela *Lei 8.668/1993*. Os contratos de futuros agrícolas remontam ao século XIX em Chicago. O Brasil estruturou o *Sistema de Financiamento Imobiliário (SFI)* em 1997 (Lei 9.514), a *CPR* em 1994 e as letras do agronegócio em 2004. A agenda ESG ganhou força a partir de 2004 (relatório "Who Cares Wins") e dos Acordo de Paris (2015).
 
 === Terminologia completa
 
@@ -183,7 +183,7 @@ Uma seguradora com carteira de 10.000 apólices cobra prêmio comercial de R\$ 1
   [Brasil, 2013 — Boom imobiliário], [Expansão de crédito e preços altos em algumas regiões; correção posterior], [Ciclos imobiliários são longos e regionais],
   [Mundo, 2020–2022 — Commodities], [Energia e grãos subiram com a pandemia e a guerra na Ucrânia], [Choques de oferta afetam inflação e câmbio],
   [Mundo, 2020 — Petróleo negativo], [O contrato futuro de petróleo nos EUA fechou com preço negativo por falta de armazenagem], [Futuros dependem de armazenagem e liquidação física],
-  [Brasil, 2021 — Braiscompany e esquemas], [Esquemas de pirâmide prometendo retornos altos com commodities e criptoativos], [Promessas de retorno garantido são sinais de fraude],
+  [Brasil, 2022–2023 — Braiscompany e esquemas], [Esquemas de pirâmide prometendo retornos altos com commodities e criptoativos], [Promessas de retorno garantido são sinais de fraude],
   [Mundo, 2015 — Acordo de Paris], [Metas climáticas impulsionaram o mercado de títulos verdes e fundos ESG], [Regulação e política moldam capital sustentável],
   [Brasil, 2024 — Lei do mercado de carbono], [Criação do SBCE para regular emissões e créditos], [Novo mercado, com regras ainda em implementação],
 )

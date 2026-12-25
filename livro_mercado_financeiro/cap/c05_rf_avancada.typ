@@ -165,7 +165,7 @@ Taxas spot: $z_1 = 12\%$ e $z_2 = 13\%$; forward $f_(1,2) = 14,01\%$. Se, em um 
 
 === Nível 4 — Carteira real: imunização e crédito
 
-Uma seguradora com passivo de R\$ 1.000.000 em 3 anos usa a imunização do exemplo acima, aplicando metade em zero de 2 anos e metade em zero de 4 anos; ela tolera movimentos paralelos da curva, mas não torções (inclinação) nem risco de crédito. Já um gestor de crédito compra uma debênture a CDI + 2% (com CDI de 13,65%, o retorno nominal é $1,1365 times 1,02 - 1 = 15,92\%$ ao ano; um CDB de 110% do CDI rende $15,02\%$ bruto): o prêmio de 0,9 ponto compensa a perda esperada de cerca de 1,1% ao ano? *Não*: sem prêmio adicional para liquidez e risco, o investidor perde. Ele precisa de spread acima da perda esperada.
+Uma seguradora com passivo de R\$ 1.000.000 em 3 anos usa a imunização do exemplo acima, aplicando metade em zero de 2 anos e metade em zero de 4 anos; ela tolera movimentos paralelos da curva, mas não torções (inclinação) nem risco de crédito. Já um gestor de crédito compra uma debênture a CDI + 2% (com CDI de 13,65%, o retorno nominal é $1,1365 times 1,02 - 1 = 15,92\%$ ao ano; um CDB de 110% do CDI rende $15,11\%$ bruto): o prêmio de 0,8 ponto compensa a perda esperada de cerca de 1,1% ao ano? *Não*: sem prêmio adicional para liquidez e risco, o investidor perde. Ele precisa de spread acima da perda esperada.
 
 == Casos Reais
 
@@ -190,7 +190,7 @@ Os resumos acima são fatos amplamente noticiados; confira dados e datas em font
   columns: (auto, 1fr, 1fr, 1fr),
   header: ([Estratégia], [Vantagem], [Risco], [Quando usar]),
   [Bullet], [Aposta direcionada; fluxo previsível], [Risco de reinvestimento e de prazo], [Objetivo com data definida],
-  [Barbell], [Convexidade e flexibilidade], [Custo se a curva tornar-se mais plana], [Incerteza sobre a curva],
+  [Barbell], [Convexidade e flexibilidade], [Perde para o bullet se a curva ficar mais inclinada; taxa média em geral menor], [Incerteza sobre a curva],
   [Ladder], [Diversifica reinvestimento], [Retorno médio], [Renda recorrente e simplicidade],
   [Carrego e roll-down], [Retorno com curva estável], [Perdas se a curva sobe], [Curvas inclinadas e estáveis],
   [Imunização], [Protege o passivo], [Rebalanceamento constante; torções da curva], [Seguradoras, previdência e fundos de pensão],
@@ -269,7 +269,7 @@ Os resumos acima são fatos amplamente noticiados; confira dados e datas em font
 8. A de Macaulay é o prazo médio ponderado (em anos); a modificada é a de Macaulay dividida por $(1 + y)$ e mede a *sensibilidade percentual* do preço.
 
 *Nível 2*
-9. $-2,44 times 0,5\% = -1,22\%$ (exato: $-1,25\%$ pelo efeito da convexidade).
+9. $-2,44 times 0,5\% = -1,22\%$ (exato: $-1,21\%$; a convexidade reduz a perda).
 10. $2,44 times 951,96 times 0,0001 = "R\$" 0,23$ por ponto-base.
 11. $P = 924,18$; $D_("mod") = 3,89$.
 12. $-3,89\% + 0,5 times 20,10 times 0,0001 = -3,89\% + 0,10\% = -3,79\%$; exato: $-3,79\%$.
@@ -337,7 +337,7 @@ Em renda fixa, o retorno de manter um título por um período vem de duas fontes
 
 === Exemplo
 
-Taxas à vista de 10% (1 ano), 11% (2 anos) e 12% (3 anos). Um título zero cupom de 3 anos custa hoje $1.000 / 1,12^3 =$ R\$ 711,78. Após 1 ano, se a curva *não mudar*, o título tem 2 anos e vale $1.000 / 1,11^2 =$ R\$ 811,62. O retorno do ano é de 14,03%, contra 10% do título de 1 ano: um *excesso de 4,03 pontos percentuais*, que vem do *rolldown* (a taxa cai de 12% para 11% ao longo do tempo, valorizando o preço). Se a curva *subir 1 ponto percentual* no período (o título de 2 anos passaria a render 12%), o preço seria R\$ 797,19 e o retorno, de 12,00%: o excesso de retorno sobre o título de 1 ano *cai de 4,03 para 2,00 pontos percentuais*: a abertura da curva consome parte do ganho de rolldown.
+Taxas à vista de 10% (1 ano), 11% (2 anos) e 12% (3 anos). Um título zero cupom de 3 anos custa hoje $1.000 / 1,12^3 =$ R\$ 711,78. Após 1 ano, se a curva *não mudar*, o título tem 2 anos e vale $1.000 / 1,11^2 =$ R\$ 811,62. O retorno do ano é de 14,03%, contra 10% do título de 1 ano: um *excesso de 4,03 pontos percentuais*. Desse excesso, 2 pontos são *carrego* maior (12% contra 10%) e 2,03 pontos são *rolldown* (a taxa do título cai de 12% para 11% ao encurtar, o que valoriza o preço). Se a curva *subir 1 ponto percentual* no período (o título de 2 anos passaria a render 12%), o preço seria R\$ 797,19 e o retorno, de 12,00%: o excesso de retorno sobre o título de 1 ano *cai de 4,03 para 2,00 pontos percentuais*: a abertura da curva consumiu todo o rolldown, e sobrou só o carrego.
 
 === Como usar
 
@@ -347,11 +347,11 @@ O rolldown é um *prêmio por assumir risco de taxa*, não um ganho garantido: e
 
 === A razão de hedge
 
-Para proteger uma carteira de renda fixa contra a alta dos juros, o gestor *vende* contratos futuros de juros (como o DI futuro) em quantidade que iguale o *DV01* (a variação do valor por 1 ponto-base) da carteira ao dos contratos. Considere uma carteira de R\$ 50 milhões com duration modificada de 3,2. O DV01 é $ "DV01" = D_"mod" times "Valor" times 0,0001 = 3,2 times 50.000.000 times 0,0001 =$ R\$ 16.000 por ponto-base. Se um contrato tem DV01 de R\$ 38 (valor ilustrativo; o DV01 do contrato depende do vértice e do nível das taxas), a quantidade necessária é $ 16.000 / 38 approx 421 $ contratos vendidos.
+Para proteger uma carteira de renda fixa contra a alta dos juros, o gestor usa contratos futuros de juros (como o DI futuro) em posição *comprada em taxa*, equivalente a vender PU, em quantidade que iguale o *DV01* (a variação do valor por 1 ponto-base) da carteira ao dos contratos. Considere uma carteira de R\$ 50 milhões com duration modificada de 3,2. O DV01 é $ "DV01" = D_"mod" times "Valor" times 0,0001 = 3,2 times 50.000.000 times 0,0001 =$ R\$ 16.000 por ponto-base. Se um contrato tem DV01 de R\$ 38 (valor ilustrativo; o DV01 do contrato depende do vértice e do nível das taxas), a quantidade necessária é $ 16.000 / 38 approx 421 $ contratos, comprados em taxa.
 
 === Resultado de um choque
 
-Se as taxas sobem 100 pontos-base, a carteira perde, aproximadamente, $ 3,2 times 1% times 50 =$ R\$ 1,60 milhões, e a posição vendida em futuros ganha $ 421 times 38 times 100 =$ R\$ 1,60 milhões: o hedge *neutraliza o risco de nível* de taxas. Se, porém, as taxas *caírem*, a carteira ganha e o hedge perde o mesmo valor: o hedge *tira o ganho* junto com o risco.
+Se as taxas sobem 100 pontos-base, a carteira perde, aproximadamente, $ 3,2 times 1% times 50 =$ R\$ 1,60 milhões, e a posição comprada em taxa ganha $ 421 times 38 times 100 =$ R\$ 1,60 milhões: o hedge *neutraliza o risco de nível* de taxas. Se, porém, as taxas *caírem*, a carteira ganha e o hedge perde o mesmo valor: o hedge *tira o ganho* junto com o risco.
 
 === Limites do hedge
 

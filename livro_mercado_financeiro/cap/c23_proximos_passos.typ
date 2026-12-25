@@ -133,10 +133,10 @@ Uma sequência de estudo eficiente para quem recomeça é: *juros e matemática*
 #tabela(
   columns: (auto, 1.4fr, 1.2fr),
   header: ([Certificação], [Para quem e para quê], [Observação]),
-  [CPA-10 e CPA-20 (ANBIMA)], [Profissionais que atendem clientes e comercializam produtos de investimento em bancos], [Exigidas por muitas instituições],
-  [CEA (ANBIMA)], [Especialista em investimentos], [Para assessoria e gestão de relacionamento],
+  [CPA (ANBIMA)], [Profissionais que atendem clientes e comercializam produtos de investimento], [Em 2026 tomou o lugar da CPA-10; é a base das demais],
+  [C-Pro R e C-Pro I (ANBIMA)], [Relacionamento com clientes (R) e especialistas em investimentos (I)], [Em 2026 tomaram o lugar da CPA-20 e da CEA; a transição dos certificados antigos vai até 31/12/2026],
   [CGA (ANBIMA)], [Gestores de recursos], [Exigência para profissionais de gestão],
-  [Assessor de Investimentos (ANCORD)], [Assessores autônomos ligados a corretoras], [Exame e credenciamento regulado],
+  [Assessor de Investimentos (ANCORD)], [Assessores de investimento ligados a corretoras], [Exame e credenciamento regulado],
   [CFP (Planejar)], [Planejadores financeiros], [Certificação internacional de planejamento],
   [CFA], [Análise e gestão de investimentos], [Programa de três níveis, global],
   [Certificações de risco e auditoria (FRM, CIA)], [Profissionais de risco e auditoria interna], [Especialização],

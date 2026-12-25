@@ -178,7 +178,7 @@ Uma empresa gera lucro de R\$ 100, retém 50% e investe a 14% (acima do custo de
   [Mundo, 2000 — AOL e Time Warner], [Fusão sem integração gerou grandes baixas contábeis (impairment)], [Sinergias prometidas muitas vezes não se concretizam],
   [Brasil, 2000 — Novo Mercado], [Criação do segmento para melhorar a governança e atrair investidores], [Governança reduz o custo de capital],
   [Brasil, 2007 e 2020–2021 — Ondas de IPOs], [Dezenas de empresas abriram o capital; muitas caíram bem mais da metade depois], [Preço de entrada e qualidade importam],
-  [Brasil, 2017 — JBS e Cade], [Operações de controle e acordos de leniência afetaram a empresa e o mercado], [Governança e risco regulatório afetam o valor],
+  [Brasil, 2017 — JBS e J&F], [A colaboração premiada dos controladores e o acordo de leniência da J&F derrubaram as ações e levaram à venda de empresas do grupo], [Governança e risco regulatório afetam o valor],
   [Mundo, 2008 — Lehman], [Alavancagem de mais de 30 vezes e descasamento causaram a quebra], [Alavancagem excessiva destrói valor],
   [Brasil, 2023 — Americanas], [Fraude contábil e dívida elevada levaram à recuperação judicial], [Covenants e transparência],
   [Mundo, 2021 — SPACs], [Onda de empresas de aquisição com propósito específico, com muitos resultados fracos], [Modas de mercado exigem análise independente],
@@ -373,9 +373,9 @@ O WACC é mínimo com $D/E$ de *0,75* (15,03%), e volta a subir com mais dívida
 
 *Passo 2 — Ações.* Lucro líquido: $100 + 79,2 = 179,2$; ações: $50 + 20 = 70$; LPA $= 179,2 / 70 = "R\$" 2,56$ (+28,0%).
 
-*Passo 3 — Interpretação.* Com P/L de 15 (rendimento de lucros de 6,7%), emitir ações é *mais barato* que a dívida a 9,24% *em termos de LPA*: a ação "custa" 6,7% de rendimento de lucros contra 9,24% da dívida. Mas isso *não* inclui o risco: a dívida *aumenta a alavancagem* e o risco financeiro, enquanto ações diluem a participação e o controle. Se o preço caísse para R\$ 15 (P/L de 7,5), o equity custaria 13,3% e a dívida seria mais barata.
+*Passo 3 — Interpretação.* Com P/L de 15 (rendimento de lucros de 6,7%), emitir ações *dilui menos o LPA* que a dívida a 9,24%: cada real captado em ações "consome" 6,7% de lucro por ano, contra 9,24% na dívida. Isso *não* quer dizer que o capital próprio seja mais barato: o custo do capital próprio é o *retorno exigido* pelo acionista (CAPM), normalmente maior que o da dívida, e não o inverso do P/L. E falta incluir o risco: a dívida *aumenta a alavancagem* e o risco financeiro, enquanto ações diluem a participação e o controle. Se o preço caísse para R\$ 15 (P/L de 7,5), cada real em ações consumiria 13,3% de lucro, e a dívida passaria a preservar melhor o LPA.
 
-*Passo 4 — Outros fatores.* *Escudo fiscal* da dívida (já considerado), *covenants* (a dívida/EBITDA subiria), *sinalização* (emitir ações pode sugerir que a empresa vê o preço como alto), *flexibilidade financeira* e *estrutura de capital-alvo*. O retorno do projeto (13,2% após impostos) supera o custo da dívida (9,24%) e é similar ao custo do equity: aceitável pelo VPL se o WACC for menor que 13,2%.
+*Passo 4 — Outros fatores.* *Escudo fiscal* da dívida (já considerado), *covenants* (a dívida/EBITDA subiria), *sinalização* (emitir ações pode sugerir que a empresa vê o preço como alto), *flexibilidade financeira* e *estrutura de capital-alvo*. O retorno do projeto (13,2% após impostos) supera o custo da dívida (9,24%), mas essa não é a comparação que decide: pelo VPL, com fluxo perpétuo, o projeto é aceitável se o WACC *do projeto* for menor que 13,2%.
 
 *Conclusão.* A escolha depende de *preço das ações, custo da dívida, risco e controle*; compare o *WACC* e o *LPA*, mas sem ignorar o risco.
 

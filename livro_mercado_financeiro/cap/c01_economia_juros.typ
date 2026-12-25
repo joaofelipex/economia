@@ -424,7 +424,7 @@ Em perpetuidade, a renda crescente a 4% vale R\$ 600.000 (contra R\$ 360.000 sem
 
 *Passo 1 — A parcela do financiamento (Price).* $P = 48.000 times 0,013 / (1 - 1,013^(-48)) = "R\$" 1.350,52$. *Total pago:* $12.000 + 48 times 1.350,52 = "R\$" 76.824,97$; os *juros* somam R\$ 16.824,97 (35% do valor financiado).
 
-*Passo 2 — Quanto tempo leva poupar a mesma parcela.* Com aportes de R\$ 1.350,52 a 0,85% ao mês, o saldo atinge R\$ 60.000 quando $n = ln(1 + 60.000 times 0,0085 / 1.350,52) / ln(1,0085) approx 37,9$ meses. Isto é, em *cerca de 38 meses* (3 anos e 2 meses) o comprador teria o carro à vista, sem entrada e sem pagar R\$ 16.825 de juros, pagando $38 times 1.350,52 = 51.320$ do próprio bolso (os rendimentos completam o resto).
+*Passo 2 — Quanto tempo leva poupar a mesma parcela.* Com aportes de R\$ 1.350,52 a 0,85% ao mês, o saldo atinge R\$ 60.000 quando $n = ln(1 + 60.000 times 0,0085 / 1.350,52) / ln(1,0085) approx 37,9$ meses. Isto é, em *cerca de 38 meses* (3 anos e 2 meses) o comprador teria o carro à vista, sem entrada e sem pagar R\$ 16.825 de juros, pagando $38 times 1.350,52 = 51.320$ do próprio bolso (os rendimentos completam o resto). Se ela também aplicasse os R\$ 12.000 que daria de entrada, o prazo cairia para cerca de 30 meses. A conta supõe que o preço do carro não suba no período.
 
 *Passo 3 — Comparação.* Financiando, o carro vem *hoje*, e a pessoa paga R\$ 76.825 ao todo em 48 meses; poupando, ele vem *em 38 meses*, com R\$ 51.320 desembolsados. A diferença de custo é de *R\$ 25.505*, que é o preço de ter o carro 3 anos antes. Se o aporte fosse menor, por exemplo R\$ 1.017,52 (o aporte que junta R\$ 60.000 em 48 meses), o prazo se igualaria ao do financiamento, com custo total de $48 times 1.017,52 = 48.841$.
 

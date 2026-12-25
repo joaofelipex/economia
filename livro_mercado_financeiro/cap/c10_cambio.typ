@@ -30,7 +30,7 @@ No *padrão-ouro* (séc. XIX a 1914 e entreguerras), as moedas eram conversívei
   [Cotação direta e indireta], [Unidades da moeda local por moeda estrangeira, e o inverso],
   [Spot (à vista) e forward (a termo)], [Liquidação imediata (em geral D+2) e em data futura],
   [Spread cambial], [Diferença entre as cotações de compra e de venda],
-  [PTAX], [Cotação média ponderada calculada pelo Banco Central a partir de janelas de consulta ao mercado],
+  [PTAX], [Média aritmética das cotações obtidas pelo Banco Central em quatro janelas de consulta ao mercado ao longo do dia],
   [Taxa cruzada], [Cotação entre duas moedas obtida via uma terceira],
   [Câmbio nominal e real], [Cotação de mercado; cotação ajustada por inflação relativa],
   [Câmbio fixo, flutuante e administrado], [Regimes cambiais],
@@ -142,7 +142,7 @@ O câmbio nominal está em R\$ 5,00 e, em um ano, a inflação é de 5% no Brasi
 
 === Nível 3 — Hedge de exportador e importador
 
-Exportador a receber US\$ 1.000.000 em 6 meses vende 20 contratos de dólar (US\$ 50.000 cada). Se o dólar sobe, ganha na receita e perde no futuro; se cai, o contrário. O resultado fica próximo do preço do futuro. Importador com pagamento de US\$ 500.000 em 90 dias compra 10 contratos; se o dólar sobe, o ganho no futuro compensa o custo maior. O *forward* de 90 dias pela CIP é de R\$ 5,11: quem trava paga o prêmio do diferencial de juros.
+Exportador a receber US\$ 1.000.000 em 6 meses vende 20 contratos de dólar (US\$ 50.000 cada). Se o dólar sobe, ganha na receita e perde no futuro; se cai, o contrário. O resultado fica próximo do preço do futuro. Importador com pagamento de US\$ 500.000 em 90 dias compra 10 contratos; se o dólar sobe, o ganho no futuro compensa o custo maior. O *forward* de 90 dias pela CIP é de R\$ 5,11: o importador, que compra dólar a termo, paga o prêmio do diferencial de juros; o exportador, que vende, recebe esse prêmio.
 
 === Nível 4 — Investimento no exterior e dívida em dólar
 
@@ -335,7 +335,7 @@ A call vendida cria *risco de perda de oportunidade* (se o dólar disparar, o ex
 
 === Mecânica
 
-No *swap cambial tradicional*, o Banco Central assume a posição de quem *paga a variação do dólar* e *recebe a taxa de juros (CDI)*, sobre um valor de referência em reais. É, economicamente, uma *venda de dólar a termo* sem uso das reservas: oferece aos investidores proteção contra a alta do dólar. Considere um valor de referência de US\$ 1.000 milhões, dólar inicial de R\$ 5,00, CDI de 14% ao ano e prazo de 63 dias úteis. O valor em reais é de R\$ 5.000 milhões, e o CDI do período é de 3,33%. Se o dólar no vencimento for R\$ 5,40, a variação cambial é de 8,0%.
+No *swap cambial tradicional*, o Banco Central assume a posição de quem *paga a variação do dólar mais um cupom em dólar* e *recebe a taxa de juros (CDI ou Selic)*, sobre um valor de referência em reais. Para simplificar, o exemplo abaixo ignora o cupom, que aumentaria um pouco o valor pago pelo Banco Central. É, economicamente, uma *venda de dólar a termo* sem uso das reservas: oferece aos investidores proteção contra a alta do dólar. Considere um valor de referência de US\$ 1.000 milhões, dólar inicial de R\$ 5,00, CDI de 14% ao ano e prazo de 63 dias úteis. O valor em reais é de R\$ 5.000 milhões, e o CDI do período é de 3,33%. Se o dólar no vencimento for R\$ 5,40, a variação cambial é de 8,0%.
 
 === Resultado para o Banco Central
 

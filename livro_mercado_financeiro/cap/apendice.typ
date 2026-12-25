@@ -39,8 +39,8 @@ Resumo das principais fórmulas do livro, agrupadas por área. Em todas, as taxa
   [Taxa a termo], [$f_(1,2) = (1 + z_2)^2 / (1 + z_1) - 1$],
   [Inflação implícita], [$pi_("impl") = (1 + i_("pré")) / (1 + r_("real")) - 1$],
   [Fator de % do CDI], [$product (1 + p times "TDI"_k)$ com $"TDI" = (1 + "CDI")^(1 / 252) - 1$],
-  [Taxa líquida de IR], [$F_L = 1 + (F - 1)(1 - t)$],
-  [Equivalente isento], [$p_("iso") = p_("CDB") times (1 - t)$],
+  [Fator líquido de IR], [$F_L = 1 + (F - 1)(1 - t)$],
+  [Equivalente isento (% do CDI, aproximado)], [$p_("iso") approx p_("CDB") times (1 - t)$],
   [Perda esperada], [$"PD" times "LGD" times "EAD"$],
 )
 
@@ -190,14 +190,13 @@ Resumo das principais fórmulas do livro, agrupadas por área. Em todas, as taxa
 - *CDI:* taxa média dos empréstimos interbancários de um dia.
 - *CET:* custo efetivo total do crédito.
 - *Ciclo financeiro:* prazo entre o pagamento a fornecedores e o recebimento de clientes (PMR + PME − PMP).
-- *Circuit breaker:* interrupção automática de negociações após queda ou alta forte.
+- *Circuit breaker:* interrupção automática de negociações após queda forte do índice.
 - *CMN:* Conselho Monetário Nacional.
 - *COE:* certificado de operações estruturadas.
 - *Come-cotas:* antecipação semestral de IR em fundos, por redução de cotas.
 - *Commodity:* bem padronizado, negociado globalmente.
 - *Compulsório:* depósitos que os bancos mantêm no Banco Central.
 - *Contango:* curva de preços futuros acima do preço à vista, refletindo custo de carregamento.
-- *Contango e backwardation:* futuro acima do spot; futuro abaixo do spot.
 - *Convexidade:* curvatura da relação entre preço e yield.
 - *Copom:* comitê do Banco Central que define a Selic meta.
 - *Correlação:* medida de movimento conjunto, de −1 a +1.

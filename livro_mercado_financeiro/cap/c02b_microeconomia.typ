@@ -73,7 +73,7 @@ Os *bancos* operam em oligopólio no Brasil (alta concentração), o que afeta s
 
 === Teoria dos jogos
 
-Em um jogo, jogadores escolhem estratégias interdependentes. O *equilíbrio de Nash* ocorre quando ninguém ganha mudando sozinho. No *dilema do prisioneiro*, a estratégia dominante leva a resultado pior para ambos: é o paradigma de *corridas bancárias* (cada depositante corre porque os outros correm), de *guerras de preços* e de *tragédia dos comuns*. Jogos repetidos e reputação sustentam a cooperação.
+Em um jogo, jogadores escolhem estratégias interdependentes. O *equilíbrio de Nash* ocorre quando ninguém ganha mudando sozinho. No *dilema do prisioneiro*, a estratégia dominante leva a resultado pior para ambos: é o paradigma de *guerras de preços* e da *tragédia dos comuns*. Já as *corridas bancárias* são um jogo de *coordenação*: cada depositante corre só se achar que os outros correrão, e há dois equilíbrios (calma e corrida). Jogos repetidos e reputação sustentam a cooperação.
 
 === Informação assimétrica
 
@@ -119,7 +119,7 @@ Duas firmas com demanda $P = 100 - Q$ e custo marginal 10: cada uma maximiza seu
 === Concentração: HHI
 
 $ "HHI" = sum s_i^2 $
-Com participações de 30%, 25%, 20%, 15% e 10%: $900 + 625 + 400 + 225 + 100 = 2.250$ (mercado concentrado). Uma fusão de duas empresas de 15% e 10% geraria uma de 25%: HHI sobe de $225 + 100 = 325$ para $625$, um aumento de $2 times 15 times 10 = 300$, o que costuma preocupar autoridades de concorrência.
+Com participações de 30%, 25%, 20%, 15% e 10%: $900 + 625 + 400 + 225 + 100 = 2.250$ (concentração moderada pelo critério usual do Cade, de 1.500 a 2.500; acima de 2.500, alta). Uma fusão de duas empresas de 15% e 10% geraria uma de 25%: HHI sobe de $225 + 100 = 325$ para $625$, um aumento de $2 times 15 times 10 = 300$, o que costuma preocupar autoridades de concorrência.
 
 === Utilidade esperada, equivalente de certeza e prêmio de risco
 
@@ -258,7 +258,7 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 17. Lucro $pi = R(Q) - C(Q)$; $d pi / d Q = "RMg" - "CMg" = 0$, logo $"RMg" = "CMg"$ maximiza o lucro (segunda derivada negativa).
 18. Pela desigualdade de Jensen, para $U$ côncava, $E[U(W)] <= U(E[W])$; o equivalente de certeza $"EC"$ satisfaz $U("EC") = E[U(W)] <= U(E[W])$, logo $"EC" <= E[W]$.
 19. Quem espera usar mais saúde compra mais seguro; o prêmio médio sobe, afastando os saudáveis; o risco da carteira piora (espiral), o que justifica regras de contratação, carência e subsídios cruzados.
-20. Se todos sacam, cada depositante que não saca perde; se ninguém saca, todos ganham; mas, sem coordenação, a estratégia dominante é correr; há dois equilíbrios (corrida e calma), e a garantia de depósitos elimina o incentivo.
+20. Se todos sacam, cada depositante que não saca perde; se ninguém saca, todos ganham; não há estratégia dominante: a melhor resposta é fazer o que os outros fazem. Há, por isso, dois equilíbrios (corrida e calma), e a garantia de depósitos elimina o incentivo.
 21. Com teto abaixo do equilíbrio, os bancos reduzem a oferta ou racionam crédito a tomadores de maior risco; a demanda sobe; surge excesso de demanda e mercado informal.
 22. A carga do IOF recai mais sobre o lado menos elástico, ou seja, os tomadores com poucas alternativas, que suportam a maior parte do imposto.
 
@@ -285,7 +285,7 @@ Em um leilão de títulos, os participantes enviam *lances* (quantidade e preço
 
 === A maldição do vencedor
 
-Quando o valor do objeto é *comum* a todos (um bloco de ações, uma concessão, uma empresa em IPO), mas cada um tem uma estimativa *ruidosa*, quem ganha o leilão tende a ser quem *superestimou* o valor: é a *maldição do vencedor*. Exemplo: valor verdadeiro de 100, cada um dos 5 participantes observa um sinal $100 + e$, com $e$ uniforme em $[-10, 10]$ e lances iguais ao sinal. O vencedor é o de maior sinal, cujo erro esperado é $10 times (5 - 1)/(5 + 1) = +6,67$: ele paga, em média, *6,67 acima do valor* verdadeiro. Participantes racionais *reduzem seus lances* (fazem *bid shading*) para compensar, e quanto *mais* participantes e *mais* incerteza, maior o desconto necessário. O mesmo raciocínio explica o *underpricing* de IPOs (ofertas precificadas abaixo do valor para atrair investidores informados) e a dificuldade de lucrar em *fusões e aquisições* de alta disputa.
+Quando o valor do objeto é *comum* a todos (um bloco de ações, uma concessão, uma empresa em IPO), mas cada um tem uma estimativa *ruidosa*, quem ganha o leilão tende a ser quem *superestimou* o valor: é a *maldição do vencedor*. Exemplo: valor verdadeiro de 100, cada um dos 5 participantes observa um sinal $100 + e$, com $e$ uniforme em $[-10, 10]$ e lances iguais ao sinal. O vencedor é o de maior sinal, cujo erro esperado é $10 times (5 - 1)/(5 + 1) = +6,67$: ele paga, em média, *6,67 acima do valor* verdadeiro. Participantes racionais *reduzem seus lances* (fazem *bid shading*) para compensar, e quanto *mais* participantes e *mais* incerteza, maior o desconto necessário. O mesmo raciocínio explica o *underpricing* de IPOs (ofertas precificadas abaixo do valor para compensar os investidores menos informados, que recebem mais ações justamente nas ofertas ruins) e a dificuldade de lucrar em *fusões e aquisições* de alta disputa.
 
 === Aplicações em finanças
 
@@ -299,7 +299,7 @@ O consumidor escolhe quantidades de dois bens, $x$ e $y$, para maximizar a utili
 
 === Efeito substituição e efeito renda
 
-A queda de 50 unidades em $x$ decorre de dois efeitos (decomposição de *Slutsky*). O *efeito substituição* é a queda de consumo se a renda fosse compensada para manter a utilidade: de 100 para cerca de *70,7* (queda de 29,3). O *efeito renda* é a queda adicional de 70,7 para *50* (20,7), causada pela perda do poder de compra. Em *bens normais*, os dois efeitos reduzem o consumo quando o preço sobe. Em finanças, a mesma ideia aparece na reação de investidores e tomadores a mudanças de *juros*: um juro maior encarece o consumo presente (substituição) e muda a riqueza (renda), com sinais que dependem de ser *devedor* ou *credor* líquido.
+A queda de 50 unidades em $x$ decorre de dois efeitos (decomposição de *Hicks*, que mantém a utilidade; a de Slutsky mantém o poder de compra). O *efeito substituição* é a queda de consumo se a renda fosse compensada para manter a utilidade: de 100 para cerca de *70,7* (queda de 29,3). O *efeito renda* é a queda adicional de 70,7 para *50* (20,7), causada pela perda do poder de compra. Em *bens normais*, os dois efeitos reduzem o consumo quando o preço sobe. Em finanças, a mesma ideia aparece na reação de investidores e tomadores a mudanças de *juros*: um juro maior encarece o consumo presente (substituição) e muda a riqueza (renda), com sinais que dependem de ser *devedor* ou *credor* líquido.
 
 === Economias de escala em bancos e corretoras
 
@@ -309,7 +309,7 @@ Muitos negócios financeiros têm *custos fixos altos* (tecnologia, regulação,
 
 === A intuição
 
-Quando o banco não conhece o risco de cada tomador, *subir o juro* pode *piorar* a carteira: os tomadores de *projetos seguros* desistem primeiro (o juro alto corrói seu lucro), enquanto os de *projetos arriscados* continuam, porque, com responsabilidade limitada, só perdem se der certo. É a *seleção adversa* aplicada ao crédito. O retorno esperado do banco pode *cair* quando a taxa sobe além de certo ponto, e o banco prefere *racionar* o crédito (recusar parte dos pedidos) a elevar o preço.
+Quando o banco não conhece o risco de cada tomador, *subir o juro* pode *piorar* a carteira: os tomadores de *projetos seguros* desistem primeiro (o juro alto corrói seu lucro), enquanto os de *projetos arriscados* continuam, porque, com responsabilidade limitada, só pagam a dívida se o projeto der certo. É a *seleção adversa* aplicada ao crédito. O retorno esperado do banco pode *cair* quando a taxa sobe além de certo ponto, e o banco prefere *racionar* o crédito (recusar parte dos pedidos) a elevar o preço.
 
 === Um exemplo numérico
 
@@ -346,7 +346,7 @@ Duas gestoras de fundos decidem entre cobrar *taxa alta* ou *taxa baixa*. Os luc
 
 === O equilíbrio de Nash
 
-Para cada gestora, *baixar a taxa é a melhor resposta*, qualquer que seja a escolha da outra: se a rival mantém a taxa alta, baixar rende 14 contra 10; se a rival baixa, baixar rende 6 contra 2. O único *equilíbrio de Nash* é (B, B) com (taxa baixa, taxa baixa), em que cada uma lucra 6, *menos* que os 10 que teriam se ambas mantivessem a taxa alta: é o *dilema do prisioneiro*. Para o *investidor*, o equilíbrio é *favorável* (taxas menores). Para as gestoras, a tentação de cooperar (conluio de preços) existe, mas é *ilegal* e instável, porque cada uma ganha ao desviar.
+Para cada gestora, *baixar a taxa é a melhor resposta*, qualquer que seja a escolha da outra: se a rival mantém a taxa alta, baixar rende 14 contra 10; se a rival baixa, baixar rende 6 contra 2. O único *equilíbrio de Nash* é (taxa baixa, taxa baixa), em que cada uma lucra 6, *menos* que os 10 que teriam se ambas mantivessem a taxa alta: é o *dilema do prisioneiro*. Para o *investidor*, o equilíbrio é *favorável* (taxas menores). Para as gestoras, a tentação de cooperar (conluio de preços) existe, mas é *ilegal* e instável, porque cada uma ganha ao desviar.
 
 === Jogos repetidos e diferenciação
 
@@ -356,7 +356,7 @@ Em *jogos repetidos*, a ameaça de retaliação pode sustentar preços altos *se
 
 === O princípio
 
-Um *custo afundado* é um gasto já realizado e *irrecuperável*; ele não deve influenciar decisões futuras. A decisão racional compara *custos e benefícios marginais* daqui para a frente. Um projeto já consumiu R\$ 5 milhões; para concluí-lo, faltam R\$ 3 milhões, e o valor esperado do projeto concluído é de R\$ 2,5 milhões. O gasto passado é irrelevante: a comparação é entre o *benefício de concluir* (R\$ 2,5 milhões) e o *custo de concluir* (R\$ 3 milhões), cujo saldo é de *R\$ -0,5 milhão*, *negativo*: o projeto deve ser *abandonado*, mesmo que isso "desperdice" os R\$ 5 milhões já gastos. Se o valor esperado fosse de R\$ 4,0 milhões, o saldo seria de R\$ 1,0 milhão, *positivo*, e concluir seria a decisão correta, ainda que o projeto *como um todo* resulte em perda de R\$ 4,0 milhão (R\$ 8 milhões gastos para um valor de R\$ 4,0 milhões).
+Um *custo afundado* é um gasto já realizado e *irrecuperável*; ele não deve influenciar decisões futuras. A decisão racional compara *custos e benefícios marginais* daqui para a frente. Um projeto já consumiu R\$ 5 milhões; para concluí-lo, faltam R\$ 3 milhões, e o valor esperado do projeto concluído é de R\$ 2,5 milhões. O gasto passado é irrelevante: a comparação é entre o *benefício de concluir* (R\$ 2,5 milhões) e o *custo de concluir* (R\$ 3 milhões), cujo saldo é de *R\$ -0,5 milhão*, *negativo*: o projeto deve ser *abandonado*, mesmo que isso "desperdice" os R\$ 5 milhões já gastos. Se o valor esperado fosse de R\$ 4,0 milhões, o saldo seria de R\$ 1,0 milhão, *positivo*, e concluir seria a decisão correta, ainda que o projeto *como um todo* resulte em perda de R\$ 4,0 milhões (R\$ 8 milhões gastos para um valor de R\$ 4,0 milhões).
 
 === O viés em investimentos
 
@@ -372,7 +372,7 @@ O *efeito do custo afundado* leva investidores a *manter perdedoras* "para não 
 
 *Passo 3 — Perda de peso morto.* A taxa que os tomadores pagariam pela 280ª unidade é a da demanda: $i_d = (1.000 - 280) / 40 = 18\%$; o custo para o banco é $i_s = (280 + 200) / 60 = 8\%$. A perda de eficiência é de cerca de $(1 / 2)(18 - 8)(240) = 1.200$ (em unidades de pontos percentuais vezes milhões).
 
-*Passo 4 — Efeitos de segunda ordem.* Os bancos *racionam* o crédito para os *clientes menos arriscados* (seleção adversa ao contrário, pois o preço não compensa o risco); tomadores de maior risco migram para *mercados informais* (agiotas), com juros mais altos que o de equilíbrio. Esse mecanismo explica por que tetos de juros (como os do cheque especial e do rotativo, aplicados de modo restrito) *funcionam melhor quando fixados acima do equilíbrio de risco* do segmento.
+*Passo 4 — Efeitos de segunda ordem.* Os bancos *concentram* o crédito nos *clientes menos arriscados* (com o teto, o preço não compensa o risco dos demais); tomadores de maior risco migram para *mercados informais* (agiotas), com juros mais altos que o de equilíbrio. Esse mecanismo explica por que tetos de juros (como os do cheque especial e do rotativo, aplicados de modo restrito) *funcionam melhor quando fixados acima do equilíbrio de risco* do segmento.
 
 *Conclusão.* Preços controlados abaixo do equilíbrio geram *escassez*; políticas de crédito eficazes atacam as causas dos juros altos (inadimplência, custos, falta de informação) em vez do preço.
 

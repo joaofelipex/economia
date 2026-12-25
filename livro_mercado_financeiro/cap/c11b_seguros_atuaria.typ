@@ -2,7 +2,7 @@
 
 #objetivos(
   [Explicar o princípio do mutualismo, a lei dos grandes números e a precificação de seguros (prêmio puro e comercial).],
-  [Calcular valores atuariais simples: probabilidades de morte, anuidades, seguros de vida e prêmios niveladados com uma tábua de mortalidade.],
+  [Calcular valores atuariais simples: probabilidades de morte, anuidades, seguros de vida e prêmios nivelados com uma tábua de mortalidade.],
   [Interpretar indicadores de seguradoras (sinistralidade, índice combinado), provisões técnicas, solvência e resseguro.],
   [Relacionar seguros e previdência ao planejamento financeiro e à regulação (SUSEP, CNSP, PREVIC).],
 )
@@ -86,7 +86,7 @@ Os seguros marítimos aparecem em cidades-estado italianas e em Londres (_Lloyd'
   header: ([Tipo], [Como funciona], [Uso]),
   [Quota share (proporcional)], [O ressegurador assume uma fração fixa de cada risco e dos prêmios], [Capital e capacidade; carteiras novas],
   [Excedente de responsabilidade], [Assume o que excede um limite por risco], [Riscos grandes e heterogêneos],
-  [Excesso de danos (_stop loss_)], [Paga sinistros acima de um valor ou de um índice de sinistralidade], [Proteção contra catástrofes e picos],
+  [Excesso de danos (_excess of loss_) e excesso de sinistralidade (_stop loss_)], [O primeiro paga o que passa de um valor por sinistro ou evento; o segundo, o que passa de um total ou índice de sinistralidade no ano], [Proteção contra catástrofes e picos],
 )
 
 === Previdência e rendas
@@ -103,7 +103,7 @@ A *previdência aberta* (PGBL e VGBL) e a *fechada* (fundos de pensão) acumulam
   columns: (1.1fr, 1.5fr),
   header: ([Tema], [Norma (a conferir)]),
   [Sistema Nacional de Seguros Privados], [Decreto-Lei 73/1966],
-  [Contrato de seguro], [Código Civil (arts. 757 e seguintes) e Lei 15.040/2024 (marco legal dos seguros)],
+  [Contrato de seguro], [Lei 15.040/2024 (marco legal dos seguros, em vigor desde 11/12/2025), que substituiu os arts. 757 a 802 do Código Civil],
   [Previdência complementar], [Leis Complementares 108 e 109/2001],
   [Tributação de previdência], [Lei 11.053/2004],
   [Planos de saúde], [Lei 9.656/1998 e normas da ANS],
@@ -386,7 +386,7 @@ O valor presente de uma renda anual de R\$ 12.000 (R\$ 1.000 por mês), paga no 
 
 *Passo 2 — Com resseguro.* *Quota share:* o ressegurador paga 30% dos sinistros ($5,4$ milhões), a seguradora retém $12,6$ milhões; cede 30% do prêmio ($4,0$ milhões) e recebe comissão de $0,25 times 4,0 = 1,0$ milhão. *Stop loss:* paga o que exceder R\$ 12 milhões dos sinistros retidos: $12,6 - 12 = 0,6$ milhão; sinistros líquidos finais de R\$ 12,0 milhões. *Resultado:* $13,33 - 4,0 + 1,0 - 12,0 - 3,33 = -5,0$ milhões.
 
-*Passo 3 — Interpretação.* O resseguro *reduz o prejuízo de R\$ 8,0 para R\$ 5,0 milhões*, mas custa em operação normal: se os sinistros fossem os esperados de R\$ 10 milhões, o resultado sem resseguro seria de $13,33 - 10 - 3,33 = 0$, e com quota share, $13,33 - 4,0 + 1,0 - 7,0 - 3,33 = 0$ (o custo é só a perda de margem). A *proteção* vale em eventos extremos, e o *ressegurador* cobra pelo risco assumido no prêmio cedido.
+*Passo 3 — Interpretação.* O resseguro *reduz o prejuízo de R\$ 8,0 para R\$ 5,0 milhões*, mas é preciso olhar também o ano normal: se os sinistros fossem os esperados de R\$ 10 milhões, o resultado sem resseguro seria de $13,33 - 10 - 3,33 = 0$, e com quota share, $13,33 - 4,0 + 1,0 - 7,0 - 3,33 = 0$ (não há custo aqui porque a margem é zero e a comissão cobre as despesas; havendo margem, 30% dela iria para o ressegurador). O exemplo omite o prêmio do *stop loss*, que é pago todo ano. A *proteção* vale em eventos extremos, e o *ressegurador* cobra pelo risco assumido no prêmio cedido.
 
 *Passo 4 — Solvência.* Se o patrimônio líquido ajustado é de R\$ 10 milhões, o prejuízo de R\$ 8 milhões sem resseguro consome 80% do capital (risco de insolvência); com resseguro, 50%. A *SUSEP* exige capital mínimo proporcional aos riscos; carteiras concentradas em uma região exigem mais capital ou resseguro. *Diversificar geograficamente* e por ramo reduz a correlação dos sinistros.
 
@@ -397,7 +397,7 @@ O valor presente de uma renda anual de R\$ 12.000 (R\$ 1.000 por mês), paga no 
 #checklist[
   - Seguro é mutualismo: prêmio puro = p × L; prêmio comercial = prêmio puro ÷ (1 − carregamento).
   - A lei dos grandes números reduz o risco por apólice com $sqrt(n)$, mas não vale para riscos correlacionados.
-  - Tábuas de mortalidade geram anuidades, seguros de vida e prêmios niveladados: $P = A / dot.double(a)$.
+  - Tábuas de mortalidade geram anuidades, seguros de vida e prêmios nivelados: $P = A / dot.double(a)$.
   - Índice combinado e resultado financeiro explicam o lucro da seguradora; provisões, capital e resseguro garantem a solvência.
   - Longevidade maior e juros menores reduzem a renda por real acumulado.
 ]

@@ -19,7 +19,7 @@ O *planejamento financeiro* é o processo de definir objetivos de vida, mapear r
 
 === Como surgiu e evoluiu
 
-A teoria do *ciclo de vida* (Modigliani, 1950s) explica que as pessoas distribuem consumo ao longo da vida, poupando na fase ativa para financiar a aposentadoria. As *finanças comportamentais* nasceram com *Kahneman e Tversky* (teoria da perspectiva, 1979; Nobel, 2002) e *Thaler* (Nobel, 2017), mostrando desvios sistemáticos da racionalidade. A profissão de *planejador financeiro* se estruturou com certificações (CFP, no exterior; no Brasil, certificações da Planejar e da ANBIMA) e normas de conduta; o *Open Finance* e as plataformas digitais facilitam o acompanhamento.
+A teoria do *ciclo de vida* (Modigliani, 1950s) explica que as pessoas distribuem consumo ao longo da vida, poupando na fase ativa para financiar a aposentadoria. As *finanças comportamentais* nasceram com *Kahneman e Tversky* (teoria da perspectiva, 1979; Nobel, 2002) e *Thaler* (Nobel, 2017), mostrando desvios sistemáticos da racionalidade. A profissão de *planejador financeiro* se estruturou com certificações (a CFP, internacional, concedida no Brasil pela Planejar, e as da ANBIMA) e normas de conduta; o *Open Finance* e as plataformas digitais facilitam o acompanhamento.
 
 === Terminologia completa
 
@@ -70,7 +70,7 @@ O *INSS* tem teto de benefício; a *previdência privada* complementa. Etapas: d
 
 === Sucessão e patrimônio
 
-Inventário, testamento, doações e previdência privada (VGBL) são instrumentos de sucessão. O *ITCMD* (imposto estadual) incide sobre heranças e doações, com alíquotas que variam por estado e têm teto constitucional definido pelo Senado (8%). Holdings familiares e planejamento sucessório devem ser avaliados com assessoria jurídica e tributária.
+Inventário, testamento, doações e previdência privada (VGBL) são instrumentos de sucessão. O *ITCMD* (imposto estadual) incide sobre heranças e doações, com alíquotas que variam por estado e têm teto fixado pelo Senado (8%), como manda a Constituição; desde a Emenda Constitucional 132/2023, elas devem ser progressivas conforme o valor transmitido. Holdings familiares e planejamento sucessório devem ser avaliados com assessoria jurídica e tributária.
 
 === Finanças comportamentais
 
@@ -125,7 +125,7 @@ Com inflação de 4% ao ano por 30 anos, uma renda de R\$ 6.000 hoje precisa ser
 
 === Orçamento e dívida
 
-Com renda líquida de R\$ 8.000: 50-30-20 resulta em R\$ 4.000 (necessidades), R\$ 2.400 (desejos) e R\$ 1.600 (poupança). Uma dívida de R\$ 3.000 no rotativo a 14% ao mês acumula $3.000 times (1,14^(12) - 1) = "R\$" 11.454$ em juros em um ano se nada for pago: *quitar a dívida rende 381,8% ao ano*, retorno sem risco que nenhum investimento supera.
+Com renda líquida de R\$ 8.000: 50-30-20 resulta em R\$ 4.000 (necessidades), R\$ 2.400 (desejos) e R\$ 1.600 (poupança). Uma dívida de R\$ 3.000 no rotativo a 14% ao mês acumula $3.000 times (1,14^(12) - 1) = "R\$" 11.454$ em juros em um ano se nada for pago: *quitar a dívida rende 381,8% ao ano*, retorno sem risco que nenhum investimento supera. Conta teórica: desde janeiro de 2024, juros e encargos do rotativo e do parcelamento da fatura não podem passar de 100% da dívida original (Lei 14.690/2023), ou seja, param em R\$ 3.000. Mesmo com o limite, a dívida dobra em cerca de cinco meses.
 
 === Custo futuro de uma meta
 
@@ -133,7 +133,7 @@ Educação que custa R\$ 5.000 por mês hoje, com inflação específica de 6% a
 
 === Aversão à perda
 
-Na teoria da perspectiva, a função de valor é aproximadamente $v(x) = x^(0,88)$ para ganhos e $v(x) = -lambda (-x)^(0,88)$ para perdas, com $lambda approx 2,25$: uma perda pesa cerca de 2,25 vezes mais que um ganho de mesmo tamanho (perder R\$ 10 "dói" como se fosse um ganho de R\$ 22,50 que deixasse de ocorrer). Isso explica por que investidores evitam realizar prejuízos e vendem ganhos cedo demais.
+Na teoria da perspectiva, a função de valor é aproximadamente $v(x) = x^(0,88)$ para ganhos e $v(x) = -lambda (-x)^(0,88)$ para perdas, com $lambda approx 2,25$: uma perda pesa cerca de 2,25 vezes mais que um ganho de mesmo tamanho (por essa função, é preciso ganhar cerca de R\$ 25 para compensar a perda de R\$ 10, pois $2,25^(1 / 0,88) = 2,51$). Isso explica por que investidores evitam realizar prejuízos e vendem ganhos cedo demais.
 
 === Esquemas de pirâmide
 
@@ -163,8 +163,8 @@ Casal com renda líquida de R\$ 15.000, despesas de R\$ 9.500 e dívida de cart�
   columns: (auto, 1.7fr, 1.4fr),
   header: ([Episódio], [O que aconteceu], [Lição]),
   [EUA, 2008 — Madoff], [Esquema Ponzi de cerca de US\$ 65 bilhões, com retornos estáveis demais], [Retorno estável demais é sinal de alerta; verifique custódia independente],
-  [Brasil, 2021 — Braiscompany e outros], [Esquemas de pirâmide com criptoativos e commodities prometiam retornos mensais altos], [Promessa de retorno garantido indica fraude],
-  [Brasil, 2018 — Bitcoin Banco e outros], [Plataformas de investimento em criptoativos com fraudes e perdas a clientes], [Verifique autorização e custódia],
+  [Brasil, 2022–2023 — Braiscompany e outros], [Esquemas de pirâmide com criptoativos e commodities prometiam retornos mensais altos], [Promessa de retorno garantido indica fraude],
+  [Brasil, 2019 — Bitcoin Banco e outros], [Plataformas de investimento em criptoativos com fraudes e perdas a clientes], [Verifique autorização e custódia],
   [Brasil, anos 1990 — Plano Collor], [Bloqueio de ativos financeiros], [Reserva em liquidez fora do alcance de choques institucionais é impossível; diversifique],
   [Mundo, 2000 e 2008], [Bolhas e crises destruíram patrimônios de investidores concentrados], [Diversificação e horizonte longo],
   [Brasil, 2020–2021 — Boom de iniciantes na bolsa], [Milhões de novos investidores; muitos compraram no topo e venderam na queda], [Educação financeira e disciplina],
@@ -265,7 +265,7 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 13. $1,1126 / 1,05 - 1 = 5,96\%$.
 14. $72.000 / 0,04 = "R\$" 1.800.000$.
 15. $1,05^(12) - 1 = 79,6\%$ ao ano.
-16. $3.000 times (1,14^(12) - 1) = "R\$" 11.454$.
+16. $3.000 times (1,14^(12) - 1) = "R\$" 11.454$. Conta teórica: desde janeiro de 2024, juros e encargos do rotativo e do parcelamento da fatura não podem passar de 100% da dívida original (Lei 14.690/2023), ou seja, param em R\$ 3.000.
 
 *Nível 3*
 17. A: R\$ 81.939,67 aos 35 e R\$ 493.487,85 aos 65 (aportou R\$ 60.000); B: R\$ 502.257,52 aos 65 (aportou R\$ 180.000): *tempo supera valor*.
@@ -343,7 +343,7 @@ Uma família deve R\$ 46.000 em quatro dívidas e paga os mínimos, mais R\$ 1.5
 
 === A armadilha do mínimo
 
-No cartão, o juro do primeiro mês é de R\$ 8.000 × 12% = R\$ 960, *maior que o pagamento mínimo de R\$ 300*: se só o mínimo for pago, o saldo *cresce* a cada mês e a dívida nunca se extingue (em uma simulação sem o reforço, o saldo explode). Enquanto houver dívida com juros altos, *pagar o mínimo equivale a financiar o juro*.
+No cartão, o juro do primeiro mês é de R\$ 8.000 × 12% = R\$ 960, *maior que o pagamento mínimo de R\$ 300*: se só o mínimo for pago, o saldo *cresce* a cada mês e a dívida nunca se extingue (em uma simulação sem o reforço, o saldo explode; na prática, a Lei 14.690/2023 limita os juros e encargos do cartão a 100% da dívida original; na simulação abaixo, os juros do cartão ficam dentro desse limite). Enquanto houver dívida com juros altos, *pagar o mínimo equivale a financiar o juro*.
 
 === Avalanche contra bola de neve
 

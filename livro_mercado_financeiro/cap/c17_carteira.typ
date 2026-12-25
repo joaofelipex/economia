@@ -186,7 +186,7 @@ Família com patrimônio de R\$ 1.000.000: *objetivo* de renda real de R\$ 4.000
   [1973–1974], [Queda forte das bolsas e inflação; carteiras 60/40 sofreram], [Cenários de inflação e juros altos desafiam a diversificação tradicional],
   [2000–2002 e 2008], [Colapso de ações; títulos de governo valorizaram-se], [Correlação entre ações e títulos pode ser negativa em crises de crescimento],
   [2022], [Ações e títulos caíram juntos com a alta dos juros], [Correlação ação-título pode ser positiva em choques de inflação],
-  [Brasil, 2015–2016 e 2020], [Quedas rápidas e circuit breakers; renda fixa pós-fixada protegeu], [Reservas de liquidez evitam vendas forçadas],
+  [Brasil, 2015–2016 e 2020], [Quedas fortes, com circuit breakers em março de 2020; renda fixa pós-fixada protegeu], [Reservas de liquidez evitam vendas forçadas],
   [Brasil, 2021–2022], [Alta da Selic: pós-fixado rendeu bem; prefixados longos e FIIs sofreram], [Alocação deve considerar o regime de juros],
   [Berkshire, Yale e fundos patrimoniais], [Estratégias de longo prazo e alocação em alternativos geraram bons retornos em alguns períodos], [Disciplina e horizonte longo diferenciam],
   [EUA, SPIVA (estudos periódicos)], [A maioria dos fundos ativos fica abaixo do índice no longo prazo, líquida de custos], [Custos e dificuldade de gerar alfa justificam a gestão passiva],

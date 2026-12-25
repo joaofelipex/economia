@@ -696,7 +696,7 @@ A dívida negociável é antiga: cidades-estado italianas, como Veneza, emitiam 
 1. *Emissão e registro:* O emissor define as condições (prazo, taxa, indexador, garantias) e o título é *registrado* em um sistema autorizado. Títulos públicos são registrados e custodiados no *Selic*, sistema do Banco Central; os privados são registrados na *B3*.
 2. *Distribuição (mercado primário):* O Tesouro vende por *leilões* a instituições e, no varejo, pelo *Tesouro Direto*. Bancos oferecem CDBs e letras diretamente ou por plataformas; debêntures e CRIs são distribuídos por ofertas públicas ou restritas.
 3. *Custódia:* O investidor mantém o título em sua conta de custódia (corretora, banco ou, para o Tesouro, nas contas da B3).
-4. *Negociação (mercado secundário):* Títulos públicos podem ser vendidos a qualquer momento ao preço de mercado do dia (no Tesouro Direto, com liquidação em D+1). Títulos bancários têm regras de *resgate* estabelecidas pelo emissor (liquidez diária, no vencimento ou com carência). Debêntures e outros papéis negociam no balcão e podem ter pouca liquidez.
+4. *Negociação (mercado secundário):* Títulos públicos podem ser vendidos a qualquer momento ao preço de mercado do dia (no Tesouro Direto, o dinheiro sai no mesmo dia útil para pedidos feitos até as 13h e no dia útil seguinte para os demais). Títulos bancários têm regras de *resgate* estabelecidas pelo emissor (liquidez diária, no vencimento ou com carência). Debêntures e outros papéis negociam no balcão e podem ter pouca liquidez.
 5. *Pagamentos:* Cupons, quando existem, são pagos em datas predefinidas; no vencimento, paga-se o principal e a remuneração acumulada.
 6. *Tributação:* O IR é retido na fonte pela instituição, sobre o *rendimento*; o IOF incide sobre resgates em até 30 dias.
 
@@ -787,7 +787,8 @@ O *Fundo Garantidor de Créditos* é uma entidade privada, sem fins lucrativos, 
 
 === Liquidez e resgate
 
-- *Tesouro Direto:* Venda a qualquer dia útil ao preço de mercado, com liquidação em D+1.
+- *Tesouro Direto:* Venda ao preço de mercado, com liquidação no mesmo dia útil (D+0) para pedidos feitos até as 13h e em D+1 para os demais ou em dias de forte volatilidade.
+- *Tesouro Reserva:* Título lançado em maio de 2026, que rende 100% da Selic, sem marcação a mercado, com aplicação e resgate por Pix a qualquer hora e a partir de R\$ 1. Começou no Banco do Brasil; confira no site do Tesouro Direto os limites, as taxas e as instituições que já o oferecem.
 - *CDB e RDB:* Podem ter *liquidez diária* (geralmente com remuneração menor), ser resgatáveis apenas no vencimento ou ter carência. Verifique se o resgate antecipado é possível e a que taxa.
 - *LCI, LCA, LF e debêntures:* Costumam ter vencimentos mínimos e liquidez limitada no secundário; alguns emissores recompram com deságio.
 - *Prazos mínimos regulatórios* de vencimento e de carência para alguns títulos bancários já foram alterados pelo CMN; confirme as regras vigentes.
@@ -818,7 +819,7 @@ Com CDI constante em $c$ ao ano, $"TDI" = (1 + c)^(1 / 252) - 1$ e $"Fator" = (1
 - $p = 100\%$: $"13,65"\%$ (por construção).
 - $p = 105\%$: $(1 + "1,05" times "TDI")^(252) - 1 approx "14,38"\%$, enquanto $"1,05" times "13,65"\% = "14,33"\%$.
 - $p = 110\%$: $approx "15,11"\%$, contra $"15,02"\%$ da multiplicação direta.
-A diferença cresce com $p$ e com o nível do CDI; a multiplicação simples subestima o rendimento.
+A diferença cresce com a distância entre $p$ e 100% e com o nível do CDI. Acima de 100%, a multiplicação simples *subestima* o rendimento; abaixo de 100%, ela o *superestima* (92% do CDI rendem 12,49%, e não 12,56%).
 
 === Taxa real (Fisher)
 
@@ -913,7 +914,7 @@ Os dados acima são resumos de fatos amplamente noticiados; valores e datas deve
   [LCI e LCA], [Isentas de IR se emitidas até 2026 (5% a partir de 2027); FGC até o limite], [Carência e vencimentos mínimos; liquidez menor], [Prazo médio com maior retorno líquido],
   [Debêntures incentivadas], [Isentas; spread de crédito], [Sem FGC; risco do emissor; liquidez baixa], [Investidores com tolerância a crédito e longo prazo],
   [CRI e CRA], [Isentos se emitidos até 2026 (5% a partir de 2027); lastro em recebíveis], [Risco do lastro e liquidez], [Diversificação em crédito privado],
-  [LF], [Taxas maiores; prazos longos], [Sem FGC; ticket alto], [Investidores qualificados],
+  [LF], [Taxas maiores; prazos longos], [Sem FGC; valor mínimo alto; sem resgate antecipado], [Quem aceita prazo longo e concentra pouco em cada banco],
   [Poupança], [Isenta e simples], [Rentabilidade baixa em muitos cenários], [Dinheiro de uso muito curto e sem alternativa],
 )
 
@@ -944,7 +945,7 @@ Os dados acima são resumos de fatos amplamente noticiados; valores e datas deve
 == Erros Comuns e Casos-Limite
 
 *Erros comuns*
-1. Multiplicar o percentual do CDI pela taxa anual (subestima o rendimento).
+1. Multiplicar o percentual do CDI pela taxa anual (subestima o rendimento acima de 100% do CDI e superestima abaixo).
 2. Comparar a taxa bruta de um CDB com a de uma LCI isenta, sem descontar o IR.
 3. Achar que o FGC cobre debêntures, CRI, CRA ou LF.
 4. Esquecer o limite *por conglomerado*: dois bancos do mesmo grupo dividem R\$ 250 mil.
@@ -958,7 +959,7 @@ Os dados acima são resumos de fatos amplamente noticiados; valores e datas deve
 - *Deflação:* em períodos de IPCA negativo, o VNA de um título atrelado ao IPCA pode diminuir; o principal não tem piso.
 - *Vencimento em feriado ou fim de semana:* o pagamento ocorre no dia útil seguinte, e os dias úteis considerados na base 252 mudam.
 - *Resgate antecipado de CDB pré:* pode ser feito com deságio calculado sobre a taxa de mercado do emissor, diferente da taxa que você contratou.
-- *Cupom vs. zero cupom:* cupons reduzem o risco de reinvestimento, mas exigem reaplicar os valores recebidos; no zero cupom, o reinvestimento está embutido na taxa.
+- *Cupom vs. zero cupom:* cada cupom precisa ser reaplicado à taxa do momento, e por isso o título com cupom *tem* risco de reinvestimento; o zero cupom levado ao vencimento não tem. Em troca, o cupom encurta a duration e reduz a oscilação do preço.
 - *FGC e juros:* a cobertura considera o saldo (principal e rendimentos) na data da liquidação, respeitado o limite.
 - *Dívida em recuperação judicial:* o valor recuperável depende da ordem de pagamento e das garantias; o preço de mercado pode ser muito inferior ao valor de face.
 
@@ -1817,7 +1818,7 @@ Fundos mais complexos podem ser restritos a essas categorias.
   [Para quem], [Quem faz a declaração completa e contribui para a Previdência Social], [Quem usa o modelo simplificado ou já usou o limite do PGBL],
 )
 
-*Regimes de tributação:* *progressivo* (tabela do IR da pessoa física, com retenção inicial de 15% e acerto na declaração) ou *regressivo* (alíquota definitiva que cai com o tempo de cada aporte): 35% (até 2 anos), 30% (2 a 4), 25% (4 a 6), 20% (6 a 8), 15% (8 a 10) e 10% (acima de 10 anos). *Conferido no art. 1º da Lei 11.053/2004 (texto consolidado, Câmara dos Deputados, nesta sessão):* essas faixas e alíquotas estão corretas; a opção vale para quem ingressou a partir de 1º/1/2005; o imposto retido é *definitivo*; e o *prazo de acumulação* é o tempo entre o aporte e o pagamento do resgate ou benefício, contado por aporte, na forma disciplinada em ato da Receita e do órgão fiscalizador. A regra sobre o momento da escolha do regime foi alterada por lei recente; verifique a norma vigente. Outras características: *portabilidade* entre planos sem IR, *taxa de administração* e eventual *taxa de carregamento*, e a existência de *fundos de pensão* (previdência fechada) para grupos específicos.
+*Regimes de tributação:* *progressivo* (tabela do IR da pessoa física, com retenção inicial de 15% e acerto na declaração) ou *regressivo* (alíquota definitiva que cai com o tempo de cada aporte): 35% (até 2 anos), 30% (2 a 4), 25% (4 a 6), 20% (6 a 8), 15% (8 a 10) e 10% (acima de 10 anos). *Conferido no art. 1º da Lei 11.053/2004 (texto consolidado, Câmara dos Deputados, nesta sessão):* essas faixas e alíquotas estão corretas; a opção vale para quem ingressou a partir de 1º/1/2005; o imposto retido é *definitivo*; e o *prazo de acumulação* é o tempo entre o aporte e o pagamento do resgate ou benefício, contado por aporte, na forma disciplinada em ato da Receita e do órgão fiscalizador. Pela *Lei 14.803/2024*, a escolha entre os regimes pode ser feita até o recebimento do benefício ou do primeiro resgate, e não mais só na adesão; feita a escolha, ela é irretratável. *IOF no VGBL:* pelo Decreto 12.499/2025, em 2026 os aportes de uma pessoa que somam mais de R\$ 600 mil no ano pagam 5% sobre o excedente; o PGBL não paga. A Emenda Constitucional 132/2023 retira os seguros do campo do IOF a partir de 2027, o que tende a encerrar essa cobrança; confira a regra na data do aporte. Outras características: *portabilidade* entre planos sem IR, *taxa de administração* e eventual *taxa de carregamento*, e a existência de *fundos de pensão* (previdência fechada) para grupos específicos.
 
 === Normas de origem
 
@@ -1879,7 +1880,7 @@ Você aplica *R\$ 100.000* por *20 anos*. O fundo tem retorno bruto de *10% ao a
 *R\$ 100.000* em um fundo de longo prazo, com retorno bruto de *12% ao ano* durante *10 anos* (retorno semestral de $"1,12"^(1 / 2) - 1 = "5,83"\%$), alíquota de 15% (antes e depois do come-cotas, para simplificar):
 - *Com come-cotas semestral:* $100.000 times (1 + "0,0583" times "0,85")^(20) approx "R$" "263.092,05"$.
 - *Com imposto só no fim:* $100.000 + (100.000 times "1,12"^(10) - 100.000) times "0,85" approx "R$" "278.997,10"$.
-A antecipação custa *R\$ 15.905,05*. É um dos motivos de fundos fechados, previdência e ações *sem come-cotas* serem atraentes para o longo prazo.
+A antecipação custa *R\$ 15.905,05*. É um dos motivos de a previdência e os fundos de ações, *sem come-cotas*, serem atraentes para o longo prazo. Os fundos fechados tinham a mesma vantagem, mas a maioria passou a ter come-cotas com a Lei 14.754/2023.
 
 === Nível 4 — PGBL, VGBL e regime regressivo
 
@@ -1943,7 +1944,7 @@ Os resumos acima são fatos amplamente noticiados; confira valores e datas em fo
 - *Resgate em dia não útil:* a cotização ocorre no dia útil seguinte conforme o regulamento.
 - *Fundo fechado:* não há resgate livre; vender a cota na bolsa pode implicar deságio.
 - *Fechamento para novos aportes:* o gestor pode fechar o fundo para novos aportes ou limitar resgates em situações extremas, conforme regras do regulamento.
-- *Previdência:* o regime tributário escolhido é, em regra, difícil de alterar depois; avalie bem antes de optar.
+- *Previdência:* a opção pelo regime tributário é irretratável, mas pode esperar até o benefício ou o primeiro resgate (Lei 14.803/2024); não há pressa em escolher na adesão.
 - *Rendimento de FII e cotista:* a isenção depende de requisitos (por exemplo, número de cotistas e participação do investidor); confira os critérios.
 
 == Exercícios
@@ -2953,7 +2954,7 @@ em que $i$ é a taxa anual negociada e $"du"$ é o número de dias úteis até o
   Com taxa de *13,70% ao ano*:
   - *252 dias úteis (1 ano):* $"PU" = 100.000 / ("1,137")^(252 / 252) approx "87.950,75"$.
   - *400 dias úteis:* $"PU" = 100.000 / ("1,137")^(400 / 252) approx "81.562,65"$.
-  Quem *vende* DI (aposta que a taxa vai subir) lucra se a taxa subir, pois o PU cai. Uma empresa com dívida *pós-fixada* que teme alta de juros pode *vender DI futuro* para se proteger: se os juros subirem, perde na dívida e ganha no futuro.
+  O DI é negociado em *taxa*: quem *compra* DI fica comprado em taxa e lucra quando a taxa sobe (o PU cai); quem *vende* lucra quando a taxa cai. Em termos de PU, as pontas se invertem: comprar taxa equivale a vender PU. Uma empresa com dívida *pós-fixada* que teme alta de juros pode *comprar taxa no DI futuro* para se proteger: se os juros subirem, perde na dívida e ganha no futuro.
 ]
 
 === Preço justo de um futuro: custo de carregamento

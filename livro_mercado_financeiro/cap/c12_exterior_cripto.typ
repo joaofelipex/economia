@@ -23,7 +23,7 @@ O mercado brasileiro representa uma pequena fração do mercado global de açõe
 
 === Como surgiu e evoluiu
 
-O investimento internacional moderno cresceu com a liberalização dos mercados de capitais nos anos 1980 e 1990 e com os *ADRs* (recibos de ações estrangeiras negociados nos EUA, de 1927) e *BDRs* (recibos de ações estrangeiras no Brasil). Os *ETFs* surgiram em 1993 (SPY) e se expandiram a todo o mundo. O Bitcoin passou de curiosidade (2009) a classe de ativos negociada em bolsas e ETFs (aprovação de ETFs de bitcoin à vista nos EUA em janeiro de 2024). O Brasil regulou os criptoativos pela *Lei 14.478/2022* e normas do Banco Central e da Receita Federal.
+O investimento internacional moderno cresceu com a liberalização dos mercados de capitais nos anos 1980 e 1990 e com os *ADRs* (recibos de ações estrangeiras negociados nos EUA, de 1927) e *BDRs* (recibos de ações estrangeiras no Brasil). Os *ETFs* chegaram aos EUA em 1993 (SPY) e se expandiram a todo o mundo. O Bitcoin passou de curiosidade (2009) a classe de ativos negociada em bolsas e ETFs (aprovação de ETFs de bitcoin à vista nos EUA em janeiro de 2024). O Brasil regulou os criptoativos pela *Lei 14.478/2022* e normas do Banco Central e da Receita Federal.
 
 === Terminologia completa
 
@@ -172,7 +172,7 @@ Um investidor aloca R\$ 20.000 (5% da carteira de R\$ 400.000) em bitcoin; com v
   [FTX, 2022], [Uma das maiores exchanges quebrou após uso indevido de recursos de clientes], [Fraude e falta de governança em plataformas],
   [Bitcoin, 2021–2022], [Queda de cerca de 77% entre o pico e o fundo], [Volatilidade extrema],
   [EUA, 2024], [Aprovação de ETFs de bitcoin à vista], [A institucionalização aumenta acesso, mas não elimina o risco],
-  [Brasil, 2021 — Braiscompany e esquemas semelhantes], [Pirâmides prometendo ganhos altos com criptoativos], [Promessas de retorno garantido indicam fraude],
+  [Brasil, 2022–2023 — Braiscompany e esquemas semelhantes], [Pirâmides prometendo ganhos altos com criptoativos], [Promessas de retorno garantido indicam fraude],
 )
 
 Os resumos acima são fatos amplamente noticiados; confira valores e datas em fontes primárias.
@@ -214,7 +214,7 @@ Os resumos acima são fatos amplamente noticiados; confira valores e datas em fo
 
 *Casos-limite*
 - *Dólar sobe e bolsa cai:* a perda externa pode ser compensada pelo câmbio.
-- *Hedge cambial:* ETFs com hedge cambial eliminam o efeito do câmbio, mas têm custo.
+- *Hedge cambial:* ETFs com hedge cambial eliminam o efeito do câmbio e, com juros brasileiros acima dos americanos, ainda recebem o diferencial de juros; em troca, perde-se o amortecimento do dólar nas crises, e há custos de operação e de margem.
 - *Dupla tributação:* dividendos podem sofrer retenção na fonte no exterior; é preciso avaliar a compensação.
 - *Perda da chave privada:* ativos irrecuperáveis.
 - *Forks e airdrops:* eventos em redes cripto podem gerar novos ativos e obrigações tributárias.
@@ -292,9 +292,9 @@ Investir no exterior reduz o risco quando os retornos não andam juntos. Suponha
 
 O retorno em reais de um ativo no exterior é $ (1 + r_("ativo em US\$")) (1 + r_("câmbio")) - 1 $. Se o ativo sobe 10% em dólares e o dólar sobe 10% contra o real, o retorno em reais é de $1,10 times 1,10 - 1 = 21%$; se o dólar *cai* 10%, é de $1,10 times 0,90 - 1 = -1%$ (o câmbio anula a valorização do ativo). O câmbio acrescenta uma segunda fonte de risco, que ajuda quando o real se desvaloriza em crises (e, portanto, protege o patrimônio) e atrapalha quando se valoriza.
 
-=== Custo de se proteger: o diferencial de juros
+=== Proteger-se do câmbio: quem recebe e quem paga o diferencial de juros
 
-O *hedge cambial* (com futuros, NDF ou fundos com proteção) tem custo aproximado igual ao *diferencial de juros* entre o Brasil e o país do ativo: com Selic de 14,75% e juros americanos de 4,50% (valores ilustrativos), $1,1475 / 1,045 - 1 = 9,8%$ ao ano. Esse é o custo de manter a proteção, no sentido de que o investidor abre mão do retorno extra do real e embute o juro; não é uma taxa cobrada, mas o preço do contrato futuro já a embute. Por isso o hedge só vale a pena se a incerteza cambial for a preocupação principal; para horizontes longos e objetivo de diversificação, muitos investidores aceitam o risco cambial como parte da proteção. A decisão depende do objetivo (gasto em dólar, viagens, educação), do horizonte e da tolerância ao risco.
+O *hedge cambial* do investidor brasileiro com ativos em dólar consiste em *vender dólar* a termo ou no futuro. Pela paridade coberta, o dólar futuro vale mais que o dólar à vista na proporção $(1 + i_"BR") / (1 + i_"EUA")$: com Selic de 14,75% e juros americanos de 4,50% (valores ilustrativos), $1,1475 / 1,045 - 1 = 9,8%$ ao ano. Quem vende por esse preço *recebe* o diferencial: um ativo que rende $r$ em dólares passa a render, em reais, cerca de $(1 + r) times 1,098 - 1$, seja qual for o câmbio final. Com $r = 0$, sobra perto de 9,8%, e um título americano de um ano a 4,50% vira uma aplicação em reais a 14,75%. O diferencial é *custo* para quem está do outro lado: o importador ou a empresa com dívida em dólares, que precisam *comprar* dólar futuro, e o estrangeiro que protege aplicações em reais. Então, por que não proteger sempre? Porque o hedge elimina também o ganho com a alta do dólar, que costuma ocorrer nas crises e amortece a carteira; porque exige margem e ajustes diários em dinheiro quando o dólar sobe; e porque há taxas e risco de base. Na prática, o cupom cambial e os custos alteram um pouco a conta. A decisão depende do objetivo (gasto em dólar, viagens, educação), do horizonte e da tolerância ao risco.
 
 == Criadores de Mercado Automáticos: Pools de Liquidez e Perda Impermanente
 

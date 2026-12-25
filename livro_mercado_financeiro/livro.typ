@@ -677,7 +677,7 @@ Em perpetuidade, a renda crescente a 4% vale R\$ 600.000 (contra R\$ 360.000 sem
 
 *Passo 1 — A parcela do financiamento (Price).* $P = 48.000 times "0,013" / (1 - "1,013"^(-48)) = "R$" "1.350,52"$. *Total pago:* $12.000 + 48 times "1.350,52" = "R$" "76.824,97"$; os *juros* somam R\$ 16.824,97 (35% do valor financiado).
 
-*Passo 2 — Quanto tempo leva poupar a mesma parcela.* Com aportes de R\$ 1.350,52 a 0,85% ao mês, o saldo atinge R\$ 60.000 quando $n = ln(1 + 60.000 times "0,0085" / "1.350,52") / ln("1,0085") approx "37,9"$ meses. Isto é, em *cerca de 38 meses* (3 anos e 2 meses) o comprador teria o carro à vista, sem entrada e sem pagar R\$ 16.825 de juros, pagando $38 times "1.350,52" = 51.320$ do próprio bolso (os rendimentos completam o resto).
+*Passo 2 — Quanto tempo leva poupar a mesma parcela.* Com aportes de R\$ 1.350,52 a 0,85% ao mês, o saldo atinge R\$ 60.000 quando $n = ln(1 + 60.000 times "0,0085" / "1.350,52") / ln("1,0085") approx "37,9"$ meses. Isto é, em *cerca de 38 meses* (3 anos e 2 meses) o comprador teria o carro à vista, sem entrada e sem pagar R\$ 16.825 de juros, pagando $38 times "1.350,52" = 51.320$ do próprio bolso (os rendimentos completam o resto). Se ela também aplicasse os R\$ 12.000 que daria de entrada, o prazo cairia para cerca de 30 meses. A conta supõe que o preço do carro não suba no período.
 
 *Passo 3 — Comparação.* Financiando, o carro vem *hoje*, e a pessoa paga R\$ 76.825 ao todo em 48 meses; poupando, ele vem *em 38 meses*, com R\$ 51.320 desembolsados. A diferença de custo é de *R\$ 25.505*, que é o preço de ter o carro 3 anos antes. Se o aporte fosse menor, por exemplo R\$ 1.017,52 (o aporte que junta R\$ 60.000 em 48 meses), o prazo se igualaria ao do financiamento, com custo total de $48 times "1.017,52" = 48.841$.
 
@@ -933,7 +933,7 @@ Os resumos acima descrevem fatos amplamente noticiados; confira séries e datas 
 *Casos-limite*
 - *Hiato do produto:* é não observável e depende de estimativas; economistas divergem.
 - *Meta contínua:* a inflação pode estar fora da banda por poucos meses sem descumprimento formal; o descumprimento é apurado em janelas definidas.
-- *Dívida e crescimento:* se $g > i$, a dívida pode cair mesmo com déficit primário, mas isso é raro e frágil.
+- *Dívida e crescimento:* se $g > i$, a dívida pode cair mesmo com déficit primário. Isso foi frequente em economias avançadas nas últimas décadas, mas é menos comum em países de juro alto, como o Brasil, e pode se reverter depressa.
 - *Choques de oferta:* a política monetária tem pouco poder sobre preços de commodities.
 - *Câmbio e fluxos de curto prazo:* o dólar pode subir mesmo com juros altos se o risco fiscal ou global pesa mais.
 - *Revisões de dados:* o PIB e outras séries são revisados; decisões baseadas em números preliminares podem mudar.
@@ -1043,11 +1043,11 @@ A *curva de juros* mostra a taxa por prazo. Em geral é *ascendente* (taxas long
 
 === A equação da dívida: r menos g
 
-A relação dívida/PIB evolui como $ d_(t+1) = d_t (1 + r) / (1 + g) - "pb" $, em que $r$ é o juro *real* médio da dívida, $g$ o crescimento real do PIB e $"pb"$ o resultado primário (receitas menos despesas, sem juros) em % do PIB (positivo = superávit). Quando $r > g$, a dívida cresce por conta própria, e o governo precisa de superávit primário para estabilizá-la: o superávit que mantém $d$ constante é $"pb"^* = d (r - g) / (1 + g)$. Com $d$ = 75% do PIB, $r$ = 6% e $g$ = 2%, $"pb"^* = 75 times "0,04" / "1,02" = "2,94"%$ do PIB. Em 10 anos: sem superávit primário, a dívida sobe a cerca de *110%* do PIB; com superávit de 1%, a *98%*; com 3%, a *74%*. Se o crescimento fosse de 4% (com juro real de 6% e superávit de 1%), a dívida cairia a cerca de *80%*. Esse é o motivo de a *taxa de juros*, o *crescimento* e o *esforço fiscal* serem analisados juntos: um juro real alto torna difícil estabilizar a dívida.
+A relação dívida/PIB evolui como $ d_(t+1) = d_t (1 + r) / (1 + g) - "pb" $, em que $r$ é o juro *real* médio da dívida, $g$ o crescimento real do PIB e $"pb"$ o resultado primário (receitas menos despesas, sem juros) em % do PIB (positivo = superávit). Quando $r > g$, a dívida cresce por conta própria, e o governo precisa de superávit primário para estabilizá-la: o superávit que mantém $d$ constante é $"pb"^* = d (r - g) / (1 + g)$. Com $d$ = 75% do PIB, $r$ = 6% e $g$ = 2%, $"pb"^* = 75 times "0,04" / "1,02" = "2,94"%$ do PIB. Em 10 anos: sem superávit primário, a dívida sobe a cerca de *110%* do PIB; com superávit de 1%, a *98%*; com 3%, a *74%*. Se o crescimento fosse de 4% (com juro real de 6% e superávit de 1%), a dívida subiria bem menos, dos 75% iniciais para cerca de *80%*. Esse é o motivo de a *taxa de juros*, o *crescimento* e o *esforço fiscal* serem analisados juntos: um juro real alto torna difícil estabilizar a dívida.
 
 === A lei de Okun
 
-A *lei de Okun* relaciona atividade e desemprego: quando o PIB cresce acima do potencial, a taxa de desemprego tende a cair. Numa versão simples, $ Delta u = -beta (g - g^*) $. Com $beta = "0,5"$, crescimento de 4% e potencial de 2%, o desemprego cai $"0,5" times 2 = 1$ ponto percentual. O coeficiente varia entre países e épocas; a relação serve como regra empírica, e não como lei exata, e dá o elo entre o ciclo (visto neste capítulo) e a *curva de Phillips* vista adiante.
+A *lei de Okun* relaciona atividade e desemprego: quando o PIB cresce acima do potencial, a taxa de desemprego tende a cair. Numa versão simples, $ Delta u = -beta (g - g^*) $. Com $beta = "0,5"$, crescimento de 4% e potencial de 2%, o desemprego cai $"0,5" times 2 = 1$ ponto percentual. O coeficiente varia entre países e épocas; a relação serve como regra empírica, e não como lei exata, e dá o elo entre o ciclo (visto neste capítulo) e a *curva de Phillips* vista acima.
 
 === Política monetária não convencional
 
@@ -1204,7 +1204,7 @@ Os *bancos* operam em oligopólio no Brasil (alta concentração), o que afeta s
 
 === Teoria dos jogos
 
-Em um jogo, jogadores escolhem estratégias interdependentes. O *equilíbrio de Nash* ocorre quando ninguém ganha mudando sozinho. No *dilema do prisioneiro*, a estratégia dominante leva a resultado pior para ambos: é o paradigma de *corridas bancárias* (cada depositante corre porque os outros correm), de *guerras de preços* e de *tragédia dos comuns*. Jogos repetidos e reputação sustentam a cooperação.
+Em um jogo, jogadores escolhem estratégias interdependentes. O *equilíbrio de Nash* ocorre quando ninguém ganha mudando sozinho. No *dilema do prisioneiro*, a estratégia dominante leva a resultado pior para ambos: é o paradigma de *guerras de preços* e da *tragédia dos comuns*. Já as *corridas bancárias* são um jogo de *coordenação*: cada depositante corre só se achar que os outros correrão, e há dois equilíbrios (calma e corrida). Jogos repetidos e reputação sustentam a cooperação.
 
 === Informação assimétrica
 
@@ -1250,7 +1250,7 @@ Duas firmas com demanda $P = 100 - Q$ e custo marginal 10: cada uma maximiza seu
 === Concentração: HHI
 
 $ "HHI" = sum s_i^2 $
-Com participações de 30%, 25%, 20%, 15% e 10%: $900 + 625 + 400 + 225 + 100 = 2.250$ (mercado concentrado). Uma fusão de duas empresas de 15% e 10% geraria uma de 25%: HHI sobe de $225 + 100 = 325$ para $625$, um aumento de $2 times 15 times 10 = 300$, o que costuma preocupar autoridades de concorrência.
+Com participações de 30%, 25%, 20%, 15% e 10%: $900 + 625 + 400 + 225 + 100 = 2.250$ (concentração moderada pelo critério usual do Cade, de 1.500 a 2.500; acima de 2.500, alta). Uma fusão de duas empresas de 15% e 10% geraria uma de 25%: HHI sobe de $225 + 100 = 325$ para $625$, um aumento de $2 times 15 times 10 = 300$, o que costuma preocupar autoridades de concorrência.
 
 === Utilidade esperada, equivalente de certeza e prêmio de risco
 
@@ -1389,7 +1389,7 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 17. Lucro $pi = R(Q) - C(Q)$; $d pi / d Q = "RMg" - "CMg" = 0$, logo $"RMg" = "CMg"$ maximiza o lucro (segunda derivada negativa).
 18. Pela desigualdade de Jensen, para $U$ côncava, $E[U(W)] <= U(E[W])$; o equivalente de certeza $"EC"$ satisfaz $U("EC") = E[U(W)] <= U(E[W])$, logo $"EC" <= E[W]$.
 19. Quem espera usar mais saúde compra mais seguro; o prêmio médio sobe, afastando os saudáveis; o risco da carteira piora (espiral), o que justifica regras de contratação, carência e subsídios cruzados.
-20. Se todos sacam, cada depositante que não saca perde; se ninguém saca, todos ganham; mas, sem coordenação, a estratégia dominante é correr; há dois equilíbrios (corrida e calma), e a garantia de depósitos elimina o incentivo.
+20. Se todos sacam, cada depositante que não saca perde; se ninguém saca, todos ganham; não há estratégia dominante: a melhor resposta é fazer o que os outros fazem. Há, por isso, dois equilíbrios (corrida e calma), e a garantia de depósitos elimina o incentivo.
 21. Com teto abaixo do equilíbrio, os bancos reduzem a oferta ou racionam crédito a tomadores de maior risco; a demanda sobe; surge excesso de demanda e mercado informal.
 22. A carga do IOF recai mais sobre o lado menos elástico, ou seja, os tomadores com poucas alternativas, que suportam a maior parte do imposto.
 
@@ -1416,7 +1416,7 @@ Em um leilão de títulos, os participantes enviam *lances* (quantidade e preço
 
 === A maldição do vencedor
 
-Quando o valor do objeto é *comum* a todos (um bloco de ações, uma concessão, uma empresa em IPO), mas cada um tem uma estimativa *ruidosa*, quem ganha o leilão tende a ser quem *superestimou* o valor: é a *maldição do vencedor*. Exemplo: valor verdadeiro de 100, cada um dos 5 participantes observa um sinal $100 + e$, com $e$ uniforme em $[-10, 10]$ e lances iguais ao sinal. O vencedor é o de maior sinal, cujo erro esperado é $10 times (5 - 1)/(5 + 1) = +"6,67"$: ele paga, em média, *6,67 acima do valor* verdadeiro. Participantes racionais *reduzem seus lances* (fazem *bid shading*) para compensar, e quanto *mais* participantes e *mais* incerteza, maior o desconto necessário. O mesmo raciocínio explica o *underpricing* de IPOs (ofertas precificadas abaixo do valor para atrair investidores informados) e a dificuldade de lucrar em *fusões e aquisições* de alta disputa.
+Quando o valor do objeto é *comum* a todos (um bloco de ações, uma concessão, uma empresa em IPO), mas cada um tem uma estimativa *ruidosa*, quem ganha o leilão tende a ser quem *superestimou* o valor: é a *maldição do vencedor*. Exemplo: valor verdadeiro de 100, cada um dos 5 participantes observa um sinal $100 + e$, com $e$ uniforme em $[-10, 10]$ e lances iguais ao sinal. O vencedor é o de maior sinal, cujo erro esperado é $10 times (5 - 1)/(5 + 1) = +"6,67"$: ele paga, em média, *6,67 acima do valor* verdadeiro. Participantes racionais *reduzem seus lances* (fazem *bid shading*) para compensar, e quanto *mais* participantes e *mais* incerteza, maior o desconto necessário. O mesmo raciocínio explica o *underpricing* de IPOs (ofertas precificadas abaixo do valor para compensar os investidores menos informados, que recebem mais ações justamente nas ofertas ruins) e a dificuldade de lucrar em *fusões e aquisições* de alta disputa.
 
 === Aplicações em finanças
 
@@ -1430,7 +1430,7 @@ O consumidor escolhe quantidades de dois bens, $x$ e $y$, para maximizar a utili
 
 === Efeito substituição e efeito renda
 
-A queda de 50 unidades em $x$ decorre de dois efeitos (decomposição de *Slutsky*). O *efeito substituição* é a queda de consumo se a renda fosse compensada para manter a utilidade: de 100 para cerca de *70,7* (queda de 29,3). O *efeito renda* é a queda adicional de 70,7 para *50* (20,7), causada pela perda do poder de compra. Em *bens normais*, os dois efeitos reduzem o consumo quando o preço sobe. Em finanças, a mesma ideia aparece na reação de investidores e tomadores a mudanças de *juros*: um juro maior encarece o consumo presente (substituição) e muda a riqueza (renda), com sinais que dependem de ser *devedor* ou *credor* líquido.
+A queda de 50 unidades em $x$ decorre de dois efeitos (decomposição de *Hicks*, que mantém a utilidade; a de Slutsky mantém o poder de compra). O *efeito substituição* é a queda de consumo se a renda fosse compensada para manter a utilidade: de 100 para cerca de *70,7* (queda de 29,3). O *efeito renda* é a queda adicional de 70,7 para *50* (20,7), causada pela perda do poder de compra. Em *bens normais*, os dois efeitos reduzem o consumo quando o preço sobe. Em finanças, a mesma ideia aparece na reação de investidores e tomadores a mudanças de *juros*: um juro maior encarece o consumo presente (substituição) e muda a riqueza (renda), com sinais que dependem de ser *devedor* ou *credor* líquido.
 
 === Economias de escala em bancos e corretoras
 
@@ -1440,7 +1440,7 @@ Muitos negócios financeiros têm *custos fixos altos* (tecnologia, regulação,
 
 === A intuição
 
-Quando o banco não conhece o risco de cada tomador, *subir o juro* pode *piorar* a carteira: os tomadores de *projetos seguros* desistem primeiro (o juro alto corrói seu lucro), enquanto os de *projetos arriscados* continuam, porque, com responsabilidade limitada, só perdem se der certo. É a *seleção adversa* aplicada ao crédito. O retorno esperado do banco pode *cair* quando a taxa sobe além de certo ponto, e o banco prefere *racionar* o crédito (recusar parte dos pedidos) a elevar o preço.
+Quando o banco não conhece o risco de cada tomador, *subir o juro* pode *piorar* a carteira: os tomadores de *projetos seguros* desistem primeiro (o juro alto corrói seu lucro), enquanto os de *projetos arriscados* continuam, porque, com responsabilidade limitada, só pagam a dívida se o projeto der certo. É a *seleção adversa* aplicada ao crédito. O retorno esperado do banco pode *cair* quando a taxa sobe além de certo ponto, e o banco prefere *racionar* o crédito (recusar parte dos pedidos) a elevar o preço.
 
 === Um exemplo numérico
 
@@ -1477,7 +1477,7 @@ Duas gestoras de fundos decidem entre cobrar *taxa alta* ou *taxa baixa*. Os luc
 
 === O equilíbrio de Nash
 
-Para cada gestora, *baixar a taxa é a melhor resposta*, qualquer que seja a escolha da outra: se a rival mantém a taxa alta, baixar rende 14 contra 10; se a rival baixa, baixar rende 6 contra 2. O único *equilíbrio de Nash* é (B, B) com (taxa baixa, taxa baixa), em que cada uma lucra 6, *menos* que os 10 que teriam se ambas mantivessem a taxa alta: é o *dilema do prisioneiro*. Para o *investidor*, o equilíbrio é *favorável* (taxas menores). Para as gestoras, a tentação de cooperar (conluio de preços) existe, mas é *ilegal* e instável, porque cada uma ganha ao desviar.
+Para cada gestora, *baixar a taxa é a melhor resposta*, qualquer que seja a escolha da outra: se a rival mantém a taxa alta, baixar rende 14 contra 10; se a rival baixa, baixar rende 6 contra 2. O único *equilíbrio de Nash* é (taxa baixa, taxa baixa), em que cada uma lucra 6, *menos* que os 10 que teriam se ambas mantivessem a taxa alta: é o *dilema do prisioneiro*. Para o *investidor*, o equilíbrio é *favorável* (taxas menores). Para as gestoras, a tentação de cooperar (conluio de preços) existe, mas é *ilegal* e instável, porque cada uma ganha ao desviar.
 
 === Jogos repetidos e diferenciação
 
@@ -1487,7 +1487,7 @@ Em *jogos repetidos*, a ameaça de retaliação pode sustentar preços altos *se
 
 === O princípio
 
-Um *custo afundado* é um gasto já realizado e *irrecuperável*; ele não deve influenciar decisões futuras. A decisão racional compara *custos e benefícios marginais* daqui para a frente. Um projeto já consumiu R\$ 5 milhões; para concluí-lo, faltam R\$ 3 milhões, e o valor esperado do projeto concluído é de R\$ 2,5 milhões. O gasto passado é irrelevante: a comparação é entre o *benefício de concluir* (R\$ 2,5 milhões) e o *custo de concluir* (R\$ 3 milhões), cujo saldo é de *R\$ -0,5 milhão*, *negativo*: o projeto deve ser *abandonado*, mesmo que isso "desperdice" os R\$ 5 milhões já gastos. Se o valor esperado fosse de R\$ 4,0 milhões, o saldo seria de R\$ 1,0 milhão, *positivo*, e concluir seria a decisão correta, ainda que o projeto *como um todo* resulte em perda de R\$ 4,0 milhão (R\$ 8 milhões gastos para um valor de R\$ 4,0 milhões).
+Um *custo afundado* é um gasto já realizado e *irrecuperável*; ele não deve influenciar decisões futuras. A decisão racional compara *custos e benefícios marginais* daqui para a frente. Um projeto já consumiu R\$ 5 milhões; para concluí-lo, faltam R\$ 3 milhões, e o valor esperado do projeto concluído é de R\$ 2,5 milhões. O gasto passado é irrelevante: a comparação é entre o *benefício de concluir* (R\$ 2,5 milhões) e o *custo de concluir* (R\$ 3 milhões), cujo saldo é de *R\$ -0,5 milhão*, *negativo*: o projeto deve ser *abandonado*, mesmo que isso "desperdice" os R\$ 5 milhões já gastos. Se o valor esperado fosse de R\$ 4,0 milhões, o saldo seria de R\$ 1,0 milhão, *positivo*, e concluir seria a decisão correta, ainda que o projeto *como um todo* resulte em perda de R\$ 4,0 milhões (R\$ 8 milhões gastos para um valor de R\$ 4,0 milhões).
 
 === O viés em investimentos
 
@@ -1503,7 +1503,7 @@ O *efeito do custo afundado* leva investidores a *manter perdedoras* "para não 
 
 *Passo 3 — Perda de peso morto.* A taxa que os tomadores pagariam pela 280ª unidade é a da demanda: $i_d = (1.000 - 280) / 40 = 18\%$; o custo para o banco é $i_s = (280 + 200) / 60 = 8\%$. A perda de eficiência é de cerca de $(1 / 2)(18 - 8)(240) = 1.200$ (em unidades de pontos percentuais vezes milhões).
 
-*Passo 4 — Efeitos de segunda ordem.* Os bancos *racionam* o crédito para os *clientes menos arriscados* (seleção adversa ao contrário, pois o preço não compensa o risco); tomadores de maior risco migram para *mercados informais* (agiotas), com juros mais altos que o de equilíbrio. Esse mecanismo explica por que tetos de juros (como os do cheque especial e do rotativo, aplicados de modo restrito) *funcionam melhor quando fixados acima do equilíbrio de risco* do segmento.
+*Passo 4 — Efeitos de segunda ordem.* Os bancos *concentram* o crédito nos *clientes menos arriscados* (com o teto, o preço não compensa o risco dos demais); tomadores de maior risco migram para *mercados informais* (agiotas), com juros mais altos que o de equilíbrio. Esse mecanismo explica por que tetos de juros (como os do cheque especial e do rotativo, aplicados de modo restrito) *funcionam melhor quando fixados acima do equilíbrio de risco* do segmento.
 
 *Conclusão.* Preços controlados abaixo do equilíbrio geram *escassez*; políticas de crédito eficazes atacam as causas dos juros altos (inadimplência, custos, falta de informação) em vez do preço.
 
@@ -1761,10 +1761,10 @@ Em uma liquidação extrajudicial, um banco com ativos recuperáveis de R\$ 60 p
   columns: (auto, 1.7fr, 1.4fr),
   header: ([Episódio], [O que aconteceu], [Lição]),
   [Brasil, 1995 — Proer], [Programa de reestruturação do sistema bancário, que envolveu grandes bancos privados em dificuldade], [Estabilidade financeira exige tratar bancos problemáticos; há custo fiscal e risco moral],
-  [Brasil, 2004 — Banco Santos], [Liquidação extrajudicial do banco, com investidores em CDBs e debêntures subordinadas afetados], [Rentabilidade muito acima do mercado deve despertar desconfiança],
+  [Brasil, 2004 — Banco Santos], [Intervenção do Banco Central em novembro de 2004, seguida de liquidação extrajudicial e falência em 2005; investidores em CDBs e debêntures subordinadas foram afetados], [Rentabilidade muito acima do mercado deve despertar desconfiança],
   [Brasil, 2010 — Banco PanAmericano], [Fraude contábil revelou rombo bilionário; o FGC emprestou recursos para o controlador, e o banco foi vendido], [Governança, auditoria e fraude contábil podem derrubar um banco],
   [Mundo, 2008 — Lehman Brothers], [A quebra de um grande banco de investimento paralisou o mercado interbancário], [Risco sistêmico exige regras de capital e liquidez mais severas (Basileia III)],
-  [Brasil, 2013 e 2021 — Pix e Open Finance], [Novas infraestruturas elevaram a concorrência e reduziram custos de pagamento e de acesso a crédito], [Regulação pode induzir inovação],
+  [Brasil, 2020 e 2021 — Pix e Open Finance], [Novas infraestruturas elevaram a concorrência e reduziram custos de pagamento e de acesso a crédito], [Regulação pode induzir inovação],
   [EUA e Suíça, 2023], [Quebra do Silicon Valley Bank e aquisição do Credit Suisse mostraram riscos de liquidez e de confiança em bancos de médio e grande porte], [Corridas bancárias podem ocorrer em horas na era digital],
   [Brasil, 2021 — Autonomia do BC], [A LC 179/2021 estabeleceu mandatos fixos e objetivos para o Banco Central], [Credibilidade institucional ancora expectativas],
 )
@@ -1861,7 +1861,7 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes e datas em f
 11. $900 + 625 + 400 + 225 + 100 = 2.250$.
 12. Conglomerado X: $min(300.000, 250.000) = 250.000$; conglomerado Y: R\$ 200.000; total *R\$ 450.000*.
 13. Inadimplência, impostos e encargos, custos administrativos, compulsório e custo de funding, e margem do banco.
-14. *Intervenção* e *RAET* tentam recuperar a instituição (com ou sem afastamento da administração); a *liquidação extrajudicial* encerra a atividade e paga os credores segundo a ordem legal.
+14. *Intervenção* e *RAET* afastam os administradores e tentam recuperar a instituição (a intervenção suspende os pagamentos; no RAET, a instituição segue operando); a *liquidação extrajudicial* encerra a atividade e paga os credores segundo a ordem legal.
 15. O *Banco Central* e a *CVM* (autorização e registro), com a B3 como entidade administradora de mercados e supervisão.
 16. *Prudencial:* solidez financeira (capital, liquidez, riscos). *Conduta:* tratamento ao cliente (transparência, adequação, publicidade).
 
@@ -1909,7 +1909,7 @@ Quanto *maior* o compulsório, *menor* a parcela do depósito que rende juros, e
 
 *Passo 1 — Cobertura atual.* Conglomerado X: $min(300.000, 250.000) = 250.000$; conglomerado Y: $min(200.000, 250.000) = 200.000$; total coberto de R\$ 450.000 (dentro do teto de R\$ 1 milhão em 4 anos). *Descoberto:* R\$ 50.000 no conglomerado X.
 
-*Passo 2 — Reorganização.* Resgatar R\$ 50.000 do Banco A e aplicar em um *terceiro conglomerado* (Z) deixa X com R\$ 250.000, Y com R\$ 200.000 e Z com R\$ 50.000: todo o patrimônio (R\$ 500.000) fica coberto. Cuidados: o *CDB sai antes do vencimento* pode ter perda ou impedimento (verifique carência), e *LCI* tem prazo mínimo.
+*Passo 2 — Reorganização.* Resgatar R\$ 50.000 do Banco A e aplicar em um *terceiro conglomerado* (Z) deixa X com R\$ 250.000, Y com R\$ 200.000 e Z com R\$ 50.000: todo o patrimônio (R\$ 500.000) fica coberto. Cuidados: o *resgate do CDB antes do vencimento* pode trazer perda ou não ser permitido (verifique carência), e *LCI* tem prazo mínimo.
 
 *Passo 3 — Risco além do FGC.* A cobertura protege contra a *liquidação do banco*, não contra a *oscilação de preço* nem contra produtos *não elegíveis* (debêntures, fundos, COE, LF). Também há o *tempo de pagamento* (o FGC leva alguns dias ou semanas) e o limite de R\$ 1 milhão por pessoa em 4 anos, somando todas as instituições.
 
@@ -2015,7 +2015,7 @@ A dívida negociável é antiga: cidades-estado italianas, como Veneza, emitiam 
 1. *Emissão e registro:* O emissor define as condições (prazo, taxa, indexador, garantias) e o título é *registrado* em um sistema autorizado. Títulos públicos são registrados e custodiados no *Selic*, sistema do Banco Central; os privados são registrados na *B3*.
 2. *Distribuição (mercado primário):* O Tesouro vende por *leilões* a instituições e, no varejo, pelo *Tesouro Direto*. Bancos oferecem CDBs e letras diretamente ou por plataformas; debêntures e CRIs são distribuídos por ofertas públicas ou restritas.
 3. *Custódia:* O investidor mantém o título em sua conta de custódia (corretora, banco ou, para o Tesouro, nas contas da B3).
-4. *Negociação (mercado secundário):* Títulos públicos podem ser vendidos a qualquer momento ao preço de mercado do dia (no Tesouro Direto, com liquidação em D+1). Títulos bancários têm regras de *resgate* estabelecidas pelo emissor (liquidez diária, no vencimento ou com carência). Debêntures e outros papéis negociam no balcão e podem ter pouca liquidez.
+4. *Negociação (mercado secundário):* Títulos públicos podem ser vendidos a qualquer momento ao preço de mercado do dia (no Tesouro Direto, o dinheiro sai no mesmo dia útil para pedidos feitos até as 13h e no dia útil seguinte para os demais). Títulos bancários têm regras de *resgate* estabelecidas pelo emissor (liquidez diária, no vencimento ou com carência). Debêntures e outros papéis negociam no balcão e podem ter pouca liquidez.
 5. *Pagamentos:* Cupons, quando existem, são pagos em datas predefinidas; no vencimento, paga-se o principal e a remuneração acumulada.
 6. *Tributação:* O IR é retido na fonte pela instituição, sobre o *rendimento*; o IOF incide sobre resgates em até 30 dias.
 
@@ -2109,7 +2109,8 @@ O *Fundo Garantidor de Créditos* é uma entidade privada, sem fins lucrativos, 
 
 === Liquidez e resgate
 
-- *Tesouro Direto:* Venda a qualquer dia útil ao preço de mercado, com liquidação em D+1.
+- *Tesouro Direto:* Venda ao preço de mercado, com liquidação no mesmo dia útil (D+0) para pedidos feitos até as 13h e em D+1 para os demais ou em dias de forte volatilidade.
+- *Tesouro Reserva:* Título lançado em maio de 2026, que rende 100% da Selic, sem marcação a mercado, com aplicação e resgate por Pix a qualquer hora e a partir de R\$ 1. Começou no Banco do Brasil; confira no site do Tesouro Direto os limites, as taxas e as instituições que já o oferecem.
 - *CDB e RDB:* Podem ter *liquidez diária* (geralmente com remuneração menor), ser resgatáveis apenas no vencimento ou ter carência. Verifique se o resgate antecipado é possível e a que taxa.
 - *LCI, LCA, LF e debêntures:* Costumam ter vencimentos mínimos e liquidez limitada no secundário; alguns emissores recompram com deságio.
 - *Prazos mínimos regulatórios* de vencimento e de carência para alguns títulos bancários já foram alterados pelo CMN; confirme as regras vigentes.
@@ -2140,7 +2141,7 @@ Com CDI constante em $c$ ao ano, $"TDI" = (1 + c)^(1 / 252) - 1$ e $"Fator" = (1
 - $p = 100\%$: $"13,65"\%$ (por construção).
 - $p = 105\%$: $(1 + "1,05" times "TDI")^(252) - 1 approx "14,38"\%$, enquanto $"1,05" times "13,65"\% = "14,33"\%$.
 - $p = 110\%$: $approx "15,11"\%$, contra $"15,02"\%$ da multiplicação direta.
-A diferença cresce com $p$ e com o nível do CDI; a multiplicação simples subestima o rendimento.
+A diferença cresce com a distância entre $p$ e 100% e com o nível do CDI. Acima de 100%, a multiplicação simples *subestima* o rendimento; abaixo de 100%, ela o *superestima* (92% do CDI rendem 12,49%, e não 12,56%).
 
 === Taxa real (Fisher)
 
@@ -2235,7 +2236,7 @@ Os dados acima são resumos de fatos amplamente noticiados; valores e datas deve
   [LCI e LCA], [Isentas de IR se emitidas até 2026 (5% a partir de 2027); FGC até o limite], [Carência e vencimentos mínimos; liquidez menor], [Prazo médio com maior retorno líquido],
   [Debêntures incentivadas], [Isentas; spread de crédito], [Sem FGC; risco do emissor; liquidez baixa], [Investidores com tolerância a crédito e longo prazo],
   [CRI e CRA], [Isentos se emitidos até 2026 (5% a partir de 2027); lastro em recebíveis], [Risco do lastro e liquidez], [Diversificação em crédito privado],
-  [LF], [Taxas maiores; prazos longos], [Sem FGC; ticket alto], [Investidores qualificados],
+  [LF], [Taxas maiores; prazos longos], [Sem FGC; valor mínimo alto; sem resgate antecipado], [Quem aceita prazo longo e concentra pouco em cada banco],
   [Poupança], [Isenta e simples], [Rentabilidade baixa em muitos cenários], [Dinheiro de uso muito curto e sem alternativa],
 )
 
@@ -2266,7 +2267,7 @@ Os dados acima são resumos de fatos amplamente noticiados; valores e datas deve
 == Erros Comuns e Casos-Limite
 
 *Erros comuns*
-1. Multiplicar o percentual do CDI pela taxa anual (subestima o rendimento).
+1. Multiplicar o percentual do CDI pela taxa anual (subestima o rendimento acima de 100% do CDI e superestima abaixo).
 2. Comparar a taxa bruta de um CDB com a de uma LCI isenta, sem descontar o IR.
 3. Achar que o FGC cobre debêntures, CRI, CRA ou LF.
 4. Esquecer o limite *por conglomerado*: dois bancos do mesmo grupo dividem R\$ 250 mil.
@@ -2280,7 +2281,7 @@ Os dados acima são resumos de fatos amplamente noticiados; valores e datas deve
 - *Deflação:* em períodos de IPCA negativo, o VNA de um título atrelado ao IPCA pode diminuir; o principal não tem piso.
 - *Vencimento em feriado ou fim de semana:* o pagamento ocorre no dia útil seguinte, e os dias úteis considerados na base 252 mudam.
 - *Resgate antecipado de CDB pré:* pode ser feito com deságio calculado sobre a taxa de mercado do emissor, diferente da taxa que você contratou.
-- *Cupom vs. zero cupom:* cupons reduzem o risco de reinvestimento, mas exigem reaplicar os valores recebidos; no zero cupom, o reinvestimento está embutido na taxa.
+- *Cupom vs. zero cupom:* cada cupom precisa ser reaplicado à taxa do momento, e por isso o título com cupom *tem* risco de reinvestimento; o zero cupom levado ao vencimento não tem. Em troca, o cupom encurta a duration e reduz a oscilação do preço.
 - *FGC e juros:* a cobertura considera o saldo (principal e rendimentos) na data da liquidação, respeitado o limite.
 - *Dívida em recuperação judicial:* o valor recuperável depende da ordem de pagamento e das garantias; o preço de mercado pode ser muito inferior ao valor de face.
 
@@ -2353,7 +2354,7 @@ Os dados acima são resumos de fatos amplamente noticiados; valores e datas deve
 
 *Passo 2 — Retornos líquidos.* *CDB:* $"14,38"\% times "0,825" = "11,86"\%$ (R\$ 111.863). *LCI:* $"12,49"\%$ (R\$ 112.493, isenta). *Tesouro Selic:* $"13,65"\% times "0,825" - "0,20"\% = "11,06"\%$ (R\$ 111.061).
 
-*Passo 3 — Ranking e riscos.* LCI (12,49%) > CDB (11,86%) > Tesouro Selic (11,06%) em retorno líquido. Mas: a *LCI* tem carência e liquidez menor (resgate só no vencimento), risco de crédito do banco coberto pelo FGC até R\$ 250 mil; o *CDB* depende do banco emissor e das condições de resgate; o *Tesouro Selic* tem *risco soberano* e liquidez diária (D+1) sem perda relevante. A diferença de 1,4 ponto entre LCI e Tesouro Selic é o *prêmio* por aceitar carência e risco bancário. Se a LCI fosse emitida a partir de 2027, com retenção de 5%, renderia $"12,49"\% times "0,95" = "11,87"\%$, praticamente o mesmo que o CDB: a vantagem desapareceria.
+*Passo 3 — Ranking e riscos.* LCI (12,49%) > CDB (11,86%) > Tesouro Selic (11,06%) em retorno líquido. Mas: a *LCI* tem carência e liquidez menor (resgate só no vencimento), risco de crédito do banco coberto pelo FGC até R\$ 250 mil; o *CDB* depende do banco emissor e das condições de resgate; o *Tesouro Selic* tem *risco soberano* e liquidez diária (D+0 ou D+1) sem perda relevante. A diferença de 1,4 ponto entre LCI e Tesouro Selic é o *prêmio* por aceitar carência e risco bancário. Se a LCI fosse emitida a partir de 2027, com retenção de 5%, renderia $"12,49"\% times "0,95" = "11,87"\%$, praticamente o mesmo que o CDB: a vantagem desapareceria.
 
 *Passo 4 — Decisão.* Para *reserva de emergência*, o Tesouro Selic ou um CDB com liquidez diária tem prioridade apesar do retorno líquido menor, pela liquidez e segurança. Para uma *meta com data* de 12 meses, a LCI com vencimento na data é a melhor escolha líquida. Para valores acima do limite do FGC, *diversifique* instituições (conglomerados).
 
@@ -2550,7 +2551,7 @@ Taxas spot: $z_1 = 12\%$ e $z_2 = 13\%$; forward $f_("1,2") = "14,01"\%$. Se, em
 
 === Nível 4 — Carteira real: imunização e crédito
 
-Uma seguradora com passivo de R\$ 1.000.000 em 3 anos usa a imunização do exemplo acima, aplicando metade em zero de 2 anos e metade em zero de 4 anos; ela tolera movimentos paralelos da curva, mas não torções (inclinação) nem risco de crédito. Já um gestor de crédito compra uma debênture a CDI + 2% (com CDI de 13,65%, o retorno nominal é $"1,1365" times "1,02" - 1 = "15,92"\%$ ao ano; um CDB de 110% do CDI rende $"15,02"\%$ bruto): o prêmio de 0,9 ponto compensa a perda esperada de cerca de 1,1% ao ano? *Não*: sem prêmio adicional para liquidez e risco, o investidor perde. Ele precisa de spread acima da perda esperada.
+Uma seguradora com passivo de R\$ 1.000.000 em 3 anos usa a imunização do exemplo acima, aplicando metade em zero de 2 anos e metade em zero de 4 anos; ela tolera movimentos paralelos da curva, mas não torções (inclinação) nem risco de crédito. Já um gestor de crédito compra uma debênture a CDI + 2% (com CDI de 13,65%, o retorno nominal é $"1,1365" times "1,02" - 1 = "15,92"\%$ ao ano; um CDB de 110% do CDI rende $"15,11"\%$ bruto): o prêmio de 0,8 ponto compensa a perda esperada de cerca de 1,1% ao ano? *Não*: sem prêmio adicional para liquidez e risco, o investidor perde. Ele precisa de spread acima da perda esperada.
 
 == Casos Reais
 
@@ -2575,7 +2576,7 @@ Os resumos acima são fatos amplamente noticiados; confira dados e datas em font
   columns: (auto, 1fr, 1fr, 1fr),
   header: ([Estratégia], [Vantagem], [Risco], [Quando usar]),
   [Bullet], [Aposta direcionada; fluxo previsível], [Risco de reinvestimento e de prazo], [Objetivo com data definida],
-  [Barbell], [Convexidade e flexibilidade], [Custo se a curva tornar-se mais plana], [Incerteza sobre a curva],
+  [Barbell], [Convexidade e flexibilidade], [Perde para o bullet se a curva ficar mais inclinada; taxa média em geral menor], [Incerteza sobre a curva],
   [Ladder], [Diversifica reinvestimento], [Retorno médio], [Renda recorrente e simplicidade],
   [Carrego e roll-down], [Retorno com curva estável], [Perdas se a curva sobe], [Curvas inclinadas e estáveis],
   [Imunização], [Protege o passivo], [Rebalanceamento constante; torções da curva], [Seguradoras, previdência e fundos de pensão],
@@ -2654,7 +2655,7 @@ Os resumos acima são fatos amplamente noticiados; confira dados e datas em font
 8. A de Macaulay é o prazo médio ponderado (em anos); a modificada é a de Macaulay dividida por $(1 + y)$ e mede a *sensibilidade percentual* do preço.
 
 *Nível 2*
-9. $-"2,44" times "0,5"\% = -"1,22"\%$ (exato: $-"1,25"\%$ pelo efeito da convexidade).
+9. $-"2,44" times "0,5"\% = -"1,22"\%$ (exato: $-"1,21"\%$; a convexidade reduz a perda).
 10. $"2,44" times "951,96" times "0,0001" = "R$" "0,23"$ por ponto-base.
 11. $P = "924,18"$; $D_("mod") = "3,89"$.
 12. $-"3,89"\% + "0,5" times "20,10" times "0,0001" = -"3,89"\% + "0,10"\% = -"3,79"\%$; exato: $-"3,79"\%$.
@@ -2722,7 +2723,7 @@ Em renda fixa, o retorno de manter um título por um período vem de duas fontes
 
 === Exemplo
 
-Taxas à vista de 10% (1 ano), 11% (2 anos) e 12% (3 anos). Um título zero cupom de 3 anos custa hoje $1.000 / "1,12"^3 =$ R\$ 711,78. Após 1 ano, se a curva *não mudar*, o título tem 2 anos e vale $1.000 / "1,11"^2 =$ R\$ 811,62. O retorno do ano é de 14,03%, contra 10% do título de 1 ano: um *excesso de 4,03 pontos percentuais*, que vem do *rolldown* (a taxa cai de 12% para 11% ao longo do tempo, valorizando o preço). Se a curva *subir 1 ponto percentual* no período (o título de 2 anos passaria a render 12%), o preço seria R\$ 797,19 e o retorno, de 12,00%: o excesso de retorno sobre o título de 1 ano *cai de 4,03 para 2,00 pontos percentuais*: a abertura da curva consome parte do ganho de rolldown.
+Taxas à vista de 10% (1 ano), 11% (2 anos) e 12% (3 anos). Um título zero cupom de 3 anos custa hoje $1.000 / "1,12"^3 =$ R\$ 711,78. Após 1 ano, se a curva *não mudar*, o título tem 2 anos e vale $1.000 / "1,11"^2 =$ R\$ 811,62. O retorno do ano é de 14,03%, contra 10% do título de 1 ano: um *excesso de 4,03 pontos percentuais*. Desse excesso, 2 pontos são *carrego* maior (12% contra 10%) e 2,03 pontos são *rolldown* (a taxa do título cai de 12% para 11% ao encurtar, o que valoriza o preço). Se a curva *subir 1 ponto percentual* no período (o título de 2 anos passaria a render 12%), o preço seria R\$ 797,19 e o retorno, de 12,00%: o excesso de retorno sobre o título de 1 ano *cai de 4,03 para 2,00 pontos percentuais*: a abertura da curva consumiu todo o rolldown, e sobrou só o carrego.
 
 === Como usar
 
@@ -2732,11 +2733,11 @@ O rolldown é um *prêmio por assumir risco de taxa*, não um ganho garantido: e
 
 === A razão de hedge
 
-Para proteger uma carteira de renda fixa contra a alta dos juros, o gestor *vende* contratos futuros de juros (como o DI futuro) em quantidade que iguale o *DV01* (a variação do valor por 1 ponto-base) da carteira ao dos contratos. Considere uma carteira de R\$ 50 milhões com duration modificada de 3,2. O DV01 é $ "DV01" = D_"mod" times "Valor" times "0,0001" = "3,2" times 50.000.000 times "0,0001" =$ R\$ 16.000 por ponto-base. Se um contrato tem DV01 de R\$ 38 (valor ilustrativo; o DV01 do contrato depende do vértice e do nível das taxas), a quantidade necessária é $ 16.000 / 38 approx 421 $ contratos vendidos.
+Para proteger uma carteira de renda fixa contra a alta dos juros, o gestor usa contratos futuros de juros (como o DI futuro) em posição *comprada em taxa*, equivalente a vender PU, em quantidade que iguale o *DV01* (a variação do valor por 1 ponto-base) da carteira ao dos contratos. Considere uma carteira de R\$ 50 milhões com duration modificada de 3,2. O DV01 é $ "DV01" = D_"mod" times "Valor" times "0,0001" = "3,2" times 50.000.000 times "0,0001" =$ R\$ 16.000 por ponto-base. Se um contrato tem DV01 de R\$ 38 (valor ilustrativo; o DV01 do contrato depende do vértice e do nível das taxas), a quantidade necessária é $ 16.000 / 38 approx 421 $ contratos, comprados em taxa.
 
 === Resultado de um choque
 
-Se as taxas sobem 100 pontos-base, a carteira perde, aproximadamente, $ "3,2" times 1% times 50 =$ R\$ 1,60 milhões, e a posição vendida em futuros ganha $ 421 times 38 times 100 =$ R\$ 1,60 milhões: o hedge *neutraliza o risco de nível* de taxas. Se, porém, as taxas *caírem*, a carteira ganha e o hedge perde o mesmo valor: o hedge *tira o ganho* junto com o risco.
+Se as taxas sobem 100 pontos-base, a carteira perde, aproximadamente, $ "3,2" times 1% times 50 =$ R\$ 1,60 milhões, e a posição comprada em taxa ganha $ 421 times 38 times 100 =$ R\$ 1,60 milhões: o hedge *neutraliza o risco de nível* de taxas. Se, porém, as taxas *caírem*, a carteira ganha e o hedge perde o mesmo valor: o hedge *tira o ganho* junto com o risco.
 
 === Limites do hedge
 
@@ -3159,7 +3160,7 @@ Os resumos acima são fatos amplamente noticiados; confira valores e datas em fo
 
 === Como funciona o aluguel (empréstimo) de ações
 
-Quem quer apostar na queda de uma ação a vende *a descoberto*: toma as ações emprestadas, vende no mercado e as recompra depois para devolvê-las. No mercado brasileiro, o empréstimo é feito por meio do serviço de *empréstimo de ativos da B3* (conhecido como BTC): o *doador* (quem tem a ação) recebe uma *taxa de aluguel* do *tomador*, que deposita *garantias* e pode ter a posição recomprada pelo sistema se os limites forem rompidos. As taxas variam por ativo e por demanda; ações muito disputadas pelo mercado vendido têm taxas mais altas. *Conferência (páginas e documentos públicos da B3, nesta sessão, via busca):* a B3 atua como contraparte central; as taxas são livremente pactuadas, anuais em base de 252 dias úteis; o tomador deposita garantias de 100% do valor mais margem; em caso de não devolução, a B3 pode executar as garantias; a B3 não cobra tarifa do doador, mas corretoras podem cobrar; e a página de empréstimo de ativos cita IR de 15% sobre o resultado da operação para pessoa física. Não li os contratos nem o manual completo. Como as regras operacionais e tributárias mudam, confira-as no regulamento da B3 e na Receita antes de operar.
+Quem quer apostar na queda de uma ação a vende *a descoberto*: toma as ações emprestadas, vende no mercado e as recompra depois para devolvê-las. No mercado brasileiro, o empréstimo é feito por meio do serviço de *empréstimo de ativos da B3* (conhecido como BTC): o *doador* (quem tem a ação) recebe uma *taxa de aluguel* do *tomador*, que deposita *garantias* e pode ter a posição recomprada pelo sistema se os limites forem rompidos. As taxas variam por ativo e por demanda; ações muito disputadas pelo mercado vendido têm taxas mais altas. *Conferência (páginas e documentos públicos da B3, nesta sessão, via busca):* a B3 atua como contraparte central; as taxas são livremente pactuadas, anuais em base de 252 dias úteis; o tomador deposita garantias de 100% do valor mais margem; em caso de não devolução, a B3 pode executar as garantias; a B3 não cobra tarifa do doador, mas corretoras podem cobrar; e a página de empréstimo de ativos cita IR de 15% sobre o resultado da operação para pessoa física. *Tributação (textos da B3 e comentários à Solução de Consulta Cosit 42/2020, vistos por busca):* os 15% valem para o *tomador* que vende a descoberto; pessoa física não pode abater a taxa de aluguel do ganho tributável. A taxa que o *doador* recebe segue as regras da *renda fixa*, com imposto retido na fonte. Não li os contratos nem o manual completo. Como as regras operacionais e tributárias mudam, confira-as no regulamento da B3 e na Receita antes de operar.
 
 === Resultado de uma venda a descoberto
 
@@ -3401,7 +3402,7 @@ Fundos mais complexos podem ser restritos a essas categorias.
   [Para quem], [Quem faz a declaração completa e contribui para a Previdência Social], [Quem usa o modelo simplificado ou já usou o limite do PGBL],
 )
 
-*Regimes de tributação:* *progressivo* (tabela do IR da pessoa física, com retenção inicial de 15% e acerto na declaração) ou *regressivo* (alíquota definitiva que cai com o tempo de cada aporte): 35% (até 2 anos), 30% (2 a 4), 25% (4 a 6), 20% (6 a 8), 15% (8 a 10) e 10% (acima de 10 anos). *Conferido no art. 1º da Lei 11.053/2004 (texto consolidado, Câmara dos Deputados, nesta sessão):* essas faixas e alíquotas estão corretas; a opção vale para quem ingressou a partir de 1º/1/2005; o imposto retido é *definitivo*; e o *prazo de acumulação* é o tempo entre o aporte e o pagamento do resgate ou benefício, contado por aporte, na forma disciplinada em ato da Receita e do órgão fiscalizador. A regra sobre o momento da escolha do regime foi alterada por lei recente; verifique a norma vigente. Outras características: *portabilidade* entre planos sem IR, *taxa de administração* e eventual *taxa de carregamento*, e a existência de *fundos de pensão* (previdência fechada) para grupos específicos.
+*Regimes de tributação:* *progressivo* (tabela do IR da pessoa física, com retenção inicial de 15% e acerto na declaração) ou *regressivo* (alíquota definitiva que cai com o tempo de cada aporte): 35% (até 2 anos), 30% (2 a 4), 25% (4 a 6), 20% (6 a 8), 15% (8 a 10) e 10% (acima de 10 anos). *Conferido no art. 1º da Lei 11.053/2004 (texto consolidado, Câmara dos Deputados, nesta sessão):* essas faixas e alíquotas estão corretas; a opção vale para quem ingressou a partir de 1º/1/2005; o imposto retido é *definitivo*; e o *prazo de acumulação* é o tempo entre o aporte e o pagamento do resgate ou benefício, contado por aporte, na forma disciplinada em ato da Receita e do órgão fiscalizador. Pela *Lei 14.803/2024*, a escolha entre os regimes pode ser feita até o recebimento do benefício ou do primeiro resgate, e não mais só na adesão; feita a escolha, ela é irretratável. *IOF no VGBL:* pelo Decreto 12.499/2025, em 2026 os aportes de uma pessoa que somam mais de R\$ 600 mil no ano pagam 5% sobre o excedente; o PGBL não paga. A Emenda Constitucional 132/2023 retira os seguros do campo do IOF a partir de 2027, o que tende a encerrar essa cobrança; confira a regra na data do aporte. Outras características: *portabilidade* entre planos sem IR, *taxa de administração* e eventual *taxa de carregamento*, e a existência de *fundos de pensão* (previdência fechada) para grupos específicos.
 
 === Normas de origem
 
@@ -3463,7 +3464,7 @@ Você aplica *R\$ 100.000* por *20 anos*. O fundo tem retorno bruto de *10% ao a
 *R\$ 100.000* em um fundo de longo prazo, com retorno bruto de *12% ao ano* durante *10 anos* (retorno semestral de $"1,12"^(1 / 2) - 1 = "5,83"\%$), alíquota de 15% (antes e depois do come-cotas, para simplificar):
 - *Com come-cotas semestral:* $100.000 times (1 + "0,0583" times "0,85")^(20) approx "R$" "263.092,05"$.
 - *Com imposto só no fim:* $100.000 + (100.000 times "1,12"^(10) - 100.000) times "0,85" approx "R$" "278.997,10"$.
-A antecipação custa *R\$ 15.905,05*. É um dos motivos de fundos fechados, previdência e ações *sem come-cotas* serem atraentes para o longo prazo.
+A antecipação custa *R\$ 15.905,05*. É um dos motivos de a previdência e os fundos de ações, *sem come-cotas*, serem atraentes para o longo prazo. Os fundos fechados tinham a mesma vantagem, mas a maioria passou a ter come-cotas com a Lei 14.754/2023.
 
 === Nível 4 — PGBL, VGBL e regime regressivo
 
@@ -3527,7 +3528,7 @@ Os resumos acima são fatos amplamente noticiados; confira valores e datas em fo
 - *Resgate em dia não útil:* a cotização ocorre no dia útil seguinte conforme o regulamento.
 - *Fundo fechado:* não há resgate livre; vender a cota na bolsa pode implicar deságio.
 - *Fechamento para novos aportes:* o gestor pode fechar o fundo para novos aportes ou limitar resgates em situações extremas, conforme regras do regulamento.
-- *Previdência:* o regime tributário escolhido é, em regra, difícil de alterar depois; avalie bem antes de optar.
+- *Previdência:* a opção pelo regime tributário é irretratável, mas pode esperar até o benefício ou o primeiro resgate (Lei 14.803/2024); não há pressa em escolher na adesão.
 - *Rendimento de FII e cotista:* a isenção depende de requisitos (por exemplo, número de cotistas e participação do investidor); confira os critérios.
 
 == Exercícios
@@ -3593,11 +3594,11 @@ Os resumos acima são fatos amplamente noticiados; confira valores e datas em fo
 
 == Estudo de Caso Resolvido: Escolhendo entre Três Fundos
 
-*Situação.* CDI de 13,65% ao ano. Três fundos de longo prazo, com tributação de 15% (ignore o come-cotas para simplificar). *Fundo X (referenciado DI):* retorno bruto de 13,65%, taxa de administração de 0,30%. *Fundo Y (multimercado):* retorno bruto de 16,0%, taxa de administração de 2,0% e *performance de 20% sobre o que superar o CDI*. *Fundo Z (renda fixa crédito privado):* retorno bruto de 15,5%, taxa de 1,0%.
+*Situação.* CDI de 13,65% ao ano. Três fundos de longo prazo, em uma aplicação de mais de 720 dias, com tributação de 15% (retornos em base anual; ignore o come-cotas para simplificar). *Fundo X (referenciado DI):* retorno bruto de 13,65%, taxa de administração de 0,30%. *Fundo Y (multimercado):* retorno bruto de 16,0%, taxa de administração de 2,0% e *performance de 20% sobre o que superar o CDI*. *Fundo Z (renda fixa crédito privado):* retorno bruto de 15,5%, taxa de 1,0%.
 
 *Passo 1 — Retorno após taxas.* X: $"1,1365" times (1 - "0,003") - 1 = "13,31"\%$. Y: após adm.: $"1,16" times "0,98" - 1 = "13,68"\%$; a performance incide sobre $"13,68"\% - "13,65"\% = "0,03"\%$: $20\% times "0,03"\% approx "0,006"\%$; retorno de 13,67%. Z: $"1,155" times "0,99" - 1 = "14,35"\%$.
 
-*Passo 2 — Retorno após IR de 15%.* X: $"13,31"\% times "0,85" = "11,31"\%$; Y: $"11,62"\%$; Z: $"12,19"\%$. Comparando com um CDB de 100% do CDI líquido de IR (17,5% para 365 dias; $"13,65"\% times "0,825" = "11,26"\%$): X rende *quase o mesmo* que o CDB (+0,05 ponto); Y, +0,36 ponto; Z, +0,93 ponto.
+*Passo 2 — Retorno após IR de 15%.* X: $"13,31"\% times "0,85" = "11,31"\%$; Y: $"11,62"\%$; Z: $"12,19"\%$. Comparando com um CDB de 100% do CDI no mesmo prazo, também com IR de 15% ($"13,65"\% times "0,85" = "11,60"\%$): X rende *menos* que o CDB (−0,29 ponto, por causa da taxa); Y, quase o mesmo (+0,02 ponto); Z, +0,59 ponto. Compare sempre com a mesma alíquota: usar 17,5% no CDB e 15% no fundo daria uma vantagem falsa ao fundo.
 
 *Passo 3 — Ajuste a risco.* Z tem *risco de crédito* (perdas com calote e marcação a mercado) que X não tem; Y tem *risco de mercado* e depende da gestão: o *excesso* de retorno de Y e Z sobre X (0,3 a 0,9 ponto) deve ser comparado com a *volatilidade, o drawdown máximo, a liquidez* e a *consistência* ao longo do tempo. A *performance mínima* de Y mostra que, após a taxa de 2%, o gestor quase não superou o CDI: o fundo *cobra caro por pouco*.
 
@@ -3796,7 +3797,7 @@ Os *meses de vencimento* usam letras: F (jan), G (fev), H (mar), J (abr), K (mai
 
 O PU de um DI é o valor presente de R\$ 100.000 à taxa negociada:
 $ "PU" = 100.000 / (1 + i)^("du" / 252) $
-Com $i = "13,70"\%$ e 300 dias úteis, $"PU" = "85.825,93"$; a $"13,71"\%$, $"85.816,94"$. A variação de um centésimo de ponto percentual na taxa altera o PU em cerca de *R\$ 8,99 por contrato* (*DV01*). Quem *compra* DI (aposta na queda da taxa) lucra quando a taxa cai, pois o PU sobe; quem *vende* lucra quando a taxa sobe.
+Com $i = "13,70"\%$ e 300 dias úteis, $"PU" = "85.825,93"$; a $"13,71"\%$, $"85.816,94"$. A variação de um centésimo de ponto percentual na taxa altera o PU em cerca de *R\$ 8,99 por contrato* (*DV01*). O DI é negociado em *taxa*: quem *compra* DI fica comprado em taxa e lucra quando a taxa sobe (o PU cai); quem *vende* lucra quando a taxa cai. Em termos de PU, as pontas se invertem: comprar taxa equivale a vender PU.
 
 === Preço justo de um futuro
 
@@ -3852,7 +3853,7 @@ Call comprada de strike R\$ 30 e prêmio de R\$ 2: ação a R\$ 36 dá lucro de 
 
 === Nível 2 — Hedge e DI
 
-Uma empresa tem *dívida de R\$ 10 milhões a CDI + 1%* e teme alta de juros. Ela *vende DI futuro* (ou contrata swap em que paga prefixado e recebe CDI): se o CDI subir, perde na dívida e ganha no derivativo. O *exportador* com receita de US\$ 1.000.000 em seis meses vende 20 contratos de dólar; se o dólar cair, perde na receita e ganha nos futuros; se subir, o contrário: o resultado fica em torno do preço travado.
+Uma empresa tem *dívida de R\$ 10 milhões a CDI + 1%* e teme alta de juros. Ela *compra taxa no DI futuro* (ou contrata swap em que paga prefixado e recebe CDI): se o CDI subir, perde na dívida e ganha no derivativo. O *exportador* com receita de US\$ 1.000.000 em seis meses vende 20 contratos de dólar; se o dólar cair, perde na receita e ganha nos futuros; se subir, o contrário: o resultado fica em torno do preço travado.
 
 === Nível 3 — Estratégias com opções
 
@@ -4028,7 +4029,7 @@ Os resumos acima são fatos amplamente noticiados; confira valores e datas em fo
 18. *Delta 0,60:* o prêmio sobe cerca de R\$ 0,60 por R\$ 1 na ação; *gama 0,086:* o delta sobe 0,086 por R\$ 1; *teta:* perde cerca de R\$ 0,014 por dia pelo tempo; *vega 0,058:* ganha R\$ 0,058 por ponto de volatilidade.
 19. Equilíbrios: $30 - "3,59" = "26,41"$ e $30 + "3,59" = "33,59"$.
 20. Exposição de R\$ 500.000 sobre R\$ 20.000: *alavancagem de 25 vezes*; prejuízo $100.000 times "0,15" = "R$" 15.000$ (75% da margem).
-21. Dívida a CDI + spread: vende-se DI futuro ou contrata-se swap em que paga prefixado e recebe CDI; o CDI recebido compensa o pago na dívida, e resta o custo prefixado.
+21. Dívida a CDI + spread: compra-se taxa no DI futuro (posição que ganha com a alta dos juros) ou contrata-se swap em que paga prefixado e recebe CDI; o CDI recebido compensa o pago na dívida, e resta o custo prefixado.
 22. Porque, dado o modelo, o prêmio de mercado corresponde a uma única volatilidade; cotar a volatilidade é cotar o preço, e compara-se entre opções de strikes e prazos diferentes.
 
 
@@ -4287,7 +4288,7 @@ Captação a 10% e empréstimo a 20%: spread de 10 pontos, que remunera inadimpl
 
 === Nível 2 — Lendo uma DRE bancária
 
-Pela DRE ilustrativa: margem financeira bruta de R\$ 100 milhões; PDD de R\$ 25 milhões consome 25%; receitas de serviços de R\$ 40 milhões cobrem 73% das despesas de R\$ 55 milhões; lucro líquido de R\$ 36 milhões e ROE de 10%. O índice de eficiência (despesas ÷ receitas totais) é $55 / (75 + 40) = "47,8"\%$. Se a PDD dobrasse para R\$ 50 milhões, o resultado antes de impostos cairia de R\$ 60 para R\$ 35 milhões (queda de 42%): *o risco de crédito é a principal fonte de volatilidade do lucro*.
+Pela DRE ilustrativa: margem financeira bruta de R\$ 100 milhões; PDD de R\$ 25 milhões consome 25%; receitas de serviços de R\$ 40 milhões cobrem 73% das despesas de R\$ 55 milhões; lucro líquido de R\$ 36 milhões e ROE de 10%. O índice de eficiência (despesas ÷ receitas totais, medidas *antes* da PDD) é $55 / (100 + 40) = "39,3"\%$; quanto menor, melhor. Se a PDD dobrasse para R\$ 50 milhões, o resultado antes de impostos cairia de R\$ 60 para R\$ 35 milhões (queda de 42%): *o risco de crédito é a principal fonte de volatilidade do lucro*.
 
 === Nível 3 — Parcelado, rotativo e CET
 
@@ -4303,7 +4304,7 @@ Banco com ativo de R\$ 1.000 (RWA de R\$ 800), PL de R\$ 80 e PR de R\$ 100. Bas
   columns: (auto, 1.7fr, 1.4fr),
   header: ([Episódio], [O que aconteceu], [Lição]),
   [Brasil, 1995 — Proer], [Reestruturação do sistema para evitar uma crise sistêmica após a estabilização], [Estabilidade tem custo fiscal e traz risco moral],
-  [Brasil, 2004 — Banco Santos], [Liquidação extrajudicial; investidores em CDBs e debêntures subordinadas foram afetados], [Retornos muito acima do mercado exigem cautela],
+  [Brasil, 2004 — Banco Santos], [Intervenção do Banco Central em novembro de 2004, seguida de liquidação extrajudicial e falência em 2005; investidores em CDBs e debêntures subordinadas foram afetados], [Retornos muito acima do mercado exigem cautela],
   [Brasil, 2010 — PanAmericano], [Fraude contábil; FGC emprestou recursos, e o banco foi vendido], [Governança e auditoria são cruciais],
   [Mundo, 2008 — Lehman], [Quebra de banco de investimento paralisou o interbancário], [Capital e liquidez insuficientes geram risco sistêmico],
   [EUA, 2023 — SVB], [Perda de marcação em títulos longos e corrida de depositantes concentrados], [Duration e concentração de funding],
@@ -4401,7 +4402,7 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 
 *Nível 2*
 9. $(150 - 90) / 1.000 = 6\%$.
-10. ROE $= 36 / 360 = 10\%$; eficiência $= 55 / (75 + 40) = "47,8"\%$.
+10. ROE $= 36 / 360 = 10\%$; eficiência $= 55 / (100 + 40) = "39,3"\%$ (receitas antes da PDD).
 11. $12.500 / 100.000 = "12,5"\%$, *acima* de 10,5%.
 12. $120 / 100 = 120\%$ (acima do mínimo de 100%).
 13. $10 + "2,4" + 2 + 2 + 2 = "18,4"\%$.
@@ -4426,7 +4427,7 @@ No *consórcio*, um grupo de pessoas paga parcelas a um fundo comum, e a cada m�
 
 === O custo efetivo depende de quando você é contemplado
 
-Como o crédito só chega no mês da contemplação, o *custo efetivo anual* varia com o momento. Tratando as parcelas como fluxo de caixa e a carta como entrada líquida no mês da contemplação: contemplado no mês 6, o custo efetivo é de cerca de *6,9% ao ano*; contemplado no mês 20, de cerca de *13,2% ao ano*; contemplado no mês 70, o participante pagou durante muito tempo antes de receber e o resultado equivale a *retorno negativo de cerca de 7,6% ao ano* (ele financiou o grupo). Para comparar, um financiamento de R\$ 100.000 em 80 meses a 1,5% ao mês (19,6% ao ano) tem parcela de $"R$" "2.154,83"$ e total pago de *R\$ 172.386,58*. O consórcio pode ser mais barato quando a contemplação é rápida, mas é *incerto*: quem precisa do bem agora depende de lance ou sorte, e quem tem disciplina para poupar pode preferir aplicar o valor das parcelas e comprar à vista.
+Como o crédito só chega no mês da contemplação, o *custo efetivo anual* varia com o momento. Tratando as parcelas como fluxo de caixa e a carta como entrada líquida no mês da contemplação: contemplado no mês 6, o custo efetivo é de cerca de *6,8% ao ano*; contemplado no mês 20, de cerca de *13,1% ao ano*; contemplado no mês 70, o participante pagou durante muito tempo antes de receber e o resultado equivale a *retorno negativo de cerca de 7,6% ao ano* (ele financiou o grupo). Para comparar, um financiamento de R\$ 100.000 em 80 meses a 1,5% ao mês (19,6% ao ano) tem parcela de $"R$" "2.154,83"$ e total pago de *R\$ 172.386,58*. O consórcio pode ser mais barato quando a contemplação é rápida, mas é *incerto*: quem precisa do bem agora depende de lance ou sorte, e quem tem disciplina para poupar pode preferir aplicar o valor das parcelas e comprar à vista.
 
 === Leasing e arrendamento mercantil
 
@@ -4498,7 +4499,7 @@ O crédito se divide em *livre* (taxas pactuadas entre as partes) e *direcionado
 
 == Estudo de Caso Resolvido: Precificando um Empréstimo a uma Empresa
 
-*Situação.* Um banco avalia um empréstimo de *R\$ 500.000 por 24 meses* a uma pequena empresa, com garantia de recebíveis. *Custo de captação:* CDI de 13,65% ao ano. *Perda esperada anual:* PD de 3% e LGD de 45% (garantia de recebíveis), logo $"EL" = "1,35"\%$. *Custos operacionais:* 1,5%. *Margem desejada:* 2,0%.
+*Situação.* Um banco avalia um empréstimo de *R\$ 500.000 por 24 meses* a uma pequena empresa, com garantia de recebíveis. *Custo de captação:* CDI de 13,65% ao ano. *Perda esperada anual:* PD de 3% e LGD de 45% (garantia de recebíveis), logo $"EL" = "1,35"\%$. *Custos operacionais:* 1,5%. *Margem desejada, já com os tributos sobre ela:* 2,0%.
 
 *Passo 1 — Taxa mínima.* $"13,65"\% + "1,35"\% + "1,5"\% + "2,0"\% = "18,5"\%$ ao ano (aproximação por soma; uma conta composta daria valor semelhante), equivalente a $"1,185"^(1 / 12) - 1 = "1,4246"\%$ ao mês, ou *CDI + 4,85% ao ano* de spread.
 
@@ -4560,7 +4561,7 @@ No *padrão-ouro* (séc. XIX a 1914 e entreguerras), as moedas eram conversívei
   [Cotação direta e indireta], [Unidades da moeda local por moeda estrangeira, e o inverso],
   [Spot (à vista) e forward (a termo)], [Liquidação imediata (em geral D+2) e em data futura],
   [Spread cambial], [Diferença entre as cotações de compra e de venda],
-  [PTAX], [Cotação média ponderada calculada pelo Banco Central a partir de janelas de consulta ao mercado],
+  [PTAX], [Média aritmética das cotações obtidas pelo Banco Central em quatro janelas de consulta ao mercado ao longo do dia],
   [Taxa cruzada], [Cotação entre duas moedas obtida via uma terceira],
   [Câmbio nominal e real], [Cotação de mercado; cotação ajustada por inflação relativa],
   [Câmbio fixo, flutuante e administrado], [Regimes cambiais],
@@ -4672,7 +4673,7 @@ O câmbio nominal está em R\$ 5,00 e, em um ano, a inflação é de 5% no Brasi
 
 === Nível 3 — Hedge de exportador e importador
 
-Exportador a receber US\$ 1.000.000 em 6 meses vende 20 contratos de dólar (US\$ 50.000 cada). Se o dólar sobe, ganha na receita e perde no futuro; se cai, o contrário. O resultado fica próximo do preço do futuro. Importador com pagamento de US\$ 500.000 em 90 dias compra 10 contratos; se o dólar sobe, o ganho no futuro compensa o custo maior. O *forward* de 90 dias pela CIP é de R\$ 5,11: quem trava paga o prêmio do diferencial de juros.
+Exportador a receber US\$ 1.000.000 em 6 meses vende 20 contratos de dólar (US\$ 50.000 cada). Se o dólar sobe, ganha na receita e perde no futuro; se cai, o contrário. O resultado fica próximo do preço do futuro. Importador com pagamento de US\$ 500.000 em 90 dias compra 10 contratos; se o dólar sobe, o ganho no futuro compensa o custo maior. O *forward* de 90 dias pela CIP é de R\$ 5,11: o importador, que compra dólar a termo, paga o prêmio do diferencial de juros; o exportador, que vende, recebe esse prêmio.
 
 === Nível 4 — Investimento no exterior e dívida em dólar
 
@@ -4865,7 +4866,7 @@ A call vendida cria *risco de perda de oportunidade* (se o dólar disparar, o ex
 
 === Mecânica
 
-No *swap cambial tradicional*, o Banco Central assume a posição de quem *paga a variação do dólar* e *recebe a taxa de juros (CDI)*, sobre um valor de referência em reais. É, economicamente, uma *venda de dólar a termo* sem uso das reservas: oferece aos investidores proteção contra a alta do dólar. Considere um valor de referência de US\$ 1.000 milhões, dólar inicial de R\$ 5,00, CDI de 14% ao ano e prazo de 63 dias úteis. O valor em reais é de R\$ 5.000 milhões, e o CDI do período é de 3,33%. Se o dólar no vencimento for R\$ 5,40, a variação cambial é de 8,0%.
+No *swap cambial tradicional*, o Banco Central assume a posição de quem *paga a variação do dólar mais um cupom em dólar* e *recebe a taxa de juros (CDI ou Selic)*, sobre um valor de referência em reais. Para simplificar, o exemplo abaixo ignora o cupom, que aumentaria um pouco o valor pago pelo Banco Central. É, economicamente, uma *venda de dólar a termo* sem uso das reservas: oferece aos investidores proteção contra a alta do dólar. Considere um valor de referência de US\$ 1.000 milhões, dólar inicial de R\$ 5,00, CDI de 14% ao ano e prazo de 63 dias úteis. O valor em reais é de R\$ 5.000 milhões, e o CDI do período é de 3,33%. Se o dólar no vencimento for R\$ 5,40, a variação cambial é de 8,0%.
 
 === Resultado para o Banco Central
 
@@ -4954,7 +4955,7 @@ Se, em 3 anos, o câmbio de mercado estiver em R\$ 6,20, ele estará 17,0% *acim
 
 === Como surgiram
 
-Os seguros marítimos surgiram em cidades italianas e em Londres (_Lloyd's_, 1688); os fundos imobiliários (REITs) nasceram nos EUA em 1960 e, no Brasil, os FIIs foram criados pela *Lei 8.668/1993*. Os contratos de futuros agrícolas remontam ao século XIX em Chicago. O Brasil estruturou o *Sistema Financeiro Imobiliário (SFI)* em 1997 (Lei 9.514), a *CPR* em 1994 e as letras do agronegócio em 2004. A agenda ESG ganhou força a partir de 2004 (relatório "Who Cares Wins") e dos Acordos de Paris (2015).
+Os seguros marítimos surgiram em cidades italianas e em Londres (_Lloyd's_, 1688); os fundos imobiliários (REITs) nasceram nos EUA em 1960 e, no Brasil, os FIIs foram criados pela *Lei 8.668/1993*. Os contratos de futuros agrícolas remontam ao século XIX em Chicago. O Brasil estruturou o *Sistema de Financiamento Imobiliário (SFI)* em 1997 (Lei 9.514), a *CPR* em 1994 e as letras do agronegócio em 2004. A agenda ESG ganhou força a partir de 2004 (relatório "Who Cares Wins") e dos Acordo de Paris (2015).
 
 === Terminologia completa
 
@@ -5118,7 +5119,7 @@ Uma seguradora com carteira de 10.000 apólices cobra prêmio comercial de R\$ 1
   [Brasil, 2013 — Boom imobiliário], [Expansão de crédito e preços altos em algumas regiões; correção posterior], [Ciclos imobiliários são longos e regionais],
   [Mundo, 2020–2022 — Commodities], [Energia e grãos subiram com a pandemia e a guerra na Ucrânia], [Choques de oferta afetam inflação e câmbio],
   [Mundo, 2020 — Petróleo negativo], [O contrato futuro de petróleo nos EUA fechou com preço negativo por falta de armazenagem], [Futuros dependem de armazenagem e liquidação física],
-  [Brasil, 2021 — Braiscompany e esquemas], [Esquemas de pirâmide prometendo retornos altos com commodities e criptoativos], [Promessas de retorno garantido são sinais de fraude],
+  [Brasil, 2022–2023 — Braiscompany e esquemas], [Esquemas de pirâmide prometendo retornos altos com commodities e criptoativos], [Promessas de retorno garantido são sinais de fraude],
   [Mundo, 2015 — Acordo de Paris], [Metas climáticas impulsionaram o mercado de títulos verdes e fundos ESG], [Regulação e política moldam capital sustentável],
   [Brasil, 2024 — Lei do mercado de carbono], [Criação do SBCE para regular emissões e créditos], [Novo mercado, com regras ainda em implementação],
 )
@@ -5324,7 +5325,7 @@ Em um título *vinculado à sustentabilidade*, o descumprimento de uma meta (por
 
 #objetivos(
   [Explicar o princípio do mutualismo, a lei dos grandes números e a precificação de seguros (prêmio puro e comercial).],
-  [Calcular valores atuariais simples: probabilidades de morte, anuidades, seguros de vida e prêmios niveladados com uma tábua de mortalidade.],
+  [Calcular valores atuariais simples: probabilidades de morte, anuidades, seguros de vida e prêmios nivelados com uma tábua de mortalidade.],
   [Interpretar indicadores de seguradoras (sinistralidade, índice combinado), provisões técnicas, solvência e resseguro.],
   [Relacionar seguros e previdência ao planejamento financeiro e à regulação (SUSEP, CNSP, PREVIC).],
 )
@@ -5408,7 +5409,7 @@ Os seguros marítimos aparecem em cidades-estado italianas e em Londres (_Lloyd'
   header: ([Tipo], [Como funciona], [Uso]),
   [Quota share (proporcional)], [O ressegurador assume uma fração fixa de cada risco e dos prêmios], [Capital e capacidade; carteiras novas],
   [Excedente de responsabilidade], [Assume o que excede um limite por risco], [Riscos grandes e heterogêneos],
-  [Excesso de danos (_stop loss_)], [Paga sinistros acima de um valor ou de um índice de sinistralidade], [Proteção contra catástrofes e picos],
+  [Excesso de danos (_excess of loss_) e excesso de sinistralidade (_stop loss_)], [O primeiro paga o que passa de um valor por sinistro ou evento; o segundo, o que passa de um total ou índice de sinistralidade no ano], [Proteção contra catástrofes e picos],
 )
 
 === Previdência e rendas
@@ -5425,7 +5426,7 @@ A *previdência aberta* (PGBL e VGBL) e a *fechada* (fundos de pensão) acumulam
   columns: (1.1fr, 1.5fr),
   header: ([Tema], [Norma (a conferir)]),
   [Sistema Nacional de Seguros Privados], [Decreto-Lei 73/1966],
-  [Contrato de seguro], [Código Civil (arts. 757 e seguintes) e Lei 15.040/2024 (marco legal dos seguros)],
+  [Contrato de seguro], [Lei 15.040/2024 (marco legal dos seguros, em vigor desde 11/12/2025), que substituiu os arts. 757 a 802 do Código Civil],
   [Previdência complementar], [Leis Complementares 108 e 109/2001],
   [Tributação de previdência], [Lei 11.053/2004],
   [Planos de saúde], [Lei 9.656/1998 e normas da ANS],
@@ -5708,7 +5709,7 @@ O valor presente de uma renda anual de R\$ 12.000 (R\$ 1.000 por mês), paga no 
 
 *Passo 2 — Com resseguro.* *Quota share:* o ressegurador paga 30% dos sinistros ($"5,4"$ milhões), a seguradora retém $"12,6"$ milhões; cede 30% do prêmio ($"4,0"$ milhões) e recebe comissão de $"0,25" times "4,0" = "1,0"$ milhão. *Stop loss:* paga o que exceder R\$ 12 milhões dos sinistros retidos: $"12,6" - 12 = "0,6"$ milhão; sinistros líquidos finais de R\$ 12,0 milhões. *Resultado:* $"13,33" - "4,0" + "1,0" - "12,0" - "3,33" = -"5,0"$ milhões.
 
-*Passo 3 — Interpretação.* O resseguro *reduz o prejuízo de R\$ 8,0 para R\$ 5,0 milhões*, mas custa em operação normal: se os sinistros fossem os esperados de R\$ 10 milhões, o resultado sem resseguro seria de $"13,33" - 10 - "3,33" = 0$, e com quota share, $"13,33" - "4,0" + "1,0" - "7,0" - "3,33" = 0$ (o custo é só a perda de margem). A *proteção* vale em eventos extremos, e o *ressegurador* cobra pelo risco assumido no prêmio cedido.
+*Passo 3 — Interpretação.* O resseguro *reduz o prejuízo de R\$ 8,0 para R\$ 5,0 milhões*, mas é preciso olhar também o ano normal: se os sinistros fossem os esperados de R\$ 10 milhões, o resultado sem resseguro seria de $"13,33" - 10 - "3,33" = 0$, e com quota share, $"13,33" - "4,0" + "1,0" - "7,0" - "3,33" = 0$ (não há custo aqui porque a margem é zero e a comissão cobre as despesas; havendo margem, 30% dela iria para o ressegurador). O exemplo omite o prêmio do *stop loss*, que é pago todo ano. A *proteção* vale em eventos extremos, e o *ressegurador* cobra pelo risco assumido no prêmio cedido.
 
 *Passo 4 — Solvência.* Se o patrimônio líquido ajustado é de R\$ 10 milhões, o prejuízo de R\$ 8 milhões sem resseguro consome 80% do capital (risco de insolvência); com resseguro, 50%. A *SUSEP* exige capital mínimo proporcional aos riscos; carteiras concentradas em uma região exigem mais capital ou resseguro. *Diversificar geograficamente* e por ramo reduz a correlação dos sinistros.
 
@@ -5719,7 +5720,7 @@ O valor presente de uma renda anual de R\$ 12.000 (R\$ 1.000 por mês), paga no 
 #checklist[
   - Seguro é mutualismo: prêmio puro = p × L; prêmio comercial = prêmio puro ÷ (1 − carregamento).
   - A lei dos grandes números reduz o risco por apólice com $sqrt(n)$, mas não vale para riscos correlacionados.
-  - Tábuas de mortalidade geram anuidades, seguros de vida e prêmios niveladados: $P = A / dot.double(a)$.
+  - Tábuas de mortalidade geram anuidades, seguros de vida e prêmios nivelados: $P = A / dot.double(a)$.
   - Índice combinado e resultado financeiro explicam o lucro da seguradora; provisões, capital e resseguro garantem a solvência.
   - Longevidade maior e juros menores reduzem a renda por real acumulado.
 ]
@@ -5757,7 +5758,7 @@ O mercado brasileiro representa uma pequena fração do mercado global de açõe
 
 === Como surgiu e evoluiu
 
-O investimento internacional moderno cresceu com a liberalização dos mercados de capitais nos anos 1980 e 1990 e com os *ADRs* (recibos de ações estrangeiras negociados nos EUA, de 1927) e *BDRs* (recibos de ações estrangeiras no Brasil). Os *ETFs* surgiram em 1993 (SPY) e se expandiram a todo o mundo. O Bitcoin passou de curiosidade (2009) a classe de ativos negociada em bolsas e ETFs (aprovação de ETFs de bitcoin à vista nos EUA em janeiro de 2024). O Brasil regulou os criptoativos pela *Lei 14.478/2022* e normas do Banco Central e da Receita Federal.
+O investimento internacional moderno cresceu com a liberalização dos mercados de capitais nos anos 1980 e 1990 e com os *ADRs* (recibos de ações estrangeiras negociados nos EUA, de 1927) e *BDRs* (recibos de ações estrangeiras no Brasil). Os *ETFs* chegaram aos EUA em 1993 (SPY) e se expandiram a todo o mundo. O Bitcoin passou de curiosidade (2009) a classe de ativos negociada em bolsas e ETFs (aprovação de ETFs de bitcoin à vista nos EUA em janeiro de 2024). O Brasil regulou os criptoativos pela *Lei 14.478/2022* e normas do Banco Central e da Receita Federal.
 
 === Terminologia completa
 
@@ -5906,7 +5907,7 @@ Um investidor aloca R\$ 20.000 (5% da carteira de R\$ 400.000) em bitcoin; com v
   [FTX, 2022], [Uma das maiores exchanges quebrou após uso indevido de recursos de clientes], [Fraude e falta de governança em plataformas],
   [Bitcoin, 2021–2022], [Queda de cerca de 77% entre o pico e o fundo], [Volatilidade extrema],
   [EUA, 2024], [Aprovação de ETFs de bitcoin à vista], [A institucionalização aumenta acesso, mas não elimina o risco],
-  [Brasil, 2021 — Braiscompany e esquemas semelhantes], [Pirâmides prometendo ganhos altos com criptoativos], [Promessas de retorno garantido indicam fraude],
+  [Brasil, 2022–2023 — Braiscompany e esquemas semelhantes], [Pirâmides prometendo ganhos altos com criptoativos], [Promessas de retorno garantido indicam fraude],
 )
 
 Os resumos acima são fatos amplamente noticiados; confira valores e datas em fontes primárias.
@@ -5948,7 +5949,7 @@ Os resumos acima são fatos amplamente noticiados; confira valores e datas em fo
 
 *Casos-limite*
 - *Dólar sobe e bolsa cai:* a perda externa pode ser compensada pelo câmbio.
-- *Hedge cambial:* ETFs com hedge cambial eliminam o efeito do câmbio, mas têm custo.
+- *Hedge cambial:* ETFs com hedge cambial eliminam o efeito do câmbio e, com juros brasileiros acima dos americanos, ainda recebem o diferencial de juros; em troca, perde-se o amortecimento do dólar nas crises, e há custos de operação e de margem.
 - *Dupla tributação:* dividendos podem sofrer retenção na fonte no exterior; é preciso avaliar a compensação.
 - *Perda da chave privada:* ativos irrecuperáveis.
 - *Forks e airdrops:* eventos em redes cripto podem gerar novos ativos e obrigações tributárias.
@@ -6026,9 +6027,9 @@ Investir no exterior reduz o risco quando os retornos não andam juntos. Suponha
 
 O retorno em reais de um ativo no exterior é $ (1 + r_("ativo em US$")) (1 + r_("câmbio")) - 1 $. Se o ativo sobe 10% em dólares e o dólar sobe 10% contra o real, o retorno em reais é de $"1,10" times "1,10" - 1 = 21%$; se o dólar *cai* 10%, é de $"1,10" times "0,90" - 1 = -1%$ (o câmbio anula a valorização do ativo). O câmbio acrescenta uma segunda fonte de risco, que ajuda quando o real se desvaloriza em crises (e, portanto, protege o patrimônio) e atrapalha quando se valoriza.
 
-=== Custo de se proteger: o diferencial de juros
+=== Proteger-se do câmbio: quem recebe e quem paga o diferencial de juros
 
-O *hedge cambial* (com futuros, NDF ou fundos com proteção) tem custo aproximado igual ao *diferencial de juros* entre o Brasil e o país do ativo: com Selic de 14,75% e juros americanos de 4,50% (valores ilustrativos), $"1,1475" / "1,045" - 1 = "9,8"%$ ao ano. Esse é o custo de manter a proteção, no sentido de que o investidor abre mão do retorno extra do real e embute o juro; não é uma taxa cobrada, mas o preço do contrato futuro já a embute. Por isso o hedge só vale a pena se a incerteza cambial for a preocupação principal; para horizontes longos e objetivo de diversificação, muitos investidores aceitam o risco cambial como parte da proteção. A decisão depende do objetivo (gasto em dólar, viagens, educação), do horizonte e da tolerância ao risco.
+O *hedge cambial* do investidor brasileiro com ativos em dólar consiste em *vender dólar* a termo ou no futuro. Pela paridade coberta, o dólar futuro vale mais que o dólar à vista na proporção $(1 + i_"BR") / (1 + i_"EUA")$: com Selic de 14,75% e juros americanos de 4,50% (valores ilustrativos), $"1,1475" / "1,045" - 1 = "9,8"%$ ao ano. Quem vende por esse preço *recebe* o diferencial: um ativo que rende $r$ em dólares passa a render, em reais, cerca de $(1 + r) times "1,098" - 1$, seja qual for o câmbio final. Com $r = 0$, sobra perto de 9,8%, e um título americano de um ano a 4,50% vira uma aplicação em reais a 14,75%. O diferencial é *custo* para quem está do outro lado: o importador ou a empresa com dívida em dólares, que precisam *comprar* dólar futuro, e o estrangeiro que protege aplicações em reais. Então, por que não proteger sempre? Porque o hedge elimina também o ganho com a alta do dólar, que costuma ocorrer nas crises e amortece a carteira; porque exige margem e ajustes diários em dinheiro quando o dólar sobe; e porque há taxas e risco de base. Na prática, o cupom cambial e os custos alteram um pouco a conta. A decisão depende do objetivo (gasto em dólar, viagens, educação), do horizonte e da tolerância ao risco.
 
 == Criadores de Mercado Automáticos: Pools de Liquidez e Perda Impermanente
 
@@ -6397,7 +6398,7 @@ Os principais pronunciamentos brasileiros têm equivalentes nas normas internaci
   header: ([Episódio], [O que aconteceu], [Lição]),
   [EUA, 2001 — Enron], [Uso de entidades de propósito específico para esconder dívidas e inflar lucros levou à quebra e à extinção da Arthur Andersen], [Complexidade, partes relacionadas e conflito de interesse na auditoria],
   [Itália, 2003 — Parmalat], [Fraude bilionária com ativos e caixa inexistentes], [Confirme caixa e ativos em fontes independentes],
-  [Brasil, 2010 — PanAmericano], [Fraude contábil em carteira de crédito levou à intervenção do FGC], [Auditoria e governança em instituições financeiras],
+  [Brasil, 2010 — PanAmericano], [Fraude contábil em carteiras de crédito cedidas abriu um rombo bilionário, coberto com empréstimo do FGC ao controlador; o banco foi vendido em seguida], [Auditoria e governança em instituições financeiras],
   [Brasil, 2023 — Americanas], [Inconsistências contábeis de cerca de R\$ 20 bilhões relacionadas a operações de risco sacado e fornecedores levaram à recuperação judicial], [Dívida fora do balanço e passivos operacionais exigem análise cuidadosa],
   [Alemanha, 2020 — Wirecard], [A empresa de pagamentos relatou caixa de bilhões de euros que não existia e faliu], [Verifique caixa e a qualidade da auditoria],
   [Mundo, 2007–2008], [Instrumentos financeiros complexos e avaliações a valor justo ilíquido geraram perdas bilionárias], [Mensuração a valor justo e risco de modelo],
@@ -6715,7 +6716,7 @@ Uma holding com a unidade A (EBITDA de R\$ 100 milhões a 5x, R\$ 500 milhões) 
 
 === Nível 1 — Múltiplos simples
 
-Ação a R\$ 25 com LPA de R\$ 3,50, VPA de R\$ 20 e DPA de R\$ 1,75: P/L $= "7,14"$; P/VP $= "1,25"$; dividend yield $= 7\%$; earnings yield $= 14\%$ (inverso do P/L); payout $= 50\%$; ROE $= "17,5"\%$. Compare com a taxa de juros: um earnings yield de 14% com NTN-B a 7,5% real e inflação de 5% (cerca de 12,9% nominal) é *comparável*, sem folga clara.
+Ação a R\$ 25 com LPA de R\$ 3,50, VPA de R\$ 20 e DPA de R\$ 1,75: P/L $= "7,14"$; P/VP $= "1,25"$; dividend yield $= 7\%$; earnings yield $= 14\%$ (inverso do P/L); payout $= 50\%$; ROE $= "17,5"\%$. Compare com a taxa de juros: um earnings yield de 14% com NTN-B a 7,5% real e inflação de 5% (cerca de 12,9% nominal) é *comparável*, sem folga clara. A comparação é aproximada: o lucro das empresas tende a crescer com a inflação, enquanto o juro nominal é fixo, e por isso muitos analistas comparam o earnings yield com o juro *real*.
 
 === Nível 2 — EV/EBITDA
 
@@ -7163,7 +7164,7 @@ Uma empresa gera lucro de R\$ 100, retém 50% e investe a 14% (acima do custo de
   [Mundo, 2000 — AOL e Time Warner], [Fusão sem integração gerou grandes baixas contábeis (impairment)], [Sinergias prometidas muitas vezes não se concretizam],
   [Brasil, 2000 — Novo Mercado], [Criação do segmento para melhorar a governança e atrair investidores], [Governança reduz o custo de capital],
   [Brasil, 2007 e 2020–2021 — Ondas de IPOs], [Dezenas de empresas abriram o capital; muitas caíram bem mais da metade depois], [Preço de entrada e qualidade importam],
-  [Brasil, 2017 — JBS e Cade], [Operações de controle e acordos de leniência afetaram a empresa e o mercado], [Governança e risco regulatório afetam o valor],
+  [Brasil, 2017 — JBS e J&F], [A colaboração premiada dos controladores e o acordo de leniência da J&F derrubaram as ações e levaram à venda de empresas do grupo], [Governança e risco regulatório afetam o valor],
   [Mundo, 2008 — Lehman], [Alavancagem de mais de 30 vezes e descasamento causaram a quebra], [Alavancagem excessiva destrói valor],
   [Brasil, 2023 — Americanas], [Fraude contábil e dívida elevada levaram à recuperação judicial], [Covenants e transparência],
   [Mundo, 2021 — SPACs], [Onda de empresas de aquisição com propósito específico, com muitos resultados fracos], [Modas de mercado exigem análise independente],
@@ -7358,9 +7359,9 @@ O WACC é mínimo com $D/E$ de *0,75* (15,03%), e volta a subir com mais dívida
 
 *Passo 2 — Ações.* Lucro líquido: $100 + "79,2" = "179,2"$; ações: $50 + 20 = 70$; LPA $= "179,2" / 70 = "R$" "2,56"$ (+28,0%).
 
-*Passo 3 — Interpretação.* Com P/L de 15 (rendimento de lucros de 6,7%), emitir ações é *mais barato* que a dívida a 9,24% *em termos de LPA*: a ação "custa" 6,7% de rendimento de lucros contra 9,24% da dívida. Mas isso *não* inclui o risco: a dívida *aumenta a alavancagem* e o risco financeiro, enquanto ações diluem a participação e o controle. Se o preço caísse para R\$ 15 (P/L de 7,5), o equity custaria 13,3% e a dívida seria mais barata.
+*Passo 3 — Interpretação.* Com P/L de 15 (rendimento de lucros de 6,7%), emitir ações *dilui menos o LPA* que a dívida a 9,24%: cada real captado em ações "consome" 6,7% de lucro por ano, contra 9,24% na dívida. Isso *não* quer dizer que o capital próprio seja mais barato: o custo do capital próprio é o *retorno exigido* pelo acionista (CAPM), normalmente maior que o da dívida, e não o inverso do P/L. E falta incluir o risco: a dívida *aumenta a alavancagem* e o risco financeiro, enquanto ações diluem a participação e o controle. Se o preço caísse para R\$ 15 (P/L de 7,5), cada real em ações consumiria 13,3% de lucro, e a dívida passaria a preservar melhor o LPA.
 
-*Passo 4 — Outros fatores.* *Escudo fiscal* da dívida (já considerado), *covenants* (a dívida/EBITDA subiria), *sinalização* (emitir ações pode sugerir que a empresa vê o preço como alto), *flexibilidade financeira* e *estrutura de capital-alvo*. O retorno do projeto (13,2% após impostos) supera o custo da dívida (9,24%) e é similar ao custo do equity: aceitável pelo VPL se o WACC for menor que 13,2%.
+*Passo 4 — Outros fatores.* *Escudo fiscal* da dívida (já considerado), *covenants* (a dívida/EBITDA subiria), *sinalização* (emitir ações pode sugerir que a empresa vê o preço como alto), *flexibilidade financeira* e *estrutura de capital-alvo*. O retorno do projeto (13,2% após impostos) supera o custo da dívida (9,24%), mas essa não é a comparação que decide: pelo VPL, com fluxo perpétuo, o projeto é aceitável se o WACC *do projeto* for menor que 13,2%.
 
 *Conclusão.* A escolha depende de *preço das ações, custo da dívida, risco e controle*; compare o *WACC* e o *LPA*, mas sem ignorar o risco.
 
@@ -7416,7 +7417,7 @@ A estatística financeira moderna nasce com *Bachelier* (1900, passeio aleatóri
   [Covariância e correlação], [Medidas de movimento conjunto],
   [Distribuição normal], [Curva simétrica em sino; regra 68-95-99,7],
   [Assimetria e curtose], [Falta de simetria; peso das caudas],
-  [Intervalo de confiança], [Faixa em que o parâmetro verdadeiro está, com certa probabilidade],
+  [Intervalo de confiança], [Faixa calculada por um método que, em amostras repetidas, contém o parâmetro verdadeiro na proporção indicada (por exemplo, 95% das vezes)],
   [Teste de hipótese e estatística t], [Avalia se um efeito difere de zero além do acaso],
   [Regressão, beta e R²], [Relação linear; sensibilidade; proporção explicada],
   [VaR], [Perda máxima em um horizonte, com certo nível de confiança],
@@ -7720,17 +7721,17 @@ Considere um banco (R\$ milhões) com HQLA de R\$ 180 e as seguintes fontes de r
 #tabela(
   columns: (1.6fr, auto, auto, auto),
   header: ([Fonte], [Saldo], [Taxa de fuga], [Saída em 30 dias]),
-  [Varejo estavel], [R\$ 400], [5%], [R\$ 20,0],
-  [Varejo menos estavel], [R\$ 200], [10%], [R\$ 20,0],
+  [Varejo estável], [R\$ 400], [5%], [R\$ 20,0],
+  [Varejo menos estável], [R\$ 200], [10%], [R\$ 20,0],
   [Atacado operacional], [R\$ 300], [25%], [R\$ 75,0],
-  [Atacado nao operacional], [R\$ 250], [40%], [R\$ 100,0],
+  [Atacado não operacional], [R\$ 250], [40%], [R\$ 100,0],
 )
 
 As saídas totais são de R\$ 215,0 milhões. As entradas esperadas de R\$ 60 milhões respeitam o teto de 75% das saídas (R\$ 161,2 milhões). As *saídas líquidas* são de 215,0 − 60 = R\$ 155,0 milhões, e o $"LCR" = 180 / "155,0" =$ *116%*, acima do mínimo de 100%. Se os HQLA perderem 10% do valor (por exemplo, porque os títulos públicos caíram), o LCR cai a 105%, *ainda acima* do mínimo, mas com a folga reduzida de 16 para 5 pontos percentuais (e uma queda adicional de 5% nos HQLA já o levaria abaixo de 100%): o índice é sensível ao *valor de mercado* dos ativos líquidos e ao *comportamento* dos depositantes.
 
 === Limites e complementos
 
-O LCR cobre 30 dias; o *NSFR (índice de financiamento estável líquido)* compara o *financiamento estável disponível* com o *necessário* em horizonte de um ano, para limitar o descasamento estrutural de prazos. Em crises recentes (como a de pequenos bancos regionais em 2023), a velocidade das retiradas por meios digitais superou as hipóteses dos modelos, o que levou a rever as *taxas de fuga* e o monitoramento em tempo real. A regulamentação brasileira de liquidez deve ser conferida nas normas vigentes do CMN e do Banco Central. Os números do exemplo são ilustrativos.
+O LCR cobre 30 dias; o *NSFR (índice de financiamento estável líquido)* compara o *financiamento estável disponível* com o *necessário* em horizonte de um ano, para limitar o descasamento estrutural de prazos. Em crises recentes (como a dos bancos regionais americanos em 2023), a velocidade das retiradas por meios digitais superou as hipóteses dos modelos, o que levou a rever as *taxas de fuga* e o monitoramento em tempo real. A regulamentação brasileira de liquidez deve ser conferida nas normas vigentes do CMN e do Banco Central. Os números do exemplo são ilustrativos.
 
 == Diversificação e seus Limites: Quando a Correlação Sobe na Crise
 
@@ -7993,7 +7994,7 @@ Família com patrimônio de R\$ 1.000.000: *objetivo* de renda real de R\$ 4.000
   [1973–1974], [Queda forte das bolsas e inflação; carteiras 60/40 sofreram], [Cenários de inflação e juros altos desafiam a diversificação tradicional],
   [2000–2002 e 2008], [Colapso de ações; títulos de governo valorizaram-se], [Correlação entre ações e títulos pode ser negativa em crises de crescimento],
   [2022], [Ações e títulos caíram juntos com a alta dos juros], [Correlação ação-título pode ser positiva em choques de inflação],
-  [Brasil, 2015–2016 e 2020], [Quedas rápidas e circuit breakers; renda fixa pós-fixada protegeu], [Reservas de liquidez evitam vendas forçadas],
+  [Brasil, 2015–2016 e 2020], [Quedas fortes, com circuit breakers em março de 2020; renda fixa pós-fixada protegeu], [Reservas de liquidez evitam vendas forçadas],
   [Brasil, 2021–2022], [Alta da Selic: pós-fixado rendeu bem; prefixados longos e FIIs sofreram], [Alocação deve considerar o regime de juros],
   [Berkshire, Yale e fundos patrimoniais], [Estratégias de longo prazo e alocação em alternativos geraram bons retornos em alguns períodos], [Disciplina e horizonte longo diferenciam],
   [EUA, SPIVA (estudos periódicos)], [A maioria dos fundos ativos fica abaixo do índice no longo prazo, líquida de custos], [Custos e dificuldade de gerar alfa justificam a gestão passiva],
@@ -8371,7 +8372,7 @@ Ação a R\$ 20,00 que paga R\$ 0,50 de dividendo: o preço teórico na data ex 
 
 === Arbitragem de ETF
 
-Se o ETF negocia a R\$ 100,50 e a cesta que ele representa vale R\$ 100,00, um participante autorizado vende o ETF e compra a cesta, e depois entrega a cesta para resgatar cotas, capturando R\$ 0,50 (menos custos): a arbitragem puxa o preço para o valor da cesta.
+Se o ETF negocia a R\$ 100,50 e a cesta que ele representa vale R\$ 100,00, um participante autorizado vende o ETF e compra a cesta, e depois entrega a cesta ao fundo para *criar* (integralizar) cotas novas, com as quais cobre a venda, capturando R\$ 0,50 (menos custos): a arbitragem puxa o preço para o valor da cesta.
 
 === Modelo de fatores
 
@@ -8395,7 +8396,7 @@ Ação com bid R\$ 19,98 e ask R\$ 20,02: spread de $"0,20"\%$. Comprar e vender
 
 === Nível 2 — Impacto de uma ordem grande
 
-Uma gestora compra R\$ 2 milhões em ações de uma empresa cuja média diária negociada é de R\$ 10 milhões: 20% do volume diário. Se executada de uma vez, o preço sobe e o slippage pode ser de 1% a 2% ($20.000 a $40.000). Fatiando por três dias, o impacto cai, mas aparece o risco de preço (o mercado pode subir). *Liquidez e tamanho de posição são parte da estratégia.*
+Uma gestora compra R\$ 2 milhões em ações de uma empresa cuja média diária negociada é de R\$ 10 milhões: 20% do volume diário. Se executada de uma vez, o preço sobe e o slippage pode ser de 1% a 2% (R\$ 20.000 a R\$ 40.000). Fatiando por três dias, o impacto cai, mas aparece o risco de preço (o mercado pode subir). *Liquidez e tamanho de posição são parte da estratégia.*
 
 === Nível 3 — Fatores e atribuição
 
@@ -8500,7 +8501,7 @@ Os resumos acima são fatos amplamente noticiados ou resultados de estudos; conf
 2. A ordem com melhor preço é executada primeiro; em preços iguais, quem chegou antes.
 3. *A mercado:* executa já, ao preço disponível; *limitada:* só no preço definido ou melhor.
 4. D+2.
-5. Interrupção automática das negociações após queda ou alta muito forte.
+5. Interrupção automática das negociações após queda muito forte (na B3, do Ibovespa).
 6. Vender um ativo emprestado, apostando na queda, e recomprá-lo depois para devolvê-lo.
 7. Fraca, semiforte e forte.
 8. Tamanho (SMB), valor (HML), momentum, qualidade.
@@ -8508,7 +8509,7 @@ Os resumos acima são fatos amplamente noticiados ou resultados de estudos; conf
 *Nível 2*
 9. Preço médio $= "20,038"$; slippage $= "0,19"\%$.
 10. $"20,00" - "0,50" = "R$" "19,50"$.
-11. Vende-se o ETF (caro) e compra-se a cesta; o participante autorizado resgata cotas entregando a cesta e captura R\$ 0,50 por cota, menos custos; isso reduz o prêmio.
+11. Vende-se o ETF (caro) e compra-se a cesta; o participante autorizado entrega a cesta para criar cotas novas, cobre a venda e captura R\$ 0,50 por cota, menos custos; isso reduz o prêmio.
 12. $"1,1" times 6 + "0,3" times 2 - "0,2" times 3 = "6,6"\%$.
 13. Passivo: R\$ 648.704; ativo: R\$ 511.205; diferença de R\$ 137.499.
 14. $"0,50" / "9,75" = "5,1"\%$.
@@ -8666,7 +8667,7 @@ A *análise técnica (ou gráfica)* estuda o comportamento histórico de *preço
 
 === Como surgiu
 
-Os primeiros registros são os *gráficos de velas* usados por comerciantes de arroz no Japão (séc. XVIII, atribuídos a Munehisa Homma). *Charles Dow* (fim do séc. XIX) formulou a *Teoria de Dow*, base da análise de tendências; *Ralph Elliott* (1930s) propôs as ondas; *Welles Wilder* (1978) criou o IFR (RSI) e o ATR; *John Bollinger* e *Gerald Appel* (MACD) populaneram as bandas e o oscilador. O avanço computacional levou ao *trading sistemático* e ao *backtesting*.
+Os primeiros registros são os *gráficos de velas* usados por comerciantes de arroz no Japão (séc. XVIII, atribuídos a Munehisa Homma). *Charles Dow* (fim do séc. XIX) formulou a *Teoria de Dow*, base da análise de tendências; *Ralph Elliott* (1930s) propôs as ondas; *Welles Wilder* (1978) criou o IFR (RSI) e o ATR; *John Bollinger* e *Gerald Appel* (MACD) popularizaram as bandas e o oscilador. O avanço computacional levou ao *trading sistemático* e ao *backtesting*.
 
 === Terminologia completa
 
@@ -8841,7 +8842,7 @@ Um operador com R\$ 20.000 de capital opera mini contratos de índice com alavan
   [Japão, séc. XVIII], [Os candles nasceram no mercado de arroz de Osaka], [A leitura de preços tem origem prática e antiga],
   [EUA, 1987 e 2010], [Quedas abruptas ("Black Monday" e "Flash Crash") revelaram os limites de stops e de liquidez], [Stops podem executar longe do preço esperado],
   [EUA, 2021 — GameStop], [Movimentos coordenados em redes sociais geraram volatilidade extrema], [Padrões técnicos não valem em eventos extremos],
-  [Brasil, 2017 — JBS e circuit breakers], [Quedas fortes e interrupções na B3], [Gaps e circuit breakers],
+  [Brasil, 2017 — JBS e circuit breakers], [Queda forte em 18 de maio, com interrupção do pregão na B3], [Gaps e circuit breakers],
   [Brasil, Estudos sobre day trade em futuros], [Levantamentos indicaram que a grande maioria dos operadores perde dinheiro, especialmente os que persistem por longos períodos], [Estatisticamente, o day trade é difícil],
   [Mundo, 1998 — LTCM], [A confiança em modelos e a alavancagem causaram a quase falência], [Risco de ruína e alavancagem],
   [Mundo, 1990–2020 — Estudos de momentum], [Séries de pesquisa documentaram momentum em ações e em outras classes], [Tendências existem, mas com reversões abruptas],
@@ -8993,7 +8994,7 @@ Cada operação tem um *risco inicial* (a distância da entrada ao stop, vezes a
 
 === A amostra é pequena demais
 
-Dez operações *não dizem quase nada*. O desvio padrão dos resultados é de cerca de $"1,9"R$, o erro padrão da expectativa é de $"1,9" / sqrt(10) approx "0,61"R$, e a estatística $t$ é de cerca de $"0,5" / "0,61" = "0,82"$, longe do 2 que seria necessário para confiar. Uma expectativa de $+"0,5"R$ medida em dez operações é *indistinguível de zero*; são necessárias *dezenas a centenas de operações* para estimar a expectativa com alguma segurança, e mesmo assim o mercado muda. Por isso o diário deve registrar *todas* as operações (inclusive as ruins), com *motivo de entrada*, *saída*, *R-múltiplo* e *erros de execução*, e a avaliação deve ser periódica e honesta.
+Dez operações *não dizem quase nada*. O desvio padrão dos resultados é de cerca de $"2,0"R$, o erro padrão da expectativa é de $"2,0" / sqrt(10) approx "0,64"R$, e a estatística $t$ é de cerca de $"0,5" / "0,64" = "0,78"$, longe do 2 que seria necessário para confiar. Uma expectativa de $+"0,5"R$ medida em dez operações é *indistinguível de zero*; são necessárias *dezenas a centenas de operações* para estimar a expectativa com alguma segurança, e mesmo assim o mercado muda. Por isso o diário deve registrar *todas* as operações (inclusive as ruins), com *motivo de entrada*, *saída*, *R-múltiplo* e *erros de execução*, e a avaliação deve ser periódica e honesta.
 
 === Boas práticas do diário
 
@@ -9522,7 +9523,7 @@ O *planejamento financeiro* é o processo de definir objetivos de vida, mapear r
 
 === Como surgiu e evoluiu
 
-A teoria do *ciclo de vida* (Modigliani, 1950s) explica que as pessoas distribuem consumo ao longo da vida, poupando na fase ativa para financiar a aposentadoria. As *finanças comportamentais* nasceram com *Kahneman e Tversky* (teoria da perspectiva, 1979; Nobel, 2002) e *Thaler* (Nobel, 2017), mostrando desvios sistemáticos da racionalidade. A profissão de *planejador financeiro* se estruturou com certificações (CFP, no exterior; no Brasil, certificações da Planejar e da ANBIMA) e normas de conduta; o *Open Finance* e as plataformas digitais facilitam o acompanhamento.
+A teoria do *ciclo de vida* (Modigliani, 1950s) explica que as pessoas distribuem consumo ao longo da vida, poupando na fase ativa para financiar a aposentadoria. As *finanças comportamentais* nasceram com *Kahneman e Tversky* (teoria da perspectiva, 1979; Nobel, 2002) e *Thaler* (Nobel, 2017), mostrando desvios sistemáticos da racionalidade. A profissão de *planejador financeiro* se estruturou com certificações (a CFP, internacional, concedida no Brasil pela Planejar, e as da ANBIMA) e normas de conduta; o *Open Finance* e as plataformas digitais facilitam o acompanhamento.
 
 === Terminologia completa
 
@@ -9573,7 +9574,7 @@ O *INSS* tem teto de benefício; a *previdência privada* complementa. Etapas: d
 
 === Sucessão e patrimônio
 
-Inventário, testamento, doações e previdência privada (VGBL) são instrumentos de sucessão. O *ITCMD* (imposto estadual) incide sobre heranças e doações, com alíquotas que variam por estado e têm teto constitucional definido pelo Senado (8%). Holdings familiares e planejamento sucessório devem ser avaliados com assessoria jurídica e tributária.
+Inventário, testamento, doações e previdência privada (VGBL) são instrumentos de sucessão. O *ITCMD* (imposto estadual) incide sobre heranças e doações, com alíquotas que variam por estado e têm teto fixado pelo Senado (8%), como manda a Constituição; desde a Emenda Constitucional 132/2023, elas devem ser progressivas conforme o valor transmitido. Holdings familiares e planejamento sucessório devem ser avaliados com assessoria jurídica e tributária.
 
 === Finanças comportamentais
 
@@ -9628,7 +9629,7 @@ Com inflação de 4% ao ano por 30 anos, uma renda de R\$ 6.000 hoje precisa ser
 
 === Orçamento e dívida
 
-Com renda líquida de R\$ 8.000: 50-30-20 resulta em R\$ 4.000 (necessidades), R\$ 2.400 (desejos) e R\$ 1.600 (poupança). Uma dívida de R\$ 3.000 no rotativo a 14% ao mês acumula $3.000 times ("1,14"^(12) - 1) = "R$" 11.454$ em juros em um ano se nada for pago: *quitar a dívida rende 381,8% ao ano*, retorno sem risco que nenhum investimento supera.
+Com renda líquida de R\$ 8.000: 50-30-20 resulta em R\$ 4.000 (necessidades), R\$ 2.400 (desejos) e R\$ 1.600 (poupança). Uma dívida de R\$ 3.000 no rotativo a 14% ao mês acumula $3.000 times ("1,14"^(12) - 1) = "R$" 11.454$ em juros em um ano se nada for pago: *quitar a dívida rende 381,8% ao ano*, retorno sem risco que nenhum investimento supera. Conta teórica: desde janeiro de 2024, juros e encargos do rotativo e do parcelamento da fatura não podem passar de 100% da dívida original (Lei 14.690/2023), ou seja, param em R\$ 3.000. Mesmo com o limite, a dívida dobra em cerca de cinco meses.
 
 === Custo futuro de uma meta
 
@@ -9636,7 +9637,7 @@ Educação que custa R\$ 5.000 por mês hoje, com inflação específica de 6% a
 
 === Aversão à perda
 
-Na teoria da perspectiva, a função de valor é aproximadamente $v(x) = x^("0,88")$ para ganhos e $v(x) = -lambda (-x)^("0,88")$ para perdas, com $lambda approx "2,25"$: uma perda pesa cerca de 2,25 vezes mais que um ganho de mesmo tamanho (perder R\$ 10 "dói" como se fosse um ganho de R\$ 22,50 que deixasse de ocorrer). Isso explica por que investidores evitam realizar prejuízos e vendem ganhos cedo demais.
+Na teoria da perspectiva, a função de valor é aproximadamente $v(x) = x^("0,88")$ para ganhos e $v(x) = -lambda (-x)^("0,88")$ para perdas, com $lambda approx "2,25"$: uma perda pesa cerca de 2,25 vezes mais que um ganho de mesmo tamanho (por essa função, é preciso ganhar cerca de R\$ 25 para compensar a perda de R\$ 10, pois $"2,25"^(1 / "0,88") = "2,51"$). Isso explica por que investidores evitam realizar prejuízos e vendem ganhos cedo demais.
 
 === Esquemas de pirâmide
 
@@ -9666,8 +9667,8 @@ Casal com renda líquida de R\$ 15.000, despesas de R\$ 9.500 e dívida de cart�
   columns: (auto, 1.7fr, 1.4fr),
   header: ([Episódio], [O que aconteceu], [Lição]),
   [EUA, 2008 — Madoff], [Esquema Ponzi de cerca de US\$ 65 bilhões, com retornos estáveis demais], [Retorno estável demais é sinal de alerta; verifique custódia independente],
-  [Brasil, 2021 — Braiscompany e outros], [Esquemas de pirâmide com criptoativos e commodities prometiam retornos mensais altos], [Promessa de retorno garantido indica fraude],
-  [Brasil, 2018 — Bitcoin Banco e outros], [Plataformas de investimento em criptoativos com fraudes e perdas a clientes], [Verifique autorização e custódia],
+  [Brasil, 2022–2023 — Braiscompany e outros], [Esquemas de pirâmide com criptoativos e commodities prometiam retornos mensais altos], [Promessa de retorno garantido indica fraude],
+  [Brasil, 2019 — Bitcoin Banco e outros], [Plataformas de investimento em criptoativos com fraudes e perdas a clientes], [Verifique autorização e custódia],
   [Brasil, anos 1990 — Plano Collor], [Bloqueio de ativos financeiros], [Reserva em liquidez fora do alcance de choques institucionais é impossível; diversifique],
   [Mundo, 2000 e 2008], [Bolhas e crises destruíram patrimônios de investidores concentrados], [Diversificação e horizonte longo],
   [Brasil, 2020–2021 — Boom de iniciantes na bolsa], [Milhões de novos investidores; muitos compraram no topo e venderam na queda], [Educação financeira e disciplina],
@@ -9768,7 +9769,7 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 13. $"1,1126" / "1,05" - 1 = "5,96"\%$.
 14. $72.000 / "0,04" = "R$" 1.800.000$.
 15. $"1,05"^(12) - 1 = "79,6"\%$ ao ano.
-16. $3.000 times ("1,14"^(12) - 1) = "R$" 11.454$.
+16. $3.000 times ("1,14"^(12) - 1) = "R$" 11.454$. Conta teórica: desde janeiro de 2024, juros e encargos do rotativo e do parcelamento da fatura não podem passar de 100% da dívida original (Lei 14.690/2023), ou seja, param em R\$ 3.000.
 
 *Nível 3*
 17. A: R\$ 81.939,67 aos 35 e R\$ 493.487,85 aos 65 (aportou R\$ 60.000); B: R\$ 502.257,52 aos 65 (aportou R\$ 180.000): *tempo supera valor*.
@@ -9846,7 +9847,7 @@ Uma família deve R\$ 46.000 em quatro dívidas e paga os mínimos, mais R\$ 1.5
 
 === A armadilha do mínimo
 
-No cartão, o juro do primeiro mês é de R\$ 8.000 × 12% = R\$ 960, *maior que o pagamento mínimo de R\$ 300*: se só o mínimo for pago, o saldo *cresce* a cada mês e a dívida nunca se extingue (em uma simulação sem o reforço, o saldo explode). Enquanto houver dívida com juros altos, *pagar o mínimo equivale a financiar o juro*.
+No cartão, o juro do primeiro mês é de R\$ 8.000 × 12% = R\$ 960, *maior que o pagamento mínimo de R\$ 300*: se só o mínimo for pago, o saldo *cresce* a cada mês e a dívida nunca se extingue (em uma simulação sem o reforço, o saldo explode; na prática, a Lei 14.690/2023 limita os juros e encargos do cartão a 100% da dívida original; na simulação abaixo, os juros do cartão ficam dentro desse limite). Enquanto houver dívida com juros altos, *pagar o mínimo equivale a financiar o juro*.
 
 === Avalanche contra bola de neve
 
@@ -10352,7 +10353,7 @@ Os primeiros marcos modernos vêm da reação à quebra de 1929: nos EUA, o *Sec
   [Dever fiduciário], [Obrigação de agir no melhor interesse do cliente],
   [Conflito de interesses], [Situação em que interesses pessoais ou de terceiros podem prejudicar uma decisão],
   [Chinese wall (barreira de informação)], [Separação de áreas para evitar fluxo de informação sensível],
-  [KYC, KYB e PEP], [Conheça seu cliente, conheça seu fornecedor ou empresa e pessoa exposta politicamente],
+  [KYC, KYB e PEP], [Conheça seu cliente (pessoa); conheça a empresa cliente e seus donos; pessoa exposta politicamente],
   [PLD/FT], [Prevenção à lavagem de dinheiro e ao financiamento do terrorismo],
   [COAF], [Conselho de Controle de Atividades Financeiras],
   [Suitability], [Adequação do produto ao perfil do investidor],
@@ -10490,8 +10491,8 @@ Uma plataforma oferece "renda fixa" com 4% ao mês garantidos. Análise: 4% ao m
   [EUA, 1929–1934], [Quebra da bolsa levou aos Securities Acts e à criação da SEC], [A regulação costuma surgir após crises],
   [EUA, 2001 — Enron], [Fraude contábil e uso de entidades de propósito específico; fim da Arthur Andersen; Lei Sarbanes-Oxley (2002)], [Governança, controles internos e independência de auditoria],
   [EUA, 2008 — Madoff], [Esquema Ponzi de dezenas de bilhões; fiscalização falhou], [Supervisão deve ser ativa; verifique custódia independente],
-  [Brasil, 2005–2012 — Mensalão e Lava Jato], [Investigações de corrupção e lavagem de dinheiro levaram a acordos de leniência e a mudanças em empresas], [Compliance e programas de integridade ganharam relevância],
-  [Brasil, 2017 — JBS], [Operações com informação privilegiada e acordos de colaboração geraram investigação e sanções], [Uso de informação privilegiada e sua punição],
+  [Brasil, 2005 e a partir de 2014 — Mensalão e Lava Jato], [Investigações de corrupção e lavagem de dinheiro levaram a acordos de leniência e a mudanças em empresas], [Compliance e programas de integridade ganharam relevância],
+  [Brasil, 2017 — JBS], [Negócios com ações e dólar antes da divulgação da colaboração premiada dos controladores geraram processos por uso de informação privilegiada; em outubro de 2023, a CVM absolveu os controladores dessas acusações], [Suspeita não é condenação: a prova do uso da informação decide o caso],
   [Brasil, 2010 — PanAmericano], [Fraude contábil em instituição financeira], [Controles, auditoria e supervisão bancária],
   [Brasil, 2023 — Americanas], [Inconsistências contábeis, investigação e processos pela CVM e Judiciário], [Governança e responsabilização de administradores],
   [Mundo, 2012 — Libor], [Manipulação de taxas de referência por bancos levou a multas bilionárias], [Taxas de referência exigem supervisão rigorosa],
@@ -10768,7 +10769,7 @@ O modelo de *Hyman Minsky* (a "hipótese da instabilidade financeira") descreve 
 
 === O Brasil: inflação, planos e estabilização
 
-Entre 1964 e 1994, o Brasil usou *correção monetária* para conviver com a inflação, e a inflação chegou a mais de *80% ao mês* em 1990 e 1994. Seguiram-se *planos de estabilização*: *Cruzado* (1986, congelamento de preços), *Bresser* (1987), *Verão* (1989), *Collor I e II* (1990–1991, com bloqueio de ativos financeiros) e o *Real* (1994). O *Real* combinou desindexação (URV), âncora cambial e ajustes fiscais; em 1999, o país adotou o *tripé macroeconômico* (câmbio flutuante, metas de inflação e meta fiscal), com a *Lei de Responsabilidade Fiscal* (2000). Desde então, o país atravessou o *"risco Lula" de 2002*, a *crise de 2008*, o ciclo de commodities, a *recessão de 2014–2016*, a *pandemia de 2020* e o ciclo de alta da Selic em 2021–2025.
+Entre 1964 e 1994, o Brasil usou *correção monetária* para conviver com a inflação, e a inflação passou de *80% ao mês* em março de 1990 (IPCA de 82,39%) e chegou a *47,43%* em junho de 1994, último mês antes do real (série 433 do Banco Central, consultada em dezembro de 2026). Seguiram-se *planos de estabilização*: *Cruzado* (1986, congelamento de preços), *Bresser* (1987), *Verão* (1989), *Collor I e II* (1990–1991, com bloqueio de ativos financeiros) e o *Real* (1994). O *Real* combinou desindexação (URV), âncora cambial e ajustes fiscais; em 1999, o país adotou o *tripé macroeconômico* (câmbio flutuante, metas de inflação e meta fiscal), com a *Lei de Responsabilidade Fiscal* (2000). Desde então, o país atravessou o *"risco Lula" de 2002*, a *crise de 2008*, o ciclo de commodities, a *recessão de 2014–2016*, a *pandemia de 2020* e o ciclo de alta da Selic em 2021–2025.
 
 === Quedas máximas de episódios selecionados (aproximadas)
 
@@ -10862,7 +10863,7 @@ Ações caem 50% em uma crise. Com retorno de recuperação de 10% ao ano, o tem
 
 === Nível 3 — Hiperinflação e correção monetária
 
-Em 1993, a inflação mensal chegou a quase 40%. Uma poupança de R\$ 1.000 em uma conta sem correção perderia $1 - 1 / "1,40" = "28,6"\%$ do poder de compra em um mês; com correção monetária de 40%, o valor real fica estável. Uma família com renda fixa e sem acesso a aplicações indexadas sofria o *imposto inflacionário*: quem tinha acesso ao sistema bancário se protegia melhor.
+Em dezembro de 1993, o IPCA mensal foi de 36,84%; use 40% como número redondo. Uma poupança de R\$ 1.000 em uma conta sem correção perderia $1 - 1 / "1,40" = "28,6"\%$ do poder de compra em um mês; com correção monetária de 40%, o valor real fica estável. Uma família com renda fixa e sem acesso a aplicações indexadas sofria o *imposto inflacionário*: quem tinha acesso ao sistema bancário se protegia melhor.
 
 === Nível 4 — Lições para um plano de investimentos
 
@@ -10873,7 +10874,7 @@ Um investidor de 45 anos com patrimônio de R\$ 1.000.000 planeja resistir a uma
 #tabela(
   columns: (auto, 1.7fr, 1.4fr),
   header: ([Episódio], [O que aconteceu], [Lição]),
-  [Brasil, 1990 — Plano Collor], [Bloqueio de ativos financeiros por 18 meses; a poupança e contas foram retidas], [Risco institucional existe; reserva fora do alcance de choques é difícil],
+  [Brasil, 1990 — Plano Collor], [Bloqueio, por 18 meses, dos saldos de contas e poupança acima de 50 mil cruzados novos], [Risco institucional existe; reserva fora do alcance de choques é difícil],
   [Brasil, 1995 — Proer], [Reestruturação de bancos para evitar corrida bancária], [Estabilidade tem custo fiscal e risco moral],
   [Argentina, 2001], [Calote de cerca de US\$ 95 bilhões, fim da conversibilidade e "corralito"], [Câmbio fixo e dívida em dólar; restrições a saques],
   [Mundo, 2008 — Lehman e AIG], [A quebra e os resgates mostraram o risco sistêmico], [Alavancagem e interconexão],
@@ -11022,7 +11023,7 @@ O fundo *Long-Term Capital Management* (LTCM), que tinha entre seus sócios ganh
 
 === Enron (2001): fraude contábil e governança
 
-A Enron, gigante de energia dos Estados Unidos, usou entidades fora do balanço para esconder dívidas e inflar resultados, e entrou em falência em dezembro de 2001, junto com a dissolução de sua auditora. A resposta regulatória foi a *Lei Sarbanes-Oxley* (2002), que reforçou a *responsabilidade dos executivos* sobre as demonstrações, a *independência da auditoria* e os *controles internos*. A lição para o investidor (vista no capítulo de contabilidade): *lucro sem caixa* e estruturas complexas fora do balanço são sinais de alerta.
+A Enron, gigante de energia dos Estados Unidos, usou entidades fora do balanço para esconder dívidas e inflar resultados, e entrou em falência em dezembro de 2001; sua auditora, a Arthur Andersen, encerrou as atividades no ano seguinte. A resposta regulatória foi a *Lei Sarbanes-Oxley* (2002), que reforçou a *responsabilidade dos executivos* sobre as demonstrações, a *independência da auditoria* e os *controles internos*. A lição para o investidor (vista no capítulo de contabilidade): *lucro sem caixa* e estruturas complexas fora do balanço são sinais de alerta.
 
 === Madoff (2008): a pirâmide que parecia retorno estável
 
@@ -11083,7 +11084,7 @@ O componente de bolha *não distribui fluxos*: só se realiza se houver um compr
 
 *Passo 2 — Alocação mais conservadora.* Com 30% em ações e 70% em renda fixa: $300.000 times (-55\%) + 700.000 times 10\% = -165.000 + 70.000 = -95.000$ (*−9,5%*); a recuperação exige $1 / "0,905" - 1 = "10,5"\%$. A perda é *cerca de um terço* da carteira de 60% em ações.
 
-*Passo 3 — Comportamento.* O investidor com 60% em ações que *vende no fundo* realiza a perda de 29% e, quando o mercado se recupera, fica de fora; o investidor que *mantém* e *aporta* recompra a preços baixos. Um *retiro obrigatório* (por exemplo, necessidade de caixa de R\$ 100.000) em plena queda força a venda de R\$ 100.000 *a preços deprimidos*, destruindo parte do valor futuro: por isso, *reserva de liquidez* separada é a defesa mais barata.
+*Passo 3 — Comportamento.* O investidor com 60% em ações que *vende no fundo* realiza a perda de 29% e, quando o mercado se recupera, fica de fora; o investidor que *mantém* e *aporta* recompra a preços baixos. Um *resgate forçado* (por exemplo, necessidade de caixa de R\$ 100.000) em plena queda força a venda de R\$ 100.000 *a preços deprimidos*, destruindo parte do valor futuro: por isso, *reserva de liquidez* separada é a defesa mais barata.
 
 *Passo 4 — Lições.* *(i)* A *alocação* (não a seleção de ativos) determina o tamanho da perda; *(ii)* a *diversificação funciona* em crises quando inclui ativos de qualidade (títulos soberanos); *(iii)* *rebalancear* na queda (vender renda fixa que subiu e comprar ações baratas) é difícil emocionalmente, mas historicamente recompensado; *(iv)* o *horizonte* importa: quem precisa do dinheiro em 2 anos não deve ter 60% em ações.
 
@@ -11242,10 +11243,10 @@ Uma sequência de estudo eficiente para quem recomeça é: *juros e matemática*
 #tabela(
   columns: (auto, 1.4fr, 1.2fr),
   header: ([Certificação], [Para quem e para quê], [Observação]),
-  [CPA-10 e CPA-20 (ANBIMA)], [Profissionais que atendem clientes e comercializam produtos de investimento em bancos], [Exigidas por muitas instituições],
-  [CEA (ANBIMA)], [Especialista em investimentos], [Para assessoria e gestão de relacionamento],
+  [CPA (ANBIMA)], [Profissionais que atendem clientes e comercializam produtos de investimento], [Em 2026 tomou o lugar da CPA-10; é a base das demais],
+  [C-Pro R e C-Pro I (ANBIMA)], [Relacionamento com clientes (R) e especialistas em investimentos (I)], [Em 2026 tomaram o lugar da CPA-20 e da CEA; a transição dos certificados antigos vai até 31/12/2026],
   [CGA (ANBIMA)], [Gestores de recursos], [Exigência para profissionais de gestão],
-  [Assessor de Investimentos (ANCORD)], [Assessores autônomos ligados a corretoras], [Exame e credenciamento regulado],
+  [Assessor de Investimentos (ANCORD)], [Assessores de investimento ligados a corretoras], [Exame e credenciamento regulado],
   [CFP (Planejar)], [Planejadores financeiros], [Certificação internacional de planejamento],
   [CFA], [Análise e gestão de investimentos], [Programa de três níveis, global],
   [Certificações de risco e auditoria (FRM, CIA)], [Profissionais de risco e auditoria interna], [Especialização],
@@ -11322,8 +11323,8 @@ Resumo das principais fórmulas do livro, agrupadas por área. Em todas, as taxa
   [Taxa a termo], [$f_("1,2") = (1 + z_2)^2 / (1 + z_1) - 1$],
   [Inflação implícita], [$pi_("impl") = (1 + i_("pré")) / (1 + r_("real")) - 1$],
   [Fator de % do CDI], [$product (1 + p times "TDI"_k)$ com $"TDI" = (1 + "CDI")^(1 / 252) - 1$],
-  [Taxa líquida de IR], [$F_L = 1 + (F - 1)(1 - t)$],
-  [Equivalente isento], [$p_("iso") = p_("CDB") times (1 - t)$],
+  [Fator líquido de IR], [$F_L = 1 + (F - 1)(1 - t)$],
+  [Equivalente isento (% do CDI, aproximado)], [$p_("iso") approx p_("CDB") times (1 - t)$],
   [Perda esperada], [$"PD" times "LGD" times "EAD"$],
 )
 
@@ -11473,14 +11474,13 @@ Resumo das principais fórmulas do livro, agrupadas por área. Em todas, as taxa
 - *CDI:* taxa média dos empréstimos interbancários de um dia.
 - *CET:* custo efetivo total do crédito.
 - *Ciclo financeiro:* prazo entre o pagamento a fornecedores e o recebimento de clientes (PMR + PME − PMP).
-- *Circuit breaker:* interrupção automática de negociações após queda ou alta forte.
+- *Circuit breaker:* interrupção automática de negociações após queda forte do índice.
 - *CMN:* Conselho Monetário Nacional.
 - *COE:* certificado de operações estruturadas.
 - *Come-cotas:* antecipação semestral de IR em fundos, por redução de cotas.
 - *Commodity:* bem padronizado, negociado globalmente.
 - *Compulsório:* depósitos que os bancos mantêm no Banco Central.
 - *Contango:* curva de preços futuros acima do preço à vista, refletindo custo de carregamento.
-- *Contango e backwardation:* futuro acima do spot; futuro abaixo do spot.
 - *Convexidade:* curvatura da relação entre preço e yield.
 - *Copom:* comitê do Banco Central que define a Selic meta.
 - *Correlação:* medida de movimento conjunto, de −1 a +1.

@@ -229,7 +229,7 @@ Os resumos acima descrevem fatos amplamente noticiados; confira séries e datas 
 *Casos-limite*
 - *Hiato do produto:* é não observável e depende de estimativas; economistas divergem.
 - *Meta contínua:* a inflação pode estar fora da banda por poucos meses sem descumprimento formal; o descumprimento é apurado em janelas definidas.
-- *Dívida e crescimento:* se $g > i$, a dívida pode cair mesmo com déficit primário, mas isso é raro e frágil.
+- *Dívida e crescimento:* se $g > i$, a dívida pode cair mesmo com déficit primário. Isso foi frequente em economias avançadas nas últimas décadas, mas é menos comum em países de juro alto, como o Brasil, e pode se reverter depressa.
 - *Choques de oferta:* a política monetária tem pouco poder sobre preços de commodities.
 - *Câmbio e fluxos de curto prazo:* o dólar pode subir mesmo com juros altos se o risco fiscal ou global pesa mais.
 - *Revisões de dados:* o PIB e outras séries são revisados; decisões baseadas em números preliminares podem mudar.
@@ -339,11 +339,11 @@ A *curva de juros* mostra a taxa por prazo. Em geral é *ascendente* (taxas long
 
 === A equação da dívida: r menos g
 
-A relação dívida/PIB evolui como $ d_(t+1) = d_t (1 + r) / (1 + g) - "pb" $, em que $r$ é o juro *real* médio da dívida, $g$ o crescimento real do PIB e $"pb"$ o resultado primário (receitas menos despesas, sem juros) em % do PIB (positivo = superávit). Quando $r > g$, a dívida cresce por conta própria, e o governo precisa de superávit primário para estabilizá-la: o superávit que mantém $d$ constante é $"pb"^* = d (r - g) / (1 + g)$. Com $d$ = 75% do PIB, $r$ = 6% e $g$ = 2%, $"pb"^* = 75 times 0,04 / 1,02 = 2,94%$ do PIB. Em 10 anos: sem superávit primário, a dívida sobe a cerca de *110%* do PIB; com superávit de 1%, a *98%*; com 3%, a *74%*. Se o crescimento fosse de 4% (com juro real de 6% e superávit de 1%), a dívida cairia a cerca de *80%*. Esse é o motivo de a *taxa de juros*, o *crescimento* e o *esforço fiscal* serem analisados juntos: um juro real alto torna difícil estabilizar a dívida.
+A relação dívida/PIB evolui como $ d_(t+1) = d_t (1 + r) / (1 + g) - "pb" $, em que $r$ é o juro *real* médio da dívida, $g$ o crescimento real do PIB e $"pb"$ o resultado primário (receitas menos despesas, sem juros) em % do PIB (positivo = superávit). Quando $r > g$, a dívida cresce por conta própria, e o governo precisa de superávit primário para estabilizá-la: o superávit que mantém $d$ constante é $"pb"^* = d (r - g) / (1 + g)$. Com $d$ = 75% do PIB, $r$ = 6% e $g$ = 2%, $"pb"^* = 75 times 0,04 / 1,02 = 2,94%$ do PIB. Em 10 anos: sem superávit primário, a dívida sobe a cerca de *110%* do PIB; com superávit de 1%, a *98%*; com 3%, a *74%*. Se o crescimento fosse de 4% (com juro real de 6% e superávit de 1%), a dívida subiria bem menos, dos 75% iniciais para cerca de *80%*. Esse é o motivo de a *taxa de juros*, o *crescimento* e o *esforço fiscal* serem analisados juntos: um juro real alto torna difícil estabilizar a dívida.
 
 === A lei de Okun
 
-A *lei de Okun* relaciona atividade e desemprego: quando o PIB cresce acima do potencial, a taxa de desemprego tende a cair. Numa versão simples, $ Delta u = -beta (g - g^*) $. Com $beta = 0,5$, crescimento de 4% e potencial de 2%, o desemprego cai $0,5 times 2 = 1$ ponto percentual. O coeficiente varia entre países e épocas; a relação serve como regra empírica, e não como lei exata, e dá o elo entre o ciclo (visto neste capítulo) e a *curva de Phillips* vista adiante.
+A *lei de Okun* relaciona atividade e desemprego: quando o PIB cresce acima do potencial, a taxa de desemprego tende a cair. Numa versão simples, $ Delta u = -beta (g - g^*) $. Com $beta = 0,5$, crescimento de 4% e potencial de 2%, o desemprego cai $0,5 times 2 = 1$ ponto percentual. O coeficiente varia entre países e épocas; a relação serve como regra empírica, e não como lei exata, e dá o elo entre o ciclo (visto neste capítulo) e a *curva de Phillips* vista acima.
 
 === Política monetária não convencional
 

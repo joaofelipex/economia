@@ -170,7 +170,7 @@ Captação a 10% e empréstimo a 20%: spread de 10 pontos, que remunera inadimpl
 
 === Nível 2 — Lendo uma DRE bancária
 
-Pela DRE ilustrativa: margem financeira bruta de R\$ 100 milhões; PDD de R\$ 25 milhões consome 25%; receitas de serviços de R\$ 40 milhões cobrem 73% das despesas de R\$ 55 milhões; lucro líquido de R\$ 36 milhões e ROE de 10%. O índice de eficiência (despesas ÷ receitas totais) é $55 / (75 + 40) = 47,8\%$. Se a PDD dobrasse para R\$ 50 milhões, o resultado antes de impostos cairia de R\$ 60 para R\$ 35 milhões (queda de 42%): *o risco de crédito é a principal fonte de volatilidade do lucro*.
+Pela DRE ilustrativa: margem financeira bruta de R\$ 100 milhões; PDD de R\$ 25 milhões consome 25%; receitas de serviços de R\$ 40 milhões cobrem 73% das despesas de R\$ 55 milhões; lucro líquido de R\$ 36 milhões e ROE de 10%. O índice de eficiência (despesas ÷ receitas totais, medidas *antes* da PDD) é $55 / (100 + 40) = 39,3\%$; quanto menor, melhor. Se a PDD dobrasse para R\$ 50 milhões, o resultado antes de impostos cairia de R\$ 60 para R\$ 35 milhões (queda de 42%): *o risco de crédito é a principal fonte de volatilidade do lucro*.
 
 === Nível 3 — Parcelado, rotativo e CET
 
@@ -186,7 +186,7 @@ Banco com ativo de R\$ 1.000 (RWA de R\$ 800), PL de R\$ 80 e PR de R\$ 100. Bas
   columns: (auto, 1.7fr, 1.4fr),
   header: ([Episódio], [O que aconteceu], [Lição]),
   [Brasil, 1995 — Proer], [Reestruturação do sistema para evitar uma crise sistêmica após a estabilização], [Estabilidade tem custo fiscal e traz risco moral],
-  [Brasil, 2004 — Banco Santos], [Liquidação extrajudicial; investidores em CDBs e debêntures subordinadas foram afetados], [Retornos muito acima do mercado exigem cautela],
+  [Brasil, 2004 — Banco Santos], [Intervenção do Banco Central em novembro de 2004, seguida de liquidação extrajudicial e falência em 2005; investidores em CDBs e debêntures subordinadas foram afetados], [Retornos muito acima do mercado exigem cautela],
   [Brasil, 2010 — PanAmericano], [Fraude contábil; FGC emprestou recursos, e o banco foi vendido], [Governança e auditoria são cruciais],
   [Mundo, 2008 — Lehman], [Quebra de banco de investimento paralisou o interbancário], [Capital e liquidez insuficientes geram risco sistêmico],
   [EUA, 2023 — SVB], [Perda de marcação em títulos longos e corrida de depositantes concentrados], [Duration e concentração de funding],
@@ -284,7 +284,7 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 
 *Nível 2*
 9. $(150 - 90) / 1.000 = 6\%$.
-10. ROE $= 36 / 360 = 10\%$; eficiência $= 55 / (75 + 40) = 47,8\%$.
+10. ROE $= 36 / 360 = 10\%$; eficiência $= 55 / (100 + 40) = 39,3\%$ (receitas antes da PDD).
 11. $12.500 / 100.000 = 12,5\%$, *acima* de 10,5%.
 12. $120 / 100 = 120\%$ (acima do mínimo de 100%).
 13. $10 + 2,4 + 2 + 2 + 2 = 18,4\%$.
@@ -309,7 +309,7 @@ No *consórcio*, um grupo de pessoas paga parcelas a um fundo comum, e a cada m�
 
 === O custo efetivo depende de quando você é contemplado
 
-Como o crédito só chega no mês da contemplação, o *custo efetivo anual* varia com o momento. Tratando as parcelas como fluxo de caixa e a carta como entrada líquida no mês da contemplação: contemplado no mês 6, o custo efetivo é de cerca de *6,9% ao ano*; contemplado no mês 20, de cerca de *13,2% ao ano*; contemplado no mês 70, o participante pagou durante muito tempo antes de receber e o resultado equivale a *retorno negativo de cerca de 7,6% ao ano* (ele financiou o grupo). Para comparar, um financiamento de R\$ 100.000 em 80 meses a 1,5% ao mês (19,6% ao ano) tem parcela de $"R\$" 2.154,83$ e total pago de *R\$ 172.386,58*. O consórcio pode ser mais barato quando a contemplação é rápida, mas é *incerto*: quem precisa do bem agora depende de lance ou sorte, e quem tem disciplina para poupar pode preferir aplicar o valor das parcelas e comprar à vista.
+Como o crédito só chega no mês da contemplação, o *custo efetivo anual* varia com o momento. Tratando as parcelas como fluxo de caixa e a carta como entrada líquida no mês da contemplação: contemplado no mês 6, o custo efetivo é de cerca de *6,8% ao ano*; contemplado no mês 20, de cerca de *13,1% ao ano*; contemplado no mês 70, o participante pagou durante muito tempo antes de receber e o resultado equivale a *retorno negativo de cerca de 7,6% ao ano* (ele financiou o grupo). Para comparar, um financiamento de R\$ 100.000 em 80 meses a 1,5% ao mês (19,6% ao ano) tem parcela de $"R\$" 2.154,83$ e total pago de *R\$ 172.386,58*. O consórcio pode ser mais barato quando a contemplação é rápida, mas é *incerto*: quem precisa do bem agora depende de lance ou sorte, e quem tem disciplina para poupar pode preferir aplicar o valor das parcelas e comprar à vista.
 
 === Leasing e arrendamento mercantil
 
@@ -381,7 +381,7 @@ O crédito se divide em *livre* (taxas pactuadas entre as partes) e *direcionado
 
 == Estudo de Caso Resolvido: Precificando um Empréstimo a uma Empresa
 
-*Situação.* Um banco avalia um empréstimo de *R\$ 500.000 por 24 meses* a uma pequena empresa, com garantia de recebíveis. *Custo de captação:* CDI de 13,65% ao ano. *Perda esperada anual:* PD de 3% e LGD de 45% (garantia de recebíveis), logo $"EL" = 1,35\%$. *Custos operacionais:* 1,5%. *Margem desejada:* 2,0%.
+*Situação.* Um banco avalia um empréstimo de *R\$ 500.000 por 24 meses* a uma pequena empresa, com garantia de recebíveis. *Custo de captação:* CDI de 13,65% ao ano. *Perda esperada anual:* PD de 3% e LGD de 45% (garantia de recebíveis), logo $"EL" = 1,35\%$. *Custos operacionais:* 1,5%. *Margem desejada, já com os tributos sobre ela:* 2,0%.
 
 *Passo 1 — Taxa mínima.* $13,65\% + 1,35\% + 1,5\% + 2,0\% = 18,5\%$ ao ano (aproximação por soma; uma conta composta daria valor semelhante), equivalente a $1,185^(1 / 12) - 1 = 1,4246\%$ ao mês, ou *CDI + 4,85% ao ano* de spread.
 

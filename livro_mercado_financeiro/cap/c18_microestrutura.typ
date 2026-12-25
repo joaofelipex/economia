@@ -140,7 +140,7 @@ Ação a R\$ 20,00 que paga R\$ 0,50 de dividendo: o preço teórico na data ex 
 
 === Arbitragem de ETF
 
-Se o ETF negocia a R\$ 100,50 e a cesta que ele representa vale R\$ 100,00, um participante autorizado vende o ETF e compra a cesta, e depois entrega a cesta para resgatar cotas, capturando R\$ 0,50 (menos custos): a arbitragem puxa o preço para o valor da cesta.
+Se o ETF negocia a R\$ 100,50 e a cesta que ele representa vale R\$ 100,00, um participante autorizado vende o ETF e compra a cesta, e depois entrega a cesta ao fundo para *criar* (integralizar) cotas novas, com as quais cobre a venda, capturando R\$ 0,50 (menos custos): a arbitragem puxa o preço para o valor da cesta.
 
 === Modelo de fatores
 
@@ -164,7 +164,7 @@ Ação com bid R\$ 19,98 e ask R\$ 20,02: spread de $0,20\%$. Comprar e vender a
 
 === Nível 2 — Impacto de uma ordem grande
 
-Uma gestora compra R\$ 2 milhões em ações de uma empresa cuja média diária negociada é de R\$ 10 milhões: 20% do volume diário. Se executada de uma vez, o preço sobe e o slippage pode ser de 1% a 2% ($20.000 a $40.000). Fatiando por três dias, o impacto cai, mas aparece o risco de preço (o mercado pode subir). *Liquidez e tamanho de posição são parte da estratégia.*
+Uma gestora compra R\$ 2 milhões em ações de uma empresa cuja média diária negociada é de R\$ 10 milhões: 20% do volume diário. Se executada de uma vez, o preço sobe e o slippage pode ser de 1% a 2% (R\$ 20.000 a R\$ 40.000). Fatiando por três dias, o impacto cai, mas aparece o risco de preço (o mercado pode subir). *Liquidez e tamanho de posição são parte da estratégia.*
 
 === Nível 3 — Fatores e atribuição
 
@@ -269,7 +269,7 @@ Os resumos acima são fatos amplamente noticiados ou resultados de estudos; conf
 2. A ordem com melhor preço é executada primeiro; em preços iguais, quem chegou antes.
 3. *A mercado:* executa já, ao preço disponível; *limitada:* só no preço definido ou melhor.
 4. D+2.
-5. Interrupção automática das negociações após queda ou alta muito forte.
+5. Interrupção automática das negociações após queda muito forte (na B3, do Ibovespa).
 6. Vender um ativo emprestado, apostando na queda, e recomprá-lo depois para devolvê-lo.
 7. Fraca, semiforte e forte.
 8. Tamanho (SMB), valor (HML), momentum, qualidade.
@@ -277,7 +277,7 @@ Os resumos acima são fatos amplamente noticiados ou resultados de estudos; conf
 *Nível 2*
 9. Preço médio $= 20,038$; slippage $= 0,19\%$.
 10. $20,00 - 0,50 = "R\$" 19,50$.
-11. Vende-se o ETF (caro) e compra-se a cesta; o participante autorizado resgata cotas entregando a cesta e captura R\$ 0,50 por cota, menos custos; isso reduz o prêmio.
+11. Vende-se o ETF (caro) e compra-se a cesta; o participante autorizado entrega a cesta para criar cotas novas, cobre a venda e captura R\$ 0,50 por cota, menos custos; isso reduz o prêmio.
 12. $1,1 times 6 + 0,3 times 2 - 0,2 times 3 = 6,6\%$.
 13. Passivo: R\$ 648.704; ativo: R\$ 511.205; diferença de R\$ 137.499.
 14. $0,50 / 9,75 = 5,1\%$.

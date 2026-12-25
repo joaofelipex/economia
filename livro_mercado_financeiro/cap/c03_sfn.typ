@@ -235,10 +235,10 @@ Em uma liquidação extrajudicial, um banco com ativos recuperáveis de R\$ 60 p
   columns: (auto, 1.7fr, 1.4fr),
   header: ([Episódio], [O que aconteceu], [Lição]),
   [Brasil, 1995 — Proer], [Programa de reestruturação do sistema bancário, que envolveu grandes bancos privados em dificuldade], [Estabilidade financeira exige tratar bancos problemáticos; há custo fiscal e risco moral],
-  [Brasil, 2004 — Banco Santos], [Liquidação extrajudicial do banco, com investidores em CDBs e debêntures subordinadas afetados], [Rentabilidade muito acima do mercado deve despertar desconfiança],
+  [Brasil, 2004 — Banco Santos], [Intervenção do Banco Central em novembro de 2004, seguida de liquidação extrajudicial e falência em 2005; investidores em CDBs e debêntures subordinadas foram afetados], [Rentabilidade muito acima do mercado deve despertar desconfiança],
   [Brasil, 2010 — Banco PanAmericano], [Fraude contábil revelou rombo bilionário; o FGC emprestou recursos para o controlador, e o banco foi vendido], [Governança, auditoria e fraude contábil podem derrubar um banco],
   [Mundo, 2008 — Lehman Brothers], [A quebra de um grande banco de investimento paralisou o mercado interbancário], [Risco sistêmico exige regras de capital e liquidez mais severas (Basileia III)],
-  [Brasil, 2013 e 2021 — Pix e Open Finance], [Novas infraestruturas elevaram a concorrência e reduziram custos de pagamento e de acesso a crédito], [Regulação pode induzir inovação],
+  [Brasil, 2020 e 2021 — Pix e Open Finance], [Novas infraestruturas elevaram a concorrência e reduziram custos de pagamento e de acesso a crédito], [Regulação pode induzir inovação],
   [EUA e Suíça, 2023], [Quebra do Silicon Valley Bank e aquisição do Credit Suisse mostraram riscos de liquidez e de confiança em bancos de médio e grande porte], [Corridas bancárias podem ocorrer em horas na era digital],
   [Brasil, 2021 — Autonomia do BC], [A LC 179/2021 estabeleceu mandatos fixos e objetivos para o Banco Central], [Credibilidade institucional ancora expectativas],
 )
@@ -335,7 +335,7 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes e datas em f
 11. $900 + 625 + 400 + 225 + 100 = 2.250$.
 12. Conglomerado X: $min(300.000, 250.000) = 250.000$; conglomerado Y: R\$ 200.000; total *R\$ 450.000*.
 13. Inadimplência, impostos e encargos, custos administrativos, compulsório e custo de funding, e margem do banco.
-14. *Intervenção* e *RAET* tentam recuperar a instituição (com ou sem afastamento da administração); a *liquidação extrajudicial* encerra a atividade e paga os credores segundo a ordem legal.
+14. *Intervenção* e *RAET* afastam os administradores e tentam recuperar a instituição (a intervenção suspende os pagamentos; no RAET, a instituição segue operando); a *liquidação extrajudicial* encerra a atividade e paga os credores segundo a ordem legal.
 15. O *Banco Central* e a *CVM* (autorização e registro), com a B3 como entidade administradora de mercados e supervisão.
 16. *Prudencial:* solidez financeira (capital, liquidez, riscos). *Conduta:* tratamento ao cliente (transparência, adequação, publicidade).
 
@@ -383,7 +383,7 @@ Quanto *maior* o compulsório, *menor* a parcela do depósito que rende juros, e
 
 *Passo 1 — Cobertura atual.* Conglomerado X: $min(300.000, 250.000) = 250.000$; conglomerado Y: $min(200.000, 250.000) = 200.000$; total coberto de R\$ 450.000 (dentro do teto de R\$ 1 milhão em 4 anos). *Descoberto:* R\$ 50.000 no conglomerado X.
 
-*Passo 2 — Reorganização.* Resgatar R\$ 50.000 do Banco A e aplicar em um *terceiro conglomerado* (Z) deixa X com R\$ 250.000, Y com R\$ 200.000 e Z com R\$ 50.000: todo o patrimônio (R\$ 500.000) fica coberto. Cuidados: o *CDB sai antes do vencimento* pode ter perda ou impedimento (verifique carência), e *LCI* tem prazo mínimo.
+*Passo 2 — Reorganização.* Resgatar R\$ 50.000 do Banco A e aplicar em um *terceiro conglomerado* (Z) deixa X com R\$ 250.000, Y com R\$ 200.000 e Z com R\$ 50.000: todo o patrimônio (R\$ 500.000) fica coberto. Cuidados: o *resgate do CDB antes do vencimento* pode trazer perda ou não ser permitido (verifique carência), e *LCI* tem prazo mínimo.
 
 *Passo 3 — Risco além do FGC.* A cobertura protege contra a *liquidação do banco*, não contra a *oscilação de preço* nem contra produtos *não elegíveis* (debêntures, fundos, COE, LF). Também há o *tempo de pagamento* (o FGC leva alguns dias ou semanas) e o limite de R\$ 1 milhão por pessoa em 4 anos, somando todas as instituições.
 

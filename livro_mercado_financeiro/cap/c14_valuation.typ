@@ -154,7 +154,7 @@ Uma holding com a unidade A (EBITDA de R\$ 100 milhões a 5x, R\$ 500 milhões) 
 
 === Nível 1 — Múltiplos simples
 
-Ação a R\$ 25 com LPA de R\$ 3,50, VPA de R\$ 20 e DPA de R\$ 1,75: P/L $= 7,14$; P/VP $= 1,25$; dividend yield $= 7\%$; earnings yield $= 14\%$ (inverso do P/L); payout $= 50\%$; ROE $= 17,5\%$. Compare com a taxa de juros: um earnings yield de 14% com NTN-B a 7,5% real e inflação de 5% (cerca de 12,9% nominal) é *comparável*, sem folga clara.
+Ação a R\$ 25 com LPA de R\$ 3,50, VPA de R\$ 20 e DPA de R\$ 1,75: P/L $= 7,14$; P/VP $= 1,25$; dividend yield $= 7\%$; earnings yield $= 14\%$ (inverso do P/L); payout $= 50\%$; ROE $= 17,5\%$. Compare com a taxa de juros: um earnings yield de 14% com NTN-B a 7,5% real e inflação de 5% (cerca de 12,9% nominal) é *comparável*, sem folga clara. A comparação é aproximada: o lucro das empresas tende a crescer com a inflação, enquanto o juro nominal é fixo, e por isso muitos analistas comparam o earnings yield com o juro *real*.
 
 === Nível 2 — EV/EBITDA
 
