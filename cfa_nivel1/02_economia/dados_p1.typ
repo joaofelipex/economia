@@ -100,7 +100,7 @@
  a: [expansionary, because the rate was cut.],
  b: [neutral, because the rate equals the neutral rate.],
  c: [contractionary, because the rate exceeds the neutral rate.],
- r: "C", e: [A taxa neutra é $2.5% + 2.0% = 4.5%$, abaixo de 5,0%. O corte foi um afrouxamento, mas a postura segue restritiva. A alternativa A confunde direção com nível; a B exigiria taxa de 4,5%.]),
+ r: "C", e: [A taxa neutra é $2.5% + 2.0% = 4.5%$, abaixo de $5.0%$. O corte foi um afrouxamento, mas a postura segue restritiva. A alternativa A confunde direção com nível; a B exigiria taxa de $4.5%$.]),
 (q: [A country pegs its currency to that of a larger economy and allows free capital flows. If the larger economy's central bank raises its policy rate, the pegging country's interest rates will most likely:],
  a: [rise as its central bank sells foreign reserves to defend the peg.],
  b: [fall as capital flows into the pegging country.],

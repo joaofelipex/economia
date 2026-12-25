@@ -23,7 +23,7 @@ Uma convenção útil: tratamos o retorno futuro como variável aleatória. A m�
 
 Uma classe de ativos (#emph[asset class]) reúne investimentos com características econômicas parecidas, que respondem de modo semelhante aos mesmos eventos. As classes tradicionais são ações, renda fixa e caixa. Imóveis, commodities, private equity e fundos de hedge costumam ser agrupados como alternativos.
 
-O registro mais longo e estudado é o do mercado norte-americano, com séries a partir de 1926. Nele aparece uma ordem que a prova espera que você conheça: quanto maior o retorno médio de longo prazo de uma classe, maior foi o seu desvio-padrão. Do mais arriscado para o menos arriscado, a sequência é ações de empresas pequenas (#emph[small-cap stocks]), ações de empresas grandes (#emph[large-cap stocks]), títulos longos de empresas, títulos longos do governo e, por último, letras do Tesouro de curto prazo (#emph[Treasury bills]). As letras são a aproximação usual do ativo livre de risco (#emph[risk-free asset]).
+O registro mais longo e estudado é o do mercado norte-americano, com séries a partir de 1926. Nele aparece uma relação que a prova espera que você conheça: classes de retorno médio maior tiveram, em geral, desvio-padrão maior. Do maior para o menor retorno médio, a sequência é ações de empresas pequenas (#emph[small-cap stocks]), ações de empresas grandes (#emph[large-cap stocks]), títulos longos de empresas, títulos longos do governo e, por último, letras do Tesouro de curto prazo (#emph[Treasury bills]). Pelo desvio-padrão a ordem é quase a mesma, com uma exceção: os títulos longos do governo oscilaram um pouco mais que os de empresas, embora tenham rendido um pouco menos. O prêmio dos títulos de empresas remunera sobretudo o risco de crédito, que o desvio-padrão capta mal. As letras são a aproximação usual do ativo livre de risco (#emph[risk-free asset]).
 
 #table(columns: (1.1fr, 0.8fr, 0.8fr, 0.8fr, 1.6fr),
   table.header([Classe], [Retorno médio], [Volatilidade], [Liquidez], [Principal fonte de risco]),
@@ -35,7 +35,7 @@ O registro mais longo e estudado é o do mercado norte-americano, com séries a 
   [Alternativos], [Variável], [Subestimada nos índices], [Baixa], [Avaliação, alavancagem, escolha do gestor],
 )
 
-Três ressalvas acompanham essa tabela. A primeira é que a ordem vale para janelas longas. Em períodos de cinco ou dez anos, ações já renderam menos que títulos, e é justamente essa possibilidade que explica por que as ações pagam um prêmio (#emph[risk premium]) na média. A segunda é que retornos nominais (#emph[nominal returns]) incluem inflação. Descontada a inflação, a remuneração real das letras curtas foi próxima de zero em boa parte do século XX, enquanto a das ações continuou claramente positiva. A terceira é que médias históricas são estimativas do passado, não promessas: o retorno exigido hoje depende do nível atual de juros e de preços.
+Três ressalvas acompanham essa tabela. A primeira é que a relação vale para janelas longas. Em períodos de cinco ou dez anos, ações já renderam menos que títulos, e é justamente essa possibilidade que explica por que as ações pagam um prêmio (#emph[risk premium]) na média. A segunda é que retornos nominais (#emph[nominal returns]) incluem inflação. Descontada a inflação, a remuneração real das letras curtas foi próxima de zero em boa parte do século XX, enquanto a das ações continuou claramente positiva. A terceira é que médias históricas são estimativas do passado, não promessas: o retorno exigido hoje depende do nível atual de juros e de preços.
 
 ==== Além da média e da variância
 
@@ -43,7 +43,7 @@ Se os retornos fossem normais, média e desvio-padrão descreveriam tudo. Os dad
 
 A liquidez (#emph[liquidity]) completa a descrição. Ativos com grande diferença entre preço de compra e de venda, ou com pouco volume, custam caro para negociar e exigem retorno esperado maior. O efeito é pequeno em títulos públicos e em ações grandes de mercados desenvolvidos, e relevante em mercados emergentes, empresas pequenas e títulos privados.
 
-#prova[A ordem entre as classes costuma aparecer em questões conceituais. Desconfie de alternativas que prometem retorno alto com risco baixo: no longo prazo, o maior retorno médio veio acompanhado de maior desvio-padrão. Lembre também que um retorno médio histórico alto não garante retorno futuro alto, e que a assimetria negativa e a curtose elevada são argumentos contra o uso exclusivo do desvio-padrão.]
+#prova[A ordem entre as classes costuma aparecer em questões conceituais. Desconfie de alternativas que prometem retorno alto com risco baixo: no longo prazo, as ações renderam mais que os títulos e as letras, e também oscilaram mais. Lembre também que um retorno médio histórico alto não garante retorno futuro alto, e que a assimetria negativa e a curtose elevada são argumentos contra o uso exclusivo do desvio-padrão.]
 
 === 1.3 Medindo retorno e risco com dados históricos
 
@@ -131,7 +131,7 @@ Fixe um nível de utilidade e pergunte quais pares de risco e retorno o entregam
 
 $ E(r) = U + 1/2 A sigma^2 $
 
-Com o risco no eixo horizontal e o retorno no vertical, a curva do investidor avesso a risco é crescente e convexa. É crescente porque risco adicional precisa ser compensado, e convexa porque a compensação exigida por unidade extra de risco aumenta à medida que o risco se acumula. Quanto maior $A$, mais inclinada a curva. Para o neutro a risco ela é horizontal, e para o propenso é decrescente.
+Com o risco no eixo horizontal e o retorno no vertical, a curva do investidor avesso a risco é crescente e convexa. É crescente porque risco adicional precisa ser compensado, e convexa porque a compensação exigida por unidade extra de risco aumenta à medida que o risco se acumula. A inclinação em cada ponto é $A sigma$: quanto maior $A$, mais inclinada a curva para o mesmo risco. Para o neutro a risco ela é horizontal, e para o propenso é decrescente.
 
 Curvas mais altas (mais para cima e para a esquerda) correspondem a mais utilidade, e duas curvas do mesmo investidor nunca se cruzam. O investidor com $A = 3$ do exemplo, ao nível de utilidade de 5,625%, aceita 15% de risco com retorno de 9%. Para aceitar 20% de risco no mesmo nível de satisfação, ele exigiria $"0,05625" + "0,5" times 3 times "0,20"^2 = "11,63%"$.
 
@@ -292,7 +292,7 @@ No Brasil, a referência usual de taxa livre de risco em reais é a Selic ou o C
 ]
 
 #resumo[
-- No longo prazo, as classes com maior retorno médio também tiveram maior volatilidade. Assimetria negativa e caudas gordas mostram que o desvio-padrão não conta toda a história.
+- No longo prazo, as classes com maior retorno médio também tiveram, em geral, maior volatilidade. Assimetria negativa e caudas gordas mostram que o desvio-padrão não conta toda a história.
 - Covariância indica a direção do movimento conjunto; a correlação a padroniza entre −1 e +1.
 - A utilidade $U = E(r) - 1/2 A sigma^2$ é o equivalente certo da carteira. Quanto maior $A$, mais inclinada a curva de indiferença.
 - O retorno da carteira é uma média ponderada. O risco só é uma média ponderada quando a correlação é +1.

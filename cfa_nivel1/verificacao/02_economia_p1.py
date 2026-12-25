@@ -26,6 +26,8 @@ C = lambda q: 400 + 20 * q + q * q
 q = otimo(lambda x: P(x) * x - C(x), 0, 100); confere("m1 monop q", q, 30); confere("m1 monop p", P(q), 140); confere("m1 monop lucro", P(30) * 30 - C(30), 2300)
 confere("m1 TR", P(30) * 30, 4200); confere("m1 TC", C(30), 1900); E = 0.5 * 140 / 30; confere("m1 elast", E, 2.33); confere("m1 MR elast", 140 * (1 - 1 / E), 80)
 confere("m1 concorr q", 180 / 4, 45); confere("m1 concorr p", P(45), 110); confere("m1 dwl", sum((P(30 + (i + .5) * 15 / 1000) - 20 - 2 * (30 + (i + .5) * 15 / 1000)) * 15 / 1000 for i in range(1000)), 450)
+q = otimo(lambda x: (50 - x) * x - 10 * x - 500, 0, 50); confere("m1 editora q", q, 20); confere("m1 editora P", 50 - q, 30); confere("m1 editora TR", (50 - q) * q, 600); confere("m1 editora TVC", 10 * q, 200)
+confere("m1 editora TC", 10 * q + 500, 700); confere("m1 editora lucro", (50 - q) * q - 10 * q - 500, -100); confere("m1 editora CF de empate", (50 - q) * q - 10 * q, 400)
 # demanda quebrada: inclinações 1 e 2 com quebra em (30, 80)
 confere("m1 MR sup", 110 - 2 * 30, 50); confere("m1 MR inf", 140 - 4 * 30, 20); confere("m1 quebra", 110 - 30, 80); confere("m1 quebra 2", 140 - 2 * 30, 80)
 def cournot(a, c):

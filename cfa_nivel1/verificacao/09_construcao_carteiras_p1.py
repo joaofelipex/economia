@@ -40,6 +40,7 @@ for A, v, e, u in [(4, .5, 8, 6), (2, 1, 12, 8), (1.25, 1.6, 16.8, None)]:
     q = otimo(12, 4, 20, A); c(f"m1 y* {A}", q[1], v); c("m1 E", 4 + q[1] * 8, e)
     if u: c("m1 U*", q[0], u)
 c("m1 U toda arriscada", U(12, 20, 4), 4); c("m1 risco Rute", 1.6 * 20, 32)
+for A, dp in [(4, .10), (2, .20), (1.25, .32)]: c("m1 inclinação Aσ = Sharpe na tangência", ((.5 * A * (dp + 1e-6) ** 2) - (.5 * A * (dp - 1e-6) ** 2)) / 2e-6, .4, 1e-6)
 c("m1 zero risco", r2(22 / 34, 12, 22, -1), 0, 1e-5)
 # questões
 for e, s, v in [(7, 10, 4.5), (10, 18, 1.9), (5, 4, 4.6)]: c("m1q2", U(e, s, 5), v)

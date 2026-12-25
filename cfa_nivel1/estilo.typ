@@ -35,6 +35,7 @@
 #let prova-enunciados(itens, inicio: 1) = {
   // Simulado em inglês: hifenização inglesa e qualificadores sempre em itálico, como na prova.
   set text(lang: "en", region: "us")
+  show emph: it => text(style: "italic", it.body)
   show regex("(?i:most likely|least likely|closest|most appropriate(ly)?|least appropriate(ly)?|most accurate(ly)?|least accurate(ly)?)"): set text(style: "italic")
   for (i, it) in itens.enumerate(start: inicio) { _enunciado(i, it) }
 }
@@ -46,8 +47,8 @@
   heading(level: 2)[Formulário]
   table(columns: (1.15fr, 1.5fr), table.header([Fórmula], [Quando usar e o que significa]), ..itens.map(x => (x.f, x.s)).flatten())
 }
-#let glossario(itens) = {
-  heading(level: 2)[Glossário inglês e português]
+#let glossario(itens, titulo: true) = {
+  if titulo { heading(level: 2)[Glossário inglês e português] }
   let vistos = ()
   let linhas = ()
   for x in itens.sorted(key: x => lower(x.en)) {

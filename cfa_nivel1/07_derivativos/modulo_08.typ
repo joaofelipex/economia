@@ -25,7 +25,7 @@ $ "Call:" quad max(0, S_t - X (1+r)^(-(T-t))) quad quad quad "Put:" quad max(0, 
 A segunda expressão deve soar familiar. É o valor de um contrato a termo com preço $X$, com a perda cortada em zero. Uma call europeia pode ser vista como um termo comprado do qual se retirou o lado ruim.
 
 #prova[
-O material oficial trabalha com opções europeias e usa o exercício a valor presente ao definir #emph[exercise value]. Se o enunciado der taxa de juros e prazo, desconte $X$. Se der apenas $S_t$ e $X$, ou falar em opção americana, use a diferença simples.
+As duas medidas aparecem em livros e questões, e o enunciado decide qual usar. Se ele tratar de opção europeia e der taxa de juros e prazo, desconte $X$. Se der apenas $S_t$ e $X$, ou falar em opção americana, use a diferença simples. Em uma put europeia muito dentro do dinheiro, a diferença simples pode até superar o prêmio e gerar valor no tempo negativo, algo que não ocorre quando $X$ é trazido a valor presente.
 ]
 
 === 8.2 Moneyness
@@ -50,13 +50,13 @@ $ "Prêmio" = "valor de exercício" + "valor no tempo" $
 O valor no tempo existe por causa da assimetria. Enquanto há prazo, uma alta favorece o titular da call e uma queda custa no máximo o prêmio já pago. Ele é maior quando o ativo está perto do preço de exercício, onde a incerteza sobre exercer é máxima, e se aproxima de zero quando a opção está muito dentro ou muito fora do dinheiro. No vencimento, é zero. A erosão ao longo do prazo, tudo o mais constante, é o #emph[time value decay].
 
 #exemplo("decomposição de um prêmio")[
-A ação da Avelar Metais vale \$48. Uma call europeia de seis meses com exercício de \$45 é negociada a \$5,60, e a taxa é 5%.
+A ação da Avelar Metais vale \$48 e não paga dividendos. Uma call europeia de seis meses com exercício de \$45 é negociada a \$5,60, e a taxa é 5%.
 
 *Exercício a valor presente*: $"45"\/"1,05"^"0,5" = "43,92"$.
 
 *Valor de exercício*: $"48" - "43,92" = "4,08"$.
 
-*Valor no tempo*: $"5,60" - "4,08" = "1,52"$.
+*Valor no tempo*: $"5,60" - "4,08" = "1,52"$. Pela diferença simples, a divisão do mesmo prêmio seria 3,00 de exercício e 2,60 de tempo.
 
 *Moneyness*: como $"48" > "45"$, a call está dentro do dinheiro. A put de mesmo exercício está fora do dinheiro, tem valor de exercício zero, e seu preço será só valor no tempo.
 ]
@@ -174,7 +174,7 @@ O direito de exercer antes nunca prejudica o titular, logo a opção americana v
 ]
 
 #questoes((
-  (q: [Uma call europeia com exercício de \$60 vence em um ano, a ação vale \$63 e a taxa é 5%. O prêmio é \$8,10. O valor no tempo está mais próximo de:],
+  (q: [Uma call europeia com exercício de \$60 vence em um ano, a ação vale \$63 e a taxa é 5%. O prêmio é \$8,10. Medindo o valor de exercício com o preço de exercício a valor presente, o valor no tempo está mais próximo de:],
    a: [\$2,24.], b: [\$5,10.], c: [\$5,86.], r: "A",
    e: [Valor de exercício: $"63" - "60"\/"1,05" = "5,86"$. Valor no tempo: $"8,10" - "5,86" = "2,24"$. B usa a diferença simples de 3, sem descontar o exercício. C é o próprio valor de exercício.]),
   (q: [Uma put com preço de exercício de \$35 sobre uma ação que vale \$38 está:],

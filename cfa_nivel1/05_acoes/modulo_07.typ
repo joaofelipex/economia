@@ -138,10 +138,10 @@ Por ação: $"1.585" / 50 = "31,70"$.
 
 *Pelo P/E.* $13 times "2,10" = "27,30"$.
 
-*Leitura:* as duas referências superam os \$ 24,00 de mercado, mas divergem em \$ 4,40. Antes de tirar a média, o analista investiga: a Aurora pode ter depreciação, juros ou alíquota de imposto maiores do que os pares, o que reduz o lucro para o mesmo EBITDA. Nesse caso, parte do desconto em EV/EBITDA é merecida.
+*Leitura:* as duas referências superam os \$ 24,00 de mercado, mas divergem em \$ 4,40. Antes de tirar a média, o analista investiga: a Aurora pode ter depreciação, juros ou alíquota de imposto maiores do que os pares, o que reduz o lucro para o mesmo EBITDA. Se a causa for depreciação ou imposto, parte do desconto em EV/EBITDA é merecida, porque sobra menos caixa de cada unidade de EBITDA. Se for apenas mais dívida, não: o EV já inclui a dívida, e quem merece um múltiplo menor é o P/E.
 ]
 
-#atencao[Ao sair de um múltiplo de EV, o resultado é o valor da empresa, não o da ação. Esquecer de subtrair a dívida líquida, as preferenciais e os minoritários é o erro que mais aparece nas alternativas da prova.]
+#atencao[Ao sair de um múltiplo de EV, o resultado é o valor da empresa, não o da ação. Esquecer de subtrair a dívida líquida, as preferenciais e os minoritários é um erro clássico, e as alternativas erradas costumam explorá-lo.]
 
 === 7.5 O método dos fundamentos projetados
 
@@ -154,7 +154,7 @@ P/E projetado (#emph[leading]), com lucro do próximo ano:
 $ P_0 / E_1 = p / (r - g) $
 P/E corrente (#emph[trailing]), com lucro do último ano:
 $ P_0 / E_0 = (p times (1 + g)) / (r - g) $
-P/B, quando o crescimento vem do lucro retido, $g = (1 - p) times "ROE"$:
+P/B, quando o crescimento vem do lucro retido, $g = (1 - p) times "ROE"$, em que $1 - p$ é a retenção $b$ do Módulo 6:
 $ P_0 / B_0 = ("ROE" - g) / (r - g) $
 P/S corrente, com margem líquida $m = E_0 / S_0$:
 $ P_0 / S_0 = (m times p times (1 + g)) / (r - g) $

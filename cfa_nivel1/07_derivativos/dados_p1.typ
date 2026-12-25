@@ -115,7 +115,7 @@
   (q: [One year into an interest rate swap entered at the par rate, forward rates have fallen across all remaining maturities. Which statement is most accurate?],
    a: [The price of the swap has decreased.], b: [The value of the swap is zero for both parties.], c: [The value of the swap has moved in favor of the fixed-rate receiver.], r: "C",
    e: [A queda das taxas reduz os recebimentos flutuantes esperados do pagador de fixa e favorece o recebedor. A erra porque o preço é a taxa fixa contratada, que não muda. B só vale na contratação.]),
-  (q: [A European put has an exercise price of \$40 and six months to expiration. The underlying trades at \$36, the annual risk-free rate is 3%, and the put costs \$4.90. The put's time value is closest to:],
+  (q: [A European put has an exercise price of \$40 and six months to expiration. The underlying trades at \$36, the annual risk-free rate is 3%, and the put costs \$4.90. If exercise value is measured using the present value of the exercise price, the put's time value is closest to:],
    a: [\$0.90.], b: [\$1.49.], c: [\$3.41.], r: "B",
    e: [Valor de exercício: $40 \/ 1.03^0.5 - 36 = 3.41$. Valor no tempo: $4.90 - 3.41 = 1.49$. A usa a diferença simples de 4. C é o valor de exercício.]),
   (q: [A holder of a company's zero-coupon debt has a position that is most similar to owning a risk-free bond and:],

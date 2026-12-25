@@ -206,7 +206,7 @@ O programa cobra o cálculo nas duas direções: ao par a partir de à vista, à
 ]
 
 #mercado[
-A curva prefixada brasileira é construída sobretudo com contratos futuros de DI, que equivalem a títulos sem cupom: cada vencimento fornece diretamente uma taxa à vista, sem extração recursiva. As taxas a termo entre vencimentos, calculadas em base de 252 dias úteis, são lidas pelo mercado como a trajetória implícita da Selic mais prêmios. Esse detalhe local não é cobrado na prova.
+A curva prefixada de referência da B3, chamada DI x pré, é construída com as taxas de ajuste dos contratos futuros de DI. Cada vencimento equivale a um título sem cupom e fornece diretamente uma taxa à vista, sem extração recursiva. A ANBIMA divulga outra curva prefixada, estimada com os preços de títulos públicos (LTN e NTN-F). As taxas a termo entre vencimentos de DI, calculadas em base de 252 dias úteis, são lidas pelo mercado como a trajetória implícita da taxa DI, muito próxima da Selic, mais prêmios. Esse detalhe local não é cobrado na prova.
 ]
 
 #resumo[

@@ -82,14 +82,14 @@ Para moedas, com $S$ em moeda de preço por moeda base e taxas contínuas $r_p$ 
 
 $ V_t = S_t e^(-r_b (T-t)) - F_0 e^(-r_p (T-t)) $
 
-O primeiro termo é o valor de hoje de uma unidade de moeda base entregue só em $T$; o segundo, o valor presente do pagamento. Alguns formulários apresentam a versão $S_t - F_0 e^(-(r_p - r_b)(T-t))$, que é a mesma expressão multiplicada por $e^(r_b (T-t))$. O sinal é sempre igual, e o valor zera nas mesmas condições.
+O primeiro termo é o valor de hoje de uma unidade de moeda base entregue só em $T$; o segundo, o valor presente do pagamento. Alguns formulários apresentam a versão $S_t - F_0 e^(-(r_p - r_b)(T-t))$, que é a mesma expressão multiplicada por $e^(r_b (T-t))$. O sinal é sempre igual, e o valor zera nas mesmas condições, mas o número difere um pouco. Se o enunciado trouxer uma das duas formas, siga a que ele traz.
 
 #exemplo("termo de câmbio na metade da vida")[
 O Fundo Ipê comprou €5 milhões a termo de um ano por 1,2753 dólar (1,2500 à vista, 5% em dólares, 3% em euros). Seis meses depois, o euro vale 1,2800 e as taxas não mudaram.
 
 $ V = "1,2800" times e^(-"0,015") - "1,2753" times e^(-"0,025") = "1,2609" - "1,2438" = "0,0172" $
 
-Para €5 milhões, a posição vale perto de \$86 mil. O euro valorizou-se 2,4% em seis meses, mais que o prêmio a termo de 1% por semestre, e essa diferença é o ganho.
+Para €5 milhões, a posição vale perto de \$86 mil. O euro valorizou-se 2,4% em seis meses, mais que o prêmio a termo de 1% por semestre, e essa diferença é o ganho. Pela segunda forma, o valor unitário seria $"1,2800" - "1,2753" times e^(-"0,010") = "0,0174"$.
 ]
 
 === 5.3 Taxas a termo implícitas
@@ -190,7 +190,7 @@ Três perguntas concentram quase tudo: o valor do termo em $t$, uma taxa a termo
   (q: [Um investidor está comprado em um termo sobre uma ação, assinado a \$50, que vence em seis meses. A ação vale \$52 e pagará dividendo de \$1 em três meses. A taxa é 6%. O valor da posição está mais próximo de:],
    a: [\$1,01.], b: [\$2,45.], c: [\$3,44.], r: "B",
    e: [$"52" - "1"\/"1,06"^"0,25" - "50"\/"1,06"^"0,5" = "52" - "0,986" - "48,564" = "2,45"$. A subtrai o preço a termo sem descontá-lo ($"52" - "0,986" - "50"$). C ignora o dividendo.]),
-  (q: [Um termo comprado sobre ativo sem renda tem valor zero em $t = 0$. Um mês depois, o preço à vista permanece igual e a taxa de juros também. O valor da posição comprada é:],
+  (q: [Um termo comprado sobre ativo sem renda tem valor zero em $t = 0$. Um mês depois, o preço à vista permanece igual e a taxa de juros, positiva, também. O valor da posição comprada é:],
    a: [positivo.], b: [zero.], c: [negativo.], r: "C",
    e: [O valor presente de $F_0 (T)$ aumenta com a passagem do tempo, e o ativo não acompanhou. B confunde preço à vista constante com ausência de resultado. A seria o caso do vendido.]),
   (q: [Quando a curva de taxas à vista é crescente, as taxas a termo de um período são mais provavelmente:],

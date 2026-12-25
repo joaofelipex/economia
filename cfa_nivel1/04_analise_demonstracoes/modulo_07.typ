@@ -22,8 +22,8 @@ O imobilizado (#emph[property, plant, and equipment], PP&E) entra no balanço pe
 #table(columns: (1.1fr, 1.5fr, 1.7fr), table.header([Aspecto], [Modelo de custo (#emph[cost model])], [Modelo de reavaliação (#emph[revaluation model])]),
   [Quem permite], [IFRS e US GAAP], [Somente IFRS],
   [Valor no balanço], [Custo menos depreciação acumulada e perdas por recuperabilidade], [Valor justo na data da reavaliação, menos depreciação e perdas posteriores],
-  [Aumento de valor], [Não reconhecido], [Outros resultados abrangentes (ORA), no excedente de reavaliação; vai ao resultado até o limite de uma perda anterior do mesmo ativo],
-  [Redução de valor], [Perda no resultado], [Consome primeiro o excedente em ORA; o que sobrar vai ao resultado],
+  [Aumento de valor], [Não reconhecido], [Outros resultados abrangentes (#emph[other comprehensive income], OCI), no excedente de reavaliação; vai ao resultado até o limite de uma perda anterior do mesmo ativo],
+  [Redução de valor], [Perda no resultado], [Consome primeiro o excedente em OCI; o que sobrar vai ao resultado],
   [Intangíveis], [Uso geral], [Exige mercado ativo, condição rara para intangíveis],
 )
 
@@ -183,7 +183,7 @@ A soma das duas últimas é igual à primeira. Terrenos devem ser excluídos, po
 #exemplo("duas frotas, dois ciclos de reposição")[
 Valores em milhões, já sem terrenos.
 
-#table(columns: (1.8fr, 1fr, 1fr), table.header([Item], [Ipê], [Cedro]),
+#table(columns: (1.8fr, 1fr, 1fr), table.header([Item], [Angico], [Cedro]),
   [Imobilizado bruto], [2.280], [1.800],
   [Depreciação acumulada], [1.130], [1.260],
   [Imobilizado líquido], [1.150], [540],

@@ -155,7 +155,7 @@ $ "DSO" = "contas a receber" / "receita" times 365, quad "DIO" = "estoques" / "C
   [*CCC (dias)*], [*65,0*], [*89,5*],
 )
 
-A receita cresceu 10%, mas recebíveis e estoques cresceram cerca de 33%. Se os prazos tivessem ficado iguais, os recebíveis seriam 99,0 e os estoques, 92,4. O excesso, $21 + "19,8" = "40,8"$ milhões, é caixa que não entrou.
+A receita cresceu 10%, mas recebíveis e estoques cresceram pouco mais de 33%. Se os prazos tivessem ficado iguais, os recebíveis seriam 99,0 e os estoques, 92,4. O excesso, $21 + "19,8" = "40,8"$ milhões, é caixa que não entrou.
 
 *Hipóteses a investigar:* prazo mais longo para forçar vendas, clientes com dificuldade, receita reconhecida cedo demais, produtos encalhados sujeitos a baixa. Também pode haver causa legítima, como estoque para um lançamento. O número indica onde perguntar, não qual é a resposta.
 ]

@@ -49,7 +49,7 @@ Uma carteira de \$ 1.000.000 tem hoje 60% no ativo A e 40% no ativo B. Os últim
 
 No dia 2, por exemplo: $"0,6" (-"2,5") + "0,4" ("0,4") = -"1,34%"$. Do pior para o melhor: −2,06; −1,34; −0,88; −0,72; −0,28; 0,24; 0,48; 0,82; 0,84; 1,24.
 
-O VaR diário de 20% é a segunda pior perda, pois 2 dos 10 cenários (20%) perdem isso ou mais: $"1,34%" times 1.000.000 = 13.400$ dólares. Dez dias servem apenas para mostrar a mecânica. Com 500 dias, o VaR de 5% seria a 25ª pior perda.
+O VaR diário de 20% é a segunda pior perda, pois 2 dos 10 cenários (20%) perdem isso ou mais: $"1,34%" times 1.000.000 = 13.400$ dólares. Com 500 dias, o VaR de 5% seria a 25ª pior perda.
 ]
 
 O mesmo princípio serve para *testar estratégias no passado* (#emph[backtesting]): aplicam-se as regras aos dados históricos e observa-se o desempenho que teriam tido. É preciso evitar os vieses do Módulo 7, em especial o de sobrevivência e o de antecipação, e descontar custos de transação.
@@ -80,7 +80,7 @@ O sorteio com reposição é indispensável. Sem ela, uma reamostra de tamanho $
 #exemplo("erro-padrão da média com cinco reamostras")[
 Amostra original de retornos mensais, em %: 2, $-1$, 4, 0, 5. A média é 2,0% e o desvio-padrão, 2,55%. Cinco reamostras com reposição deram:
 
-#block(breakable: false)[#table(columns: (1fr, 2.4fr, 1fr), align: center,
+#block(breakable: false)[#table(columns: (1fr, 2.4fr, 1fr), align: center, inset: (x: 6pt, y: 3.5pt),
   table.header([Reamostra], [Observações sorteadas], [Média]),
   [1], [4; 4; 0; 2; 5], [3,0],
   [2], [−1; 0; 2; −1; 5], [1,0],
@@ -125,7 +125,7 @@ O modelo mais usado para ações supõe retornos compostos continuamente normais
 
 $ S_(t + Delta t) = S_t times exp[(mu - sigma^2 / 2) Delta t + sigma sqrt(Delta t) thin z] $
 
-O termo $mu Delta t$ é a tendência; $sigma sqrt(Delta t) z$ é o choque aleatório. A subtração de $sigma^2\/2$ garante que o preço *esperado* cresça à taxa $mu$, pois a exponencial, sendo convexa, eleva a média.
+O termo $mu Delta t$ é a tendência; $sigma sqrt(Delta t) z$ é o choque aleatório. A subtração de $sigma^2\/2$ garante que o preço *esperado* cresça à taxa $mu$, pois a exponencial, sendo convexa, eleva a média. Cuidado com o símbolo: aqui $mu$ é a taxa de crescimento do preço esperado; no Módulo 6, $mu$ era a média do próprio retorno contínuo, que aqui corresponde a $mu - sigma^2\/2$.
 
 #exemplo("uma trajetória de quatro trimestres")[
 Preço inicial de \$ 100, $mu = "10%"$ e $sigma = "20%"$ ao ano, com passos trimestrais ($Delta t = "0,25"$). A parte fixa de cada passo é $("0,10" - "0,02") times "0,25" = "0,02"$, e o choque é $"0,20" times "0,5" times z = "0,10" z$.
@@ -141,17 +141,16 @@ Preço inicial de \$ 100, $mu = "10%"$ e $sigma = "20%"$ ao ano, com passos trim
 O retorno contínuo do ano é $"0,07" - "0,10" + "0,05" + "0,11" = "0,13"$ e $100 e^("0,13") = "113,88"$, o que confirma a conta. Essa é *uma* tentativa; a simulação repete o processo milhares de vezes.
 ]
 
-#fig("01_metodos_quantitativos/figuras/09_monte_carlo", [Simulação do preço do exemplo com 252 passos diários e 10.000 trajetórias. A distribuição final é assimétrica à direita, como se espera de preços lognormais.], largura: 100%)
+#fig("01_metodos_quantitativos/figuras/09_monte_carlo", [Simulação do preço do exemplo com 252 passos diários e 10.000 trajetórias. A distribuição final é assimétrica à direita, como se espera de preços lognormais.], largura: 80%)
 
-Na simulação da figura, a mediana do preço final foi 107,73 e 6,3% das trajetórias terminaram abaixo de 80. Neste caso há resposta exata: mediana de $100 e^("0,08") = "108,33"$ e probabilidade de 6,5%. A proximidade mostra que o método funciona e que ele *não é exato*.
+Na simulação da figura, a mediana do preço final foi 107,73 e 6,3% das trajetórias terminaram abaixo de 80. Neste caso há resposta exata: mediana de $100 e^("0,08") = "108,33"$ e probabilidade de 6,5%. O método aproxima bem a resposta, mas *não é exato*.
 
 ==== Aplicações
 
-- *Derivativos dependentes da trajetória*: opções sobre a média do período (asiáticas) ou com barreira, que não têm fórmula simples.
+- *Derivativos dependentes da trajetória*: opções sobre a média aritmética do período (asiáticas) ou com barreira verificada apenas em certas datas, que não têm fórmula fechada simples.
 - *Gestão de risco*: VaR de carteiras com opções e outros ativos cujo valor não varia linearmente.
 - *Planejamento de aposentadoria e fundos de pensão*: probabilidade de esgotar o patrimônio, com aportes e saques.
-- *Títulos com opções embutidas*, cujo fluxo depende do caminho dos juros.
-- *Orçamento de capital*: distribuição do valor presente líquido quando preço, volume e custo são incertos.
+- *Títulos com opções embutidas* (fluxo que depende dos juros) e *orçamento de capital* (valor presente incerto).
 - *Análise de sensibilidade*: troca-se uma suposição por vez e refaz-se a simulação.
 
 Para *precificar* um derivativo, simula-se o ativo com tendência igual à taxa livre de risco, calcula-se o pagamento em cada trajetória, tira-se a média e traz-se a valor presente pela taxa livre de risco. Para *prever riqueza ou medir risco*, usa-se a tendência esperada de fato. Confundir as duas é um erro conceitual.
@@ -174,13 +173,13 @@ em que $s$ é o desvio-padrão dos resultados e $M$, o número de tentativas. Re
 
 === 9.6 Comparação e limites
 
-#table(columns: (1.15fr, 1.3fr, 1.3fr, 1.5fr),
+#table(columns: (1.1fr, 1.25fr, 1.4fr, 1.4fr), inset: (x: 6pt, y: 4pt),
   table.header([Aspecto], [Histórica], [Bootstrap], [Monte Carlo]),
   [Origem dos cenários], [Retornos ocorridos], [Sorteio com reposição dos retornos ocorridos], [Sorteio de distribuições especificadas],
   [Suposição sobre a distribuição], [Nenhuma forma; o passado representa o futuro], [Nenhuma forma; a amostra representa a população], [Explícita, escolhida pelo analista],
   [Número de cenários], [Limitado pela janela], [Ilimitado, com os mesmos valores], [Ilimitado, com valores novos],
   [Correlações], [Preservadas], [Preservadas se a data for sorteada em bloco], [Precisam ser modeladas],
-  [Perguntas "e se"], [Difíceis], [Difíceis], [Fáceis: mudam-se os parâmetros],
+  [Perguntas "e se"], [Difíceis], [Difíceis], [Fáceis: basta mudar os parâmetros],
   [Risco principal], [Janela não representativa], [Amostra ruim; perda da ordem temporal], [Modelo ou parâmetros errados],
 )
 
@@ -198,14 +197,12 @@ A Gestora Mandacaru recebeu três pedidos.
 - As questões são quase todas conceituais: identificar o método pela descrição, apontar a limitação ou ordenar as etapas.
 - "Com reposição" indica bootstrap. "Distribuição especificada pelo analista" indica Monte Carlo. "Posições atuais com retornos passados" indica simulação histórica.
 - Simulação histórica *não* permite análise de cenários inéditos com facilidade; Monte Carlo, sim.
-- Monte Carlo gera estimativas, não resultados exatos, e não estabelece relações de causa.
-- O bootstrap usa a distribuição *empírica*; não exige normalidade.
+- Monte Carlo gera estimativas e não estabelece causas. O bootstrap usa a distribuição *empírica*, sem exigir normalidade.
 ]
 
 #resumo[
 - Simular é gerar muitos cenários, calcular o resultado em cada um e analisar a distribuição.
 - A simulação histórica reaplica retornos passados às posições atuais; preserva correlações e caudas, mas fica presa à janela.
-- O VaR histórico é lido na lista ordenada de perdas.
 - O bootstrap sorteia com reposição $n$ observações da amostra e repete $B$ vezes; o desvio-padrão das estatísticas é o erro-padrão.
 - Monte Carlo exige especificar distribuições, parâmetros e correlações; permite trajetórias novas e perguntas do tipo "e se".
 - No modelo lognormal, o passo do retorno contínuo tem média $(mu - sigma^2\/2) Delta t$ e desvio-padrão $sigma sqrt(Delta t)$.
@@ -229,7 +226,7 @@ A Gestora Mandacaru recebeu três pedidos.
   (q: [Uma simulação com 2.500 tentativas teve resultado médio com erro-padrão de 0,40. Para reduzir o erro-padrão a 0,10, mantida a dispersão dos resultados, o número de tentativas deve ser mais próximo de:],
    a: [5.000.], b: [10.000.], c: [40.000.], r: "C",
    e: [O erro cai com a raiz de $M$. Dividi-lo por 4 exige $4^2 = 16$ vezes mais tentativas: $16 times 2.500 = 40.000$. A alternativa B supõe que o erro caia na proporção direta de $M$; a A apenas dobra o número, o que reduziria o erro para 0,28.]),
-  (q: [Uma ação vale \$ 50. Com $mu = "12%"$, $sigma = "30%"$, passo de um ano e $z = -"0,5"$, o preço simulado pelo modelo lognormal é mais próximo de:],
+  (q: [Uma ação vale \$ 50, e seu preço esperado cresce à taxa contínua $mu = "12%"$ ao ano, com $sigma = "30%"$. Em um passo de um ano com $z = -"0,5"$, o preço simulado pelo modelo lognormal é mais próximo de:],
    a: [\$ 43,04.], b: [\$ 46,39.], c: [\$ 48,52.], r: "B",
    e: [Retorno contínuo: $("0,12" - "0,045") + "0,30" (-"0,5") = "0,075" - "0,15" = -"0,075"$; preço: $50 e^(-"0,075") = "46,39"$. A alternativa C esquece de subtrair $sigma^2\/2$ ($50 e^(-"0,03")$); a A considera só o choque ($50 e^(-"0,15")$).]),
   (q: [Uma equipe quer medir o efeito de uma volatilidade muito acima de qualquer uma já registrada. O método mais adequado é:],

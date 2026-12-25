@@ -128,7 +128,7 @@ Suponha dois títulos com mesmo preço, mesmo rendimento e mesma duração, mas 
 Há dois caminhos para medir o risco de uma carteira de títulos:
 
 + *Fluxos agregados.* Somar todos os fluxos da carteira, calcular a taxa interna de retorno do conjunto, chamada *rendimento do fluxo de caixa* (#emph[cash flow yield]), e aplicar as fórmulas de duração e convexidade a esse fluxo. É o método teoricamente correto, mas incomum: exige conhecer os fluxos futuros, não funciona com opções embutidas e mede sensibilidade a um rendimento que ninguém negocia.
-+ *Média ponderada das medidas individuais.* Ponderar a duração e a convexidade de cada título pelo seu *valor de mercado* (preço cheio). É o método usado na prática.
++ *Média ponderada das medidas individuais.* Ponderar a duração e a convexidade de cada título pelo seu *valor de mercado* (preço cheio). É o método usado na prática. Coincide com o primeiro quando a curva é plana e se aproxima dele quando os rendimentos dos títulos são parecidos.
 $ "ModDur"_"carteira" = sum_i w_i times "ModDur"_i, quad quad "Convexidade"_"carteira" = sum_i w_i times "Convexidade"_i $
 
 #exemplo("carteira de três títulos")[
@@ -155,7 +155,7 @@ A frase "se todos os rendimentos subirem 50 bps" não é detalhe. A média ponde
 #exemplo("a mesma carteira quando a curva se inclina")[
 Suponha que o rendimento de A caia 20 bps, o de B suba 20 bps e o de C suba 60 bps. O efeito de cada título, com duração e convexidade próprias, somado pelos pesos, é −2,05%, igual ao recálculo exato.
 
-Quem usasse a duração da carteira precisaria escolher uma única mudança de rendimento. Com a mudança do título de 10 anos (+20 bps), estimaria $-"7,239" times "0,002" = -"1,45%"$. Com a média ponderada das mudanças (+16 bps), estimaria −1,16%. Ambas erram por muito, porque a maior alta atingiu justamente o título mais sensível. No movimento oposto, de achatamento (A sobe 60, B sobe 20 e C cai 20 bps), a perda seria de apenas −0,74%.
+Quem usasse a duração da carteira precisaria escolher uma única mudança de rendimento. Com a mudança do título de 10 anos (+20 bps), estimaria $-"7,239" times "0,002" = -"1,45%"$. Com a média ponderada das mudanças (+16 bps), estimaria −1,16%. Ambas erram por muito, porque a maior alta atingiu justamente o título mais sensível. No movimento oposto, de achatamento (A sobe 60, B sobe 20 e C cai 20 bps), a perda seria de apenas 0,74%.
 ]
 
 ==== Concentrar ou espalhar vencimentos
@@ -188,7 +188,7 @@ Para o ajuste, evite erros de casas decimais digitando a mudança em decimal: 0.
 - Convexidade exata: soma de $t (t + 1) w_t$ dividida por $(1 + r)^2$; anualize dividindo por $m^2$.
 - Convexidade aproximada: $("PV"_- + "PV"_+ - 2 "PV"_0) \/ (Delta^2 times "PV"_0)$, sem fator 2 no denominador.
 - Variação percentual: $-"ModDur" times Delta r + 1/2 times "convexidade" times (Delta r)^2$.
-- Crescem com ela: prazo longo, cupom baixo, rendimento baixo e fluxos dispersos.
+- Aumentam a convexidade: prazo longo, cupom baixo, rendimento baixo e fluxos dispersos.
 - A convexidade é desejável e, por isso, costuma ser paga com rendimento menor; vale mais quando a volatilidade é alta.
 - Duração e convexidade de carteira são médias ponderadas por valor de mercado e supõem deslocamento paralelo da curva.
 ]

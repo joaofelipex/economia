@@ -98,7 +98,7 @@ Bancos centrais intervêm para influenciar a taxa ou administrar reservas. Como 
 
 === 7.5 Fluxos de capital e balança comercial
 
-O balanço de pagamentos liga os dois lados. Um país com déficit em transações correntes precisa atrair capital do exterior no mesmo valor, vendendo ativos ou endividando-se; um país com superávit acumula ativos externos. Fluxos de capital potenciais, muito maiores e mais rápidos que os comerciais, são a principal força a mover o câmbio no curto prazo.
+O balanço de pagamentos liga os dois lados. Um país com déficit em transações correntes precisa financiá-lo no mesmo valor, com a venda de ativos, com dívida externa ou com o uso de reservas; um país com superávit acumula ativos externos. Fluxos de capital potenciais, muito maiores e mais rápidos que os comerciais, são a principal força a mover o câmbio no curto prazo.
 
 A identidade macroeconômica resume a relação:
 $ X - M = (S - I) + (T - G). $

@@ -50,6 +50,8 @@
     #text(font: fonte-titulo, size: 11.2pt, weight: "semibold", fill: cor-escura)[#it.body]
   ]
   set table.cell(breakable: false)
+  // Frações no meio do texto ficam na horizontal (a/b); as de bloco continuam empilhadas.
+  show math.equation.where(block: false): set math.frac(style: "horizontal")
   set table(inset: (x: 7pt, y: 6pt), stroke: (x: none, y: 0.5pt + luma(220)),
     fill: (x, y) => if y == 0 { cor-primaria } else if calc.odd(y) { luma(249) } else { white }, align: left + horizon)
   show table.cell.where(y: 0): set text(fill: white, weight: "semibold", font: fonte-titulo, size: 9.6pt)

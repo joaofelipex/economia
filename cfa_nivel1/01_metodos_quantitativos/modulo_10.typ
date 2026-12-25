@@ -128,7 +128,7 @@ Na regressão simples, três testes são o mesmo teste: o t da inclinação igua
 
 $ t = (hat(b)_0 - B_0) / s_(hat(b)_0), quad quad s_(hat(b)_0) = s_e sqrt(1 / n + overline(X)^2 / (sum (X_i - overline(X))^2)) $
 
-No exemplo, $s_(hat(b)_0) = 2 sqrt(1\/8 + 64\/112) = "1,669"$ e $t = 6\/"1,669" = "3,60"$: o intercepto é diferente de zero a 5%.
+No exemplo, $s_(hat(b)_0) = 2 sqrt(1\/8 + 64\/112) = "1,669"$ e $t = 6\/"1,669" = "3,59"$: o intercepto é diferente de zero a 5%.
 
 ==== Variável indicadora
 
@@ -233,7 +233,7 @@ O beta estimado depende do índice escolhido, da frequência e da janela, e pode
 - Saiba completar uma ANOVA a partir de poucos números: SST $=$ SSR $+$ SSE, graus de liberdade 1, $n-2$ e $n-1$.
 - O SEE divide a soma dos quadrados dos erros por $n - 2$ e exige raiz. As alternativas exploram $n$, $n - 1$ e a raiz esquecida.
 - Na regressão simples, $F = t^2$ e $R^2 = r^2$. Para obter $r$ a partir do R², use o sinal da inclinação.
-- Teste de beta igual a 1: subtraia 1 do numerador. O programa de computador só informa o t contra zero.
+- Teste de beta igual a 1: subtraia 1 do numerador. Os programas estatísticos costumam informar só o t contra zero.
 - Heteroscedasticidade e autocorrelação afetam sobretudo os *erros-padrão*, e com eles as estatísticas t e F; a relação não linear afeta a própria estimativa.
 ]
 

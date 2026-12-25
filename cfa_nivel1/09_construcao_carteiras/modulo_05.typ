@@ -208,7 +208,7 @@ Ações de valor (#emph[value stocks]), com preço baixo em relação ao lucro o
 A preferência doméstica (#emph[home bias]) é a concentração em empresas do próprio país ou região, bem acima do que a diversificação recomendaria. Está associada à disponibilidade, à familiaridade, à ilusão de controle e, em parte, a custos e restrições reais.
 
 #mercado[
-A grande maioria das carteiras de pessoas físicas no Brasil é formada por ativos locais, caso claro de preferência doméstica. Parte dela tem justificativa racional, como a taxa de juros local elevada e a tributação do investimento no exterior. Isso não é cobrado na prova.
+No Brasil, é comum que as carteiras de pessoas físicas se concentrem em ativos locais, um caso de preferência doméstica. Parte dela tem justificativa racional, como a taxa de juros local elevada, as despesas futuras em reais e o custo de enviar recursos ao exterior. Isso não é cobrado na prova.
 ]
 
 #resumo[
@@ -226,19 +226,19 @@ A grande maioria das carteiras de pessoas físicas no Brasil é formada por ativ
    a: [mais difíceis de corrigir.], b: [mais fáceis de corrigir com informação e educação.], c: [causados por impulsos e sentimentos.], r: "B",
    e: [Erros cognitivos vêm de falhas de raciocínio e respondem a explicação e método. As opções A e C descrevem vieses emocionais, que surgem de sentimentos e resistem ao argumento lógico.]),
   (q: [Depois que uma empresa divulgou a perda de seu maior cliente, um analista reduziu sua projeção de lucro em apenas 1% e escreveu que sua visão de longo prazo “já estava formada”. O viés demonstrado é mais provavelmente o de:],
-   a: [conservadorismo.], b: [disponibilidade.], c: [dotação.], r: "A",
+   a: [disponibilidade.], b: [conservadorismo.], c: [dotação.], r: "B",
    e: [O analista dá peso excessivo à previsão anterior e reage pouco a um fato relevante. Disponibilidade envolveria estimar probabilidades pela facilidade de lembrar casos. Dotação exigiria a posse de um ativo valorizado por ser dele.]),
   (q: [Um investidor aplica em um fundo porque ele superou o índice nos últimos três anos, sem perguntar quantos fundos com esse histórico continuam superando o índice depois. O viés é mais provavelmente o de:],
    a: [ancoragem.], b: [ilusão de controle.], c: [representatividade.], r: "C",
    e: [Ele trata uma amostra pequena como prova de habilidade e ignora a taxa-base. Ancoragem exigiria um número de referência usado em uma estimativa. Ilusão de controle envolveria a crença de poder influenciar o resultado.]),
   (q: [“Esta ação já foi negociada a \$90. A \$55, só pode estar barata”, afirma uma investidora que não consultou os lucros recentes. O viés é mais provavelmente o de:],
-   a: [retrospecto.], b: [ancoragem.], c: [confirmação.], r: "B",
+   a: [ancoragem.], b: [retrospecto.], c: [confirmação.], r: "A",
    e: [O preço de \$90 serve de âncora para julgar o valor atual, embora seja irrelevante. No retrospecto ela diria que já sabia da queda. Na confirmação ela procuraria informações favoráveis a uma tese, o que não ocorreu.]),
   (q: [Um cliente mantém uma poupança rendendo 3% destinada a uma viagem e, ao mesmo tempo, paga juros de 25% em um empréstimo que poderia quitar com esse dinheiro. O viés é mais provavelmente o de:],
-   a: [contabilidade mental.], b: [enquadramento.], c: [status quo.], r: "A",
+   a: [status quo.], b: [enquadramento.], c: [contabilidade mental.], r: "C",
    e: [Ele trata valores equivalentes como se pertencessem a contas separadas. Enquadramento seria mudar a decisão pela forma de apresentação da pergunta. Status quo seria manter a situação por inércia, mas aqui há um motivo declarado: o dinheiro “é da viagem”.]),
   (q: [Um investidor vende logo as ações que subiram e mantém as que caíram, dizendo que “só há prejuízo quando se vende”. O comportamento é mais bem explicado por:],
-   a: [excesso de confiança.], b: [falta de autocontrole.], c: [aversão à perda.], r: "C",
+   a: [aversão à perda.], b: [falta de autocontrole.], c: [excesso de confiança.], r: "A",
    e: [É o efeito disposição, consequência da aversão à perda: realizar o prejuízo dói mais do que agrada realizar um ganho igual. O excesso de confiança levaria a negociar demais e a diversificar pouco. A falta de autocontrole se refere a poupar pouco.]),
   (q: [Uma cliente não vende ações herdadas da avó e admite que jamais as compraria pelo preço atual. A pergunta mais útil do assessor para lidar com o viés é mais provavelmente:],
    a: [“Qual foi a maior cotação dessas ações?”],

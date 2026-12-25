@@ -159,7 +159,7 @@ No sentido oposto, a governança eficaz traz *eficiência operacional*, porque a
 ]
 
 #mercado[
-  No Brasil é comum a companhia aberta com controlador definido, de modo que o conflito entre controlador e minoritário tem destaque. A Lei das S.A. passou a admitir ações ordinárias com voto plural em 2021 (Lei 14.195/2021), com limite de dez votos por ação. O Novo Mercado da B3 exige que o capital seja formado só por ações ordinárias. As companhias abertas também informam sua aderência a um código nacional de governança, no modelo pratique ou explique.
+  No Brasil é comum a companhia aberta com controlador definido, de modo que o conflito entre controlador e minoritário tem destaque. A Lei das S.A. passou a admitir ações ordinárias com voto plural em 2021 (Lei 14.195/2021), com limite de dez votos por ação. Na companhia aberta, a classe precisa ter sido criada antes do início da negociação em mercado. O Novo Mercado da B3 exige que o capital seja formado só por ações ordinárias. As companhias com ações em bolsa também informam sua aderência a um código nacional de governança, no modelo pratique ou explique.
 ]
 
 #resumo[

@@ -153,7 +153,7 @@ Os enunciados costumam pedir para classificar a política em três passos: separ
 ]
 
 #mercado[
-O regime fiscal da União, criado pela Lei Complementar 200/2023, limita o crescimento real da despesa primária a 70% do crescimento real da receita, dentro de um intervalo de 0,6% a 2,5% ao ano. Se a meta de resultado primário não é cumprida, a fração cai para 50%. É um exemplo de regra que tenta conciliar controle da dívida e estabilidade do gasto ao longo do ciclo. Não é assunto da prova.
+O regime fiscal da União, criado pela Lei Complementar 200/2023, limita o crescimento real da despesa primária a 70% do crescimento real da receita, dentro de um intervalo de 0,6% a 2,5% ao ano. Se a meta de resultado primário não é cumprida, a fração cai para 50%. Pela Lei Complementar 239/2026, a partir de 2027 o crescimento real não passa de 2% nos exercícios em que o governo tiver de limitar empenhos para cumprir a meta. É um exemplo de regra que tenta conciliar controle da dívida e estabilidade do gasto ao longo do ciclo. Não é assunto da prova.
 ]
 
 #resumo[

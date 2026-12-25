@@ -46,7 +46,7 @@ A margem cotada está no numerador, dentro dos fluxos. A margem descontada está
 [QM > DM], [Com ágio (#emph[premium])], [O crédito ou a liquidez melhorou; o pagamento é mais do que suficiente],
 )
 
-A analogia com o prefixado é direta: lá se compara a taxa de cupom com o rendimento até o vencimento; aqui, a margem cotada com a margem descontada. A diferença é que a parcela comum, a MRR, aparece nos dois lados e se cancela em grande parte.
+A analogia com o prefixado é direta: lá se compara a taxa de cupom com o rendimento até o vencimento (#emph[yield to maturity], YTM)\; aqui, a margem cotada com a margem descontada. A diferença é que a parcela comum, a MRR, aparece nos dois lados e se cancela em grande parte.
 
 #prova[
 Muitas questões se resolvem sem conta. Se o enunciado fala em rebaixamento de rating do emissor, a margem exigida sobe, a margem cotada não muda e o flutuante passa a negociar com desconto. Se fala apenas em alta dos juros básicos, com crédito inalterado, o preço na próxima redefinição volta ao par. A alternativa errada mais comum diz que a margem *cotada* se ajustou.
@@ -97,7 +97,7 @@ A @fig-p2-frn resume a mecânica. Todas as linhas passam pelo par no ponto em qu
 
 ==== Limites do modelo
 
-O modelo supõe MRR constante, período de juros completo e ausência de opções. Um modelo mais cuidadoso projetaria cada cupom com a taxa a termo correspondente (Módulo 9) e contaria os dias exatos. Entre datas de cupom, o preço cheio inclui juros acumulados. Além disso, flutuantes com teto, piso ou resgate antecipado exigem modelos de opção. Ainda assim, a leitura qualitativa entre QM e DM permanece válida.
+O modelo supõe MRR constante, período de juros completo e ausência de opções. Um modelo mais cuidadoso projetaria cada cupom com a taxa a termo correspondente (Módulo 9) e contaria os dias exatos. Entre datas de cupom, o preço cheio inclui juros corridos (#emph[accrued interest]). Além disso, flutuantes com teto, piso ou resgate antecipado exigem modelos de opção. Ainda assim, a leitura qualitativa entre QM e DM permanece válida.
 
 #mercado[
 No Brasil, a Letra Financeira do Tesouro (LFT, ou Tesouro Selic) é o flutuante soberano: rende a taxa Selic diária acumulada, com um ágio ou deságio em taxa que faz o papel da margem descontada. Debêntures remuneradas a CDI mais um spread anual têm no spread de emissão a margem cotada, e no spread negociado no mercado secundário a margem exigida. A contagem local usa 252 dias úteis e capitalização composta, convenção que não é cobrada na prova.

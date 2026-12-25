@@ -52,7 +52,7 @@ Os dois sistemas comerciais mais usados em ações são hierárquicos, com quatr
   [Critério principal], [Atividade principal, sobretudo pela receita; lucro e percepção do mercado também contam], [Atividade que gera a maior parte da receita],
 )
 
-As contagens são as vigentes no fim de 2026; os mantenedores as revisam de tempos em tempos, e uma revisão do GICS já foi anunciada para 2028. O essencial é a lógica da hierarquia, não a memorização dos números.
+As contagens são as publicadas pelos mantenedores e mudam de tempos em tempos: em novembro de 2026 foi anunciada uma revisão do GICS para 2028. O essencial é a lógica da hierarquia, não a memorização dos números.
 
 #atencao[A palavra #emph[industry] é o nível mais *amplo* no ICB e o *terceiro* nível no GICS; com #emph[sector] ocorre o inverso. Em português, "setor" costuma traduzir os dois termos. Leia sempre de qual sistema se trata.]
 
@@ -153,7 +153,7 @@ $ "HHI" = 35^2 + 30^2 + 25^2 + 5 times 2^2 = "1.225" + 900 + 625 + 20 = "2.770" 
 No início, com 40, 30, 20 e cinco de 2, o HHI era $"1.600" + 900 + 400 + 20 = "2.920"$. O $"CR"_3$ não mudou, mas o HHI caiu, porque as líderes ficaram mais parecidas entre si. O número equivalente é $"10.000" / "2.770" = "3,6"$ empresas.
 ]
 
-As autoridades antitruste usam o HHI como triagem: os guias dos Estados Unidos de 2023 tratam mercados acima de 1.800 pontos como altamente concentrados. Concentração alta costuma favorecer a disciplina de preços, mas não a garante. Duas empresas com produto idêntico, custo fixo alto e capacidade ociosa podem travar uma guerra de preços; e um setor fragmentado pode ser lucrativo se cada empresa atender a um nicho.
+As autoridades antitruste usam o HHI como triagem: os guias de fusões dos Estados Unidos publicados em 2023 tratam mercados acima de 1.800 pontos como altamente concentrados. O corte já mudou mais de uma vez (era 2.500 na versão de 2010), de modo que convém memorizar a conta, e não o limite. Concentração alta costuma favorecer a disciplina de preços, mas não a garante. Duas empresas com produto idêntico, custo fixo alto e capacidade ociosa podem travar uma guerra de preços; e um setor fragmentado pode ser lucrativo se cada empresa atender a um nicho.
 
 === 9.6 As cinco forças de Porter
 
@@ -187,7 +187,7 @@ O quadro PESTLE organiza fatores que estão fora do controle das empresas e pode
   [#strong[S]ocial (#emph[social])], [Demografia, hábitos, educação, valores], [Envelhecimento eleva a demanda por serviços de saúde],
   [#strong[T]ecnológica (#emph[technological])], [Inovação de produto, automação, canais digitais], [Transmissão pela internet substitui a locação de filmes],
   [#strong[L]egal (#emph[legal])], [Regulação, concorrência, trabalho, propriedade intelectual], [Fim de patente abre o mercado aos genéricos],
-  [#strong[E]mbiental (#emph[environmental])], [Clima, água, resíduos, precificação de carbono], [Custo de emissão muda a ordem de custos entre usinas],
+  [Ambiental (#emph[#strong[e]nvironmental])], [Clima, água, resíduos, precificação de carbono], [Custo de emissão muda a ordem de custos entre usinas],
 )
 
 As categorias se sobrepõem: uma lei de emissões é ambiental, legal e política ao mesmo tempo. A classificação importa menos do que três perguntas: quão provável é a mudança, quem ganha e quem perde com ela, e em que linha do modelo ela aparece. O PESTLE e as cinco forças também conversam. Uma nova licença obrigatória (legal) eleva a barreira à entrada; uma tecnologia nova pode criar um substituto.

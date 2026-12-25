@@ -57,6 +57,15 @@ C("8q2", 60*1.03/.06/1.09**5, 669, .6); C("8q2a", 1030/1.09**6, 614, .6); C("8q2
 C("8q6", (900-250+70-20)/40, 17.5); C("8q6a", (900-250-20)/40, 15.75); C("8q6c", (900-250+70)/40, 18)
 C("8q9", 100-1095*40/365, -20)
 
+# segunda rota, por outro caminho: o capital operacional é 55% da receita, logo FCFF = NOPAT - aumento do capital
+def rota2(gs=(.10, .08, .05), gT=.04, m=.16, W=.10):
+    R = [1000]
+    for g in (*gs, gT): R.append(R[-1]*(1+g))
+    f = [R[i]*m*.75-.55*(R[i]-R[i-1]) for i in range(1, 5)]
+    return (sum(x/(1+W)**i for i, x in enumerate(f[:3], 1))+f[3]/(W-gT)/(1+W)**3-150)/100
+C("8 rota 2 base", rota2(), 16.91); C("8 rota 2 pess", rota2((.05, .04, .04), m=.14), 13.12, .0051); C("8 rota 2 otim", rota2((.12, .10, .07), m=.17), 19.15)
+for (w, g), x in S.items(): C(f"8 rota 2 {w} {g}", rota2(gT=g, W=w), x, .0051)
+
 # ---------- Módulo 9
 C("9 cagr", (58.8/40)**.2-1, .08, 5e-4); C("9 preço", 1.08/1.03-1, .049, 6e-4); C("9 soma", 20.6+17.6+14.7+5.9, 58.8)
 for x, y in ((20.6, 35), (17.6, 30), (14.7, 25), (5.9, 10)): C("9 fatia", 100*x/58.8, y, .1)

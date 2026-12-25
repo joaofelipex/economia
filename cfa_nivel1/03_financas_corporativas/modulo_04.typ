@@ -183,7 +183,7 @@ São duas decisões distintas: quanto manter em ativos circulantes e com que pra
 #fig("03_financas_corporativas/figuras/m04_politicas", [Quanto do ativo é financiado com fontes de longo prazo em cada política. O que fica acima da linha depende de dívida curta.])
 
 #exemplo("retorno maior, folga menor")[
-  Duas gestões possíveis para a mesma empresa, com EBIT de \$~120, ativo fixo de \$~500 e imposto de 25%. A dívida curta custa 5%, e a longa, 8%.
+  Duas gestões possíveis para a mesma empresa, com EBIT de \$~120, ativo fixo de \$~500 e imposto de 25%. A dívida curta, único passivo circulante no exemplo, custa 5%, e a longa, 8%.
 
   #table(
     columns: (1.7fr, 1fr, 1fr),
@@ -206,7 +206,7 @@ O objetivo final é o equilíbrio: liquidez suficiente para operar, honrar compr
 ]
 
 #mercado[
-  No Brasil, a antecipação de recebíveis e o #emph[risco sacado], em que o banco paga ao fornecedor antes e a empresa compradora paga ao banco no vencimento, são fontes comuns de giro. O analista deve verificar se a obrigação aparece como fornecedores ou como dívida, porque a classificação altera o DPO e a alavancagem. As normas contábeis internacionais passaram a exigir divulgação específica desses acordos.
+  No Brasil, a antecipação de recebíveis e o #emph[risco sacado], em que o banco paga ao fornecedor antes e a empresa compradora paga ao banco no vencimento, são fontes comuns de giro. O analista deve verificar se a obrigação aparece como fornecedores ou como dívida, porque a classificação altera o DPO e a alavancagem. Desde os exercícios iniciados em 2024, as normas contábeis internacionais (IAS 7 e IFRS 7) exigem divulgação específica desses acordos, mas não dizem em que linha do balanço a obrigação deve aparecer.
 ]
 
 #resumo[

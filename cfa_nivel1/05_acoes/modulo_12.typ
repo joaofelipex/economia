@@ -6,7 +6,7 @@
 - Estimar e interpretar beta, alfa e risco específico com o modelo de mercado.
 - Ajustar o beta histórico e transferir o beta de empresas comparáveis.
 - Explicar a lógica da teoria de precificação por arbitragem (APT) e em que ela difere do CAPM.
-- Distinguir modelos macroeconômicos, fundamentais e estatísticos e aplicar o modelo de Fama e French.
+- Distinguir modelos macroeconômicos, fundamentalistas e estatísticos e aplicar o modelo de Fama e French.
 ]
 
 === 12.1 O retorno exigido e o risco que importa
@@ -21,7 +21,7 @@ Os modelos deste módulo concordam que apenas o risco sistemático é remunerado
 
 === 12.2 O CAPM
 
-O modelo de precificação de ativos de capital (#emph[capital asset pricing model], CAPM), associado a Sharpe e Lintner na década de 1960, diz que existe uma única fonte de risco remunerada, a carteira de mercado:
+O modelo de precificação de ativos financeiros (#emph[capital asset pricing model], CAPM), associado a Sharpe e Lintner na década de 1960, diz que existe uma única fonte de risco remunerada, a carteira de mercado:
 
 $ E(R_i) = r_f + beta_i times [E(R_m) - r_f] $
 
@@ -206,7 +206,7 @@ $ E(R_i) = r_f + beta_("mkt") times "ERP" + beta_("SMB") times "SMB" + beta_("HM
 - *SMB* (#emph[small minus big]): retorno das ações de empresas pequenas menos o das grandes.
 - *HML* (#emph[high minus low]): retorno das ações com alta razão entre valor contábil e de mercado (ações de valor, #emph[value]) menos o das ações com baixa razão (ações de crescimento, #emph[growth]).
 
-Cada fator é uma carteira comprada em um grupo e vendida em outro. A sensibilidade positiva a HML indica que a ação se comporta como as de valor; a negativa, como as de crescimento. Note que a razão #emph[book-to-market] é o inverso do P/B: alta razão significa P/B baixo.
+Cada fator é uma carteira comprada em um grupo e vendida em outro. O modelo é classificado como fundamentalista porque os fatores nascem de atributos das empresas, mas as sensibilidades são estimadas por regressão no tempo dos retornos da ação contra os das carteiras, e não lidas diretamente do atributo. A sensibilidade positiva a HML indica que a ação se comporta como as de valor; a negativa, como as de crescimento. Note que a razão #emph[book-to-market] é o inverso do P/B: alta razão significa P/B baixo.
 
 #table(columns: (auto, 1fr),
   table.header([Modelo], [Fatores]),
@@ -245,7 +245,7 @@ $ "0,05" times "10%" + "0,50" times "2,0%" + "0,20" times "1,5%" = "0,5%" + "1,0
 Três quartos do resultado vieram de exposições que poderiam ser compradas a baixo custo em um fundo de fatores. A seleção de ações explica 0,6 ponto. Esse é o número que deve ser comparado com a taxa de administração, e um único ano não basta para concluir que há habilidade.
 ]
 
-#prova[Três padrões são frequentes: calcular $E(R)$ com CAPM ou com vários fatores; classificar um modelo como macroeconômico, fundamental ou estatístico pela descrição; e identificar o que distingue a APT (não exige carteira de mercado, não nomeia os fatores, apoia-se na ausência de arbitragem).]
+#prova[Três padrões são frequentes: calcular $E(R)$ com CAPM ou com vários fatores; classificar um modelo como macroeconômico, fundamentalista ou estatístico pela descrição; e identificar o que distingue a APT (não exige carteira de mercado, não nomeia os fatores, apoia-se na ausência de arbitragem).]
 
 #resumo[
 - O retorno exigido remunera somente risco sistemático.
@@ -255,7 +255,7 @@ Três quartos do resultado vieram de exposições que poderiam ser compradas a b
 - Beta ajustado usa dois terços do histórico e um terço de 1.
 - Beta de comparáveis: retire a dívida, recoloque a da empresa-alvo.
 - A APT deriva vários prêmios da ausência de arbitragem, sem dizer quais fatores usar.
-- Modelos macroeconômicos usam surpresas; fundamentais, atributos; estatísticos, os próprios retornos.
+- Modelos macroeconômicos usam surpresas; fundamentalistas, atributos; estatísticos, os próprios retornos.
 - Fama e French acrescentam tamanho e valor; extensões incluem momento, rentabilidade e investimento.
 ]
 
@@ -265,7 +265,7 @@ Três quartos do resultado vieram de exposições que poderiam ser compradas a b
 (q: [O beta histórico de uma ação é 0,70. Com o ajuste usual de dois terços e um terço em direção a 1, o beta ajustado é mais próximo de:], a: [0,47.], b: [0,80.], c: [0,90.], r: "B", e: [$2/3 times "0,70" + 1/3 = "0,80"$. A alternativa A esquece de somar um terço. A alternativa C inverte os pesos, dando dois terços ao valor 1.]),
 (q: [O modelo de mercado de uma ação tem alfa mensal de 0,2% e beta de 1,4. Em um mês, o índice caiu 3,0% e a ação caiu 1,0%. O retorno anormal foi mais próximo de:], a: [−5,0%.], b: [+2,0%.], c: [+3,0%.], r: "C", e: [Esperado: $"0,2%" + "1,4" times (-"3,0%") = -"4,0%"$. Anormal: $-"1,0%" - (-"4,0%") = +"3,0%"$. A alternativa A soma os dois números em vez de subtrair. A alternativa B compara com o índice, como se o beta fosse 1.]),
 (q: [Em relação ao CAPM, a teoria de precificação por arbitragem mais provavelmente:], a: [exige a identificação da verdadeira carteira de mercado.], b: [especifica que os fatores são tamanho e valor.], c: [não informa quais nem quantos são os fatores de risco.], r: "C", e: [A APT mostra que os prêmios são lineares nas sensibilidades, mas deixa a escolha dos fatores para a pesquisa empírica. A alternativa A é exigência do CAPM. A alternativa B descreve o modelo de Fama e French, que é uma aplicação empírica.]),
-(q: [Um modelo atribui a cada ação uma exposição igual ao seu P/B padronizado, ao logaritmo padronizado do valor de mercado e ao setor. Esse modelo é mais bem classificado como:], a: [macroeconômico.], b: [fundamental.], c: [estatístico.], r: "B", e: [As exposições são atributos observáveis das empresas. Um modelo macroeconômico usaria surpresas em variáveis como PIB e inflação. Um modelo estatístico extrairia os fatores dos retornos, sem usar atributos escolhidos pelo analista.]),
+(q: [Um modelo atribui a cada ação uma exposição igual ao seu P/B padronizado, ao logaritmo padronizado do valor de mercado e ao setor. Esse modelo é mais bem classificado como:], a: [macroeconômico.], b: [fundamentalista.], c: [estatístico.], r: "B", e: [As exposições são atributos observáveis das empresas. Um modelo macroeconômico usaria surpresas em variáveis como PIB e inflação. Um modelo estatístico extrairia os fatores dos retornos, sem usar atributos escolhidos pelo analista.]),
 (q: [Em um modelo macroeconômico, uma ação tem sensibilidade de 2,0 ao crescimento do PIB. Esperava-se crescimento de 3,0% e o realizado foi 2,5%. A contribuição desse fator para o retorno foi mais próxima de:], a: [−1,0%.], b: [+1,0%.], c: [+5,0%.], r: "A", e: [A surpresa é $"2,5%" - "3,0%" = -"0,5%"$, e a contribuição, $"2,0" times (-"0,5%") = -"1,0%"$. A alternativa B inverte a ordem da subtração. A alternativa C usa o nível do PIB, e não a surpresa.]),
 (q: [Uma ação apresenta sensibilidade negativa e relevante ao fator HML. Isso mais provavelmente indica que ela se comporta como uma ação:], a: [de empresa pequena.], b: [de empresa com alta razão entre valor contábil e valor de mercado.], c: [de crescimento, com P/B alto.], r: "C", e: [HML compra ações de alta razão #emph[book-to-market] e vende as de baixa razão; sensibilidade negativa aproxima a ação do segundo grupo, de P/B alto. O tamanho é medido por SMB. A alternativa B corresponderia a sensibilidade positiva.]),
 (q: [Um analista projeta retorno de 11% para uma ação cujo retorno exigido pelo CAPM é 9%. Em relação à linha do mercado de títulos, a ação está mais provavelmente:], a: [acima da linha e subavaliada.], b: [acima da linha e superavaliada.], c: [abaixo da linha e subavaliada.], r: "A", e: [O retorno projetado é maior que o exigido para o mesmo beta, o que coloca o ponto acima da SML; o preço atual é baixo em relação ao valor. A alternativa B erra a conclusão, e a alternativa C erra a posição: abaixo da linha ficam as ações caras.]),

@@ -75,7 +75,7 @@ def completo():
     f = '''#import "modelo.typ": *
 #show: livro.with(titulo: "CFA Nível I: Curso Completo", sub: "Dez assuntos, 102 módulos e simulado, conforme o programa de 2027", etiqueta: "LIVRO-TEXTO · PRIMEIRA EDIÇÃO", rodape: "CFA Nível I · Curso Completo")
 #include "prefacio.typ"
-''' + "\n".join(corpo(t, False) for t in TOPICOS) + '\n#include "simulado.typ"\n= Glossário geral\n' + "#glossario(" + " + ".join(f"d{t[0]}{k}.glossario-itens" for t in TOPICOS for k in partes(t)) + ")\n"
+''' + "\n".join(corpo(t, False) for t in TOPICOS) + '\n#include "simulado.typ"\n= Glossário geral\nReúne os termos das dez apostilas, em ordem alfabética do inglês.\n' + "#glossario(" + " + ".join(f"d{t[0]}{k}.glossario-itens" for t in TOPICOS for k in partes(t)) + ", titulo: false)\n"
     return compila(f, "completo", RAIZ / "cfa_nivel1_completo.pdf")
 
 if __name__ == "__main__":

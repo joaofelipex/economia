@@ -135,7 +135,7 @@ O Fundo Ipê compra proteção sobre \$20 milhões por 1,20% ao ano.
 *Ocorre um evento de crédito com recuperação de 35%.* Pagamento: $"20.000.000" times (1 - "0,35") = "13.000.000"$, e os prêmios futuros deixam de ser devidos.
 ]
 
-Os contratos padronizados costumam ter cupom fixo, por exemplo 1% ao ano, e a diferença em relação ao spread de mercado é acertada na entrada. Se o spread de mercado é 1,20%, o cupom é 1% e a duração efetiva é 4,5, o comprador paga à vista cerca de $("1,20%" - "1,00%") times "4,5" = "0,90%"$ do nocional.
+Os contratos padronizados costumam ter cupom fixo, em geral de 1% ou 5% ao ano, e a diferença em relação ao spread de mercado é acertada na entrada. Se o spread de mercado é 1,20%, o cupom é 1% e a duração efetiva é 4,5, o comprador paga à vista cerca de $("1,20%" - "1,00%") times "4,5" = "0,90%"$ do nocional.
 
 === 2.7 As famílias lado a lado
 
@@ -148,7 +148,7 @@ Os contratos padronizados costumam ter cupom fixo, por exemplo 1% ao ano, e a di
   [Perfil], [Linear], [Linear], [Linear], [Assimétrico], [Assimétrico],
 )
 
-Uma exposição de alta pode ser obtida com termo comprado, call comprada ou put vendida, mas os perfis diferem. O termo ganha e perde na mesma proporção. A call comprada limita a perda ao prêmio e preserva a alta. A put vendida recebe um prêmio em troca de suportar a queda. Escolher entre elas depende de quanto se paga pela assimetria: se o preço ficar parado, o termo não custa nada, a call perde o prêmio e a put vendida o embolsa.
+Uma exposição de alta pode ser obtida com termo comprado, call comprada ou put vendida, mas os perfis diferem. O termo ganha e perde na mesma proporção. A call comprada limita a perda ao prêmio e preserva a alta. A put vendida recebe um prêmio em troca de suportar a queda. Escolher entre elas depende de quanto se paga pela assimetria: se o ativo terminar exatamente no preço a termo, e este for também o preço de exercício das opções, o termo não dá ganho nem perda, a call perde o prêmio e a put vendida o embolsa.
 
 #prova[
 As contas deste módulo são rápidas e aparecem quase sempre com a posição *vendida*, porque é nela que os candidatos trocam o sinal. Método seguro: calcule o payoff do comprado, subtraia o prêmio e só então inverta o sinal. Cuidado também com a palavra #emph[put seller]: ele perde quando o preço cai, portanto tem visão de alta ou neutra.

@@ -161,7 +161,7 @@ Os desvios dividem-se em erros de cálculo ou raciocínio, os *erros cognitivos*
   columns: (1.4fr, 2.6fr),
   table.header([Erro cognitivo], [Em que consiste]),
   [Previsões internas defeituosas], [Custos subestimados, vendas otimistas, despesas gerais mal alocadas, reação dos concorrentes esquecida],
-  [Tratar o caixa interno como gratuito], [Capital retido tem custo de oportunidade igual ao de emitir\; projetos financiados com lucro retido precisam render o mesmo],
+  [Tratar o caixa interno como gratuito], [Capital retido tem o custo de oportunidade do acionista, igual ao de ações novas salvo pelas despesas de emissão\; projetos financiados com lucro retido precisam render o mesmo],
   [Inflação inconsistente], [Descontar fluxos reais com taxa nominal subestima o NPV\; fluxos nominais com taxa real o superestimam],
 )
 

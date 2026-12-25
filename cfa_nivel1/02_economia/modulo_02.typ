@@ -138,6 +138,7 @@ O saldo comercial que melhora em uma recessão não é, por si só, sinal de for
 [Custo unitário do trabalho], [Defasado], [Salários demoram a ajustar-se],
 [Taxa básica cobrada pelos bancos (#emph[prime rate])], [Defasado], [Segue a política monetária],
 [Crédito ao consumidor sobre a renda], [Defasado], [Famílias evitam dívida até a renda se firmar],
+[Crédito comercial e industrial em aberto], [Defasado], [Empresas em dificuldade ainda recorrem a empréstimos no início da queda],
 [Inflação de serviços], [Defasado], [Preços de serviços são rígidos])
 
 A classificação da tabela segue a prática norte-americana, na qual a prova se baseia. Repare que emprego e desemprego têm papéis diferentes: a *folha de pagamento* é coincidente, a *duração do desemprego* é defasada e os *pedidos de seguro-desemprego* são antecedentes.

@@ -16,7 +16,7 @@
 Risco (#emph[risk]) é a possibilidade de o resultado diferir do esperado. Exposição a risco (#emph[risk exposure]) é o quanto uma pessoa ou organização é afetada se isso acontecer. A distinção é útil: a oscilação do dólar é um risco para todos, mas só tem exposição quem possui receitas, dívidas ou ativos afetados por ela.
 
 #definicao("gestão de risco")[
-Gestão de risco (#emph[risk management]) é o processo pelo qual uma organização ou pessoa define o nível de risco que deseja assumir, mede o nível que está assumindo e ajusta o segundo ao primeiro, com a finalidade de maximizar o valor da empresa, da carteira ou da satisfação do indivíduo.
+Gestão de risco (#emph[risk management]) é o conjunto de decisões e controles com que se escolhe quanto risco correr, se verifica quanto se está correndo de fato e se corrige a diferença entre os dois. O critério da escolha é o valor: da empresa, da carteira ou, no caso de uma pessoa, do seu bem-estar.
 ]
 
 Repare no que a definição não diz. O objetivo não é eliminar riscos, nem reduzi-los ao mínimo, nem prever o futuro. Sem risco não há retorno acima da taxa livre de risco. Uma empresa que recusa todo projeto incerto encolhe. O gestor de risco procura garantir que os riscos assumidos sejam os escolhidos, na quantidade escolhida e bem remunerados. Um resultado ruim pode ocorrer apesar de uma boa gestão, e um resultado bom pode esconder uma gestão péssima.
@@ -127,7 +127,7 @@ Cada risco, isolado, parecia controlado. O que faltou foi analisar o conjunto e 
 
 === 6.7 Como medir o risco
 
-A probabilidade é a base de tudo: risco existe porque os resultados têm distribuição. As medidas (#emph[risk drivers] e #emph[metrics]) variam com o que se deseja captar.
+A probabilidade é a base de tudo: risco existe porque os resultados têm distribuição. Convém separar duas ideias. Os fatores que originam o risco (#emph[risk drivers]) são variáveis como juros, câmbio, inflação e a situação de uma contraparte. As medidas (#emph[metrics]) resumem em um número a exposição a esses fatores, e a escolha depende do que se deseja captar.
 
 #table(columns: (1.15fr, 2.2fr, 1.4fr),
   table.header([Medida], [O que mostra], [Limite principal]),
@@ -213,7 +213,7 @@ A Café Serrano exporta grãos e avalia três riscos.
 Os métodos se combinam. Um motorista previne ao dirigir devagar, aceita a franquia e transfere o restante à seguradora. A escolha compara benefícios e custos de cada método à luz da tolerância. Uma organização com grande capacidade financeira e muitos riscos independentes pode aceitar mais por conta própria. Uma organização frágil precisa transferir. O critério final é o mesmo da definição que abriu o módulo: manter os riscos que criam valor e nos quais a organização tem vantagem, e livrar-se dos demais quando o custo for razoável.
 
 #mercado[
-No Brasil, bancos seguem exigências de gestão de risco do Banco Central, inspiradas nos acordos de Basileia, com diretor responsável por riscos, testes de estresse e declaração de apetite por riscos. Exportadores usam contratos a termo de moeda e futuros de dólar na B3 para deslocar risco cambial. Esses detalhes não são cobrados na prova.
+No Brasil, as regras de gestão de risco dos bancos são fixadas pelo Conselho Monetário Nacional e supervisionadas pelo Banco Central, com inspiração nos acordos de Basileia. Elas preveem diretor responsável por riscos, testes de estresse e declaração de apetite por riscos, com exigências menores para instituições pequenas. Exportadores usam contratos a termo de moeda e futuros de dólar na B3 para deslocar risco cambial. Esses detalhes não são cobrados na prova.
 ]
 
 #resumo[

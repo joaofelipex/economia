@@ -165,6 +165,13 @@ C("13 IG", 6 * .25, 1.5); C("13 IG emp", 1.5 / .8, 1.9, .05); C("13 pub", 6 * .8
 C("13.Q2", 1.35 / (.005 * 101.5), 2.66); C("13.Q2 C", 1.35 / (.0025 * 101.5), 5.32); C("13.Q2 A", 1.35 / (.01 * 101.5), 1.33); C("13.Q3", (102.10 + 100.75 - 203) / (.0025 ** 2 * 101.5), -236, .5); C("13.Q3 B", (102.10 + 100.75 - 203) / (.005 ** 2 * 101.5), -59, .5)
 C("13.Q4", 4.5 - 150 / 200, 3.75); C("13.Q5", -(.5 * .4 + 1.5 * .2 - 4 * .1), -.10); C("13.Q5 A", -6 * (.4 + .2 - .1) / 3, -1.0); C("13.Q9", -5 * .3, -1.5); C("13.Q9 A", -5 * 1.5, -7.5)
 
+# ---------- Afirmações qualitativas conferidas na revisão ----------
+dcall = [med(y, "call")[0] for y in (.03, .04, .05, .06, .07, .08)]; C("13 resgatável: duração sobe com os juros", float(dcall == sorted(dcall)), 1, 0)
+C("13 resgatável: com juros muito altos, igual ao comum", med(.12, "call")[0], med(.12)[0], .06); C("13 opção de venda: convexidade positiva", float(min(med(y, "put")[1] for y in (.03, .05, .07, .09)) > 0), 1, 0)
+ag = [(t, w * v / pv(c, .05, n)) for c, n, w in ((4, 3, .3), (5, 10, .5), (4, 20, .2)) for t, v in fl(c, n)]  # fluxos agregados, curva plana em 5%
+C("12 agregada = média ponderada (duração)", mac(ag, .05), .3 * mac(fl(4, 3), .05) + .5 * mac(fl(5, 10), .05) + .2 * mac(fl(4, 20), .05), 1e-9)
+C("12 agregada = média ponderada (convexidade)", con(ag, .05), .3 * K(4, .05, 3) + .5 * K(5, .05, 10) + .2 * K(4, .05, 20), 1e-9)
+
 # ---------- Simulado ----------
 fv = 2e6 * 1.0225; C("S1 fv", fv, 2045000); C("S1", fv / 1.014, 2016765, .5); C("S1 B", fv * (1 - .014), 2016370, .5); C("S1 A", 2e6 / 1.014, 1972387, .5)
 C("S2", P100(sqrt(1.036 ** 3 / 1.024) - 1), 4.21); C("S2 B", 2 * 3.6 - 2.4, 4.8); C("S2 C", P100(1.036 ** 3 / 1.024 - 1), 8.59)

@@ -110,18 +110,18 @@ O lucro acumulado é o mesmo. A classificação financeira antecipa resultado, e
 No plano de contribuição definida (#emph[defined contribution plan], DC), a empresa deposita um valor combinado em conta do empregado e nada mais deve. A despesa é a contribuição do período. Só há passivo se a contribuição devida ainda não foi paga. O risco de investimento é do empregado.
 
 ==== Benefício definido
-No plano de benefício definido (#emph[defined benefit plan], DB), a empresa promete um pagamento futuro, em geral ligado a salário e tempo de serviço. O risco de investimento, de longevidade e de juros fica com ela. A obrigação é o valor presente dos benefícios já ganhos pelos empregados, estimado com hipóteses atuariais: taxa de desconto, crescimento salarial, rotatividade e mortalidade. O IFRS a chama de #emph[defined benefit obligation]; o US GAAP, de #emph[projected benefit obligation], PBO.
+No plano de benefício definido (#emph[defined benefit plan], DB), a empresa promete um pagamento futuro, em geral ligado a salário e tempo de serviço. O risco de investimento, de longevidade e de juros fica com ela. A obrigação é o valor presente dos benefícios já ganhos pelos empregados, estimado com hipóteses atuariais: taxa de desconto, crescimento salarial, rotatividade e mortalidade. O IFRS a chama de #emph[defined benefit obligation]\; o US GAAP, de #emph[projected benefit obligation], PBO.
 
 $ "Situação do plano" = "valor justo dos ativos do plano" - "obrigação de benefício definido" $
 
-O balanço mostra só o saldo (#emph[funded status]): passivo líquido se a obrigação supera os ativos, ativo líquido no caso contrário, este sujeito a um teto no IFRS. A variação anual do saldo, exceto a causada por contribuições, é o custo econômico do plano, dividido entre resultado e ORA.
+O balanço mostra só o saldo (#emph[funded status]): passivo líquido se a obrigação supera os ativos, ativo líquido no caso contrário, este sujeito a um teto no IFRS. A variação anual do saldo, exceto a causada por contribuições, é o custo econômico do plano, dividido entre resultado e OCI.
 
 #table(columns: (1.25fr, 1.5fr, 1.6fr), table.header([Componente], [IFRS], [US GAAP]),
   [Custo do serviço corrente (#emph[current service cost])], [Resultado], [Resultado, na linha de pessoal, dentro do lucro operacional],
-  [Custo do serviço passado, por mudança no plano], [Resultado, de imediato], [ORA, com amortização posterior no resultado],
+  [Custo do serviço passado, por mudança no plano], [Resultado, de imediato], [OCI, com amortização posterior no resultado],
   [Juros], [Resultado: taxa de desconto × saldo líquido], [Resultado: juros sobre a obrigação, fora do lucro operacional],
   [Retorno dos ativos], [Embutido nos juros líquidos, à taxa de desconto], [Retorno *esperado* no resultado, reduzindo a despesa],
-  [Ganhos e perdas atuariais; diferença entre retorno efetivo e o usado no resultado], [ORA, na remensuração (#emph[remeasurement]); nunca volta ao resultado], [ORA, com amortização posterior no resultado, ou resultado imediato],
+  [Ganhos e perdas atuariais; diferença entre retorno efetivo e o usado no resultado], [OCI, na remensuração (#emph[remeasurement]); nunca volta ao resultado], [OCI, com amortização posterior no resultado, ou resultado imediato],
 )
 
 #exemplo("um ano do plano da Umburana")[
@@ -131,9 +131,9 @@ Em milhões: obrigação inicial 500, ativos iniciais 420, taxa de desconto 6%. 
 - Ativos finais: 420 + 33 + 40 − 25 = 468.
 - Passivo líquido: 80 no início e 555 − 468 = 87 no fim.
 
-*IFRS.* No resultado: 32 + 6% × 80 = 36,8. Em ORA: perda atuarial de 18, menos o retorno acima da taxa de desconto, 33 − 25,2 = 7,8; remensuração negativa de 10,2.
+*IFRS.* No resultado: 32 + 6% × 80 = 36,8. Em OCI: perda atuarial de 18, menos o retorno acima da taxa de desconto, 33 − 25,2 = 7,8; remensuração negativa de 10,2.
 
-*US GAAP*, com retorno esperado de 7,5% (31,5) e sem amortizações: no resultado, 32 + 30 − 31,5 = 30,5. Em ORA, 18 − (33 − 31,5) = 16,5 de perda.
+*US GAAP*, com retorno esperado de 7,5% (31,5) e sem amortizações: no resultado, 32 + 30 − 31,5 = 30,5. Em OCI, 18 − (33 − 31,5) = 16,5 de perda.
 
 Conferência: nos dois casos o custo total é 47,0 (36,8 + 10,2 = 30,5 + 16,5) e o saldo fecha: 80 + 47 − 40 = 87.
 ]
@@ -193,7 +193,7 @@ O EBITDA do denominador precisa ser coerente com o numerador: se o passivo de ar
 - Financeiro: despesa maior no início, EBITDA e CFO maiores, principal em financiamento.
 - Arrendador: financeiro (IFRS) ou #emph[sales-type] e #emph[direct financing] (US GAAP) trocam o bem por um recebível; operacional mantém e deprecia o bem. No US GAAP, os recebimentos são, em regra, fluxo operacional.
 - Contribuição definida: despesa igual à contribuição. Benefício definido: saldo entre ativos do plano e obrigação no balanço.
-- Remensuração no IFRS fica em ORA para sempre; no US GAAP é amortizada depois no resultado, e o retorno esperado reduz a despesa.
+- Remensuração no IFRS fica em OCI para sempre; no US GAAP é amortizada depois no resultado, e o retorno esperado reduz a despesa.
 - Ações: valor justo na concessão, distribuído pelo período de aquisição, com crédito no patrimônio. Liquidação em caixa: passivo remensurado.
 - O analista soma arrendamentos e déficits de pensão à dívida e mantém o EBITDA coerente.
 ]
@@ -213,7 +213,7 @@ O EBITDA do denominador precisa ser coerente com o numerador: se o passivo de ar
    e: [No operacional o bem permanece no balanço do arrendador, que o deprecia e reconhece aluguel. Receita de juros e lucro de venda no início pertencem às classes que baixam o ativo: financeiro no IFRS e #emph[sales-type] no US GAAP.]),
   (q: [No início do ano, um plano sob IFRS tem obrigação de \$800 milhões e ativos de \$650 milhões, com taxa de desconto de 5%. O custo do serviço corrente é \$44 milhões e o retorno efetivo dos ativos, \$52 milhões. O custo reconhecido no resultado, em milhões, é mais próximo de:],
    a: [\$32,0.], b: [\$51,5.], c: [\$84,0.], r: "B",
-   e: [Juros líquidos: 5% × (800 − 650) = 7,5. Resultado: 44 + 7,5 = 51,5. A alternativa A usa o retorno efetivo: 44 + 40 − 52 = 32; no IFRS a diferença entre o retorno efetivo e a taxa de desconto vai para ORA. A alternativa C aplica juros à obrigação inteira e esquece os ativos: 44 + 40.]),
+   e: [Juros líquidos: 5% × (800 − 650) = 7,5. Resultado: 44 + 7,5 = 51,5. A alternativa A usa o retorno efetivo: 44 + 40 − 52 = 32; no IFRS a diferença entre o retorno efetivo e a taxa de desconto vai para OCI. A alternativa C aplica juros à obrigação inteira e esquece os ativos: 44 + 40.]),
   (q: [Uma empresa sob US GAAP eleva a hipótese de retorno esperado dos ativos do plano de pensão. O efeito imediato mais provável é:],
    a: [redução da obrigação de benefício definido.], b: [aumento do valor justo dos ativos do plano.], c: [redução da despesa de pensão no resultado.], r: "C",
    e: [O retorno esperado entra como redutor da despesa. Ele não muda a obrigação, que depende da taxa de desconto e das hipóteses atuariais, nem o valor justo dos ativos, que é o de mercado.]),

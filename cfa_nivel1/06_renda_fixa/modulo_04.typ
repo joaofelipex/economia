@@ -42,7 +42,7 @@ Empresas sem acesso a crédito sem garantia oferecem estoques ou contas a recebe
 #emph[Commercial paper] (CP) é uma nota promissória de curto prazo, sem garantia, emitida no mercado por empresas e instituições financeiras de bom crédito. É vendida em geral com desconto, sem cupom, e rolada no vencimento com a emissão de nova nota.
 ]
 
-Para o emissor sólido, o CP costuma ser mais barato que o crédito bancário e dá acesso a um grupo diferente de investidores, sobretudo fundos de curto prazo. Também é usado como financiamento-ponte (#emph[bridge financing]) até que uma emissão longa seja concluída. No mercado americano, os vencimentos vão até 270 dias, prazo dentro do qual a emissão pode ser dispensada de registro, e a maior parte vence bem antes; no euromercado (#emph[Eurocommercial paper], ECP), chegam a 364 dias.
+Para o emissor sólido, o CP costuma ser mais barato que o crédito bancário e dá acesso a um grupo diferente de investidores, sobretudo fundos de curto prazo. Também é usado como financiamento-ponte (#emph[bridge financing]) até que uma emissão longa seja concluída. No mercado americano, os vencimentos costumam ir até 270 dias, porque a dispensa de registro mais tradicional exige prazo de no máximo nove meses, e a maior parte vence bem antes; no euromercado (#emph[Eurocommercial paper], ECP), chegam a 364 dias.
 
 A fragilidade está na rolagem. As agências de rating e os investidores exigem, por isso, linhas de reserva (#emph[backup lines of credit]), suficientes para pagar as notas se o mercado fechar. O custo da linha faz parte do custo do programa. A linha protege contra um problema do mercado, mas não necessariamente contra um problema da empresa: o banco pode incluir cláusulas que o liberem em caso de deterioração relevante.
 
@@ -198,7 +198,7 @@ A operação compromissada também é central no Brasil, tanto na gestão de liq
     a: [\$300.000, a entregar pelo tomador do dinheiro.], b: [\$300.000, a entregar pelo fornecedor do dinheiro.], c: [zero, porque o título ainda vale mais do que o empréstimo.], r: "A",
     e: [1,02 × 20,0 − 20,1 = 0,3 milhão, positivo, devido por quem tomou o dinheiro e entregou o título. A alternativa B inverte as partes. Em C, o valor ainda cobre o empréstimo, mas o contrato exige 102%, não 100%.]),
   (q: [Em relação a uma linha de crédito não comprometida, uma linha comprometida oferece à empresa:],
-    a: [custo menor, porque o banco conhece melhor o cliente.], b: [dispensa de juros sobre a parcela sacada.], c: [maior segurança de acesso, em troca de uma taxa sobre o limite.], r: "C",
+    a: [custo menor, porque o banco conhece melhor o cliente.], b: [dispensa de juros sobre a parcela sacada.], c: [maior segurança de acesso, em troca de uma taxa de compromisso.], r: "C",
     e: [O compromisso formal do banco reduz o risco de ficar sem recursos, e a taxa de compromisso remunera essa obrigação. O custo total é maior, não menor (A), e os juros sobre o saque continuam devidos (B).]),
   (q: [Investidores em #emph[commercial paper] costumam exigir que o emissor mantenha linhas bancárias de reserva principalmente por causa do risco de:],
     a: [variação cambial.], b: [rolagem.], c: [resgate antecipado.], r: "B",

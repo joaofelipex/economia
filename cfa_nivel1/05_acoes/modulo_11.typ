@@ -49,6 +49,7 @@ O *preço-alvo* é a estimativa do preço da ação em uma data futura, em geral
 
 O preço-alvo não é o mesmo que o valor intrínseco de hoje. Se o valor de hoje está certo e o preço converge para ele, daqui a um ano a ação deve valer mais, porque o capital rende, e menos, porque pagou dividendos:
 $ "Preço-alvo"_1 = V_0 times (1 + r_e) - D_1 $
+em que $r_e$ é o retorno exigido pelo acionista e $D_1$, o dividendo pago no fim do período.
 
 O retorno total esperado, com o preço atual $P_0$, é
 $ "retorno esperado" = ("Preço-alvo"_1 + D_1) / P_0 - 1 $
@@ -93,7 +94,7 @@ A análise *sell-side* é produzida por corretoras e bancos de investimento e di
 
 As conclusões diferem mesmo quando a análise é igualmente boa. O sell-side diz se a ação é atraente em geral; o buy-side pergunta se ela melhora *esta* carteira. Uma ação com bom retorno esperado pode ser recusada por aumentar a concentração em um setor, por falta de liquidez para o tamanho do fundo ou por restrição do mandato. Além disso, o gestor pode manter uma ação que o sell-side rebaixou, se seu horizonte é de cinco anos e não de doze meses.
 
-Há evidência conhecida de que recomendações de venda são menos frequentes que as de compra no sell-side. As explicações incluem o interesse em manter relações com as empresas cobertas, o fato de a maior parte dos clientes só poder comprar e a tendência de abandonar a cobertura de ações de que não se gosta. As normas tentam conter os conflitos: separação entre pesquisa e banco de investimento, remuneração não vinculada a operações, períodos de silêncio e, nos Estados Unidos, certificação de que o relatório reflete a opinião pessoal do analista. Na União Europeia, regras em vigor desde 2018 separaram o pagamento de pesquisa e de corretagem; reformas posteriores voltaram a permitir, sob condições, o pagamento conjunto.
+No sell-side, recomendações de venda são muito menos frequentes que as de compra: nas ações do S&P 500, elas têm sido cerca de 5% do total, segundo levantamentos da FactSet. As explicações incluem o interesse em manter relações com as empresas cobertas, o fato de muitos clientes não venderem a descoberto e a tendência de abandonar a cobertura de ações de que não se gosta. As normas tentam conter os conflitos: separação entre pesquisa e banco de investimento, remuneração não vinculada a operações, períodos de silêncio e, nos Estados Unidos, certificação de que o relatório reflete a opinião pessoal do analista. Na União Europeia, regras em vigor desde 2018 separaram o pagamento de pesquisa e de corretagem; reformas posteriores voltaram a permitir, sob condições, o pagamento conjunto.
 
 O sell-side presta serviços que vão além da recomendação: conhecimento setorial, modelos prontos, acesso a empresas e o *consenso* de estimativas, que mostra o que está embutido no preço. O investidor experiente usa o relatório como fonte de dados e de argumentos e forma o próprio juízo.
 

@@ -82,7 +82,7 @@ Com juros baixos, a opção vale pouco. Com juros altos, o direito de devolver o
 A tabela usa os mesmos títulos da figura. Em todas as colunas, *a opção reduz a duração efetiva*, seja do emissor, seja do investidor. O que muda é a região em que a redução é grande: juros baixos para o resgatável, juros altos para o que tem opção de venda.
 
 #atencao[
-A duração efetiva de um título resgatável *aumenta* quando os juros sobem, ao contrário do que ocorre com um título comum. O investidor tem duração curta quando gostaria de tê-la longa (juros em queda) e longa quando gostaria de tê-la curta (juros em alta). É por esse desconforto que o resgatável paga rendimento maior.
+Na faixa de juros em que o resgate é plausível, a duração efetiva de um título resgatável *aumenta* quando os juros sobem, ao contrário do que ocorre com um título comum. Só com juros muito altos, quando a opção quase não vale nada, os dois passam a se comportar da mesma forma. O investidor tem duração curta quando gostaria de tê-la longa (juros em queda) e longa quando gostaria de tê-la curta (juros em alta). É por esse desconforto que o resgatável paga rendimento maior.
 ]
 
 === 13.4 Estimando a variação do preço
@@ -111,7 +111,7 @@ Se o enunciado menciona opção embutida, hipoteca com pagamento antecipado ou d
 
 === 13.5 Duração por taxa-chave
 
-A duração efetiva resume em um número a exposição a um deslocamento *paralelo*. O exemplo dos halteres, no Módulo 12, mostrou que carteiras de mesma duração podem reagir de formas opostas quando a curva se inclina. É preciso saber *em que ponto da curva* está o risco.
+A duração efetiva resume em um número a exposição a um deslocamento *paralelo*. O exemplo dos halteres, no Módulo 12, mostrou que carteiras de mesma duração podem reagir de formas muito diferentes quando a curva se inclina. É preciso saber *em que ponto da curva* está o risco.
 
 #definicao("duração por taxa-chave")[
 A *duração por taxa-chave* (#emph[key rate duration], KRD, ou #emph[partial duration]) é a sensibilidade percentual do preço a uma mudança da taxa de referência em um único vencimento $k$, mantidas as demais:
@@ -154,7 +154,7 @@ Concentrada: $-("0,10" times -"0,30%" + "0,60" times -"0,10%" + "4,30" times "0,
 
 Em halteres: $-("0,90" times -"0,30%" + "0,60" times -"0,10%" + "0,50" times "0,10%" + "3,00" times "0,40%") = -"0,92%"$.
 
-A carteira em halteres perde quase três vezes mais, porque 60% do seu risco está no ponto de 30 anos, o que mais subiu. Um gestor que teme a inclinação da curva reduziria a exposição nesse vértice sem alterar a duração total.
+A carteira em halteres perde quase o triplo, porque 60% do seu risco está no ponto de 30 anos, o que mais subiu. Um gestor que teme a inclinação da curva reduziria a exposição nesse vértice sem alterar a duração total.
 ]
 
 ==== Durações parciais negativas

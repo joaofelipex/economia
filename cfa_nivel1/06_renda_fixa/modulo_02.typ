@@ -76,7 +76,7 @@ Repare que a comparação com os limites se faz #strong[depois] de somar a marge
 ]
 
 ==== Cupom crescente e cupom ligado a crédito
-Em um título de cupom crescente (#emph[step-up bond]), o cupom aumenta em datas ou eventos predefinidos. A alta pode ser ligada a tempo, a um rebaixamento de rating ou ao descumprimento de uma meta ambiental. O aumento após rebaixamento compensa em parte o investidor pela piora do crédito, embora também onere o emissor quando ele está mais frágil. Nota ligada a crédito (#emph[credit-linked note]) é outra família: seu cupom ou principal depende de um evento de crédito em uma entidade de referência, que pode ser diferente do emissor.
+Em um título de cupom crescente (#emph[step-up bond]), o cupom aumenta em datas ou eventos predefinidos. A alta pode ser ligada a tempo, a um rebaixamento de rating ou ao descumprimento de uma meta ambiental. O aumento após rebaixamento compensa em parte o investidor pela piora do crédito, embora também onere o emissor quando ele está mais frágil. Quando o cupom varia com o rating do próprio emissor, sobe se a nota cai e recua se ela melhora, usa-se também o nome cupom ligado a crédito (#emph[credit-linked coupon]). No mercado de derivativos, a nota ligada a crédito (#emph[credit-linked note]) costuma designar outra família: um título cujo cupom ou principal depende de um evento de crédito em uma entidade de referência, que pode ser diferente do emissor.
 
 ==== Pagamento em espécie
 O título com pagamento em espécie (#emph[payment-in-kind], PIK) permite ao emissor pagar juros com mais dívida em vez de dinheiro. A saída de caixa é adiada, mas o principal cresce como juros compostos. A estrutura é usada por empresas muito alavancadas, e seu uso costuma ser sinal de caixa apertado; os investidores exigem yield maior por isso.
@@ -106,7 +106,7 @@ Título indexado à inflação não é título sem risco de preço. Ele protege 
 ]
 
 === 2.3 Opções embutidas
-Uma opção embutida (#emph[embedded option]) é um direito incorporado ao contrato, que não pode ser negociado em separado. A regra que resolve a maior parte das questões tem uma linha: #strong[a opção que beneficia uma das partes é paga pela outra].
+Uma opção embutida (#emph[embedded option]) é um direito incorporado ao contrato, que não pode ser negociado em separado. A regra que resolve a maior parte das questões tem uma linha: #strong[quem fica com o direito paga por ele, e a outra parte é compensada]. Se a opção é do emissor, o yield exigido aumenta; se é do investidor, diminui.
 
 #table(columns: (1.15fr, 1.6fr, 0.9fr, 1.6fr),
   table.header([Cláusula], [Direito], [Beneficia], [Efeito em relação ao título simples]),
@@ -168,7 +168,7 @@ Um título está sujeito às regras do lugar em que é emitido e negociado, e n�
   [Global (#emph[global bond])], [Emitido ao mesmo tempo no euromercado e em ao menos um mercado doméstico], [Banco que emite dólares em Londres e em Nova York],
 )
 
-"Eurobônus" nada tem a ver com euro nem, necessariamente, com Europa. O nome segue a moeda: títulos em dólar emitidos fora dos Estados Unidos são eurodólares, e títulos em iene emitidos fora do Japão são euroienes. Tradicionalmente, o euromercado tem menos exigências de registro e divulgação, o que torna a emissão mais rápida e transfere ao investidor mais trabalho de análise.
+"Eurobônus" nada tem a ver com euro nem, necessariamente, com Europa. O nome segue a moeda: títulos em dólar emitidos fora dos Estados Unidos são #emph[Eurodollar bonds], e títulos em iene emitidos fora do Japão, #emph[Euroyen bonds]. Tradicionalmente, o euromercado tem menos exigências de registro e divulgação, o que torna a emissão mais rápida e transfere ao investidor mais trabalho de análise.
 
 Quanto à titularidade, o título ao portador (#emph[bearer bond]) pertence a quem o detém, e o título nominativo ou registrado (#emph[registered bond]) tem o dono identificado em um registro mantido pelo emissor, pelo agente fiduciário ou por uma central depositária. O portador já foi comum no euromercado; hoje predomina o registro, que facilita a fiscalização tributária e o combate à lavagem de dinheiro.
 
@@ -198,7 +198,7 @@ O ganho total de \$86,47 foi dividido em \$80,31 de juros e \$6,16 de ganho de c
 Situação simétrica ocorre com títulos comprados com prêmio: algumas jurisdições permitem amortizar o prêmio, reduzindo a renda de juros tributável a cada ano. Por fim, o desconto que surge no mercado secundário, depois da emissão, pode ter tratamento diferente do OID, conforme a lei local.
 
 #mercado[
-Títulos públicos brasileiros ilustram três estruturas deste módulo. A LTN (Tesouro Prefixado) é de cupom zero; a NTN-B (Tesouro IPCA+ com juros semestrais) tem principal indexado ao IPCA e cupom real; a LFT (Tesouro Selic) acompanha a taxa Selic diária. Debêntures incentivadas, criadas pela Lei 12.431/2011, foram desenhadas com benefício tributário para pessoas físicas, efeito análogo ao dos municipais americanos. Nada disso cai na prova.
+Títulos públicos brasileiros ilustram três estruturas deste módulo. A LTN (Tesouro Prefixado) é de cupom zero; a NTN-B (Tesouro IPCA+ com juros semestrais) tem principal indexado ao IPCA e cupom real; a LFT (Tesouro Selic) acompanha a taxa Selic diária. Debêntures incentivadas, criadas pela Lei 12.431/2011, têm alíquota zero de imposto de renda para pessoas físicas, efeito análogo ao dos municipais americanos. A Lei 15.588/2026, que passou a tributar em 5% os rendimentos de LCI, LCA, CRI e CRA emitidos a partir de 2027, não as incluiu. Nada disso cai na prova.
 ]
 
 #resumo[

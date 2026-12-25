@@ -119,7 +119,7 @@ Se o título rende 100 pontos-base a mais por ano do que um do governo, quase me
 ]
 
 ==== Liquidação
-A liquidação (#emph[settlement]) é a troca efetiva do título pelo dinheiro. T+1 indica um dia útil depois da negociação, e T+0 ou #emph[cash settlement], o mesmo dia. Títulos de governo costumam liquidar em T+1 e instrumentos do mercado monetário, em T+0 ou T+1. Títulos corporativos seguem T+1 ou T+2 conforme o mercado, com tendência de encurtamento.
+A liquidação (#emph[settlement]) é a troca efetiva do título pelo dinheiro. T+1 indica um dia útil depois da negociação, e T+0 ou #emph[cash settlement], o mesmo dia. Títulos de governo costumam liquidar em T+1 e instrumentos do mercado monetário, em T+0 ou T+1. Títulos corporativos seguem T+1 ou T+2 conforme o mercado, com tendência de encurtamento: os Estados Unidos adotaram T+1 em maio de 2024, e a União Europeia tem a mudança marcada para outubro de 2027.
 
 ==== Títulos em dificuldade
 Quando o emissor está em inadimplemento ou próximo dele, seus títulos passam a negociar como dívida em dificuldade (#emph[distressed debt]). O preço fica muito abaixo do par e deixa de refletir a taxa de juros, passando a refletir o valor que se espera recuperar. Os compradores típicos são fundos especializados, que participam da reestruturação e, às vezes, recebem ações da empresa reorganizada.

@@ -53,7 +53,7 @@
   (en: "over-the-counter (OTC)", pt: [mercado de balcão], s: [Negociação por meio de intermediários, fora de bolsa.]),
   (en: "distressed debt", pt: [dívida em dificuldade], s: [Emissor em inadimplemento ou próximo dele.]),
   (en: "rollover risk", pt: [risco de rolagem], s: [Não conseguir renovar a dívida que vence.]),
-  (en: "commercial paper", pt: [nota promissória comercial], s: [Dívida curta, sem garantia, de emissores de bom crédito.]),
+  (en: "commercial paper", pt: [nota comercial (dívida corporativa de curto prazo)], s: [Dívida curta, sem garantia, de emissores de bom crédito.]),
   (en: "committed line of credit", pt: [linha comprometida], s: [O banco se obriga a emprestar até o limite.]),
   (en: "factoring", pt: [cessão de recebíveis], s: [Venda de contas a receber com desconto.]),
   (en: "repurchase agreement (repo)", pt: [operação compromissada], s: [Venda de título com recompra acertada; empréstimo garantido.]),

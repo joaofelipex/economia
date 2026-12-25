@@ -3,7 +3,7 @@
 #let formulas-itens = (
   (f: [$ "EL" = "PD" times "EAD" times (1 - "RR") $], s: [Perda esperada em dinheiro. PD é a probabilidade de default, EAD a exposição e RR a recuperação. $"LGD" = 1 - "RR"$ em percentual.]),
   (f: [$ "Spread de crédito" approx "PD" times "LGD" $], s: [Compensação mínima pela perda média. PD anual e LGD em percentual. Invertida, dá a PD implícita no spread.]),
-  (f: [$ %Delta P approx &- "ModDur" times Delta s \ &+ 1/2 times "Conv" times (Delta s)^2 $], s: [Efeito de uma mudança de spread ($Delta s$) no preço, com benchmark parado. Variação em decimal: 100 pontos-base são 0,01.]),
+  (f: [$ % Delta "PV" approx &- "ModDur" times Delta s \ &+ 1/2 times "Conv" times (Delta s)^2 $], s: [Efeito de uma mudança de spread ($Delta s$) no preço, com benchmark parado. Variação em decimal: 100 pontos-base são 0,01.]),
   (f: [$ d_1 = d_0 times (1 + i)/(1 + g) - "pb" $], s: [Dívida pública sobre PIB no ano seguinte. $i$ é o custo nominal, $g$ o crescimento nominal e pb o resultado primário sobre PIB. Complementar.]),
   (f: [$ "DSCR" = ("Receita" - "Operação") / ("Principal" + "Juros") $], s: [Cobertura do serviço da dívida em títulos de receita. A operação inclui a manutenção. Abaixo de 1, o caixa do projeto não paga a dívida.]),
   (f: [$ "Cobertura" = "EBIT" / "Despesa de juros" $], s: [Quantas vezes o lucro operacional paga os juros. Maior é melhor. Há versão com EBITDA.]),

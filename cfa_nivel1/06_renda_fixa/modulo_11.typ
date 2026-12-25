@@ -132,7 +132,7 @@ Leia por coluna e por linha. Com prazo de 2 anos, cupom e rendimento quase não 
 
 É tentador concluir que mais prazo sempre significa mais duração. Vale para títulos sem cupom, ao par e com ágio. Para títulos com cupom *baixo em relação ao rendimento*, negociados com desconto, a duração cresce com o prazo, atinge um máximo e depois *diminui* lentamente.
 
-A explicação está no limite. Quando o prazo tende ao infinito, qualquer título com cupom se torna uma perpetuidade, cuja duração de Macaulay é $(1 + r) \/ r$ e não depende do cupom. Um título com desconto se aproxima desse limite por cima: em prazos longos, porém finitos, a perda de peso do principal ainda não foi compensada, e a duração ultrapassa o limite antes de voltar a ele.
+A explicação está no limite. Quando o prazo tende ao infinito, qualquer título com cupom se torna uma perpetuidade, cuja duração de Macaulay é $(1 + r) \/ r$ e não depende do cupom. Um título com desconto se aproxima desse limite por cima. Como os cupons são pequenos, em prazos longos, porém finitos, o principal ainda pesa bastante e está muito distante, o que puxa a média dos prazos para além do limite. Só quando o prazo é tão longo que o valor presente do principal se torna desprezível a duração volta a cair em direção ao limite.
 
 #exemplo("a duração que sobe e desce")[
 Títulos com cupom anual de 2% e rendimento de 9% têm as seguintes durações de Macaulay:
@@ -174,7 +174,7 @@ Um flutuante semestral de 10 anos está a 60 dias da última redefinição, em u
 As medidas são complementares. Uma posição pequena em títulos longos pode ter duração modificada alta e PVBP baixo. Para montar uma proteção, o gestor iguala o PVBP das duas pontas, e não a duração.
 
 #mercado[
-No Brasil, a Nota do Tesouro Nacional série B de 2050 ou de prazo mais longo tem taxa real e cupom de 6% ao ano; sua duração é bem menor do que o prazo, porque paga cupons semestrais. Já a Letra do Tesouro Nacional, sem cupom, tem duração de Macaulay igual ao prazo. O PVBP é conhecido nas mesas locais como DV01. Os princípios são os mesmos da prova; as convenções de 252 dias úteis não são cobradas.
+No Brasil, a Nota do Tesouro Nacional série B (NTN-B, ou Tesouro IPCA+ com juros semestrais) corrige o principal pelo IPCA e paga cupom real de 6% ao ano, em parcelas semestrais. Nos vencimentos longos, sua duração é bem menor do que o prazo, e mede a sensibilidade à taxa *real*. Já a Letra do Tesouro Nacional (LTN), sem cupom, tem duração de Macaulay igual ao prazo. O PVBP é conhecido nas mesas locais como DV01. Os princípios são os mesmos da prova; as convenções de 252 dias úteis não são cobradas.
 ]
 
 #prova[

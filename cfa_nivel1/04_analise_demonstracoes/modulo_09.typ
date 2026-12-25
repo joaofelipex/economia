@@ -24,7 +24,7 @@ A empresa mantém duas contas de lucro. Uma obedece às normas contábeis e serv
 
 $ "Despesa de tributos" = "tributo corrente" + Delta "DTL" - Delta "DTA" $
 
-DTL é o passivo fiscal diferido (#emph[deferred tax liability]) e DTA é o ativo fiscal diferido (#emph[deferred tax asset]). A expressão vale para os diferidos que passam pelo resultado: os ligados a itens de ORA, como a reavaliação de imobilizado no IFRS, vão para ORA, e os criados em uma combinação de negócios ajustam o goodwill.
+DTL é o passivo fiscal diferido (#emph[deferred tax liability]) e DTA é o ativo fiscal diferido (#emph[deferred tax asset]). A expressão vale para os diferidos que passam pelo resultado: os ligados a itens de OCI, como a reavaliação de imobilizado no IFRS, vão para OCI, e os criados em uma combinação de negócios ajustam o goodwill.
 
 === 9.2 Diferenças temporárias e permanentes
 

@@ -183,7 +183,7 @@ A dívida também disciplina. Empresas maduras com muito caixa e poucos projetos
 Gestores sabem mais sobre a empresa do que investidores. Quando ela emite ações, o mercado desconfia de que estejam caras e reduz o preço. Emitir dívida sugere confiança na capacidade de pagar. As escolhas de financiamento funcionam, portanto, como *sinais* (#emph[signaling]).
 
 #definicao("teoria da hierarquia")[
-  Segundo a *pecking order theory* (Myers e Majluf, 1984), as empresas preferem as fontes que revelam menos e sofrem menor desconto por falta de informação: primeiro os *recursos internos*, depois a *dívida* e, por último, a *emissão de ações*. A alavancagem observada resulta da história de lucros e investimentos, e não de uma meta.
+  Segundo a *pecking order theory* (Myers, 1984; Myers e Majluf, 1984), as empresas preferem as fontes que revelam menos e sofrem menor desconto por falta de informação: primeiro os *recursos internos*, depois a *dívida* e, por último, a *emissão de ações*. A alavancagem observada resulta da história de lucros e investimentos, e não de uma meta.
 ]
 
 A teoria explica por que empresas muito lucrativas têm, com frequência, pouca dívida, fato que o trade-off tem dificuldade em explicar: pela lógica fiscal, elas deveriam ser as mais endividadas.

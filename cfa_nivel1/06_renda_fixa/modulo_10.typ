@@ -138,7 +138,7 @@ A duração é de 3,5804 semestres, ou $"3,5804" \/ 2 = "1,79"$ ano. Pelo atalho
 ]
 
 #atencao[
-Os pesos usam o preço *cheio* (#emph[full price]), pois a soma dos valores presentes inclui os juros acumulados. Subtraia $t \/ T$ em *períodos*, antes de dividir por 2. Subtrair 0,25 do valor já anualizado é um erro frequente.
+Os pesos usam o preço *cheio* (#emph[full price]), pois a soma dos valores presentes inclui os juros corridos. Subtraia $t \/ T$ em *períodos*, antes de dividir por 2. Subtrair 0,25 do valor já anualizado é um erro frequente.
 ]
 
 Entre dois cupons, portanto, a duração cai um dia a cada dia. Quando o cupom é pago, sai da régua o peso mais próximo de hoje, e a duração sobe um pouco. O gráfico da duração ao longo da vida do título tem o formato de dentes de serra com tendência de queda.

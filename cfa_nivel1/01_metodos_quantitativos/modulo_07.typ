@@ -96,7 +96,7 @@ Uma amostra de 25 anos de um índice setorial tem retorno médio de 8,4% e desvi
 Com o fator normal 1,960 o intervalo seria de 6,05% a 10,75%, estreito demais para 25 observações.
 ]
 
-#atencao[A interpretação formal é sobre o método: se repetíssemos a amostragem muitas vezes, 95% dos intervalos assim construídos conteriam o parâmetro. Não significa que 95% dos *retornos* caem no intervalo; para isso usa-se o desvio-padrão, não o erro-padrão.]
+#atencao[A interpretação formal é sobre o método: se repetíssemos a amostragem muitas vezes, 95% dos intervalos assim construídos conteriam o parâmetro. O parâmetro é fixo; um intervalo já calculado o contém ou não, e por isso a "probabilidade de 95%" pertence ao procedimento, e não àquele par de números. Tampouco significa que 95% dos *retornos* caem no intervalo; para isso usa-se o desvio-padrão, não o erro-padrão.]
 
 O intervalo fica mais estreito quando a amostra aumenta, quando o desvio-padrão é menor ou quando se aceita um grau de confiança menor. Invertendo a fórmula, obtém-se o tamanho de amostra necessário para uma margem $E$:
 

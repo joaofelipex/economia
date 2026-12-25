@@ -189,7 +189,7 @@ No Brasil, o spread de debêntures costuma ser cotado sobre a taxa DI ou sobre o
 
 A sensibilidade a spread usa a mesma ferramenta dos módulos anteriores. O preço reage ao rendimento total, e uma mudança de spread com benchmark parado é uma mudança de rendimento:
 
-$ %Delta P approx - "AnnModDur" times Delta "Spread" + 1/2 times "AnnConvexity" times (Delta "Spread")^2 $
+$ % Delta "PV" approx - "AnnModDur" times Delta "Spread" + 1/2 times "AnnConvexity" times (Delta "Spread")^2 $
 
 Aqui AnnModDur é a duração modificada anualizada, AnnConvexity é a convexidade anualizada e a variação de spread entra em decimal. Para títulos com opções embutidas, usam-se duração e convexidade efetivas.
 

@@ -55,7 +55,7 @@ Quando a tabela informa *produção por trabalhador*, o custo de oportunidade do
 
 === 6.3 Tarifa: quem ganha e quem perde
 
-Governos restringem o comércio para proteger empregos e indústrias nascentes (#emph[infant industry]), preservar a segurança nacional, arrecadar, retaliar parceiros ou responder à venda abaixo do custo (#emph[dumping]). A *tarifa* (#emph[tariff]), imposto sobre importações, é o instrumento mais comum.
+Governos restringem o comércio para proteger empregos e indústrias nascentes (#emph[infant industry]), preservar a segurança nacional, arrecadar, retaliar parceiros ou responder ao #emph[dumping], a venda no exterior por preço menor que o cobrado no país de origem ou que o custo. A *tarifa* (#emph[tariff]), imposto sobre importações, é o instrumento mais comum.
 
 Um *país pequeno* (#emph[small country]) é aquele cujas compras não alteram o preço mundial. Nele, a tarifa eleva o preço interno em todo o seu valor.
 

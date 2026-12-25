@@ -128,11 +128,11 @@ Em troca do acesso ao público, a aberta registra-se no regulador, publica demon
 
 === 1.5 As rotas para a bolsa
 
-Uma companhia fechada torna-se aberta por três caminhos principais. A pergunta que os separa é: entra dinheiro novo na empresa, e quem garante o preço?
+Uma companhia fechada torna-se aberta por três caminhos principais. A pergunta que os separa é: entra dinheiro novo na empresa, e quem garante o preço? Há também uma via indireta: ser comprada por uma companhia já listada, caso em que os antigos donos recebem dinheiro ou ações da adquirente e o negócio passa a pertencer a um grupo de capital aberto.
 
 ==== Oferta pública inicial
 
-Na *oferta pública inicial* (#emph[initial public offering], IPO), a empresa contrata bancos de investimento, prepara um prospecto, apresenta-se a investidores e vende ações ao público, que passam a ser negociadas em bolsa. Os bancos costumam atuar como *subscritores* (#emph[underwriters]), comprando a emissão e assumindo o risco de não conseguir revendê-la. As ações vendidas podem ser novas, caso em que os recursos entram no caixa da empresa (oferta primária), ou pertencer a acionistas atuais, que ficam com o dinheiro (oferta secundária). Novas emissões posteriores da companhia já listada são *ofertas subsequentes* (#emph[seasoned] ou #emph[secondary equity offerings]).
+Na *oferta pública inicial* (#emph[initial public offering], IPO), a empresa contrata bancos de investimento, prepara um prospecto, apresenta-se a investidores e vende ações ao público, que passam a ser negociadas em bolsa. Os bancos costumam atuar como *subscritores* (#emph[underwriters]), comprando a emissão e assumindo o risco de não conseguir revendê-la. As ações vendidas podem ser novas, caso em que os recursos entram no caixa da empresa (oferta primária), ou pertencer a acionistas atuais, que ficam com o dinheiro (oferta secundária). Novas emissões posteriores da companhia já listada são *ofertas subsequentes* (#emph[seasoned equity offerings] ou #emph[follow-on offerings]). Não as confunda com a oferta secundária, em que quem vende são os acionistas e nenhum dinheiro entra na empresa.
 
 #exemplo("os números de uma oferta inicial")[
   A Nortense Alimentos tem 60 milhões de ações e é avaliada em \$~900 milhões antes da oferta, ou \$~15 por ação. Emite 20 milhões de ações novas a esse preço, e os bancos cobram 5% do valor captado.
@@ -178,7 +178,7 @@ A composição do capital altera incentivos. *Investidores institucionais*, como
 A propriedade também acompanha o *ciclo de vida* (#emph[life cycle]) da empresa. No início, o dinheiro vem dos fundadores, de pessoas próximas e de investidores-anjo; depois, de fundos de venture capital; na expansão, de private equity e da bolsa; na maturidade, a companhia se financia com lucros retidos e dívida e devolve capital por dividendos e recompras; no declínio, pode ser vendida ou sair da bolsa.
 
 #mercado[
-  No Brasil, a sociedade limitada (Ltda.) corresponde aproximadamente à #emph[private limited company], e a sociedade anônima pode ser fechada ou aberta, esta com registro na CVM. O titular de empresa individual comum responde ilimitadamente, mas a sociedade limitada pode ter um único sócio. Por anos os dividendos foram isentos na pessoa física. A Lei 15.270/2025 instituiu, a partir de janeiro de 2026, retenção de 10% sobre os lucros e dividendos pagos por uma mesma empresa a uma mesma pessoa física residente quando passam de R\$~50 mil no mês. Nada disso é cobrado na prova, que fornece as alíquotas no enunciado.
+  No Brasil, a sociedade limitada (Ltda.) corresponde aproximadamente à #emph[private limited company], e a sociedade anônima pode ser fechada ou aberta, esta com registro na CVM. O titular de empresa individual comum responde ilimitadamente, mas a sociedade limitada pode ter um único sócio. Por anos os dividendos foram isentos na pessoa física. A Lei 15.270/2025 instituiu, a partir de janeiro de 2026, retenção de 10% sobre os lucros e dividendos pagos por uma mesma empresa a uma mesma pessoa física residente quando passam de R\$~50 mil no mês. A alíquota incide sobre o total pago, e não só sobre o excedente, e a lei preserva lucros apurados até 2025 cuja distribuição tenha sido aprovada até o fim daquele ano, nas condições que fixa. Nada disso é cobrado na prova, que fornece as alíquotas no enunciado.
 ]
 
 #prova[
@@ -213,7 +213,7 @@ A propriedade também acompanha o *ciclo de vida* (#emph[life cycle]) da empresa
   (q: [Uma empresa tem 50 milhões de ações cotadas a \$~24, das quais 30% pertencem ao fundador e 10% a um parceiro estratégico, ambos sem intenção de vender. O valor do free float é mais próximo de:],
    a: [\$~480 milhões.], b: [\$~720 milhões.], c: [\$~1.200 milhões.],
    r: "B", e: [O free float é de 60% de 50 milhões, ou 30 milhões de ações\; 30 × 24 = 720 milhões. A (480) é o valor das posições estratégicas, a parcela que deveria ser excluída. C (1.200) é a capitalização total.]),
-  (q: [Uma empresa de software conhecida, com caixa abundante, deseja apenas permitir que funcionários e investidores antigos vendam ações em bolsa, ao menor custo de emissão. A rota mais adequada é:],
+  (q: [Uma empresa de software conhecida, com caixa abundante, deseja apenas permitir que funcionários e investidores antigos vendam ações em bolsa, ao menor custo possível. A rota mais adequada é:],
    a: [uma IPO com oferta primária.], b: [uma listagem direta.], c: [uma aquisição alavancada.],
    r: "B", e: [A listagem direta dá liquidez às ações existentes sem emissão nem subscrição. A traria capital de que a empresa não precisa, com comissões e subprecificação. C retira companhias da bolsa, em vez de listá-las.]),
   (q: [Em uma oferta inicial, a empresa vende 10 milhões de ações novas a \$~20, e os fundadores vendem 5 milhões de ações próprias ao mesmo preço. A comissão dos bancos é de 6% sobre o valor vendido por cada parte. Os recursos líquidos recebidos pela empresa são mais próximos de:],

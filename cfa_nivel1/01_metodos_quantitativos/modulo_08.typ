@@ -41,7 +41,7 @@ Um analista atribui probabilidades a três cenários para uma ação e um títul
 + *Desvios.* Ação: $-20$, $2$, $16$. Título: $"0,5"$, $"1,5"$, $-"3,5"$. Os produtos estão na última coluna.
 + *Variâncias.* Ação: $"0,25"(400) + "0,50"(4) + "0,25"(256) = 166$, logo $sigma = "12,88%"$. Título: $"0,25"("0,25") + "0,50"("2,25") + "0,25"("12,25") = "4,25"$, logo $sigma = "2,06%"$.
 + *Covariância.* $"0,25"(-10) + "0,50"(3) + "0,25"(-56) = -15$ (em pontos percentuais ao quadrado, ou $-"0,0015"$ em decimais).
-+ *Correlação.* $-15\/("12,88" times "2,06") = -"0,56"$.
++ *Correlação.* $-15\/sqrt(166 times "4,25") = -15\/"26,56" = -"0,56"$.
 
 O título tende a compensar a ação, sobretudo na expansão, quando os juros sobem.
 ]
@@ -80,7 +80,7 @@ Use dois ativos que servirão até o fim do módulo: *Ações*, com retorno espe
   [Desvio-padrão da carteira], [14,00%], [12,49%], [11,14%], [10,77%], [6,00%],
 )
 
-O retorno esperado não depende da correlação; o risco, sim. Três casos resumem a ideia:
+O retorno esperado não depende da correlação; o risco, sim. Três casos resumem a ideia, com pesos positivos nos dois ativos:
 
 - *$rho = +1$*: o desvio-padrão da carteira é a média ponderada dos desvios-padrão. Não há benefício de diversificação.
 - *$-1 < rho < +1$*: o desvio-padrão é *menor* que a média ponderada. Portanto, a diversificação ajuda sempre que a correlação é menor que $+1$; não é preciso que seja negativa.
@@ -96,7 +96,7 @@ $ sigma_p^2 = overline(sigma^2) / N + (1 - 1/N) overline("Cov") $
 
 O primeiro termo desaparece quando $N$ cresce; o segundo tende à covariância média. Com desvio-padrão de 30% e correlação média de 0,20 (covariância média de 0,018), o risco da carteira cai de 30% com um ativo para 15,9% com 10 e 13,9% com 50, mas nunca passa abaixo de $sqrt("0,018") = "13,4%"$. O que desaparece é o risco *específico* (#emph[unsystematic risk]); o que fica é o risco *sistemático* (#emph[systematic risk]), comum a todos.
 
-#mercado[Um investidor que concentra tudo em ações brasileiras elimina o risco de cada empresa, mas não os choques comuns de câmbio, juros e risco fiscal. A diversificação internacional reduz a covariância média e, com ela, o piso de risco. O ponto conceitual cai na prova; o caso brasileiro, não.]
+#mercado[Um investidor que diversifica apenas entre ações brasileiras elimina boa parte do risco de cada empresa, mas não os choques comuns de câmbio, juros e risco fiscal. A diversificação internacional reduz a covariância média e, com ela, o piso de risco. O ponto conceitual cai na prova; o caso brasileiro, não.]
 
 === 8.4 Carteira de mínima variância
 

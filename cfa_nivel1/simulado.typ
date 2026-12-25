@@ -49,8 +49,8 @@
 #let chave(sessao) = {
   let todas = sessao.map(p => p.at(1)).flatten().map(x => x.r)
   set text(size: 9.5pt)
-  table(columns: (1fr,) * 10, align: center, fill: (x, y) => if calc.odd(y) { luma(249) } else { white },
-    ..todas.enumerate(start: 1).map(((i, r)) => [#text(fill: luma(110), size: 8.5pt)[#i] #strong(r)]))
+  table(columns: (1fr,) * 10, align: center, inset: (x: 5pt, y: 3.4pt), fill: (x, y) => if calc.odd(y) { luma(249) } else { white },
+    ..todas.enumerate(start: 1).map(((i, r)) => [#text(fill: luma(110), size: 8.5pt)[#i] #text(fill: luma(20), strong(r))]))
 }
 #let faixas(sessao) = {
   let n = 1
@@ -59,7 +59,8 @@
     linhas += ([#nome], [#n a #(n + itens.len() - 1)], [#itens.len()], [], [])
     n += itens.len()
   }
-  table(columns: (1fr, auto, auto, auto, auto), table.header([Assunto], [Questões], [Total], [Acertos], [%]), ..linhas)
+  set text(size: 9.5pt)
+  table(columns: (1fr, auto, auto, 5em, 4em), inset: (x: 7pt, y: 3.4pt), table.header([Assunto], [Questões], [Total], [Acertos], [%]), ..linhas)
 }
 
 = Simulado completo

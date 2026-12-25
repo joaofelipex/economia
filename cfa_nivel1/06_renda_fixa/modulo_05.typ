@@ -155,7 +155,7 @@ A última linha amarra a tabela. O título público informa quanto custa o tempo
 ]
 
 #mercado[
-O Tesouro Nacional vende títulos em leilões com cronograma público, a instituições credenciadas (#emph[dealers]), e diretamente a pessoas físicas pelo Tesouro Direto. O papel do comprador pessoa física no Tesouro Direto lembra o do lance não competitivo: ele aceita o preço do sistema. A regra de cada leilão está no edital. Não é assunto da prova.
+O Tesouro Nacional vende títulos em leilões com cronograma público, dos quais participam instituições financeiras, entre elas um grupo credenciado de #emph[dealers], e diretamente a pessoas físicas pelo Tesouro Direto. O comprador do Tesouro Direto lembra o autor do lance não competitivo: ele aceita o preço do sistema. A regra de cada leilão está no edital. Não é assunto da prova.
 ]
 
 #resumo[
@@ -186,7 +186,7 @@ O Tesouro Nacional vende títulos em leilões com cronograma público, a institu
     a: [na capacidade de tributar do município.], b: [na demanda e nos custos operacionais da estação.], c: [no capital exigível dos países-membros.], r: "B",
     e: [É um #emph[revenue bond], cujo pagamento depende do projeto. A capacidade de tributar (A) é o foco na obrigação geral, e o capital exigível (C) é próprio dos supranacionais.]),
   (q: [Dois títulos do mesmo tesouro têm cupom e prazo quase idênticos. O emitido mais recentemente, em comparação com o mais antigo, terá mais provavelmente:],
-    a: [yield menor, por ser mais líquido.], b: [yield maior, por ter mais prazo de crédito.], c: [o mesmo yield, por ter o mesmo devedor.], r: "A",
+    a: [yield menor, por ser mais líquido.], b: [yield maior, por vencer um pouco depois.], c: [o mesmo yield, por ter o mesmo devedor.], r: "A",
     e: [O #emph[on-the-run] é mais procurado, tem preço maior e yield menor. A diferença de prazo é desprezível (B), e a igualdade de crédito (C) não elimina o prêmio de liquidez.]),
   (q: [O apoio mais característico dos títulos emitidos por um banco multilateral de desenvolvimento é:],
     a: [a arrecadação de impostos do país-sede.], b: [o capital integralizado e exigível dos países-membros e os empréstimos concedidos.], c: [a garantia real sobre os projetos financiados.], r: "B",

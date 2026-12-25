@@ -145,6 +145,7 @@ Fonte em Typst (`.typ`); o PDF correspondente é gerado com `typst compile arqui
 | `apostila_05_projetos` | Projetos práticos de portfólio e guia de TCC |
 | `apostila_06_matematica_financeira` | Matemática Financeira (juros, amortização, VPL, TIR, aplicações no Brasil) |
 | `apostila_07_financas` | Finanças (CAPM, WACC, valuation, estudo de caso integrador) |
+| `cfa_nivel1_completo` e `cfa_nivel1/` | CFA Nível I (programa de 2027): dez apostilas, simulado de 180 questões em inglês e volume único; ver `cfa_nivel1/LEIAME.md` |
 | `livro_python_economia` | Livro completo: Python para Economia |
 | `livro_investimentos` | Livro acadêmico: Investimentos, Economia e Mercado Financeiro (6 partes, 20 capítulos) |
 

@@ -100,7 +100,7 @@ Um modelo só é útil se funcionar em dados que nunca viu. Por isso, a base é 
 Ocorre quando o modelo aprende o ruído da amostra de treino como se fosse padrão. O erro no treino é muito baixo, mas o desempenho fora da amostra é ruim. O oposto é o *subajuste* (#emph[underfitting]): o modelo é simples demais, trata padrões verdadeiros como ruído e erra tanto no treino quanto no teste.
 ]
 
-#fig("01_metodos_quantitativos/figuras/11_sobreajuste", [Desenho esquemático do erro conforme a complexidade do modelo. No treino, o erro sempre cai; na validação, cai e depois volta a subir.], largura: 76%)
+#fig("01_metodos_quantitativos/figuras/11_sobreajuste", [Desenho esquemático do erro conforme a complexidade do modelo. No treino, o erro sempre cai; na validação, cai e depois volta a subir.], largura: 60%)
 
 O sobreajuste é um perigo particular em finanças. A relação entre sinal e ruído nos retornos é baixa, o histórico é curto, e as relações mudam no tempo à medida que outros participantes as exploram. Algumas defesas:
 
@@ -131,7 +131,7 @@ Um modelo avaliou 1.000 empréstimos do conjunto de teste, dos quais 100 ficaram
 Uma regra que aprovasse todos teria acurácia de 90% e não encontraria nenhum inadimplente. A escolha do modelo depende do custo de cada erro: conceder um empréstimo ruim costuma custar mais do que recusar um bom.
 ]
 
-O cálculo dessas medidas vai além do que o programa descreve para este nível, mas a ideia de que há mais de um tipo de erro é útil em qualquer questão sobre avaliação de modelos.
+O programa não chega a pedir o cálculo dessas medidas; importa a ideia de que há mais de um tipo de erro.
 
 === 11.5 Linguagem natural e modelos de linguagem
 
@@ -141,16 +141,11 @@ O cálculo dessas medidas vai além do que o programa descreve para este nível,
 
 O fluxo clássico limpa o texto, divide-o em unidades chamadas *tokens*, converte as unidades em números e treina um modelo sobre eles. O jargão financeiro exige cuidado: em uma lista genérica, "passivo", "custo" e "risco" soam negativos, mas em um balanço são termos neutros.
 
-Alguns usos em investimentos:
-
-- medir mudanças de tom entre teleconferências de resultados consecutivas;
-- comparar comunicados de bancos centrais para inferir a direção da política monetária;
-- monitorar notícias e controvérsias sobre milhares de emissores;
-- verificar comunicações internas para fins de conformidade.
+Em investimentos, serve para medir mudanças de tom entre teleconferências de resultados, comparar comunicados de bancos centrais, monitorar notícias sobre milhares de emissores e verificar comunicações internas para fins de conformidade.
 
 ==== Modelos de linguagem de grande porte
 
-Um *modelo de linguagem de grande porte* (#emph[large language model], LLM) é uma rede neural profunda treinada com enorme volume de texto para prever a continuação de uma sequência de tokens. Dessa tarefa simples surgem capacidades amplas, como resumir, classificar, traduzir, responder a perguntas e escrever código. Esses modelos fazem parte da *inteligência artificial generativa* (#emph[generative AI]), que cria conteúdo novo, em contraste com modelos que apenas classificam ou preveem.
+Um *modelo de linguagem de grande porte* (#emph[large language model], LLM) é uma rede neural profunda treinada com enorme volume de texto para prever a continuação de uma sequência de tokens. Dessa tarefa simples surgem capacidades amplas, como resumir, classificar, traduzir, responder a perguntas e escrever código; um ajuste posterior, com instruções e avaliações humanas, torna o modelo mais útil como assistente. Esses modelos fazem parte da *inteligência artificial generativa* (#emph[generative AI]), que cria conteúdo novo, em contraste com modelos que apenas classificam ou preveem.
 
 Na análise de investimentos, ajudam a extrair cláusulas de contratos, comparar relatórios e preparar rascunhos. Os limites precisam estar claros:
 
@@ -179,7 +174,7 @@ A *negociação algorítmica* (#emph[algorithmic trading]) é a execução por c
 
 O *consultor automatizado* (#emph[robo-adviser]) coleta objetivos e tolerância ao risco por questionário e recomenda ou administra uma carteira, em geral com fundos de índice. Pode ser totalmente automático ou assistido por um profissional. As vantagens são custo e acesso; a limitação está em circunstâncias complexas, como sucessão ou empresas familiares, e em momentos de crise, quando o cliente precisa de orientação.
 
-#mercado[No Brasil, a Lei Geral de Proteção de Dados (Lei 13.709, de 2018) restringe o uso de dados pessoais e dá ao titular o direito de pedir a revisão de decisões tomadas unicamente com base em tratamento automatizado, o que inclui decisões de crédito. A consultoria automatizada segue as regras da consultoria de valores mobiliários e o dever de verificar a adequação ao perfil do investidor. Esses detalhes não caem na prova.]
+#mercado[No Brasil, a Lei Geral de Proteção de Dados (Lei 13.709, de 2018) disciplina o uso de dados pessoais. O artigo 20 permite ao titular pedir a revisão de decisões tomadas unicamente com base em tratamento automatizado que afetem seus interesses, como as que definem seu perfil de crédito. A consultoria por algoritmo está sujeita às mesmas regras da consultoria tradicional e não reduz a responsabilidade do consultor (Resolução CVM 19, artigo 17); a administração automatizada de carteiras tem regra equivalente (Resolução CVM 21, artigo 19). Esses detalhes não caem na prova.]
 
 === 11.7 Limites, riscos e governança
 

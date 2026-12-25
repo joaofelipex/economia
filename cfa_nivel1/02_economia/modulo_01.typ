@@ -81,6 +81,12 @@ O menor ATC é \$ 67 (cinco lotes) e o menor AVC é \$ 40. Logo, \$ 67 é o pre�
 
 Para uma empresa com poder de mercado, a comparação pelo mínimo das curvas não serve, porque o preço depende da quantidade. Usa-se a comparação direta entre TR, TC e TVC na quantidade em que $"MR" = "MC"$.
 
+#exemplo("operar ou parar com poder de mercado")[
+Uma editora enfrenta a demanda $P = 50 - Q$, tem custo marginal constante de 10 e custo fixo de 500. De $50 - 2 Q = 10$ vem $Q = 20$ e $P = 30$. Então $"TR" = 600$, $"TVC" = 200$ e $"TC" = 700$.
+
+Como $"TR" > "TVC"$, ela opera no curto prazo e perde 100, em vez dos 500 da paralisação. Como $"TR" < "TC"$, sai no longo prazo se nada mudar. Só empataria com custo fixo de 400, quando $"TR" = "TC"$.
+]
+
 === 1.3 Escala e custo no longo prazo
 
 A curva de custo médio de longo prazo (#emph[long-run average total cost], LRATC) mostra o menor custo unitário possível em cada escala, quando a empresa pode escolher o tamanho da planta. Ela é a envoltória das curvas de curto prazo.
@@ -246,7 +252,7 @@ $"HHI" = 900 + 625 + 400 + 100 + 100 + 25 = "2.150"$. O inverso do índice em fr
 Se a terceira (20%) comprar uma de 10%, o índice sobe $2 times 20 times 10 = 400$ pontos, para 2.550, e $"CR"_4$ passa a $30 + 30 + 25 + 10 = 95%$.
 ]
 
-A razão de concentração é fácil de calcular, porém quase não reage a fusões entre as líderes: se duas das quatro maiores se unem, o índice só ganha a participação da antiga quinta colocada. O HHI, por elevar ao quadrado, dá mais peso às grandes e capta melhor essas fusões. As autoridades antitruste dos Estados Unidos, em suas diretrizes de 2023, tratam mercados com HHI acima de 1.800 como altamente concentrados e examinam com rigor fusões que acrescentem mais de 100 pontos.
+A razão de concentração é fácil de calcular, porém quase não reage a fusões entre as líderes: se duas das quatro maiores se unem, o índice só ganha a participação da antiga quinta colocada. O HHI, por elevar ao quadrado, dá mais peso às grandes e capta melhor essas fusões. As autoridades antitruste dos Estados Unidos, em suas diretrizes de 2023, tratam mercados com HHI acima de 1.800 como altamente concentrados e presumem prejudicial à concorrência, salvo prova em contrário, a fusão que leve o índice a esse nível com aumento superior a 100 pontos.
 
 As duas medidas têm limitações em comum. Nenhuma considera a *elasticidade da demanda* nem a *possibilidade de entrada*: um setor com uma única empresa e entrada fácil pode ter preço próximo do competitivo. Ambas dependem da definição do mercado relevante, que pode excluir importados e substitutos.
 
