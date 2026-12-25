@@ -546,8 +546,8 @@ elas aparecem em Python:
 
 #figure(
   align(center)[#table(
-    columns: (13.21%, 30.19%, 39.62%, 16.98%),
-    align: (auto,auto,auto,auto,),
+    columns: (15%, 25%, 16%, 44%),
+    align: (left,left,left,left,),
     table.header([Fonte], [O que oferece], [Biblioteca
       Python], [Exemplo],),
     table.hline(),
@@ -560,7 +560,7 @@ elas aparecem em Python:
     nacionais], [`ipeadatapy`], [`ipeadatapy.timeseries("PRECOS12_IPCA12")`],
     [#strong[IBGE SIDRA]], [Censo, PNAD Contínua, Contas Nacionais
     Trimestrais, microdados
-    agregados], [`sidrapy`], [`sidrapy.get_table(table_code="1737", ...)`],
+    agregados], [`sidrapy`], [`sidrapy.get_table("1737", ...)`],
   )]
   , kind: table
   )
@@ -573,9 +573,11 @@ manipular o resultado, não.
 ```python
 from bcb import sgs
 
-# Código 433 = IPCA (variação mensal, %); código 11 = SELIC (taxa diária, % a.a.)
+# Código 433 = IPCA (variação no mês, %)
+# Código 4189 = SELIC acumulada no mês, anualizada (% ao ano, dado mensal)
+# Cuidado: o código 11 é a SELIC diária, em % ao DIA (não é a taxa anual)
 ipca = sgs.get({"IPCA": 433}, start="2020-01-01")
-selic = sgs.get({"SELIC": 11}, start="2020-01-01")
+selic = sgs.get({"SELIC": 4189}, start="2020-01-01")
 
 print(ipca.head())
 print(type(ipca))   # <class 'pandas.core.frame.DataFrame'>
@@ -2948,20 +2950,21 @@ import pandas as pd
 import numpy as np
 from bcb import sgs
 
-# 1. Baixar dados (BCB SGS: 433 = IPCA mensal, 11 = SELIC diária)
+# 1. Baixar dados, ambos mensais (BCB SGS: 433 = IPCA no mês, %;
+#    4189 = SELIC acumulada no mês, anualizada, % ao ano)
 ipca = sgs.get({"IPCA": 433}, start="2015-01-01")
-selic = sgs.get({"SELIC": 11}, start="2015-01-01")
+selic = sgs.get({"SELIC": 4189}, start="2015-01-01")
 
 # 2. Juntar as duas séries por data
-df = pd.merge(ipca, selic, on="Date", how="inner")
-df = df.set_index("Date")
+df = pd.merge(ipca, selic, on="Date", how="inner")   # "Date" é o Index das duas
 df.index = pd.to_datetime(df.index)
 
 # 3. Criar colunas derivadas
-df["juro_real_aprox"] = df["SELIC"] - df["IPCA"]
 df["ipca_acum_12m"] = df["IPCA"].rolling(window=12).apply(
     lambda janela: ((1 + janela / 100).prod() - 1) * 100
 )
+# Juro real ex-post (Fisher): SELIC e IPCA na mesma unidade (% ao ano)
+df["juro_real"] = ((1 + df["SELIC"] / 100) / (1 + df["ipca_acum_12m"] / 100) - 1) * 100
 
 # 4. Filtrar o período de interesse (usando o Index datetime, Capítulo 11.2)
 recentes = df.loc["2023":]
@@ -3402,10 +3405,11 @@ para `dtype="category"`, e reporte a economia de memória em percentual.
 <exercício-21-projeto-integrador-painel-bcb-completo>
 Combine praticamente tudo do capítulo: baixe (ou simule, se não tiver
 acesso à internet, usando `np.random` com uma tendência) o IPCA mensal e
-a SELIC diária de 2018 até hoje; junte as duas séries por mês
-(reamostrando a SELIC diária para mensal antes); calcule juro real
-aproximado, IPCA acumulado em 12 meses e uma média móvel de 3 meses do
-juro real; filtre para os últimos 3 anos; calcule a matriz de
+a SELIC diária anualizada (SGS 1178, em % ao ano; a série 11 é a taxa em
+% ao dia) de 2018 até hoje; junte as duas séries por mês (reamostrando a
+SELIC diária para média mensal antes); calcule o IPCA acumulado em 12
+meses, o juro real pela fórmula de Fisher (SELIC contra esse IPCA) e uma
+média móvel de 3 meses do juro real; filtre para os últimos 3 anos; calcule a matriz de
 correlação; e salve o resultado final em CSV no formato brasileiro.
 Estruture o script em passos comentados, como no Capítulo 13.2.
 

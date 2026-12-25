@@ -616,25 +616,36 @@ Séries no gráfico: 6 | em destaque na versão 2: 2
 <capítulo-3-comparando-múltiplas-séries-mesma-escala-dois-eixos-subplots>
 === 3.1. Mesma escala: o caso mais simples e mais honesto
 <mesma-escala-o-caso-mais-simples-e-mais-honesto>
-Quando duas séries estão na mesma unidade (por exemplo, IPCA e SELIC,
-ambas em % ao mês ou % ao ano, com magnitudes parecidas), a forma mais
-direta e honesta de compará-las é plotá-las no #strong[mesmo eixo Y]:
+Quando duas séries estão na mesma unidade (por exemplo, o IPCA acumulado
+em 12 meses e a SELIC anualizada, ambos em % ao ano, com magnitudes
+parecidas), a forma mais direta e honesta de compará-las é plotá-las no
+#strong[mesmo eixo Y]:
 
 ```python
+# 433 = IPCA no mês (%); 13522 = IPCA acumulado em 12 meses (%)
+# 4189 = SELIC acumulada no mês, anualizada (% ao ano)
+# Cuidado: o código 11 é a SELIC diária, em % ao DIA (não é a taxa anual)
+ipca = sgs.get({"IPCA": 433}, start="2020-01-01")
+ipca12m = sgs.get({"IPCA12M": 13522}, start="2020-01-01")
+selic = sgs.get({"SELIC": 4189}, start="2020-01-01")
+
 fig, ax = plt.subplots(figsize=(12, 5))
 
-ax.plot(ipca.index, ipca["IPCA"], color="crimson", label="IPCA")
+ax.plot(ipca12m.index, ipca12m["IPCA12M"], color="crimson", label="IPCA em 12 meses")
 ax.plot(selic.index, selic["SELIC"], color="navy", label="SELIC")
 
 ax.legend()
-ax.set_title("IPCA vs SELIC")
+ax.set_title("IPCA em 12 meses vs SELIC")
+ax.set_ylabel("% ao ano")
 ax.grid(True, alpha=0.3)
 fig.tight_layout()
 ```
 
 Isso funciona bem porque a distância vertical entre as duas linhas, em
-qualquer ponto do eixo X, corresponde diretamente ao juro real
-aproximado (SELIC menos IPCA) --- uma leitura direta e sem distorção.
+qualquer ponto do eixo X, corresponde ao juro real aproximado (SELIC menos
+IPCA em 12 meses) --- uma leitura direta e sem distorção. O valor exato
+vem da fórmula de Fisher, $(1 + i) \/ (1 + pi) - 1$; como o IPCA é o dos 12
+meses anteriores, trata-se do juro real #emph[ex-post].
 
 === 3.2. Dois eixos Y (`twinx`) --- poderoso, mas perigoso
 <dois-eixos-y-twinx-poderoso-mas-perigoso>
@@ -648,12 +659,12 @@ eixo Y, com sua própria escala, compartilhando o mesmo eixo X:
 fig, ax1 = plt.subplots(figsize=(12, 5))
 
 ax1.plot(ipca.index, ipca["IPCA"], color="crimson", linewidth=1.5, label="IPCA")
-ax1.set_ylabel("IPCA (%)", color="crimson")
+ax1.set_ylabel("IPCA (% ao mês)", color="crimson")
 ax1.tick_params(axis="y", labelcolor="crimson")
 
 ax2 = ax1.twinx()  # cria um segundo Axes que COMPARTILHA o eixo X com ax1
 ax2.plot(selic.index, selic["SELIC"], color="navy", linewidth=1.5, label="SELIC")
-ax2.set_ylabel("SELIC (%)", color="navy")
+ax2.set_ylabel("SELIC (% ao ano)", color="navy")
 ax2.tick_params(axis="y", labelcolor="navy")
 
 ax1.set_title("IPCA e SELIC — 2020 a 2026", fontsize=14)
@@ -695,11 +706,11 @@ outro, compartilhando o eixo X (o tempo):
 fig, (ax1, ax2) = plt.subplots(2, 1, figsize=(12, 8), sharex=True)
 
 ax1.plot(ipca.index, ipca["IPCA"], color="crimson")
-ax1.set_title("IPCA")
+ax1.set_title("IPCA (% ao mês)")
 ax1.grid(True, alpha=0.3)
 
 ax2.plot(selic.index, selic["SELIC"], color="navy")
-ax2.set_title("SELIC")
+ax2.set_title("SELIC (% ao ano)")
 ax2.grid(True, alpha=0.3)
 
 fig.tight_layout()
@@ -740,10 +751,10 @@ fig, axes = plt.subplots(2, 2, figsize=(12, 8))
 # axes é um array 2x2 de objetos Axes
 
 axes[0, 0].plot(ipca.index, ipca["IPCA"], color="crimson")
-axes[0, 0].set_title("IPCA")
+axes[0, 0].set_title("IPCA (% ao mês)")
 
 axes[0, 1].plot(selic.index, selic["SELIC"], color="navy")
-axes[0, 1].set_title("SELIC")
+axes[0, 1].set_title("SELIC (% ao ano)")
 
 axes[1, 0].plot(cambio.index, cambio["USDBRL"], color="darkgreen")
 axes[1, 0].set_title("Câmbio")
@@ -759,7 +770,8 @@ subplots é achatar o array com `.flatten()` e percorrê-lo com um `for`
 
 ```python
 fig, axes = plt.subplots(2, 2, figsize=(12, 8))
-series = [("IPCA", ipca["IPCA"], "crimson"), ("SELIC", selic["SELIC"], "navy")]
+series = [("IPCA (% ao mês)", ipca["IPCA"], "crimson"),
+          ("SELIC (% ao ano)", selic["SELIC"], "navy")]
 
 for ax, (nome, dado, cor) in zip(axes.flatten(), series):
     ax.plot(dado.index, dado, color=cor)
@@ -789,6 +801,16 @@ partir de zero ou de um mínimo natural dos dados, nunca escolhidos "no
 olho" para maximizar a semelhança visual).
 
 ```python
+import pandas as pd
+import requests
+
+# Ibovespa diário pelo Ipeadata (a série 7 do SGS parou em 2019)
+url = "https://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='GM366_IBVSP366')"
+ibov = pd.DataFrame(requests.get(url, timeout=60).json()["value"])
+ibov.index = pd.to_datetime(ibov["VALDATA"].str[:10])
+ibov = ibov.loc["2020-01-01":, ["VALVALOR"]].dropna()
+ibov.columns = ["IBOV"]
+
 fig, ax1 = plt.subplots(figsize=(12, 5))
 
 ax1.plot(ibov.index, ibov["IBOV"], color="darkgreen", linewidth=1.3, label="Ibovespa")
@@ -2426,17 +2448,18 @@ ax.spines["right"].set_visible(False)
 
 === 12.3. Formatando eixos de data, milhar e percentual
 <formatando-eixos-de-data-milhar-e-percentual>
-O submódulo `matplotlib.ticker` controla precisamente como os valores
-dos eixos são formatados e espaçados --- essencial para eixos de tempo
-(mostrar só o ano, não cada mês) e para eixos monetários (separador de
-milhar):
+Os submódulos `matplotlib.dates` e `matplotlib.ticker` controlam
+precisamente como os valores dos eixos são formatados e espaçados: o
+primeiro cuida dos eixos de tempo (mostrar só o ano, não cada mês); o
+segundo, dos eixos numéricos (por exemplo, o separador de milhar):
 
 ```python
+import matplotlib.dates as mdates
 import matplotlib.ticker as ticker
 
 # Eixo X de datas: um rótulo a cada 2 anos, mostrando só o ano
-ax.xaxis.set_major_locator(ticker.MultipleLocator(2))
-ax.xaxis.set_major_formatter(ticker.DateFormatter("%Y"))
+ax.xaxis.set_major_locator(mdates.YearLocator(2))
+ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
 
 # Eixo Y com separador de milhar
 ax.yaxis.set_major_formatter(ticker.FuncFormatter(lambda x, _: f"{x:,.0f}"))
@@ -2448,7 +2471,8 @@ ax.yaxis.set_major_formatter(ticker.PercentFormatter(xmax=1.0))
 === 12.4. Exemplo Resolvido --- O gráfico publication-ready completo
 <exemplo-resolvido-o-gráfico-publication-ready-completo>
 #strong[Enunciado:] monte um único gráfico que combine as técnicas dos
-Capítulos 2, 3, 9, 11 e 12: IPCA e SELIC desde 2000, com preenchimento
+Capítulos 2, 3, 9, 11 e 12: IPCA em 12 meses e SELIC (ambos em % ao ano)
+desde 2000, com preenchimento
 sob a curva do IPCA, spines removidas, grade sutil, legenda estilizada,
 e eixo X formatado por ano.
 
@@ -2457,21 +2481,22 @@ e eixo X formatado por ano.
 ```python
 from bcb import sgs
 import matplotlib.pyplot as plt
-import matplotlib.ticker as ticker
+import matplotlib.dates as mdates
 
-ipca = sgs.get({"IPCA": 433}, start="2000-01-01")
-selic = sgs.get({"SELIC": 11}, start="2000-01-01")
+# Mesma unidade (% ao ano) e mesma frequência (mensal)
+ipca12m = sgs.get({"IPCA12M": 13522}, start="2000-01-01")
+selic = sgs.get({"SELIC": 4189}, start="2000-01-01")
 
 fig, ax = plt.subplots(figsize=(12, 5.5))
 
-ax.fill_between(ipca.index, ipca["IPCA"], 0, alpha=0.1, color="crimson")
-ax.plot(ipca.index, ipca["IPCA"], color="crimson", linewidth=1.2, label="IPCA")
+ax.fill_between(ipca12m.index, ipca12m["IPCA12M"], 0, alpha=0.1, color="crimson")
+ax.plot(ipca12m.index, ipca12m["IPCA12M"], color="crimson", linewidth=1.2, label="IPCA em 12 meses")
 ax.plot(selic.index, selic["SELIC"], color="navy", linewidth=1.2, label="SELIC")
 
 ax.axhline(0, color="gray", linewidth=0.5)
 
-ax.set_title("Brasil: Taxa SELIC e IPCA (2000-2026)", fontsize=14, fontweight="bold")
-ax.set_ylabel("Percentual (%)")
+ax.set_title("Brasil: Taxa SELIC e IPCA em 12 meses (2000-2026)", fontsize=14, fontweight="bold")
+ax.set_ylabel("% ao ano")
 ax.legend(frameon=True, fancybox=True, shadow=True)
 
 ax.grid(True, alpha=0.3, linestyle=":")
@@ -2480,10 +2505,10 @@ ax.set_axisbelow(True)  # grade atrás dos dados, não sobre eles
 ax.spines["top"].set_visible(False)
 ax.spines["right"].set_visible(False)
 
-ax.xaxis.set_major_locator(ticker.MultipleLocator(2))
-ax.xaxis.set_major_formatter(ticker.DateFormatter("%Y"))
+ax.xaxis.set_major_locator(mdates.YearLocator(2))
+ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
 
-fig.text(0.99, 0.01, "Fonte: BCB (SGS 433, 11)", ha="right", fontsize=8, color="gray")
+fig.text(0.99, 0.01, "Fonte: BCB (SGS 13522, 4189)", ha="right", fontsize=8, color="gray")
 fig.tight_layout()
 fig.savefig("publication_ready.png", dpi=300, bbox_inches="tight")
 plt.close(fig)
@@ -2578,7 +2603,7 @@ muitos iniciantes:
 ```python
 # Função de eixo: combina com o Axes que você já criou
 fig, ax = plt.subplots(figsize=(12, 5))
-sns.lineplot(data=ipca, x=ipca.index, y="IPCA", color="crimson", ax=ax)
+sns.lineplot(data=ipca12m, x=ipca12m.index, y="IPCA12M", color="crimson", ax=ax)
 sns.lineplot(data=selic, x=selic.index, y="SELIC", color="navy", ax=ax)
 fig.tight_layout()
 
@@ -2990,7 +3015,7 @@ eixo Y, e salve como PNG com 150 DPI.
 
 === Exercício 2 --- Dois eixos Y
 <exercício-2-dois-eixos-y>
-Baixe IPCA (433) e SELIC (11) de 2015 a 2026 e plote os dois com dois
+Baixe IPCA (433, % ao mês) e SELIC (4189, % ao ano) de 2015 a 2026 e plote os dois com dois
 eixos Y (`twinx`), com cores e rótulos de eixo consistentes entre a
 linha e o eixo correspondente.
 
@@ -3082,7 +3107,7 @@ relevante (por exemplo, início da pandemia em março de 2020).
 Combine em um único gráfico: preenchimento sob a curva (`fill_between`),
 remoção de spines superior e direita, grade sutil atrás dos dados
 (`set_axisbelow`), formatação do eixo X por ano
-(`ticker.DateFormatter`), e nota de fonte no rodapé da figura.
+(`mdates.DateFormatter`), e nota de fonte no rodapé da figura.
 
 === Exercício 18 --- Bubble chart com área corrigida
 <exercício-18-bubble-chart-com-área-corrigida>
