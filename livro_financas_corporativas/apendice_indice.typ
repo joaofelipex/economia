@@ -78,7 +78,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[covenants] #h(0.4em) 56, 62, 63, 64, 65, 89, 91, 97
 
-#strong[CPC (pronunciamentos contábeis)] #h(0.4em) 12, 15, 16, 17, 62, 71, 73, 74
+#strong[CPC (pronunciamentos contábeis)] #h(0.4em) 12, 14, 15, 16, 17, 62, 71, 73
 
 #strong[cram down] #h(0.4em) 83, 85, 92, 93
 

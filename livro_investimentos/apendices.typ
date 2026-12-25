@@ -315,7 +315,7 @@ Todos os exercícios têm resposta. As numéricas trazem o cálculo; as conceitu
   [19], [9], [Primeira linha: o gestor respeita os limites da carteira e registra as operações. Segunda: risco e #emph[compliance] definem os limites e monitoram os desenquadramentos. Terceira: a auditoria interna testa se as duas primeiras funcionam e reporta à alta administração.],
   [19], [10], [A resposta depende do momento do mercado, do enquadramento da pergunta e do que o cliente acha que se espera dele, e mede intenção, não comportamento. A conduta em quedas passadas é evidência melhor, quando existe.],
   [19], [11], [Vantagem $= 50.000 times (26 - 20) = "R$ 300.000"$; multa de até $3 times "R$ 300.000" = "R$ 900.000"$ (além da pena de reclusão de 1 a 5 anos). A multa proporcional à vantagem acompanha o ganho do infrator: tira o lucro e o desencoraja, em vez de variar com o volume negociado, que nada diz sobre o benefício obtido.],
-  [20], [1], [CDB: $"14,65%" times "0,80" = "11,72%"$; LCI: $"0,92" times "14,65%" = "13,48%"$. Equivalente: $"0,92" / "0,80" = "115%"$ do CDI.],
+  [20], [1], [CDB: $"14,65%" times "0,80" = "11,72%"$; LCI: $"0,92" times "14,65%" = "13,48%"$. Equivalente: $"0,92" / "0,80" = "115%"$ do CDI. Com retenção de 5%: $"0,95" times "13,48%" = "12,80%"$, e o equivalente cai a $"0,874" / "0,80" = "109,25%"$ do CDI.],
   [20], [2], [Anual: $"1,068"^15 = "2,68"$; diferido: $1 + ("1,08"^15 - 1) times "0,85" = "2,85"$.],
   [20], [3], [Real antes: $"1,12" / "1,06" - 1 = "5,66%"$; depois: $"1,102" / "1,06" - 1 = "3,96%"$; alíquota efetiva real de 30%.],
   [20], [4], [Vendas de R\$ 25.000: imposto de $"15%" times 2.500 = $ R\$ 375. Vendas de R\$ 15.000: isento.],
@@ -324,7 +324,7 @@ Todos os exercícios têm resposta. As numéricas trazem o cálculo; as conceitu
   [20], [7], [$30.000 times "27,5%" = $ R\$ 8.250 (se dentro do limite de 12%).],
   [20], [8], [No PGBL o imposto incide sobre todo o resgate; no VGBL, só sobre os rendimentos. O VGBL é mais indicado a quem usa a declaração simplificada, não tem imposto a deduzir ou já atingiu os 12% da renda tributável.],
   [20], [9], [O come-cotas cobra, em maio e novembro, parte do imposto que só seria devido no resgate, e no fim descontam-se os valores já pagos: a alíquota sobre o ganho é a mesma. Mas o dinheiro recolhido antes deixa de render, e o patrimônio final é menor, tanto mais quanto maiores o prazo e o retorno.],
-  [20], [10], [A isenção pode ser revogada, e parte dela já está no preço: títulos isentos pagam taxa bruta menor. Se a vantagem desaparecer, restam o risco de crédito, a baixa liquidez e a perda de valor na marcação. A estratégia deve fazer sentido também sem o benefício.],
+  [20], [10], [A isenção pode ser revogada (como a das LCI e LCA emitidas a partir de 2027), e parte dela já está no preço: títulos isentos pagam taxa bruta menor. Se a vantagem desaparecer, restam o risco de crédito, a baixa liquidez e a perda de valor na marcação. A estratégia deve fazer sentido também sem o benefício.],
 )
 
 == Apêndice D --- Referências

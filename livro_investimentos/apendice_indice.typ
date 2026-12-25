@@ -60,7 +60,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[carry] #h(0.4em) 19, 35, 38, 81, 85, 105
 
-#strong[CDI] #h(0.4em) 25, 83, 84, 106, 129, 132
+#strong[CDI] #h(0.4em) 25, 83, 84, 106, 129, 133
 
 #strong[CDS (credit default swap)] #h(0.4em) 43, 45, 84
 
@@ -68,7 +68,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[circuit breaker] #h(0.4em) 16
 
-#strong[come-cotas] #h(0.4em) 112, 127, 129, 131, 132, 133
+#strong[come-cotas] #h(0.4em) 112, 127, 129, 130, 131, 132, 133
 
 #strong[compensação multilateral] #h(0.4em) 13, 16, 37, 84, 100, 115, 116, 119
 
@@ -133,7 +133,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[fronteira eficiente] #h(0.4em) 52, 54, 56, 57
 
-#strong[futuros] #h(0.4em) 25, 28, 80, 81, 82, 84, 85, 130
+#strong[futuros] #h(0.4em) 25, 28, 80, 81, 82, 84, 85
 
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[G]
@@ -167,7 +167,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[J]
 
-#strong[JCP (juros sobre capital próprio)] #h(0.4em) 78, 130, 132, 133
+#strong[JCP (juros sobre capital próprio)] #h(0.4em) 78, 130, 131, 132, 133
 
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[L]

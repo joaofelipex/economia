@@ -294,10 +294,10 @@ As referências de periódicos abaixo foram conferidas por título, autores, vol
 
 - Lei 6.404, de 15 de dezembro de 1976 (Lei das Sociedades por Ações), com as alterações das Leis 10.303/2001, 11.638/2007, 11.941/2009 e 14.195/2021; arts. 15, 16-A, 110-A, 142, 176, 178, 187, 202 e 254-A conferidos no texto consolidado da Câmara dos Deputados.
 - Lei 11.101, de 9 de fevereiro de 2005, com as alterações da Lei Complementar 147/2014 e da Lei 14.112/2020: arts. 6º, 41, 45, 50, 53, 58, 58-A, 69-A, 69-B, 83 e 163 conferidos no texto consolidado da Câmara dos Deputados.
-- Lei 12.529/2011, art. 88 (e Portaria Interministerial 994/2012): limites de notificação ao CADE, conferidos por busca; Lei 6.404/1976, arts. 30, 137, 171 e 227 a 229, citados sem conferência de texto.
-- Comissão de Valores Mobiliários: Resoluções CVM 77/2022 (negociação com ações próprias), 160/2022 (ofertas públicas) e 215/2024 (ofertas públicas de aquisição de ações, que revogou a Resolução CVM 85/2022); conferir versões vigentes. Lei 9.065/1995 (compensação de prejuízos fiscais), citada sem conferência.
+- Lei 12.529/2011, art. 88 (e Portaria Interministerial 994/2012): critérios, prazos e sanções conferidos no texto consolidado da Câmara; valores da portaria, conferidos só por busca; Lei 6.404/1976, arts. 30, 137, 171 e 227 a 229, citados sem conferência de texto.
+- Comissão de Valores Mobiliários: Resoluções CVM 77/2022 (negociação com ações próprias), 160/2022 (ofertas públicas; alterada, entre outras, pela Resolução CVM 252/2026) e 215/2024 (ofertas públicas de aquisição de ações, que revogou a Resolução CVM 85/2022); conferir versões vigentes. Lei 9.065/1995, art. 15 (compensação de prejuízos fiscais), conferida no texto consolidado da Câmara. Lei 15.588/2026, arts. 36 a 38 e 40 (tributação de LCI, LCA, CRI, CRA e LIG), conferida no texto do Planalto.
 - Lei 9.249, de 26 de dezembro de 1995, art. 9º (juros sobre capital próprio); Lei Complementar 224/2025 (conforme conferido no Livro de Investimentos).
 - Receita Federal: Instrução Normativa RFB 1.700/2017, Anexo III (taxas de depreciação fiscal; conferir a versão vigente).
-- Comitê de Pronunciamentos Contábeis: CPC 03, CPC 06, CPC 09, CPC 26, CPC 47 e CPC 48 (numeração e correspondência com as normas internacionais conforme o conhecimento do autor; conferir a versão vigente).
-- Comissão de Valores Mobiliários: Resolução CVM 156/2022 (medidas não contábeis: LAJIDA e LAJIR); Resolução CVM 237/2025 (CPC 51, correspondente ao IFRS 18).
-- B3: Regulamento do Novo Mercado (versão vigente).
+- Comitê de Pronunciamentos Contábeis: CPC 03, CPC 06, CPC 09, CPC 26, CPC 47 e CPC 48 (numeração e correspondência com as normas internacionais conferidas nas Resoluções CVM 76, 92, 95, 106, 116 e 199; o CPC 09 não tem norma internacional correspondente).
+- Comissão de Valores Mobiliários: Resolução CVM 156/2022 (medidas não contábeis: LAJIDA e LAJIR; revogada a partir de 1º de janeiro de 2027); Resoluções CVM 237 e 238/2025 (CPC 51, correspondente ao IFRS 18, e alterações dele decorrentes).
+- B3: Regulamento do Novo Mercado (versão de 2023); Guia das Companhias, 3ª edição, fevereiro de 2026.

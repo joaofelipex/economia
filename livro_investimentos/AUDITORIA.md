@@ -107,7 +107,7 @@ Das 135 entradas, **100 artigos foram conferidos contra o Crossref** (título, p
 
 | Tema | Por que continua pendente |
 |---|---|
-| PL de novembro de 2026 (7,5% sobre títulos isentos) | Não localizado em portais oficiais (Câmara, Senado); consta só de imprensa |
+| Lei 15.588/2026 (5% sobre LCI, LCA, CRI, CRA e LIG a partir de 2027) | Texto lido na página do Planalto (arts. 36 a 38 e 40), por ferramenta de leitura de páginas; não comparado com o DOU de 16/12/2026. Em aberto: momento da retenção, se ela é definitiva para a pessoa física, renovação automática e reabertura de série |
 | Selic (13,75%) | Decisão editorial: tratada como episódio ilustrativo, sem atualização contínua; o livro é acadêmico |
 | ACP Contracíclico e Sistêmico (Basileia III) | Os mínimos de 8% (PR), 6% (Nível I) e 4,5% (Capital Principal) e o ACP Conservação de 2,5% foram confirmados em páginas do BCB (tradução inglesa da Resolução CMN 4.958/2021 e Resolução BCB 200/2022); os valores vigentes dos demais adicionais não foram verificados |
 | Fundos: exceções por veículo (FIP, FIDC, ETF) | Resumo baseado na Receita Federal e em fontes secundárias |
@@ -191,3 +191,5 @@ ilustrações, e não dados de mercado. Não devem ser usados como parâmetros.
   - Pontuação: ponto e vírgula depois de texto em destaque era consumido pelo Typst e sumia do PDF; corrigido. Duas frações com números na casa dos milhões saíam quebradas (Cap. 13 e resposta 13.6); corrigidas.
   - Recalculados por script: 80 verificações dos Capítulos 15 a 20 e do Apêndice E, sem divergência no livro.
   - Não conferido em fonte primária: art. 83 da Lei 11.101 (resultados de busca), caso Herstatt e metodologia do Ibovespa (conhecimento geral). As respostas conceituais não foram revistas por terceiros.
+
+- **Lei 15.588/2026 (dezembro de 2026):** o Capítulo 20 afirmava que LCI, LCA, CRI e CRA seguiam isentos e citava apenas um projeto noticiado de 7,5%. A lei foi sancionada em 15/12/2026, com retenção de 5% para títulos emitidos a partir de 2027 e preservação dos emitidos e integralizados até 31/12/2026. Texto, exemplo, legenda da Figura, quadro cronológico, resumo, exercício 1 e respostas 1 e 10 atualizados; contas novas: 12,53% e 12,80% líquidos, equivalências de 103,6%, 100,6% e 109,25% do CDI, e indiferença em 89,5% do CDI.
