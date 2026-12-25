@@ -187,7 +187,7 @@ trimestre), a.s. (ao semestre), a.a. (ao ano).
 <porcentagem-como-fator-multiplicativo>
 Aumentar um valor em 8% é multiplicá-lo por $1 + "0,08" = "1,08"$. Reduzi-lo
 em 8% é multiplicá-lo por $1 - "0,08" = "0,92"$. Variações sucessivas
-#strong[multiplicam-se]; não se somam.
+#strong[multiplicam-se]\; não se somam.
 
 #exemplo("variações sucessivas")[
   Um preço sobe 25% e depois cai 20%. Volta ao valor original?
@@ -265,7 +265,7 @@ sequência. Adote-a como hábito:
   + #strong[Unidades:] taxa mensal, prazo em meses --- já compatíveis.
   + #strong[Fluxo de caixa] (visão do comprador):
 
-  #fluxo("+3.000", "-PMT", "-PMT", "-PMT", "-PMT", "-PMT")
+    #fluxo("+3.000", "-PMT", "-PMT", "-PMT", "-PMT", "-PMT")
 
   + #strong[Fórmula:] série uniforme postecipada (Capítulo 4):
     $"PMT" = "PV" dot i (1+i)^n / ((1+i)^n - 1)$.
@@ -351,7 +351,7 @@ Por que isso acontece?
   as regras. Essa incerteza precisa ser remunerada.
 
 Desses três fatores, o mais relevante para a matemática financeira é o
-#strong[custo de oportunidade], pois ela independe da inflação ou do
+#strong[custo de oportunidade], pois ele independe da inflação ou do
 risco específico da operação.
 
 #teoria("por que o dinheiro tem preço?")[
@@ -443,8 +443,8 @@ devem ser absolutamente dominados antes de qualquer avanço.
     [#strong[Taxa de Juros]], [$i$], [Taxa de juros, Rentabilidade,
     Custo], [Razão entre os juros de um período e o capital que os
     produziu],
-    [#strong[Período]], [$n$], [Prazo, Tempo, Duração], [Intervalo de
-    tempo ao qual a taxa de juros se refere],
+    [#strong[Período]], [$n$], [Prazo, Tempo, Duração], [Número de
+    períodos da operação, na mesma unidade da taxa],
   )]
   , kind: table
   )
@@ -471,6 +471,7 @@ medido em meses. Se é anual, em anos.
   $J = "FV" - "PV" = 600$; taxa $i$ #emph[desconhecida].
 
   - Em #strong[juros simples]: $i = J / ("PV" dot n) = 600 / (5.000 dot 8) = "1,5"%$ a.m.
+
   - Em #strong[juros compostos]: $i = ("FV"/"PV")^(1\/n) - 1 = "1,12"^(1\/8) - 1 approx "1,4267"%$ a.m.
 
   A mesma operação tem taxas diferentes conforme o regime adotado. Por
@@ -481,7 +482,7 @@ medido em meses. Se é anual, em anos.
 #atencao[
   #strong[Unidades incompatíveis.] "Qual o montante de R\$ 1.000 a 24% a.a.
   durante 18 meses?" Aqui a taxa é anual e o prazo, mensal. Há duas saídas
-  equivalentes: usar $n = 18/12 = "1,5"$ #strong[anos]; ou converter a taxa
+  equivalentes: usar $n = 18/12 = "1,5"$ #strong[anos]\; ou converter a taxa
   para mensal, $("1,24")^(1\/12) - 1 approx "1,8088"%$ a.m., e usar $n = 18$.
   O resultado é o mesmo (R\$ 1.380,81). O erro típico é digitar
   $n = 18$ com a taxa anual --- e obter um valor absurdo (veja a última
@@ -511,10 +512,12 @@ O #strong[fluxo de caixa] (FC, cash flow --- CF) é a representação das
 entradas e saídas de dinheiro ao longo do tempo. É a ferramenta gráfica
 e analítica mais importante da matemática financeira.
 
-#strong[Convenção:] - #strong[Entradas de caixa] (recebimentos) → seta
-para #strong[cima] (+) - #strong[Saídas de caixa] (pagamentos) → seta
-para #strong[baixo] (−) - #strong[Linha horizontal] → escala do tempo -
-#strong[t = 0] → momento presente
+#strong[Convenção:]
+
+- #strong[Entradas de caixa] (recebimentos): seta para #strong[cima] (+)
+- #strong[Saídas de caixa] (pagamentos): seta para #strong[baixo] (−)
+- #strong[Linha horizontal]: escala do tempo
+- #strong[t = 0]: momento presente
 
 ```
 R$ (entradas)
@@ -602,9 +605,9 @@ Taxa do empréstimo: 5.2015% a.m.
 #strong[A regra de ouro dos fluxos de caixa.] Só é possível #strong[somar,
 subtrair ou comparar] valores que estejam na #strong[mesma data]. Dois
 pagamentos de R\$ 1.000, um hoje e outro daqui a 12 meses, #strong[não
-somam R\$ 2.000]; a 1% a.m., valem $1.000 + 1.000/"1,01"^12 = $ R\$ 1.887,45
+somam R\$ 2.000]\; a 1% a.m., valem $1.000 + 1.000/"1,01"^12 = $ R\$ 1.887,45
 em valores de hoje (ou R\$ 2.126,83 em valores de daqui a 12 meses). A data
-escolhida para a comparação chama-se #strong[data focal]; o resultado de
+escolhida para a comparação chama-se #strong[data focal]\; o resultado de
 qualquer problema não depende dela, desde que todos os valores sejam
 levados para a mesma.
 
@@ -614,16 +617,18 @@ O regime de capitalização define #strong[como os juros são calculados e
 incorporados ao capital] ao longo do tempo. Existem dois regimes
 fundamentais:
 
-#strong[Regime de Capitalização Simples (Juros Simples):] - Os juros de
-cada período incidem #strong[apenas sobre o capital inicial] - O
-crescimento é #strong[linear] (progressão aritmética) - Usado
-principalmente em operações de curto prazo (descontos, hot money)
+#strong[Regime de Capitalização Simples (Juros Simples):]
 
-#strong[Regime de Capitalização Composta (Juros Compostos):] - Os juros
-de cada período incidem #strong[sobre o montante do período anterior] -
-Ocorre "juros sobre juros" (anatocismo) - O crescimento é
-#strong[exponencial] (progressão geométrica) - É o regime
-#strong[universalmente usado] no sistema financeiro
+- Os juros de cada período incidem #strong[apenas sobre o capital inicial]
+- O crescimento é #strong[linear] (progressão aritmética)
+- Usado principalmente em operações de curto prazo (descontos, hot money)
+
+#strong[Regime de Capitalização Composta (Juros Compostos):]
+
+- Os juros de cada período incidem #strong[sobre o montante do período anterior]
+- Ocorre "juros sobre juros" (anatocismo)
+- O crescimento é #strong[exponencial] (progressão geométrica)
+- É o regime #strong[universalmente usado] no sistema financeiro
 
 ```python
 import numpy as np
@@ -816,8 +821,8 @@ Taxa: 2.00% ao mês
   proporcionais ao número de dias ("#emph[pro rata die]"). Quanto se paga?
 
   - Multa: $1.500 times 2% = "30,00"$.
-  - Juros de mora: taxa diária proporcional $= 1% / 30$; em 17 dias,
-    $1.500 times 1%/30 times 17 = "8,50"$.
+  - Juros de mora: taxa diária proporcional $= "1%" / 30$; em 17 dias,
+    $1.500 times "1%"/30 times 17 = "8,50"$.
   - Total: $1.500 + "30,00" + "8,50" = $ #strong[R\$ 1.538,50].
 
   Repare que a taxa foi dividida por 30 --- uma #strong[proporção] simples,
@@ -860,9 +865,10 @@ para o mesmo capital e mesmo prazo total).
 
 $ i_1 / i_2 = n_1 / n_2 $
 
-#strong[Convenções de ano:] - #strong[Ano comercial (bancário):] 360
-dias, 12 meses de 30 dias - #strong[Ano civil (exato):] 365 dias (ou 366
-em ano bissexto)
+#strong[Convenções de ano:]
+
+- #strong[Ano comercial (bancário):] 360 dias, 12 meses de 30 dias
+- #strong[Ano civil (exato):] 365 dias (ou 366 em ano bissexto)
 
 ```python
 def taxas_proporcionais():
@@ -949,7 +955,7 @@ Relação J_comercial / J_exato: 1.0139 (= 365/360 = 1.0139)
 ```
 
 #strong[Observação:] Os juros comerciais são sempre #strong[maiores] que
-os exatos para um mesmo capital, taxa e prazo, pois o ano de 360 dias
+os exatos para um mesmo capital, taxa e número de dias, pois o ano de 360 dias
 divide o numerador por um denominador menor. A relação entre eles é
 sempre
 $J_(upright("com"))\/J_(upright("ex")) = 365\/360 approx "1,0139"$.
@@ -1014,9 +1020,12 @@ $ D_c = upright("FV") times i times n $
 
 $ upright("PV") = upright("FV") - D_c = upright("FV") times\(1 - i times n\) $
 
-#strong[Onde:] - $upright("FV")$ = valor nominal (valor de face, valor
-no vencimento) - $upright("PV")$ = valor atual (valor descontado, valor
-líquido) - $i$ = taxa de desconto - $n$ = período de antecipação
+#strong[Onde:]
+
+- $upright("FV")$ = valor nominal (valor de face, valor no vencimento)
+- $upright("PV")$ = valor atual (valor descontado, valor líquido)
+- $i$ = taxa de desconto
+- $n$ = período de antecipação
 
 #strong[Restrição:] a operação só faz sentido se $i times n < 1$. Caso
 contrário, $upright("PV")$ seria zero ou negativo.
@@ -1048,9 +1057,9 @@ def descontos(fv, i, n):
 
     print(f"{'Variável':<20} {'Comercial':<15} {'Racional':<15}")
     print("-" * 50)
-    print(f"{'Valor Nominal (FV)':<20} R${fv:<10.2f} R${fv:<10.2f}")
-    print(f"{'Valor Atual (PV)':<20} R${pv_com:<10.2f} R${pv_rac:<10.2f}")
-    print(f"{'Desconto (D)':<20} R${d_com:<10.2f} R${d_rac:<10.2f}")
+    print(f"{'Valor Nominal (FV)':<20} R${fv:<13.2f} R${fv:<13.2f}")
+    print(f"{'Valor Atual (PV)':<20} R${pv_com:<13.2f} R${pv_rac:<13.2f}")
+    print(f"{'Desconto (D)':<20} R${d_com:<13.2f} R${d_rac:<13.2f}")
     t_com = f"{d_com / pv_com * 100:.2f}%"
     t_rac = f"{d_rac / pv_rac * 100:.2f}%"
     print(f"{'Taxa efetiva (prazo)':<20} {t_com:<15} {t_rac}")
@@ -1061,9 +1070,9 @@ descontos(5000, 0.03, 2)
 ```
 Variável             Comercial       Racional
 --------------------------------------------------
-Valor Nominal (FV)   R$5000.00    R$5000.00
-Valor Atual (PV)     R$4700.00    R$4716.98
-Desconto (D)         R$300.00     R$283.02
+Valor Nominal (FV)   R$5000.00       R$5000.00
+Valor Atual (PV)     R$4700.00       R$4716.98
+Desconto (D)         R$300.00        R$283.02
 Taxa efetiva (prazo) 6.38%           6.00%
 ```
 
@@ -1186,7 +1195,7 @@ $ n_(upright("médio")) = frac(Sigma\(upright("FV")_k times n_k\), Sigma upright
 ```python
 def prazo_medio(titulos):
     """
-    titulos: lista de (valor_nominal, prazo_em_meses)
+    titulos: lista de (valor_nominal, prazo_em_dias)
     """
     soma_valores = sum(fv for fv, _ in titulos)
     soma_ponderada = sum(fv * n for fv, n in titulos)
@@ -1227,7 +1236,7 @@ Prazo médio: 63.00 dias
   serão substituídos por um único de R\$ 20.000. Em que prazo ele deve
   vencer para que a troca seja justa?
 
-  $ n_("médio") = (5.000 dot 30 + 8.000 dot 60 + 7.000 dot 90)/(5.000 + 8.000 + 7.000) = 1.260.000/20.000 = 63 "dias" $
+  $ n_("médio") = (5.000 dot 30 + 8.000 dot 60 + 7.000 dot 90)/(5.000 + 8.000 + 7.000) = "1.260.000"/"20.000" = 63 "dias" $
 
   #strong[Cuidado:] o prazo médio é #strong[exato apenas no desconto
   comercial simples]. Com desconto de 2% a.m.:
@@ -1378,7 +1387,7 @@ Ex.3: Tempo para triplicar a 1,5% a.m. = 73.79 meses
   1,5% a.m., quanto vale essa dívida hoje, ou seja, quanto seria preciso
   pagar para quitá-la agora?
 
-  $ "PV" = "FV"/(1 + i)^n = 20.000 / "1,015"^18 = 20.000 / "1,30734" approx "R\$ 15.298,23" $
+  $ "PV" = "FV"/(1 + i)^n = 20.000 / "1,015"^18 = 20.000 / "1,30734" approx "R$ 15.298,23" $
 
   Interpretação: R\$ 15.298,23 aplicados hoje a 1,5% a.m. rendem
   exatamente R\$ 20.000 em 18 meses. A diferença de R\$ 4.701,77 é o
@@ -1438,12 +1447,12 @@ Taxa 20%: Regra 72=3.60m, Exato=3.80m, Erro=5.3%
 
 #teoria("de onde vem o número 72")[
   Para dobrar um capital, queremos $(1 + i)^n = 2$, ou seja,
-  $n = ln 2 / ln(1 + i)$, com $ln 2 approx "0,693"$. Para taxas pequenas, a
+  $n = (ln 2) / ln(1 + i)$, com $ln 2 approx "0,693"$. Para taxas pequenas, a
   série de Taylor dá $ln(1 + i) approx i - i^2/2$, de modo que
 
   $ n approx "0,693"/(i (1 - i/2)) approx ("69,3"/(100 i)) (1 + i/2) $
 
-  onde, na última expressão, a taxa é percentual. O fator de correção
+  em que $100 i$ é a taxa em percentual (8, para 8%). O fator de correção
   $(1 + i/2)$ vale cerca de 1,04 para taxas próximas de 8%, o que leva
   69,3 a aproximadamente 72. A "regra dos 72" é, portanto, uma
   #strong[calibração do 69,3 para a faixa de taxas de 6% a 10%], onde ela
@@ -1454,8 +1463,9 @@ Taxa 20%: Regra 72=3.60m, Exato=3.80m, Erro=5.3%
 ]
 
 #exemplo("usando a regra")[
-  - A poupança rende cerca de 6,17% a.a. Quanto tempo para dobrar o
-    capital? $72/"6,17" approx "11,7"$ anos (exato: 11,58).
+  - A parte fixa do rendimento da poupança (0,5% a.m., sem contar a TR)
+    equivale a 6,17% a.a. Só com ela, em quanto tempo o capital
+    dobra? $72/"6,17" approx "11,7"$ anos (exato: 11,58).
   - A inflação média é de 6% a.a. Em quanto tempo o poder de compra da
     moeda cai pela metade? $72/6 = 12$ anos (exato: 11,9). Ou seja, em
     12 anos, R\$ 100 compram o que R\$ 50 compram hoje --- é o que
@@ -1533,7 +1543,7 @@ Conversão de 24% a.a. para outras bases (regime composto):
 
 #exemplo("conversões do dia a dia")[
   - #strong[1% a.m. em taxa anual:] $"1,01"^12 - 1 = "12,6825"%$ a.a. (e não 12%).
-  - #strong[Poupança, 0,5% a.m.:] $"1,005"^12 - 1 = "6,1678"%$ a.a.
+  - #strong[Poupança, 0,5% a.m. (sem a TR):] $"1,005"^12 - 1 = "6,1678"%$ a.a.
   - #strong[5% a.t. em taxa mensal:] $"1,05"^(1\/3) - 1 = "1,6396"%$ a.m.; em
     taxa anual, $"1,05"^4 - 1 = "21,55"%$ a.a.
   - #strong[Inflação:] um IPCA de 4,44% em 12 meses corresponde a uma
@@ -1548,9 +1558,10 @@ Conversão de 24% a.a. para outras bases (regime composto):
   A taxa diária equivalente a 13,25% a.a. é $"1,1325"^(1\/252) - 1 = "0,04939"%$
   a.d. Um mês com 21 dias úteis rende $"1,1325"^(21\/252) - 1 = "1,0423"%$ ---
   note que o rendimento de um "mês" #strong[depende de quantos dias úteis ele
-  tem]. Já a taxa "over", usada em operações compromissadas, é uma
-  taxa diária multiplicada por 30 (proporção simples), exceção histórica
-  ao padrão composto.
+  tem]. A antiga taxa "over" mensal era outra coisa: a taxa diária
+  multiplicada por 30 (proporção simples). Desde janeiro de 1998
+  (Circular 2.761/1997 do Banco Central), a taxa Selic das operações
+  compromissadas é divulgada ao ano, na base de 252 dias úteis.
 ]
 
 ```python
@@ -1757,7 +1768,7 @@ a linear aparece sobretudo em livros-texto e em cálculos simplificados.
     em juros compostos.
   - Taxa nominal capitalizada $k$ vezes: $i_("ef") = (1 + i_("nom")/k)^k - 1$;
     quanto maior $k$, maior a efetiva, até o teto $e^(i_("nom")) - 1$.
-  - Regra dos 72: tempo de duplicação $approx 72 / i%$, boa entre 6% e 10%.
+  - Regra dos 72: tempo de duplicação $approx 72 / (i%)$, boa entre 6% e 10%.
   - Bases de tempo (252 dias úteis, 365 dias corridos, 360 comercial) devem
     estar #strong[explícitas] --- mudar a base muda o resultado.
 ]
@@ -1804,7 +1815,7 @@ critérios:
 + #strong[Quando cai o primeiro pagamento?] Um período depois da data zero
   (postecipada), na própria data zero (antecipada) ou mais tarde, após uma
   carência (diferida).
-+ #strong[Os valores são iguais?] Se sim, é uma série #emph[uniforme];
++ #strong[Os valores são iguais?] Se sim, é uma série #emph[uniforme]\;
   se não, some os valores presentes um a um.
 + #strong[Quantos pagamentos?] Finito, ou infinito (perpetuidade).
 
@@ -1883,7 +1894,7 @@ print(f"Prazo: {n} meses")
 print(f"Prestação: R${pmt:.2f}")
 print(f"Total pago: R${total_pago:,.2f}")
 print(f"Juros totais: R${juros_pagos:,.2f}")
-print(f"Taxa efetiva total: {(total_pago/pv - 1)*100:.2f}%")
+print(f"Juros sobre o valor financiado: {(total_pago/pv - 1)*100:.2f}%")
 print(f"Custo mensal médio: R${juros_pagos/n:.2f} de juros por mês")
 ```
 
@@ -1894,7 +1905,7 @@ Prazo: 24 meses
 Prestação: R$1550.43
 Total pago: R$37,210.20
 Juros totais: R$7,210.20
-Taxa efetiva total: 24.03%
+Juros sobre o valor financiado: 24.03%
 Custo mensal médio: R$300.43 de juros por mês
 ```
 
@@ -1914,6 +1925,7 @@ Custo mensal médio: R$300.43 de juros por mês
   $a_(n | i) = (1 - (1 + i)^(-n))/i$. Assim:
 
   - $"PV" = "PMT" dot a_(n | i)$ #h(1em) e #h(1em) $"PMT" = "PV"/a_(n | i)$ (o inverso de $a_(n|i)$ é o FRC);
+
   - $"FV" = "PMT" dot s_(n | i)$, com $s_(n | i) = ((1 + i)^n - 1)/i = a_(n | i) (1 + i)^n$.
 
   A última igualdade diz que o valor futuro da série é o valor presente
@@ -1935,7 +1947,7 @@ Custo mensal médio: R$300.43 de juros por mês
   Depositar R\$ 500 ao fim de cada mês, durante 10 anos (120 meses), a
   0,6% a.m. Quanto se acumula?
 
-  $ "FV" = 500 times ("1,006"^120 - 1)/"0,006" = 500 times "175,003" approx "R\$ 87.501,50" $
+  $ "FV" = 500 times ("1,006"^120 - 1)/"0,006" = 500 times "175,003" approx "R$ 87.501,50" $
 
   Dos R\$ 87.501,50, apenas R\$ 60.000 foram depositados; R\$ 27.501,50
   (31%) vêm dos rendimentos.
@@ -2305,9 +2317,10 @@ $ upright("Prestação") = upright("Amortização") + upright("Juros") $
 
 $ upright("PMT")_k = A_k + J_k $
 
-Onde: - $A_k$ = parcela que abate o saldo devedor (amortização do
-principal) - $J_k$ = parcela que remunera o credor (juros sobre o saldo
-devedor)
+Onde:
+
+- $A_k$ = parcela que abate o saldo devedor (amortização do principal)
+- $J_k$ = parcela que remunera o credor (juros sobre o saldo devedor)
 
 #intuicao[
   Todo mês o devedor paga uma prestação. Ela faz duas coisas, #strong[nesta
@@ -2354,10 +2367,13 @@ devedor)
 
 === 5.2. Sistema Price (Sistema Francês)
 <sistema-price-sistema-francês>
-#strong[Características:] - Prestações #strong[constantes] (fixas)
-durante todo o período - Juros #strong[decrescentes] com o tempo -
-Amortização #strong[crescente] com o tempo - Amplamente usado em
-financiamento imobiliário, consórcios, crédito direto
+#block(sticky: true)[#strong[Características:]]
+
+- Prestações #strong[constantes] (fixas) durante todo o período
+- Juros #strong[decrescentes] com o tempo
+- Amortização #strong[crescente] com o tempo
+- Amplamente usado em crédito direto ao consumidor, veículos e
+  financiamento imobiliário
 
 #strong[Cálculo da prestação:]
 
@@ -2409,8 +2425,8 @@ print()
 print(f"{'Per':<5} {'Prestação':<12} {'Juros':<12} {'Amort':<12} {'Saldo Dev':<12}")
 print("-" * 53)
 for row in tabela:
-    print(f"{row['periodo']:<5} R${row['prestacao']:<8.2f} R${row['juros']:<8.2f} "
-          f"R${row['amortizacao']:<8.2f} R${row['saldo_devedor']:<8.2f}")
+    print(f"{row['periodo']:<5} R${row['prestacao']:<10.2f} R${row['juros']:<10.2f} "
+          f"R${row['amortizacao']:<10.2f} R${row['saldo_devedor']:<10.2f}")
 ```
 
 ```
@@ -2420,18 +2436,18 @@ Total de juros: R$6,735.76
 
 Per   Prestação    Juros        Amort        Saldo Dev
 -----------------------------------------------------
-1     R$4727.98  R$1000.00  R$3727.98  R$46272.02
-2     R$4727.98  R$925.44   R$3802.54  R$42469.48
-3     R$4727.98  R$849.39   R$3878.59  R$38590.89
-4     R$4727.98  R$771.82   R$3956.16  R$34634.73
-5     R$4727.98  R$692.69   R$4035.29  R$30599.44
-6     R$4727.98  R$611.99   R$4115.99  R$26483.45
-7     R$4727.98  R$529.67   R$4198.31  R$22285.14
-8     R$4727.98  R$445.70   R$4282.28  R$18002.86
-9     R$4727.98  R$360.06   R$4367.92  R$13634.94
-10    R$4727.98  R$272.70   R$4455.28  R$9179.66
-11    R$4727.98  R$183.59   R$4544.39  R$4635.27
-12    R$4727.98  R$92.71    R$4635.27  R$0.00
+1     R$4727.98    R$1000.00    R$3727.98    R$46272.02
+2     R$4727.98    R$925.44     R$3802.54    R$42469.48
+3     R$4727.98    R$849.39     R$3878.59    R$38590.89
+4     R$4727.98    R$771.82     R$3956.16    R$34634.73
+5     R$4727.98    R$692.69     R$4035.29    R$30599.44
+6     R$4727.98    R$611.99     R$4115.99    R$26483.45
+7     R$4727.98    R$529.67     R$4198.31    R$22285.14
+8     R$4727.98    R$445.70     R$4282.28    R$18002.86
+9     R$4727.98    R$360.06     R$4367.92    R$13634.94
+10    R$4727.98    R$272.70     R$4455.28    R$9179.66
+11    R$4727.98    R$183.59     R$4544.39    R$4635.27
+12    R$4727.98    R$92.71      R$4635.27    R$0.00
 ```
 
 #teoria("por que as amortizações do Price crescem em PG")[
@@ -2462,12 +2478,12 @@ Per   Prestação    Juros        Amort        Saldo Dev
 
   #strong[Conferências.] (i) $A_2 = A_1 times "1,02" = "3.727,98" times "1,02" =
   "3.802,54"$ ✓. (ii) A soma de todas as amortizações deve ser $50.000$ e o
-  saldo final, zero --- veja a tabela completa na saída abaixo.
+  saldo final, zero --- veja a tabela completa na saída acima.
 ]
 
 #atencao[
-  #strong["Pagar prestação não é pagar dívida."] No Price, a primeira
-  prestação é composta quase só de juros, especialmente em prazos longos.
+  #strong["Pagar prestação não é pagar dívida."] No Price, em
+  prazos longos, a primeira prestação é composta quase só de juros.
   Um financiamento de R\$ 200.000 em 360 meses a 1% a.m. tem prestação
   perto de R\$ 2.057, mas só cerca de R\$ 57 amortizam o saldo no primeiro
   mês (o resto, R\$ 2.000, são juros). Veja o cálculo no código.
@@ -2490,10 +2506,13 @@ Total pago ao fim de 30 anos: R$740,601.07 (3.70x o valor financiado)
 
 === 5.3. SAC --- Sistema de Amortizações Constantes
 <sac-sistema-de-amortizações-constantes>
-#strong[Características:] - Amortização #strong[constante] em todos os
-períodos - Prestações #strong[decrescentes] (juros diminuem com o saldo)
-\- Menor custo total (juros totais) que o Price para mesma taxa - Usado
-no SFH (Sistema Financeiro de Habitação) e financiamentos imobiliários
+#strong[Características:]
+
+- Amortização #strong[constante] em todos os períodos
+- Prestações #strong[decrescentes] (juros diminuem com o saldo)
+- Menor custo total (juros totais) que o Price para mesma taxa
+- Usado no SFH (Sistema Financeiro da Habitação) e em financiamentos
+  imobiliários
 
 #strong[Cálculo da amortização:]
 
@@ -2542,8 +2561,8 @@ print()
 print(f"{'Per':<5} {'Prestação':<12} {'Juros':<12} {'Amort':<12} {'Saldo Dev':<12}")
 print("-" * 53)
 for row in tabela_s:
-    print(f"{row['periodo']:<5} R${row['prestacao']:<8.2f} R${row['juros']:<8.2f} "
-          f"R${row['amortizacao']:<8.2f} R${row['saldo_devedor']:<8.2f}")
+    print(f"{row['periodo']:<5} R${row['prestacao']:<10.2f} R${row['juros']:<10.2f} "
+          f"R${row['amortizacao']:<10.2f} R${row['saldo_devedor']:<10.2f}")
 ```
 
 ```
@@ -2555,18 +2574,18 @@ Total de juros: R$6,500.00
 
 Per   Prestação    Juros        Amort        Saldo Dev
 -----------------------------------------------------
-1     R$5166.67  R$1000.00  R$4166.67  R$45833.33
-2     R$5083.33  R$916.67   R$4166.67  R$41666.67
-3     R$5000.00  R$833.33   R$4166.67  R$37500.00
-4     R$4916.67  R$750.00   R$4166.67  R$33333.33
-5     R$4833.33  R$666.67   R$4166.67  R$29166.67
-6     R$4750.00  R$583.33   R$4166.67  R$25000.00
-7     R$4666.67  R$500.00   R$4166.67  R$20833.33
-8     R$4583.33  R$416.67   R$4166.67  R$16666.67
-9     R$4500.00  R$333.33   R$4166.67  R$12500.00
-10    R$4416.67  R$250.00   R$4166.67  R$8333.33
-11    R$4333.33  R$166.67   R$4166.67  R$4166.67
-12    R$4250.00  R$83.33    R$4166.67  R$0.00
+1     R$5166.67    R$1000.00    R$4166.67    R$45833.33
+2     R$5083.33    R$916.67     R$4166.67    R$41666.67
+3     R$5000.00    R$833.33     R$4166.67    R$37500.00
+4     R$4916.67    R$750.00     R$4166.67    R$33333.33
+5     R$4833.33    R$666.67     R$4166.67    R$29166.67
+6     R$4750.00    R$583.33     R$4166.67    R$25000.00
+7     R$4666.67    R$500.00     R$4166.67    R$20833.33
+8     R$4583.33    R$416.67     R$4166.67    R$16666.67
+9     R$4500.00    R$333.33     R$4166.67    R$12500.00
+10    R$4416.67    R$250.00     R$4166.67    R$8333.33
+11    R$4333.33    R$166.67     R$4166.67    R$4166.67
+12    R$4250.00    R$83.33      R$4166.67    R$0.00
 ```
 
 #teoria("fórmulas fechadas do SAC")[
@@ -2610,11 +2629,11 @@ def comparar_sistemas(pv, i, n):
 
     print(f"{'Indicador':<35} {'PRICE':<15} {'SAC':<15}")
     print("-" * 65)
-    print(f"{'Valor financiado':<35} R${pv:<11,.2f} R${pv:<,.2f}")
-    print(f"{'Prestação inicial':<35} R${t_price[0]['prestacao']:<10.2f} R${t_sac[0]['prestacao']:<.2f}")
-    print(f"{'Prestação final':<35} R${t_price[-1]['prestacao']:<10.2f} R${t_sac[-1]['prestacao']:<.2f}")
-    print(f"{'Total prestações':<35} R${pv + j_price:<10,.2f} R${pv + j_sac:<,.2f}")
-    print(f"{'Juros totais':<35} R${j_price:<10,.2f} R${j_sac:<,.2f}")
+    print(f"{'Valor financiado':<35} R${pv:<13,.2f} R${pv:<,.2f}")
+    print(f"{'Prestação inicial':<35} R${t_price[0]['prestacao']:<13.2f} R${t_sac[0]['prestacao']:<.2f}")
+    print(f"{'Prestação final':<35} R${t_price[-1]['prestacao']:<13.2f} R${t_sac[-1]['prestacao']:<.2f}")
+    print(f"{'Total prestações':<35} R${pv + j_price:<13,.2f} R${pv + j_sac:<,.2f}")
+    print(f"{'Juros totais':<35} R${j_price:<13,.2f} R${j_sac:<,.2f}")
     print(f"{'Diferença de juros':<35} {'---':<15} R${j_price - j_sac:<,.2f}")
 
     # Gráfico comparativo
@@ -2640,11 +2659,11 @@ comparar_sistemas(50000, 0.02, 12)
 ```
 Indicador                           PRICE           SAC
 -----------------------------------------------------------------
-Valor financiado                    R$50,000.00   R$50,000.00
-Prestação inicial                   R$4727.98    R$5166.67
-Prestação final                     R$4727.98    R$4250.00
-Total prestações                    R$56,735.76  R$56,500.00
-Juros totais                        R$6,735.76   R$6,500.00
+Valor financiado                    R$50,000.00     R$50,000.00
+Prestação inicial                   R$4727.98       R$5166.67
+Prestação final                     R$4727.98       R$4250.00
+Total prestações                    R$56,735.76     R$56,500.00
+Juros totais                        R$6,735.76      R$6,500.00
 Diferença de juros                  ---             R$235.76
 ```
 
@@ -2716,10 +2735,11 @@ $ A_k^(upright("SAM")) = frac(A_k^(upright("Price")) + A_k^(upright("SAC")), 2) 
 
 === 5.6. Sistema Americano
 <sistema-americano>
-#strong[Características:] - Pagamento #strong[apenas dos juros] durante
-o período - Principal (amortização total) pago ao #strong[final] do
-contrato - Usado em debêntures, títulos de dívida (bond), operações
-interbancárias
+#strong[Características:]
+
+- Pagamento #strong[apenas dos juros] durante o período
+- Principal (amortização total) pago ao #strong[final] do contrato
+- Usado em debêntures, títulos de dívida (bond), operações interbancárias
 
 $ J_k = upright("PV") times i upright(" (constante para todos os períodos)") $
 
@@ -2819,7 +2839,7 @@ CET anual: 31.73%
   #strong[não teria] se não contratasse a operação deve entrar. A
   divulgação do CET, em % a.m. e % a.a., é exigida pela regulamentação
   bancária para operações de crédito a pessoas físicas (Resolução CMN
-  3.517/2007).
+  4.881/2020, que substituiu a Resolução 3.517/2007).
 ]
 
 #exemplo("de 2,08% para 2,32% ao mês")[
@@ -2859,10 +2879,12 @@ CET anual: 31.73%
 uma economia. Seu efeito imediato é a #strong[redução do poder de
 compra] da moeda.
 
-#strong[Índices de preços no Brasil:] - #strong[IPCA] (IBGE) --- índice
-oficial, usado para meta de inflação - #strong[INPC] (IBGE) --- foco em
-famílias de baixa renda - #strong[IGP-M] (FGV) --- usado em aluguéis e
-contratos - #strong[INCC] (FGV) --- custo da construção civil
+#block(sticky: true)[#strong[Índices de preços no Brasil:]]
+
+- #strong[IPCA] (IBGE) --- índice oficial, usado para meta de inflação
+- #strong[INPC] (IBGE) --- foco em famílias de baixa renda
+- #strong[IGP-M] (FGV) --- usado em aluguéis e contratos
+- #strong[INCC] (FGV) --- custo da construção civil
 
 #teoria("causas e medição da inflação")[
   A inflação é o aumento #strong[persistente e generalizado] dos preços; um
@@ -2975,9 +2997,11 @@ Erro da aproximação: -0.38 p.p.
     #emph[real]. Com IPCA de 3,8%, o retorno nominal é
     $"1,055" times "1,038" - 1 = "9,51"%$ (e não 9,3%, a soma simples). Com IPCA
     de 5,0%, $"1,055" times "1,05" - 1 = "10,78"%$.
-  - #strong[Poupança] a 6,1678% a.a. com IPCA de 4,44% a.a. (12 meses até
-    julho de 2026, arquivo `ipca_12m.json`): taxa real
-    $"1,061678"/"1,0444" - 1 = "1,65"%$ a.a. --- positiva, mas modesta.
+  - #strong[Poupança] a 6,1678% a.a. (só os 0,5% a.m., sem a TR) com IPCA de
+    4,44% a.a. (12 meses até julho de 2026, arquivo `ipca_12m.json`): taxa
+    real $"1,061678"/"1,0444" - 1 = "1,65"%$ a.a. Com a TR, a poupança rendeu
+    8,32% nesses 12 meses (série SGS 195 do BCB), e a taxa real foi
+    $"1,08318"/"1,0444" - 1 = "3,71"%$.
   - #strong[Taxa real negativa:] um investimento que rende 4% quando a
     inflação é 6% tem $"1,04"/"1,06" - 1 = -"1,89"%$: perde poder de compra mesmo
     aumentando o saldo em reais.
@@ -3118,22 +3142,22 @@ def comparar_prefixado_posfixado(pv, i_prefix, cdi_projetado, spread, n_dias):
     vf_pos = pv * (1 + taxa_pos_diaria) ** n_dias
 
     print(f"Pré-fixado ({i_prefix*100:.1f}% a.a.): R${vf_pre:,.2f}")
-    print(f"Pós-fixado (CDI {cdi_projetado*100:.1f}% + spread {spread*100:.1f}%): R${vf_pos:,.2f}")
+    print(f"Pós-fixado (CDI {cdi_projetado*100:.2f}% + spread {spread*100:.1f}%): R${vf_pos:,.2f}")
     print(f"Diferença: R${vf_pos - vf_pre:,.2f}")
 
     if vf_pre > vf_pos:
-        print("Pré-fixado vale mais a pena (cenário de queda de juros)")
+        print("Pré-fixado rende mais: a taxa pré supera o CDI projetado com o spread")
     else:
-        print("Pós-fixado vale mais a pena (cenário de alta de juros)")
+        print("Pós-fixado rende mais: o CDI projetado com o spread supera a taxa pré")
 
 comparar_prefixado_posfixado(10000, 0.12, 0.1325, 0.005, 252)
 ```
 
 ```
 Pré-fixado (12.0% a.a.): R$11,200.00
-Pós-fixado (CDI 13.2% + spread 0.5%): R$11,381.63
+Pós-fixado (CDI 13.25% + spread 0.5%): R$11,381.63
 Diferença: R$181.63
-Pós-fixado vale mais a pena (cenário de alta de juros)
+Pós-fixado rende mais: o CDI projetado com o spread supera a taxa pré
 ```
 
 #atencao[
@@ -3142,7 +3166,7 @@ Pós-fixado vale mais a pena (cenário de alta de juros)
   o #strong[produto dos fatores]: $"FV" = "PV" dot (1 + "indexador")^n dot
   (1 + "spread")^n$ (indexador e spread se compõem, não se somam). Além
   disso, "CDI + 0,5%" e "110% do CDI" são coisas diferentes: no primeiro, o
-  spread é uma #strong[taxa] somada ao CDI; no segundo, o percentual
+  spread é uma #strong[taxa] à parte, composta com o CDI; no segundo, o percentual
   multiplica a #strong[taxa diária] do CDI, dia a dia. Por isso, 110% de
   um CDI de 13,25% a.a. rende #strong[14,67%] a.a. (e não $"1,10" times
   "13,25"% = "14,575"%$).
@@ -3196,9 +3220,9 @@ for dias_ex in (252, 504, 1260):
 #resumo[
   - $(1 + i_n) = (1 + i_r)(1 + pi)$: a taxa real é o ganho em poder de
     compra. Aproximar por $i_n - pi$ só é aceitável com taxas baixas.
-  - Valores em datas diferentes só se comparam depois de #strong[deflacionados];
+  - Valores em datas diferentes só se comparam depois de #strong[deflacionados]\;
     dividir pelo fator acumulado do índice.
-  - Pós-fixado: indexador e spread #strong[se compõem]; "% do CDI"
+  - Pós-fixado: indexador e spread #strong[se compõem]\; "% do CDI"
     multiplica a taxa #strong[diária]. Pré-fixado: a taxa é conhecida, mas
     o preço de mercado oscila com os juros.
   - Inflação implícita: $pi_("be") = (1 + i_("pré"))/(1 + r) - 1$.
@@ -3215,9 +3239,11 @@ pela taxa mínima de atratividade (TMA):
 
 $ upright("VPL") = sum_(t = 0)^n frac(upright("FC")_t, \(1 + upright("TMA")\)^t) $
 
-#strong[Critério de decisão:] - $upright("VPL") > 0$ → investimento
-#strong[viável] (cria valor) - $upright("VPL") = 0$ → indiferente -
-$upright("VPL") < 0$ → #strong[inviável] (destrói valor)
+#strong[Critério de decisão:]
+
+- $upright("VPL") > 0$: investimento #strong[viável] (cria valor)
+- $upright("VPL") = 0$: indiferente
+- $upright("VPL") < 0$: #strong[inviável] (destrói valor)
 
 ```python
 def vpl(taxa, fluxos):
@@ -3347,7 +3373,7 @@ Decisão B: VIÁVEL
   anual média sobre o capital que permanece investido. Compare a TIR com o
   CET do Capítulo 5: o CET é, tecnicamente, a TIR do fluxo do tomador de
   crédito. Um projeto com TIR de 15% rende como uma aplicação que pagasse
-  15% a.a. durante toda a vida do projeto.
+  15% a.a. sobre o capital que ainda está investido em cada ano.
 ]
 
 #exemplo("achando a TIR por interpolação")[
@@ -3398,7 +3424,7 @@ Decisão B: VIÁVEL
   cada vez menos quanto maior a taxa usada para trazê-los a valor
   presente); dois projetos com perfis de fluxo diferentes (um mais
   concentrado no início, outro no fim; ou magnitudes muito diferentes)
-  geram curvas de VPL que #strong[cruzam] em algum ponto --- a chamada
+  podem ter curvas de VPL que se #strong[cruzam] em algum ponto --- a chamada
   #emph[taxa de Fisher] do cruzamento. Abaixo dessa taxa, um projeto tem
   VPL maior; acima, o outro. A TIR de cada projeto (onde sua própria
   curva cruza o zero) não carrega informação sobre #strong[onde esse
@@ -3654,7 +3680,7 @@ IL B: 1.200 VIÁVEL
 
 #teoria("o IL e o racionamento de capital")[
   O índice de lucratividade se relaciona com o VPL por
-  $"IL" = 1 + "VPL"/|"FC"_0|$. Por isso, o IL mede o #strong[VPL por real
+  $"IL" = 1 + "VPL"/abs("FC"_0)$. Por isso, o IL mede o #strong[VPL por real
   investido], e a regra "IL > 1" equivale a "VPL > 0".
 
   Quando o orçamento é limitado (#emph[racionamento de capital]), a
@@ -3722,8 +3748,8 @@ Melhor pelo VPLA: X
   e o VPLA é simplesmente a prestação perpétua equivalente:
   $"VPLA" = "VPL"_infinity dot i$. Para os projetos X (3 anos, VPL de
   R\$ 10.000) e Y (5 anos, VPL de R\$ 14.000), a 10% a.a.:
-  $"VPL"_infinity(X) = $ R\$ 40.211,48 e
-  $"VPL"_infinity(Y) = $ R\$ 36.931,65. Apesar do VPL menor, o #strong[X é
+  $"VPL"_infinity (X) = $ R\$ 40.211,48 e
+  $"VPL"_infinity (Y) = $ R\$ 36.931,65. Apesar do VPL menor, o #strong[X é
   melhor]: gera mais valor por unidade de tempo. A hipótese de repetição é
   forte --- só faz sentido se for razoável replicar o projeto nas mesmas
   condições.
@@ -3758,7 +3784,7 @@ def analise_sensibilidade(fluxos_base, tma_base, variacao=0.3):
                 tma_mod = tma_base * (1 + delta)   # variação relativa da TMA
             vpl_ = vpl(tma_mod, fluxos_mod)
             valores.append(vpl_)
-        print(f"{var:<20} " + " ".join(f"R${v:<8,.0f}" for v in valores))
+        print(f"{var:<20} " + " ".join(f"R${v:<10,.0f}" for v in valores))
 
 analise_sensibilidade([-15000, 4500, 4500, 4500, 4500, 4500], 0.10)
 ```
@@ -3766,9 +3792,9 @@ analise_sensibilidade([-15000, 4500, 4500, 4500, 4500, 4500], 0.10)
 ```
 Variável             -30%         -15%         Base         +15%         +30%
 --------------------------------------------------------------------
-investimento         R$6,559    R$4,309    R$2,059    R$-191     R$-2,441
-receita_anual        R$-3,059   R$-500     R$2,059    R$4,617    R$7,176
-tma                  R$3,451    R$2,733    R$2,059    R$1,424    R$828
+investimento         R$6,559      R$4,309      R$2,059      R$-191       R$-2,441
+receita_anual        R$-3,059     R$-500       R$2,059      R$4,617      R$7,176
+tma                  R$3,451      R$2,733      R$2,059      R$1,424      R$828
 ```
 
 #intuicao[
@@ -3829,7 +3855,7 @@ Receita mínima (VPL = 0): R$3,956.96 (-12.07%)
     reinvestimento à própria TIR (a MTIR corrige).
   - Payback: tempo de recuperação; mede liquidez, não valor. O descontado
     considera a TMA, e termina exatamente onde o VPL acumulado fica positivo.
-  - $"IL" = 1 + "VPL"/|"FC"_0|$: útil sob racionamento de capital.
+  - $"IL" = 1 + "VPL"/abs("FC"_0)$: útil sob racionamento de capital.
   - VPLA: compara projetos de prazos diferentes (hipótese de repetição).
   - Sensibilidade e cenários mostram #strong[quais premissas importam].
 ]
@@ -3906,7 +3932,7 @@ Receita mínima (VPL = 0): R$3,956.96 (-12.07%)
     [Fundo de amortização], [$D = "PV" dot i_("fundo")/((1+i_("fundo"))^n - 1)$], [Sistema Americano],
     [Taxa de desconto → juros], [$i = d/(1 - d n)$], [Desconto comercial simples],
     [Inflação implícita], [$pi_("be") = (1+i_("pré"))/(1 + r) - 1$], [Pré × IPCA+],
-    [Índice de lucratividade], [$"IL" = 1 + "VPL"/|"FC"_0|$], [Racionamento de capital],
+    [Índice de lucratividade], [$"IL" = 1 + "VPL"/abs("FC"_0)$], [Racionamento de capital],
     [VPLA], [$"VPL" dot i/(1 - (1+i)^(-n))$], [Prazos diferentes],
     [Preço de Gordon], [$P_0 = D_1/(i - g)$], [Exige $i > g$],
   )]
@@ -4040,10 +4066,13 @@ print(f"WACC: {wacc_*100:.2f}%")
 WACC: 12.87%
 ```
 
+#strong[Conclusão.] O WACC informado (14%) está errado. Com esses dados, o
+valor correto é 12,87%.
+
 #line()
 
 #strong[E7.] Um título pós-fixado rende 110% do CDI. Se o CDI está em
-13,25% a.a. e o investimento é de R\$ 5.000 por 252 dias, qual o valor
+13,25% a.a. e o investimento é de R\$ 5.000 por 252 dias úteis, qual o valor
 de resgate?
 
 ```python
@@ -4076,8 +4105,8 @@ que o ritmo médio se mantenha.
 - #strong[(b) Média mensal:] a média correta é a #strong[geométrica]:
   $"1,016019"^(1\/3) - 1 = "0,5311"%$ a.m. A média aritmética,
   $("0,9" + "1,1" - "0,4")/3 = "0,5333"%$, está #strong[errada] para rentabilidades:
-  ela superestima o ganho porque ignora o efeito de a perda de −0,4% ter
-  incidido sobre um capital já maior.
+  ela superestima o ganho sempre que as taxas variam de um mês para outro,
+  porque soma taxas que, na verdade, se multiplicam.
 - #strong[(c) Anualizada:] $"1,016019"^4 - 1 = "6,56"%$ a.a. (e não
   $12 times "0,5311"% = "6,37"%$).
 
@@ -4110,7 +4139,7 @@ ato?
 + #strong[Tipo:] série postecipada. $"PV" = 480 dot a_(10|"2,2"%) =
   480 times (1 - "1,022"^(-10))/"0,022" = $ #strong[R\$ 4.266,87].
 + #strong[Juros embutidos:] $10 times 480 - "4.266,87" = $ #strong[R\$ 533,13]
-  (cerca de 11% do valor à vista).
+  (cerca de 12,5% do valor à vista).
 + #strong[Primeira parcela no ato:] série antecipada,
   $"PV"_("ant") = "PV" dot (1 + i) = "4.266,87" times "1,022" = $ #strong[R\$
   4.360,74]. O produto "vale mais" porque cada parcela foi paga um mês
@@ -4234,7 +4263,7 @@ ano?
 (b) Antecipada: soma-se o pagamento de hoje: $60.000 + "857.142,86" = $
 #strong[R\$ 917.142,86]. (c) Perpetuidade crescente (Gordon):
 $60.000/("0,07" - "0,03") = $ #strong[R\$ 1.500.000,00]. Repare que um crescimento de
-3% quase dobra o capital exigido: a "proteção contra a inflação" é cara.
+3% aumenta em 75% o capital exigido: a "proteção contra a inflação" é cara.
 
 ```python
 bolsa, taxa_f, cresc_f = 60000, 0.07, 0.03
@@ -4296,7 +4325,7 @@ taxa efetiva aumenta quando o número de capitalizações por ano aumenta.
 
 === Exercício 5 --- Prestação de uma série uniforme
 <exercício-5-prestação-de-uma-série-uniforme>
-Um consórcio de R\$ 18.000,00 será pago em 6 parcelas mensais iguais,
+Um empréstimo de R\$ 18.000,00 será pago em 6 parcelas mensais iguais,
 postecipadas, a uma taxa de 2,5% ao mês. Usando o Fator de Recuperação
 de Capital (FRC) do Capítulo 4, calcule à mão o valor de cada parcela e
 o total de juros pagos ao final do contrato.
@@ -4486,11 +4515,11 @@ Price e a do SAC.
 === Exercício 16 --- Custo Efetivo Total (CET)
 <exercício-16-custo-efetivo-total-cet>
 Reaproveite `calcular_cet` do Capítulo 5. Um empréstimo de R\$ 15.000,00
-é pago em 10 prestações mensais de R\$ 1.680,00 (esse valor já inclui
-tarifa de cadastro e seguro). Calcule o CET mensal e anual, e compare
-com a taxa de juros "pura" que seria necessária para gerar uma prestação
-de R\$ 1.680,00 sobre R\$ 15.000,00 em 10 meses (sem tarifas). Qual é o
-custo extra, em pontos percentuais, gerado pelas tarifas?
+é pago em 10 prestações mensais de R\$ 1.680,00. Desse valor, R\$ 60,00 por
+mês são tarifas e seguro. Calcule o CET mensal e anual, usando a prestação
+cheia, e compare com a taxa de juros "pura", isto é, a que corresponde a 10
+prestações de R\$ 1.620,00 (sem tarifas e seguro). Qual é o custo extra, em
+pontos percentuais, gerado pelas tarifas e pelo seguro?
 
 === Exercício 17 --- Equação de Fisher completa
 <exercício-17-equação-de-fisher-completa>
@@ -4511,7 +4540,7 @@ período (em %).
 === Exercício 19 --- Pré-fixado vs.~pós-fixado
 <exercício-19-pré-fixado-vs.-pós-fixado>
 Reaproveite `comparar_prefixado_posfixado` do Capítulo 6. Um investidor
-tem R\$ 20.000,00 para aplicar por 180 dias e compara: título pré-fixado
+tem R\$ 20.000,00 para aplicar por 180 dias úteis e compara: título pré-fixado
 a 11,8% a.a., ou título pós-fixado a 100% do CDI projetado em 12,4% a.a.
 (sem spread). Calcule o valor final de cada opção e diga qual é
 preferível no cenário informado.
@@ -4549,7 +4578,7 @@ outra taxa seria mais apropriada).
 
 === Exercício 24 --- Projeto integrador: relatório de financiamento
 <exercício-24-projeto-integrador-relatório-de-financiamento>
-Combine várias funções deste capítulo em um único programa. Dado um
+Combine várias funções desta apostila em um único programa. Dado um
 financiamento de R\$ 80.000,00 em 30 parcelas mensais a 1,7% a.m.: (1)
 gere as tabelas Price e SAC completas; (2) calcule o CET supondo que o
 banco cobra uma tarifa de cadastro de R\$ 800,00 somada à primeira
@@ -4581,8 +4610,8 @@ porque o dinheiro #emph[fica aplicado] durante o prazo.
   1.140 à vista (5% de desconto). Qual a taxa de juros implícita?
 
   O fluxo de quem parcela, comparado ao pagamento à vista, é: recebe
-  R\$ 1.140 em valor de hoje (o que deixou de pagar) e paga 3 parcelas de R\$
-  400. A taxa que iguala $1.140 = 400 dot a_(3|i)$ é
+  R\$ 1.140 em valor de hoje (o que deixou de pagar) e paga 3 parcelas
+  de R\$ 400. A taxa que iguala $1.140 = 400 dot a_(3|i)$ é
   #strong[2,61% a.m.] (36,2% a.a.). Parcelar nesse caso #strong[é caro]: seria
   melhor pagar à vista, a menos que o dinheiro rendesse mais de 2,61% a.m.
 
@@ -4623,18 +4652,34 @@ sobre o #emph[rendimento] (não sobre o principal).
   , kind: table
   )
 
-Papéis como #strong[LCI] e #strong[LCA] (e, para pessoa física, debêntures
-incentivadas) são #strong[isentos] de IR, e por isso pagam taxas brutas
-menores. Para compará-los com um CDB, calcula-se a #strong[taxa bruta
-equivalente]: $i_("bruta") = i_("líq")/(1 - "IR")$.
+Alguns papéis pagam menos imposto quando o investidor é pessoa física, e por
+isso oferecem taxas brutas menores:
+
+- #strong[LCI] e #strong[LCA] emitidas e integralizadas até 31/12/2026 são
+  #strong[isentas] de IR.
+- #strong[LCI] e #strong[LCA] emitidas a partir de 2027 têm retenção de
+  #strong[5%] sobre o rendimento (Lei 15.588/2026).
+- #strong[Debêntures incentivadas] continuam #strong[isentas].
+
+Para comparar um desses papéis com um CDB, calcula-se a #strong[taxa bruta
+equivalente]: $i_("bruta") = i_("líq")/(1 - "IR")$. Aqui, $i_("líq")$ é o
+rendimento do papel já sem imposto, e IR é a alíquota do CDB.
 
 #exemplo("qual rende mais em um ano?")[
   Com CDI de 13,25% a.a. e aplicação por 365 dias (alíquota 17,5%): um CDB a
   100% do CDI rende 13,25% brutos e $"13,25"% times (1 - "0,175") approx
-  "10,93"%$ líquidos. Uma LCI a 90% do CDI rende #strong[cerca de 11,85% líquidos],
-  isentos. Portanto, a LCI é melhor. Qual percentual do CDI um CDB
-  precisaria pagar para igualar a LCI de 90%?
-  $"0,90"/(1 - "0,175") approx "1,09"$, ou seja, cerca de #strong[109% do CDI].
+  "10,93"%$ líquidos. Uma LCI isenta (emitida até 31/12/2026) a 90% do CDI
+  rende #strong[cerca de 11,85% líquidos]. Portanto, a LCI é melhor. Qual
+  percentual do CDI um CDB precisaria pagar para igualar a LCI de 90%?
+  A taxa bruta teria de ser $"11,85%"/(1 - "0,175") approx "14,36%"$. Como o
+  percentual do CDI multiplica a taxa diária, isso corresponde a cerca de
+  #strong[107,9% do CDI]. A conta rápida, $"0,90"/(1 - "0,175") approx "1,09"$
+  (109% do CDI), é só uma aproximação.
+
+  Se a mesma LCI for emitida a partir de 2027, a retenção de 5% reduz o
+  rendimento líquido para $"11,85%" times (1 - "0,05") approx "11,26%"$. Ela
+  ainda supera o CDB a 100% do CDI, mas empata com um CDB a cerca de
+  #strong[102,8% do CDI].
 ]
 
 ```python
@@ -4681,18 +4726,20 @@ $1.000 times "1,12"^12 = $ R\$ 3.895,98 em um ano --- um acréscimo de
 12 $times$ 12% = 144%, e sim $"1,12"^12 - 1$.
 
 #atencao[
-  A legislação mais recente passou a limitar o custo total do rotativo, e a
-  regulamentação do cheque especial também tem limites. Esses tetos mudam
-  com o tempo: consulte a regra vigente. Mas a #strong[matemática] do
-  composto, mostrada aqui, não muda --- é por ela que as dívidas de
-  juros altos crescem tão depressa.
+  Desde janeiro de 2024, os juros e encargos do rotativo não podem passar do
+  valor original da dívida (Lei 14.690/2023). Na prática, a dívida de R\$ 1.000
+  do exemplo pararia em R\$ 2.000, pouco depois do 6º mês. No cheque
+  especial de pessoas físicas, o teto é de 8% a.m. (Resolução CMN
+  4.765/2019). Esses tetos mudam com o tempo: consulte a regra vigente. Mas a
+  #strong[matemática] do composto, mostrada aqui, não muda --- é por ela que
+  as dívidas de juros altos crescem tão depressa.
 ]
 
 === 12.4. Financiamento imobiliário: Price × SAC em 30 anos
 <financiamento-imobiliário-price-sac-em-30-anos>
 #exemplo("financiamento de 300 mil em 360 meses a 10% a.a.")[
   A taxa mensal equivalente é $"1,10"^(1\/12) - 1 = "0,7974"%$ a.m. (e não
-  $10%/12 = "0,8333"%$). Sem considerar TR, seguros e tarifas:
+  $"10%"/12 = "0,8333"%$). Sem considerar TR, seguros e tarifas:
 
   - #strong[SAC:] amortização de R\$ 833,33 por mês; 1ª prestação
     $"833,33" + 300.000 times "0,007974" = $ R\$ 3.225,58; última, R\$ 839,98.
@@ -4795,7 +4842,7 @@ Acumular em 10 anos: aporte de R$6,102.05/mês (total aportado R$732,246 = 73% d
 + #strong[V ou F:] No desconto comercial, a taxa efetiva de juros é maior
   que a taxa de desconto. #strong[Verdadeiro.] $i = d/(1 - d n) > d$.
 + #strong[V ou F:] Em um financiamento SAC, a 1ª prestação é menor que no
-  Price. #strong[Falso.] A 1ª prestação do SAC é #strong[maior]; é a
+  Price. #strong[Falso.] A 1ª prestação do SAC é #strong[maior]\; é a
   última que é menor.
 + #strong[V ou F:] O SAC e o Price têm o mesmo custo efetivo (taxa $i$)
   quando a taxa contratada é a mesma. #strong[Verdadeiro.] Os valores
@@ -4814,8 +4861,6 @@ Acumular em 10 anos: aporte de R$6,102.05/mês (total aportado R$732,246 = 73% d
 + #strong[V ou F:] A média aritmética das rentabilidades mensais é a
   rentabilidade mensal média correta. #strong[Falso.] Use a média
   #strong[geométrica], pois rentabilidades se compõem.
-
-#line()
 
 #line()
 
@@ -4842,29 +4887,29 @@ onde o conceito é desenvolvido.
     [#strong[Dias úteis / base 252] (3, 6)], [Convenção do mercado de renda fixa brasileiro: taxas anuais referem-se a 252 dias úteis.],
     [#strong[Equivalência de taxas] (3)], [Duas taxas são equivalentes quando produzem o mesmo montante no mesmo prazo total.],
     [#strong[Fator de capitalização] (3)], [$(1 + i)^n$: multiplica um valor presente para obtê-lo no futuro.],
-    [#strong[Fluxo de caixa] (1)], [Representação das entradas e saídas de dinheiro no tempo.],
-    [#strong[FRC] (4)], [Fator de Recuperação de Capital: $1/a_(n|i)$, usado para calcular prestações.],
     [#strong[Fisher (equação de)] (6)], [$(1 + i_n) = (1 + i_r)(1 + pi)$: relação entre taxa nominal, real e inflação.],
     [#strong[Fisher (taxa de)] (7)], [Taxa em que os VPLs de dois projetos se igualam.],
+    [#strong[Fluxo de caixa] (1)], [Representação das entradas e saídas de dinheiro no tempo.],
+    [#strong[FRC] (4)], [Fator de Recuperação de Capital: $1/a_(n|i)$, usado para calcular prestações.],
     [#strong[Gordon (modelo de)] (4)], [Valor presente de uma perpetuidade com crescimento: $P_0 = D_1/(i - g)$.],
-    [#strong[IL] (7)], [Índice de Lucratividade: $1 + "VPL"/|"FC"_0|$.],
+    [#strong[IL] (7)], [Índice de Lucratividade: $1 + "VPL"/abs("FC"_0)$.],
     [#strong[Inflação implícita] (6)], [Inflação que iguala o retorno de um título pré-fixado e o de um IPCA+.],
-    [#strong[IOF] (5, 12)], [Imposto sobre Operações Financeiras; incide sobre crédito e entra no CET.],
+    [#strong[IOF] (2, 5)], [Imposto sobre Operações Financeiras; incide sobre crédito e entra no CET.],
     [#strong[IPCA / IGP-M] (6)], [Índices de preços: IPCA é o índice oficial (IBGE); IGP-M é da FGV, usado em aluguéis e contratos.],
     [#strong[Juros compostos] (3)], [Juros calculados sobre o montante do período anterior; crescimento exponencial.],
     [#strong[Juros simples] (2)], [Juros calculados sempre sobre o capital inicial; crescimento linear.],
-    [#strong[LCI / LCA] (12)], [Letras de crédito imobiliário e do agronegócio; renda fixa isenta de IR para pessoa física.],
+    [#strong[LCI / LCA] (12)], [Letras de crédito imobiliário e do agronegócio; renda fixa isenta de IR para pessoa física se emitida até 31/12/2026; as emitidas a partir de 2027 retêm 5% sobre o rendimento.],
     [#strong[Marcação a mercado] (6)], [Reavaliação do preço de um título pelo valor de mercado atual (taxa vigente).],
     [#strong[Montante] (1)], [Capital mais juros acumulados (valor futuro).],
     [#strong[Payback] (7)], [Tempo necessário para recuperar o investimento (simples ou descontado).],
     [#strong[Perpetuidade] (4)], [Série infinita de pagamentos iguais; $"PV" = "PMT"/i$.],
     [#strong[Pós-fixado] (6)], [Título cuja remuneração depende de um indexador (CDI, Selic, IPCA) conhecido só no futuro.],
     [#strong[Postecipada / antecipada / diferida] (4)], [Séries cujo primeiro pagamento ocorre ao fim do 1º período, no início ou após carência, respectivamente.],
-    [#strong[Pré-fixado] (6)], [Título cuja taxa é conhecida no momento da aplicação.],
     [#strong[Prazo médio] (2)], [Média ponderada dos prazos de vários títulos, pelos valores nominais.],
+    [#strong[Pré-fixado] (6)], [Título cuja taxa é conhecida no momento da aplicação.],
     [#strong[Price] (5)], [Sistema de amortização com prestações constantes (Sistema Francês).],
-    [#strong[Regra dos 72] (3)], [Aproximação do tempo de duplicação: $72/i%$.],
     [#strong[Racionamento de capital] (7)], [Situação em que o orçamento limita os projetos que podem ser executados.],
+    [#strong[Regra dos 72] (3)], [Aproximação do tempo de duplicação: $72/(i%)$.],
     [#strong[SAC] (5)], [Sistema de Amortização Constante: amortização fixa, prestações decrescentes.],
     [#strong[SAM] (5)], [Sistema de Amortização Mista: média aritmética de Price e SAC.],
     [#strong[Saldo devedor] (5)], [Valor presente das prestações que ainda faltam; dívida remanescente.],
@@ -4872,7 +4917,7 @@ onde o conceito é desenvolvido.
     [#strong[Spread] (6)], [Margem somada ou multiplicada a um indexador (por exemplo, CDI + 0,5%).],
     [#strong[Taxa efetiva] (3)], [Taxa que realmente incide no período considerado.],
     [#strong[Taxa nominal] (3)], [Taxa declarada cujo período de capitalização difere do período a que se refere.],
-    [#strong[Taxa over] (3)], [Taxa diária multiplicada por 30, convenção de operações compromissadas.],
+    [#strong[Taxa over] (3)], [Antiga taxa mensal: taxa diária multiplicada por 30. Hoje a Selic é divulgada ao ano, na base 252.],
     [#strong[Taxa proporcional] (2, 3)], [Taxas na mesma razão que seus períodos; equivalentes só em juros simples.],
     [#strong[Taxa real] (6)], [Taxa de retorno descontada a inflação (ganho em poder de compra).],
     [#strong[TIR] (7)], [Taxa Interna de Retorno: taxa que zera o VPL.],
