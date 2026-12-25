@@ -17,9 +17,9 @@
 
 *Passo 3 — Março.* Lucro de R\$ 5.000, mas vendas de R\$ 40.000 > R\$ 20.000: *sem isenção*. Compensa-se o prejuízo de fevereiro: base $5.000 - 2.000 = 3.000$; IR $= 15\% times 3.000 = 450$; IR retido ("dedo-duro") de $0,005\% times 40.000 = 2$ (abatido); *DARF de R\$ 448*, a pagar até o último dia útil de abril.
 
-*Conferência em fontes oficiais (nesta sessão, via Receita Federal e guia da B3):* confirmadas as alíquotas de *15% (operações comuns) e 20% (day trade)*, a *isenção para vendas de até R\$ 20 mil no mês* (operações comuns), a *retenção de 0,005% sobre as vendas* nas operações comuns e de *1% sobre o resultado* no day trade, e a *compensação de prejuízos separada por modalidade*. O *código de DARF 6015* (pessoa física, ganhos líquidos em bolsa; pessoa jurídica usa 3317) aparece em manuais de corretoras e na imprensa especializada, mas não localizei a tabela oficial da Receita; confira no Sicalcweb antes de pagar.
+*Conferência em fontes oficiais (nesta sessão, via Receita Federal e guia da B3):* confirmadas as alíquotas de *15% (operações comuns) e 20% (day trade)*, a *isenção para vendas de até R\$ 20 mil no mês* (operações comuns com ações no mercado à vista), a *retenção de 0,005% sobre as vendas* nas operações comuns e de *1% sobre o resultado* no day trade, e a *compensação de prejuízos separada por modalidade*. O *código de DARF 6015* (pessoa física, ganhos líquidos em bolsa; pessoa jurídica usa 3317) aparece em manuais de corretoras e na imprensa especializada, mas não localizei a tabela oficial da Receita; confira no Sicalcweb antes de pagar.
 
-*Passo 4 — Efeito do planejamento.* O lucro de janeiro foi isento porque as vendas ficaram abaixo do limite; o de março pagou imposto porque as vendas passaram do limite, *mesmo com lucro menor do que em janeiro em proporção*. Se, em março, o investidor tivesse vendido R\$ 19.000 e deixado o restante para abril, o lucro proporcional seria isento: *R\$ 450 de economia*. O prejuízo de fevereiro teria sido preservado para ganhos futuros. *Atenção:* esse tipo de planejamento só é razoável se a decisão de investimento permitir o adiamento.
+*Passo 4 — Efeito do planejamento.* O lucro de janeiro foi isento porque as vendas ficaram abaixo do limite; o de março pagou imposto porque as vendas passaram do limite, *mesmo com lucro menor do que em janeiro em proporção*. Se o investidor tivesse vendido R\$ 20.000 em março e os outros R\$ 20.000 em abril, sem outras vendas de ações nesses meses e aos mesmos preços, os dois ganhos seriam isentos: *R\$ 450 de economia*. (Vender R\$ 19.000 em março não bastaria: sobrariam R\$ 21.000 para abril, acima do limite.) O prejuízo de fevereiro teria sido preservado para ganhos futuros. *Atenção:* esse tipo de planejamento só é razoável se a decisão de investimento permitir o adiamento.
 
 *Passo 5 — Declaração.* Informar em *Bens e Direitos* o custo das posições em 31/12; em *Rendimentos isentos* o ganho de janeiro; em *Renda variável*, a apuração mensal, os prejuízos acumulados e os DARFs pagos. Guardar *notas de corretagem* e *relatório da B3*.
 
@@ -54,7 +54,7 @@ A dedução de aportes ao PGBL reduz o imposto devido na declaração (no modelo
 
 === Ordem de resgates e escolha de produtos
 
-Como a renda fixa e os fundos de longo prazo têm *alíquotas regressivas* com o tempo, resgatar primeiro o que *já alcançou a menor alíquota* ou o que *não tem benefício a perder* (e preservar o que ainda está em faixa mais alta) reduz o imposto. Produtos *isentos* (LCI, LCA, poupança, FIIs nas condições da lei) pesam diferentemente no *rendimento líquido* e devem ser comparados com a *taxa equivalente* (veja o capítulo 5). Fundos com *come-cotas* têm o imposto antecipado e *perdem o efeito de composição* em relação a títulos sem come-cotas.
+Como a renda fixa e os fundos de longo prazo têm *alíquotas regressivas* com o tempo, resgatar primeiro o que *já alcançou a menor alíquota* ou o que *não tem benefício a perder* (e preservar o que ainda está em faixa mais alta) reduz o imposto. Produtos *isentos* (LCI e LCA emitidas até 2026, poupança, FIIs nas condições da lei) pesam diferentemente no *rendimento líquido* e devem ser comparados com a *taxa equivalente* (veja o capítulo 5). Fundos com *come-cotas* têm o imposto antecipado e *perdem o efeito de composição* em relação a títulos sem come-cotas.
 
 === Compensação de prejuízos
 
@@ -88,7 +88,7 @@ Em fevereiro, o *prejuízo líquido* fica registrado (R\$ 1.500) e é *usado em 
 
 === A comparação
 
-Aplicação de R\$ 100.000 por 3 anos com CDI de 13,65% ao ano constante. Todos os cálculos usam a *tabela regressiva* de IR da renda fixa (15% acima de 720 dias) aplicada ao ganho no final, e *ignoram o come-cotas e as particularidades de cada produto* (simplificação). O fundo DI desconta *taxa de administração de 1,0% ao ano*; o Tesouro Selic, *taxa de custódia de 0,20% ao ano*; a LCI é isenta de IR para pessoa física, mas paga 90% do CDI:
+Aplicação de R\$ 100.000 por 3 anos com CDI de 13,65% ao ano constante. Todos os cálculos usam a *tabela regressiva* de IR da renda fixa (15% acima de 720 dias) aplicada ao ganho no final, e *ignoram o come-cotas e as particularidades de cada produto* (simplificação). O fundo DI desconta *taxa de administração de 1,0% ao ano*; o Tesouro Selic, *taxa de custódia de 0,20% ao ano*; a LCI paga 90% do CDI e aparece em duas versões: isenta (emitida até 2026) e com a retenção de 5% das emissões a partir de 2027. Os percentuais do CDI incidem sobre a taxa *diária*:
 
 #tabela(
   columns: (1.8fr, auto, auto),
@@ -96,10 +96,11 @@ Aplicação de R\$ 100.000 por 3 anos com CDI de 13,65% ao ano constante. Todos 
   [CDB a 100% do CDI], [R\$ 139.775], [39,8%],
   [Fundo DI com taxa de 1,0% ao ano], [R\$ 136.510], [36,5%],
   [Tesouro Selic (custódia de 0,20% ao ano)], [R\$ 139.117], [39,1%],
-  [LCI a 90% do CDI (isenta)], [R\$ 141.568], [41,6%],
+  [LCI a 90% do CDI, isenta (emitida até 2026)], [R\$ 141.267], [41,3%],
+  [LCI a 90% do CDI, com retenção de 5% (a partir de 2027)], [R\$ 139.204], [39,2%],
 )
 
 === Leitura
 
-O *custo* (taxa de administração e de custódia) e o *imposto* explicam as diferenças. O fundo DI de taxa 1,0% fica *abaixo* do CDB de 100% do CDI em R\$ 3.265 e do Tesouro Selic em R\$ 2.607 em três anos; a *LCI isenta* a 90% do CDI rende R\$ 1.793 a mais que o CDB a 100% do CDI. Em três anos a alíquota de IR do CDB é de 15%, de modo que o *equivalente bruto* da LCI a 90% do CDI é de 105,9% do CDI. Antes de escolher, compare sempre *rendimento líquido, liquidez, risco de crédito e cobertura do FGC*: o Tesouro Selic tem risco soberano e liquidez diária; o CDB e a LCI têm risco do banco e cobertura do FGC até o limite; o fundo DI tem liquidez conforme o regulamento e custos próprios. Os números são ilustrativos.
+O *custo* (taxa de administração e de custódia) e o *imposto* explicam as diferenças. O fundo DI de taxa 1,0% fica *abaixo* do CDB de 100% do CDI em R\$ 3.265 e do Tesouro Selic em R\$ 2.607 em três anos; a *LCI isenta* a 90% do CDI rende R\$ 1.492 a mais que o CDB a 100% do CDI, mas a *LCI com retenção de 5%* rende R\$ 571 a *menos*. O *equivalente bruto* exato da LCI isenta é um CDB de 103,1% do CDI, e o da tributada, de 98,8%. A regra curta ($0,90 / 0,85 = 105,9\%$) exagera a vantagem da letra, porque ignora que o imposto do CDB só é pago no fim. Antes de escolher, compare sempre *rendimento líquido, liquidez, risco de crédito e cobertura do FGC*: o Tesouro Selic tem risco soberano e liquidez diária; o CDB e a LCI têm risco do banco e cobertura do FGC até o limite; o fundo DI tem liquidez conforme o regulamento e custos próprios. Os números são ilustrativos.
 

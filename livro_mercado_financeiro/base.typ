@@ -634,7 +634,7 @@ Do ponto de vista do emissor, a renda fixa é uma fonte de *financiamento*: o go
 
 === Como surgiu
 
-A dívida negociável é antiga: cidades-estado italianas, como Veneza, emitiam empréstimos públicos negociáveis já na Idade Média. Em 1752, a Inglaterra consolidou suas dívidas em títulos perpétuos (os _consols_), que influenciaram os mercados modernos de dívida pública. No Brasil, marcos importantes incluem a criação da *ORTN* (1964), que introduziu a *correção monetária* em títulos públicos; a Lei das S.A. (*Lei 6.404/1976*), que disciplina as *debêntures*; a criação do *Tesouro Direto* (2002), que levou os títulos públicos ao varejo; e as leis de 2004 que criaram os títulos isentos de IR para pessoa física (*LCI*, *LCA*, *CRI* e *CRA*) e a nova tabela regressiva de tributação.
+A dívida negociável é antiga: cidades-estado italianas, como Veneza, emitiam empréstimos públicos negociáveis já na Idade Média. Em 1752, a Inglaterra consolidou suas dívidas em títulos perpétuos (os _consols_), que influenciaram os mercados modernos de dívida pública. No Brasil, marcos importantes incluem a criação da *ORTN* (1964), que introduziu a *correção monetária* em títulos públicos; a Lei das S.A. (*Lei 6.404/1976*), que disciplina as *debêntures*; a criação do *Tesouro Direto* (2002), que levou os títulos públicos ao varejo; e as leis de 2004 que deram isenção de IR à pessoa física em títulos como *LCI*, *LCA*, *CRI* e *CRA* e a nova tabela regressiva de tributação.
 
 === Terminologia completa
 
@@ -772,7 +772,7 @@ A dívida negociável é antiga: cidades-estado italianas, como Veneza, emitiam 
   [10], [66%], [20], [33%], [30], [0%],
 )
 
-*Isenções para pessoa física:* LCI, LCA, CRI, CRA, debêntures incentivadas, poupança e outros instrumentos específicos. Para *pessoa jurídica*, as regras são diferentes (por exemplo, não há isenção nesses papéis).
+*Isenções para pessoa física:* LCI, LCA, CRI, CRA, debêntures incentivadas, poupança e outros instrumentos específicos. *Mudança em 2027:* pela *Lei 15.588/2026* (arts. 36, 38 e 40), os rendimentos de pessoas físicas em LCI, LCA, CRI, CRA e LIG passam a sofrer retenção de *5%* na fonte. A regra não alcança títulos *emitidos e integralizados até 31/12/2026*, que seguem isentos mesmo se vendidos depois no mercado secundário, e a lei não menciona as debêntures incentivadas. O texto não diz se, para a pessoa física, a retenção é definitiva; as contas deste livro supõem que seja. Neste livro, "LCI isenta" ou "LCA isenta" quer dizer título emitido até 2026. (Lei lida na página do Planalto em dezembro de 2026.) Para *pessoa jurídica*, as regras são diferentes (por exemplo, não há isenção nesses papéis).
 
 *Custos de custódia:* no Tesouro Direto há *taxa de custódia da B3* (0,20% ao ano sobre o valor, com regras de isenção que mudam) e eventuais taxas da corretora; confira as vigentes.
 
@@ -826,7 +826,7 @@ O capital $"VP"$ rendendo a taxa nominal $n$ resulta em $"VP"(1 + n)$. Se os pre
 
 === Tributação: taxa líquida e taxa equivalente isenta
 
-O IR incide sobre o *rendimento*: se o fator bruto no período é $F$, o fator líquido é $F_L = 1 + (F - 1)(1 - t)$, com $t$ a alíquota. Para comparar um CDB que paga $p_("CDB")$ do CDI com um título isento que paga $p_("iso")$, observe que, para mesmo prazo e CDI, os rendimentos *líquidos aproximadamente se igualam* quando $p_("CDB") times (1 - t) = p_("iso")$. Essa é a *equivalência isenta*. É uma aproximação (a rigor, depende do fator acumulado), mas muito precisa para fins práticos. Exemplo: com $t = "17,5"\%$, um CDB a 110% do CDI equivale a $110\% times "0,825" = "90,75"\%$ do CDI isento.
+O IR incide sobre o *rendimento*: se o fator bruto no período é $F$, o fator líquido é $F_L = 1 + (F - 1)(1 - t)$, com $t$ a alíquota. Para comparar um CDB que paga $p_("CDB")$ do CDI com um título isento que paga $p_("iso")$, observe que, para mesmo prazo e CDI, os rendimentos *líquidos aproximadamente se igualam* quando $p_("CDB") times (1 - t) = p_("iso")$. Essa é a *equivalência isenta*. É uma aproximação, boa em prazos curtos. *Em prazos longos, ela favorece demais o título isento*: o imposto do CDB só é cobrado no resgate, e até lá o valor inteiro continua rendendo. A conta exata compara os fatores líquidos, $1 + [(1 + p times "TDI")^("du") - 1](1 - t)$. Com CDI de 13,65%, um CDB de 105% do CDI por 800 dias (552 dias úteis, IR de 15%) empata com um isento de *91,1%*, e não de 89,25%. Quando as taxas estiverem próximas, faça a conta exata. Exemplo da regra curta: com $t = "17,5"\%$, um CDB a 110% do CDI equivale a $110\% times "0,825" = "90,75"\%$ do CDI isento.
 
 === Título com cupom: preço, duration e convexidade
 
@@ -855,7 +855,7 @@ Você aplica *R\$ 10.000* em um CDB de *100% do CDI* por *1 ano* (365 dias) com 
 O mesmo prazo de *400 dias* e a mesma taxa de CDI:
 - CDB a *110% do CDI*: equivalente isento de $110\% times "0,825" = "90,75"\%$ do CDI (IR de 17,5%).
 - LCI a *92% do CDI*, isenta: rende o equivalente a *92%* do CDI líquido.
-Como 92% é maior que 90,75%, a *LCI vence* (desconsiderando carência, risco e liquidez). Se a oferta fosse CDB a 105% *(equivalente a 86,6%)*, a LCI seria ainda mais vantajosa. Para prazos curtos (até 180 dias, IR de 22,5%), o equivalente do CDB a 110% cai para 85,25%, e a diferença se amplia.
+Como 92% é maior que 90,75%, a *LCI vence* (desconsiderando carência, risco e liquidez), mas por muito pouco: pela conta exata, o empate está em 91,9%. Se a LCI for emitida a partir de 2027 (retenção de 5%), o empate sobe para 96,5%, e o *CDB vence*. Se a oferta fosse CDB a 105% *(equivalente a 86,6%; 87,7% na conta exata)*, a LCI seria ainda mais vantajosa. Para prazos curtos (até 180 dias, IR de 22,5%), o equivalente do CDB a 110% cai para 85,25% (85,9% na conta exata), e a diferença se amplia.
 
 === Nível 3 — Marcação a mercado de um IPCA+ longo
 
@@ -910,9 +910,9 @@ Os dados acima são resumos de fatos amplamente noticiados; valores e datas deve
   [Tesouro IPCA+], [Proteção da inflação com juro real], [Oscilação de preço em juros longos], [Objetivos de longo prazo (aposentadoria, educação)],
   [CDB (pós)], [FGC até o limite; liquidez diária possível], [Risco do banco acima do limite; IR], [Reserva e renda fixa tática],
   [CDB (pré e IPCA+)], [Taxa travada ou proteção da inflação], [Resgate antecipado pode ter perda], [Objetivo com vencimento definido],
-  [LCI e LCA], [Isentas de IR; FGC até o limite], [Carência e vencimentos mínimos; liquidez menor], [Prazo médio com maior retorno líquido],
+  [LCI e LCA], [Isentas de IR se emitidas até 2026 (5% a partir de 2027); FGC até o limite], [Carência e vencimentos mínimos; liquidez menor], [Prazo médio com maior retorno líquido],
   [Debêntures incentivadas], [Isentas; spread de crédito], [Sem FGC; risco do emissor; liquidez baixa], [Investidores com tolerância a crédito e longo prazo],
-  [CRI e CRA], [Isentos; lastro em recebíveis], [Risco do lastro e liquidez], [Diversificação em crédito privado],
+  [CRI e CRA], [Isentos se emitidos até 2026 (5% a partir de 2027); lastro em recebíveis], [Risco do lastro e liquidez], [Diversificação em crédito privado],
   [LF], [Taxas maiores; prazos longos], [Sem FGC; ticket alto], [Investidores qualificados],
   [Poupança], [Isenta e simples], [Rentabilidade baixa em muitos cenários], [Dinheiro de uso muito curto e sem alternativa],
 )
@@ -920,17 +920,17 @@ Os dados acima são resumos de fatos amplamente noticiados; valores e datas deve
 #figure(
   graf-barras(
     barras: (
-      ([Até 180 dias (22,5%)], 0, 85.25, rgb("#2C5282"), [85,25%]),
-      ([181 a 360 (20%)], 0, 88.00, rgb("#2B6CB0"), [88,00%]),
-      ([361 a 720 (17,5%)], 0, 90.75, rgb("#4299E1"), [90,75%]),
-      ([Acima de 720 (15%)], 0, 93.50, rgb("#63B3ED"), [93,50%]),
+      ([180 dias (22,5%)], 0, 85.90, rgb("#2C5282"), [85,9%]),
+      ([360 dias (20%)], 0, 89.18, rgb("#2B6CB0"), [89,2%]),
+      ([720 dias (17,5%)], 0, 92.82, rgb("#4299E1"), [92,8%]),
+      ([3 anos (15%)], 0, 96.18, rgb("#63B3ED"), [96,2%]),
     ),
     ymin: 0, ymax: 100,
     yticks: range(0, 101, step: 20).map(v => (v, str(v) + "%")),
     ylabel: [LCI/LCA que empata (% do CDI)],
     lsize: 8pt,
   ),
-  caption: [Percentual do CDI que uma LCI/LCA isenta precisa pagar para empatar com um CDB de 110% do CDI, por prazo.],
+  caption: [Percentual do CDI que uma LCI/LCA isenta precisa pagar para empatar com um CDB de 110% do CDI, por prazo de resgate (conta exata, CDI de 13,65%). Para letras com retenção de 5%, os empates sobem para 90,3%, 93,6%, 97,2% e 100,4%.],
   supplement: [Figura],
 )
 
@@ -982,7 +982,7 @@ Os dados acima são resumos de fatos amplamente noticiados; valores e datas deve
 13. Com CDI de 13,65% ao ano e 252 dias úteis, qual o rendimento anual de um título que paga 105% do CDI? Compare com a multiplicação direta.
 14. Zero cupom indexado ao IPCA, de 5 anos, comprado a IPCA + 7%. Qual a variação do preço real se a taxa de mercado subir para 8%?
 15. Debênture incentivada a IPCA + 6,0% (isenta) contra CDB a IPCA + 8,0% (IR de 15%), com IPCA de 5%. Qual rende mais em termos reais?
-16. Quanto uma LCA isenta precisa pagar para empatar com um CDB de 105% do CDI em um prazo de 800 dias?
+16. Quanto uma LCA isenta precisa pagar para empatar com um CDB de 105% do CDI em um prazo de 800 dias (552 dias úteis, CDI de 13,65%)?
 
 *Nível 3 — Avançado*
 17. Título de 2 anos, cupom anual de 12% e yield de 12%. Calcule o preço e a duration de Macaulay.
@@ -1002,17 +1002,17 @@ Os dados acima são resumos de fatos amplamente noticiados; valores e datas deve
 5. 200 dias está na faixa de 181 a 360 (20%): IR $= 700 times "0,20" = "R$" 140$; líquido do rendimento *R\$ 560*.
 6. IOF no 10º dia: 66% de R\$ 100 $= "R$" 66$. Base do IR: R\$ 34; IR de 22,5% $= "7,65"$. *Líquido: R\$ 26,35.*
 7. *R\$ 250.000* (limite por conglomerado); R\$ 50.000 ficam sem cobertura, mais eventuais rendimentos em excesso.
-8. A LCI é emitida por *banco* e tem *cobertura do FGC* (até o limite); o CRI é emitido por *securitizadora*, lastreado em recebíveis imobiliários, *sem FGC*. Ambos são isentos de IR para pessoa física.
+8. A LCI é emitida por *banco* e tem *cobertura do FGC* (até o limite); o CRI é emitido por *securitizadora*, lastreado em recebíveis imobiliários, *sem FGC*. Ambos são isentos de IR para pessoa física se emitidos até 2026, e sofrem retenção de 5% se emitidos a partir de 2027.
 
 *Nível 2*
-9. CDB: $110\% times "0,825" = "90,75"\%$ do CDI isento equivalente. A LCI paga 92%: *a LCI rende mais*, desconsiderando carência e risco.
+9. CDB: $110\% times "0,825" = "90,75"\%$ do CDI isento equivalente. A LCI paga 92%: *a LCI rende mais*, desconsiderando carência e risco (na conta exata, o empate está em 91,9%). Se for emitida a partir de 2027, com retenção de 5%, o CDB rende mais.
 10. $P = 80 / "1,10" + 80 / ("1,10")^2 + 1.080 / ("1,10")^3 approx "R$" "950,26"$; duration de Macaulay $approx "2,78"$ anos; *duration modificada* $approx "2,52"$.
 11. $Delta P / P approx -"2,52" times "0,5"\% approx -"1,26"\%$; o preço exato a 10,5% é R\$ 938,37 (queda de 1,25%).
 12. $"1,132" / "1,073" - 1 approx "5,50"\%$.
 13. Com $"TDI" = ("1,1365")^(1 / 252) - 1$: $(1 + "1,05" times "TDI")^(252) - 1 approx "14,38"\%$. A multiplicação direta daria 14,33%; *a capitalização diária rende mais.*
 14. $1.000 / "1,07"^5 approx "712,99"$ e $1.000 / "1,08"^5 approx "680,58"$: variação de *−4,54%*.
 15. CDB: nominal $"1,08" times "1,05" - 1 = "13,40"\%$; líquido $"13,40"\% times "0,85" = "11,39"\%$; real $"1,1139" / "1,05" - 1 approx "6,09"\%$. Debênture: 6,0% real. O CDB rende ligeiramente mais (6,09% contra 6,0%) e tem FGC até o limite; a debênture tem maior risco de crédito.
-16. IR de 15% (acima de 720 dias): $105\% times "0,85" = "89,25"\%$ do CDI.
+16. IR de 15% (acima de 720 dias): pela regra curta, $105\% times "0,85" = "89,25"\%$ do CDI; pela conta exata, com capitalização diária por 552 dias úteis, *91,1%*. Nesse prazo, a diferença já muda decisões.
 
 *Nível 3*
 17. O título está ao par: preço *R\$ 1.000,00*. $D = (1 times 120 / "1,12" + 2 times 1.120 / ("1,12")^2) / 1.000 approx "1,89"$ anos.
@@ -1027,7 +1027,7 @@ Os dados acima são resumos de fatos amplamente noticiados; valores e datas deve
 #checklist[
   - Renda fixa é empréstimo com regra de remuneração conhecida: prefixada, pós-fixada ou híbrida; o valor final nem sempre é fixo.
   - Títulos públicos são registrados no Selic; privados, na B3. O FGC cobre produtos bancários elegíveis até R\$ 250 mil por CPF e conglomerado.
-  - O IR segue a tabela regressiva (22,5% a 15%) e incide sobre o rendimento; o IOF vale até o 29º dia; LCI, LCA, CRI, CRA e debêntures incentivadas são isentos para pessoa física.
+  - O IR segue a tabela regressiva (22,5% a 15%) e incide sobre o rendimento; o IOF vale até o 29º dia; LCI, LCA, CRI e CRA são isentos para pessoa física se emitidos até 2026 (retenção de 5% nas emissões a partir de 2027); debêntures incentivadas seguem com alíquota zero.
   - Percentual do CDI multiplica a taxa diária; a taxa de um papel "CDI + spread" compõe-se de forma exponencial.
   - Duration mede a sensibilidade a juros; convexidade corrige a curvatura; quanto maior o prazo, maior a oscilação.
   - Compare produtos pela taxa líquida e pelo risco, não pelo percentual bruto.
@@ -2532,7 +2532,7 @@ Os tributos diretos sobre o investidor pessoa física são o *Imposto de Renda (
 
 === Como evoluiu
 
-A tributação dos investimentos brasileiros passou por reformas: a *Lei 8.981/1995* e leis posteriores consolidaram as regras da renda variável; a *Lei 11.033/2004* criou a *tabela regressiva* da renda fixa e as isenções para pessoas físicas; a *Lei 11.053/2004* fez o mesmo para a previdência; as isenções de *LCI, LCA, CRI e CRA* nasceram nesse período; a *Lei 14.754/2023* reformou a tributação de fundos fechados, exclusivos e de investimentos no exterior; e uma *reforma da renda aprovada em 2025* alterou faixas de isenção e previu tributação de dividendos acima de certos valores a partir de 2026 (verifique a redação final e as regras de transição).
+A tributação dos investimentos brasileiros passou por reformas: a *Lei 8.981/1995* e leis posteriores consolidaram as regras da renda variável; a *Lei 11.033/2004* criou a *tabela regressiva* da renda fixa e as isenções para pessoas físicas; a *Lei 11.053/2004* fez o mesmo para a previdência; as isenções de *LCI, LCA, CRI e CRA* nasceram nesse período; a *Lei 14.754/2023* reformou a tributação de fundos fechados, exclusivos e de investimentos no exterior; e uma *reforma da renda aprovada em 2025* alterou faixas de isenção e instituiu a retenção de 10% sobre dividendos acima de R\$ 50 mil por mês a partir de 2026 (Lei 15.270/2025); por fim, a *Lei 15.588/2026* instituiu a retenção de 5% sobre LCI, LCA, CRI, CRA e LIG emitidos a partir de 2027.
 
 === Terminologia completa
 
@@ -2568,7 +2568,8 @@ A tributação dos investimentos brasileiros passou por reformas: a *Lei 8.981/1
   header: ([Produto], [Tributação], [Observações]),
   [Poupança], [Isenta], [Regra de remuneração definida em lei],
   [Tesouro, CDB, RDB, LC e LF], [Tabela regressiva (22,5% a 15%); IOF até o 29º dia], [Retido na fonte; base = rendimento],
-  [LCI, LCA, CRI, CRA e debêntures incentivadas], [Isentos de IR], [Risco de crédito; FGC só para LCI e LCA],
+  [LCI, LCA, CRI e CRA], [Isentos se emitidos e integralizados até 31/12/2026; retenção de 5% nas emissões a partir de 2027 (Lei 15.588/2026)], [Risco de crédito; FGC só para LCI e LCA],
+  [Debêntures incentivadas], [Alíquota zero para pessoa física], [Risco de crédito; sem FGC],
   [Debêntures comuns], [Tabela regressiva], [Retido na fonte],
   [Fundos de renda fixa e multimercado], [Come-cotas (15% ou 20%) e complemento no resgate], [Longo prazo: 22,5% a 15%; curto prazo: 22,5% e 20%],
   [Fundos de ações], [15% no resgate], [Sem come-cotas],
@@ -2626,7 +2627,7 @@ A tributação de fundos e de previdência é detalhada no capítulo de fundos: 
 
 Os investimentos são informados em campos diferentes:
 - *Bens e Direitos:* Saldo em 31/12 de ações, fundos, títulos, previdência, cripto e investimentos no exterior, por grupos e códigos próprios, ao *custo de aquisição* (e não ao valor de mercado).
-- *Rendimentos isentos e não tributáveis:* LCI, LCA, CRI, CRA, debêntures incentivadas, rendimentos de FIIs, ganhos isentos em ações.
+- *Rendimentos isentos e não tributáveis:* LCI, LCA, CRI e CRA emitidos até 2026, debêntures incentivadas, rendimentos de FIIs, ganhos isentos em ações.
 - *Rendimentos de tributação exclusiva ou definitiva:* Renda fixa tributada na fonte, JCP, ganhos de fundos e outros.
 - *Renda variável:* Apuração mensal de ganhos, prejuízos e DARFs pagos.
 O *informe de rendimentos* de bancos e corretoras e o relatório da B3 ajudam na conferência.
@@ -2649,13 +2650,14 @@ O *informe de rendimentos* de bancos e corretoras e o relatório da B3 ajudam na
   columns: (1.1fr, 1.5fr),
   header: ([Tema], [Norma de origem (a conferir)]),
   [Tabela regressiva e isenções PF], [Lei 11.033/2004],
-  [Isenção de até R\$ 20 mil em vendas de ações], [Lei 9.250/1995, art. 22],
+  [Isenção de até R\$ 20 mil em vendas de ações], [Lei 11.033/2004, art. 3º, I],
+  [Retenção de 5% sobre LCI, LCA, CRI, CRA e LIG], [Lei 15.588/2026, arts. 36 a 38],
   [Renda variável (regras gerais)], [Lei 8.981/1995; Lei 11.033/2004; IN RFB 1.585/2015],
   [IOF em resgates], [Decreto 6.306/2007],
   [JCP], [Lei 9.249/1995],
   [Previdência privada], [Lei 11.053/2004; Lei 9.250/1995],
   [Fundos fechados, exclusivos e exterior], [Lei 14.754/2023],
-  [Criptoativos], [Instruções normativas da Receita Federal (por exemplo, IN 1.888/2019)],
+  [Criptoativos], [Instruções normativas da Receita Federal (IN 1.888/2019 e, para a DeCripto, IN 2.291/2025)],
   [Reforma da renda (isenção e dividendos)], [Lei de 2025, a confirmar (por exemplo, Lei 15.270/2025)],
 )
 
@@ -2671,7 +2673,7 @@ Note que o imposto incide sobre o *rendimento acumulado*, e não por ano; por is
 
 Comparar um CDB que paga $p_("CDB")$ do CDI com um produto isento que paga $p_("iso")$ do CDI exige igualar os rendimentos líquidos. Para o mesmo prazo, os rendimentos brutos são proporcionais ao percentual do CDI (aproximadamente), de modo que o equivalente isento do CDB é
 $ p_("iso") = p_("CDB") times (1 - t) $
-Para $t = "17,5"\%$: um CDB de 110% equivale a $110\% times "0,825" = "90,75"\%$ isento.
+Para $t = "17,5"\%$: um CDB de 110% equivale a $110\% times "0,825" = "90,75"\%$ isento. A regra vale para prazos curtos; nos longos, subestima o CDB, que rende sobre o imposto ainda não pago (veja a conta exata no capítulo de renda fixa). Se o outro título sofre retenção $t_L$, divida o resultado por $(1 - t_L)$: com 5%, $"90,75"\% / "0,95" = "95,5"\%$.
 
 === Preço médio com custos e IR sobre o ganho
 
@@ -2705,7 +2707,7 @@ Você aplica *R\$ 10.000* no Tesouro Selic e, após *400 dias*, o rendimento bru
 
 === Nível 4 — Planejamento tributário entre produtos
 
-Um investidor compara, para um prazo de *800 dias* (IR de 15%), um CDB de *105% do CDI* e uma LCA isenta de *90% do CDI*. Equivalência: $105\% times "0,85" = "89,25"\%$; a LCA (90%) *rende mais*, desconsiderando risco e liquidez. Em *PGBL*, um aporte de R\$ 24.000 com alíquota marginal de 27,5% economiza *R\$ 6.600* de imposto hoje; no resgate, em regime regressivo com mais de 10 anos, a alíquota é de 10%. E um ganho de R\$ 10.000 em investimento no exterior paga *R\$ 1.500* (15%).
+Um investidor compara, para um prazo de *800 dias* (IR de 15%), um CDB de *105% do CDI* e uma LCA isenta de *90% do CDI*. Pela regra curta, $105\% times "0,85" = "89,25"\%$, e a LCA (90%) *parece* render mais. Pela conta exata, com CDI de 13,65% e 552 dias úteis, o CDB acumula *29,08%* líquidos e a LCA, *28,69%*: *o CDB rende mais*. O imposto pago só no resgate rende juros até lá, e a regra curta ignora isso. Se a LCA for emitida a partir de 2027, com retenção de 5%, cai a 27,26%. Em *PGBL*, um aporte de R\$ 24.000 com alíquota marginal de 27,5% economiza *R\$ 6.600* de imposto hoje; no resgate, em regime regressivo com mais de 10 anos, a alíquota é de 10%. E um ganho de R\$ 10.000 em investimento no exterior paga *R\$ 1.500* (15%).
 
 == Casos Reais
 
@@ -2717,6 +2719,7 @@ Um investidor compara, para um prazo de *800 dias* (IR de 15%), um CDB de *105% 
   [Brasil, 2023], [A Lei 14.754 passou a tributar fundos fechados e exclusivos com come-cotas e criou regras para investimentos no exterior], [Estruturas de planejamento podem perder o benefício por mudança de lei],
   [Brasil, 2025], [Uma medida provisória (MP 1.303/2025) propôs tributar de forma mais uniforme LCI, LCA, FIIs e outros e perdeu a vigência sem ser votada], [Propostas de mudança geram incerteza; acompanhe o processo legislativo],
   [Brasil, 2025–2026], [Uma reforma da renda ampliou a isenção para rendas mais baixas e previu tributação de dividendos acima de certos valores, a partir de 2026], [A tributação de dividendos pode mudar o retorno líquido de ações],
+  [Brasil, 2026], [A Lei 15.588, de dezembro, instituiu retenção de 5% sobre rendimentos de pessoas físicas em LCI, LCA, CRI, CRA e LIG emitidos a partir de 2027 e preservou os títulos emitidos até 31/12/2026], [Uma proposta que caduca pode voltar em outra forma; a regra de transição protege quem já tem o título],
 )
 
 Os resumos acima são fatos amplamente noticiados; confirme texto legal, datas e alíquotas em fontes oficiais.
@@ -2726,7 +2729,7 @@ Os resumos acima são fatos amplamente noticiados; confirme texto legal, datas e
 #tabela(
   columns: (auto, 1fr, 1fr, 1fr),
   header: ([Regime], [Quando favorece], [Cuidado], [Exemplo]),
-  [Isenção], [Prazos médios e investidores de alta alíquota], [Risco de crédito e liquidez costumam ser maiores], [LCI, LCA, CRI, CRA, debêntures incentivadas],
+  [Isenção], [Prazos médios e investidores de alta alíquota], [Risco de crédito e liquidez costumam ser maiores], [LCI, LCA, CRI e CRA emitidos até 2026; debêntures incentivadas],
   [Tabela regressiva], [Longo prazo (15% após 720 dias)], [Resgate cedo é caro (22,5% mais IOF)], [CDB, Tesouro],
   [Come-cotas], [Fundos de curto horizonte], [Reduz o efeito dos juros compostos], [Fundos de renda fixa e multimercado],
   [Diferimento], [Longo prazo], [Imposto aparece no resgate], [Ações (15% só na venda), previdência],
@@ -2780,7 +2783,7 @@ Os resumos acima são fatos amplamente noticiados; confirme texto legal, datas e
 16. Qual valor deve ser informado em Bens e Direitos: o custo de aquisição ou o valor de mercado?
 
 *Nível 3 — Avançado*
-17. CDB de 105% do CDI e LCA isenta de 90% do CDI, prazo de 800 dias. Qual rende mais?
+17. CDB de 105% do CDI e LCA isenta (emitida até 2026) de 90% do CDI, prazo de 800 dias (552 dias úteis, CDI de 13,65%). Qual rende mais?
 18. Vendas de R\$ 25.000 em ações, lucro do mês de R\$ 4.000 e prejuízo acumulado de R\$ 1.000. Calcule o IR.
 19. Com $F = "1,40"$ e alíquota de 15% sobre o rendimento, calcule o fator líquido.
 20. Retorno nominal bruto de 12%, alíquota de 15% e inflação de 5%. Qual o retorno real líquido?
@@ -2795,7 +2798,7 @@ Os resumos acima são fatos amplamente noticiados; confirme texto legal, datas e
 3. IR de 17,5% $= 175$; recebe *R\$ 825* (até 2025, com 15%, eram R\$ 850).
 4. 400 dias (faixa de 361 a 720): alíquota de 17,5%; $600 times "0,175" = "R$" 105$.
 5. Até o *último dia útil do mês seguinte* ao da apuração.
-6. *Não*: LCI é isenta de IR para pessoa física (mas a instituição bancária pode ter outros custos).
+6. *Depende da emissão*: a LCI emitida e integralizada até 31/12/2026 é isenta para a pessoa física; a emitida a partir de 2027 sofre retenção de 5% (Lei 15.588/2026).
 7. $20\% times 1.000 = "R$" 200$.
 8. É a média ponderada do custo de aquisição de um ativo (com corretagem e taxas); serve de base para calcular o ganho ou prejuízo na venda.
 
@@ -2810,18 +2813,18 @@ Os resumos acima são fatos amplamente noticiados; confirme texto legal, datas e
 16. O *custo de aquisição* (valor pago), não o valor de mercado.
 
 *Nível 3*
-17. $105\% times "0,85" = "89,25"\%$; a LCA paga 90%, portanto *rende mais* (desconsiderando risco e liquidez).
+17. A regra curta ($105\% times "0,85" = "89,25"\%$) sugere a LCA, mas *erra* nesse prazo. Conta exata, com CDI de 13,65% e 552 dias úteis: o CDB rende $[(1 + "1,05" times "TDI")^(552) - 1] times "0,85" = "29,08"\%$ e a LCA, $(1 + "0,90" times "TDI")^(552) - 1 = "28,69"\%$. *O CDB rende mais*; o empate seria uma LCA de 91,1% do CDI.
 18. Vendas acima de R\$ 20.000: sem isenção. Base $= 4.000 - 1.000 = 3.000$; IR $= 15\% times 3.000 = "R$" 450$ (menos o IRRF de 0,005% sobre R\$ 25.000 $= "1,25"$): *DARF de R\$ 448,75*.
 19. $F_L = 1 + "0,40" times "0,85" = "1,34"$.
 20. Retorno líquido nominal $= 12\% times "0,85" = "10,2"\%$; real $= "1,102" / "1,05" - 1 approx "4,95"\%$.
-21. Para o mesmo prazo, o rendimento bruto é proporcional ao percentual do CDI (aproximadamente), e o líquido é $p (1 - t)$ vezes esse rendimento unitário. Para empatar com um produto isento de $p_("iso")$, é preciso $p (1 - t) = p_("iso")$.
+21. Para o mesmo prazo, o rendimento bruto é proporcional ao percentual do CDI (aproximação válida em prazos curtos), e o líquido é $p (1 - t)$ vezes esse rendimento unitário. Para empatar com um produto isento de $p_("iso")$, é preciso $p (1 - t) = p_("iso")$.
 22. *Não*: prejuízo de day trade compensa apenas lucro de day trade; o lucro de swing trade fica sujeito aos 15% normalmente.
 
 == Resumo e Leituras Recomendadas
 
 #checklist[
-  - O retorno relevante é o líquido de IR, IOF, taxas e inflação; compare produtos pelo equivalente isento ($p (1 - t)$).
-  - Renda fixa: tabela regressiva (22,5% a 15%) sobre o rendimento; IOF até o 29º dia; LCI, LCA, CRI, CRA e debêntures incentivadas isentos para PF.
+  - O retorno relevante é o líquido de IR, IOF, taxas e inflação; compare produtos pelo equivalente isento ($p (1 - t)$ em prazos curtos; pelos fatores líquidos acumulados em prazos longos).
+  - Renda fixa: tabela regressiva (22,5% a 15%) sobre o rendimento; IOF até o 29º dia; LCI, LCA, CRI e CRA isentos para PF se emitidos até 2026 e com retenção de 5% a partir de 2027; debêntures incentivadas com alíquota zero.
   - Renda variável: swing 15% (isento até R\$ 20 mil de vendas em ações), day trade 20%; DARF até o último dia útil do mês seguinte; prejuízos compensam dentro do mesmo grupo.
   - Fundos: come-cotas antecipa o IR; fundos de ações têm 15% no resgate; previdência tem tabelas regressiva e progressiva.
   - Exterior (15%) e criptoativos têm regras e declarações próprias; JCP tem 17,5% retido na fonte (desde 2026); a tributação de dividendos está em transição.
@@ -3961,7 +3964,7 @@ Tente resolver cada exercício antes de consultar o gabarito no capítulo seguin
 == Capítulo 3
 
 9. A 10%: $1.000 / "1,1"^2 approx "R$" "826,45"$. A 12%: $1.000 / "1,12"^2 approx "R$" "797,19"$. Variação: *−3,54%*.
-10. Para 400 dias, o IR é de 17,5%. CDB líquido: $108\% times "0,825" = "89,1"\%$ do CDI. A LCI isenta paga *92% do CDI*, portanto a *LCI rende mais* (desconsiderando riscos e liquidez).
+10. Para 400 dias, o IR é de 17,5%. CDB líquido: $108\% times "0,825" = "89,1"\%$ do CDI. A LCI isenta (emitida até 2026) paga *92% do CDI*, portanto a *LCI rende mais* (desconsiderando riscos e liquidez); na conta exata, o empate está em 90,2%. Com retenção de 5%, o empate sobe a 94,7%, e o CDB rende mais.
 11. Debênture: *não*. CDB de banco: *sim*, até R\$ 250 mil por CPF e por conglomerado (respeitado o teto global do FGC).
 
 == Capítulo 4

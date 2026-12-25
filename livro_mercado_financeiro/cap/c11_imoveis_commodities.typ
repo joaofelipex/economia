@@ -91,7 +91,7 @@ Os FIIs são condomínios que investem em imóveis ou títulos imobiliários, co
 === Financiamento do agronegócio
 
 - *CPR (Cédula de Produto Rural):* Título do produtor para vender produção futura, com liquidação física ou financeira.
-- *CDCA, CRA, LCA:* Títulos lastreados em crédito do agronegócio; isentos de IR para pessoa física (LCA e CRA).
+- *CDCA, CRA, LCA:* Títulos lastreados em crédito do agronegócio; isentos de IR para pessoa física (LCA e CRA emitidos até 2026; a partir de 2027, retenção de 5%, Lei 15.588/2026).
 - *Fiagro:* Fundos de investimento nas cadeias agroindustriais.
 - *Hedge:* Produtores vendem contratos futuros ou usam opções; consumidores industriais compram.
 
@@ -163,7 +163,7 @@ Aluguel de R\$ 2.000 por mês sobre imóvel de R\$ 500.000: yield bruto de 4,8%.
 
 === Nível 2 — Imóvel versus renda fixa
 
-Imóvel de R\$ 500.000: renda líquida de 3,96% mais valorização de 6% resulta em 9,96% ao ano. Um CDB a 100% do CDI líquido de IR (17,5%) rende 11,26%; um *LCI a 90% do CDI* isento rende $0,90 times 13,65\% = 12,29\%$. A renda fixa vence em retorno esperado, sem a vacância, a iliquidez e as despesas do imóvel; o imóvel pode valorizar mais em certas regiões e ciclos.
+Imóvel de R\$ 500.000: renda líquida de 3,96% mais valorização de 6% resulta em 9,96% ao ano. Um CDB a 100% do CDI líquido de IR (17,5%) rende 11,26%; uma *LCI a 90% do CDI* isenta (emitida até 2026) rende *12,21%* (o percentual incide sobre a taxa diária; a multiplicação direta daria 12,29%), e uma emitida a partir de 2027, com retenção de 5%, *11,60%*. A renda fixa vence em retorno esperado, sem a vacância, a iliquidez e as despesas do imóvel; o imóvel pode valorizar mais em certas regiões e ciclos.
 
 === Nível 3 — Contango, backwardation e hedge agrícola
 
@@ -197,7 +197,7 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
   header: ([Alternativa], [Vantagens], [Riscos], [Quando usar]),
   [Imóvel direto], [Renda, bem de uso, proteção patrimonial], [Iliquidez, vacância, custos, concentração], [Quem tem capital e prazo longo e quer moradia],
   [FII], [Liquidez, diversificação, aportes pequenos], [Oscilação de preço e de juros], [Renda recorrente em carteira],
-  [CRI e LCI], [Isenção de IR para PF; lastro imobiliário], [Crédito e liquidez], [Renda fixa isenta],
+  [CRI e LCI], [Isenção de IR para PF nas emissões até 2026 (5% depois); lastro imobiliário], [Crédito e liquidez], [Renda fixa com benefício fiscal],
   [Commodities (ETFs e futuros)], [Diversificação; proteção contra inflação em alguns casos], [Alta volatilidade; contango; sem fluxo de caixa], [Parcela pequena da carteira],
   [Ouro], [Reserva de valor em crises], [Sem renda; preço volátil], [Proteção em cenários de estresse],
   [Seguros], [Proteção contra perdas catastróficas], [Custo; exclusões de cobertura], [Riscos que o patrimônio não suporta],
@@ -252,7 +252,7 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 13. Probabilidade de sinistro de 1%, perda de R\$ 100.000 e carregamento de 25%: prêmio comercial.
 14. Sinistralidade de 60% e despesas de 30%: índice combinado.
 15. Imóvel vendido por R\$ 800.000, custo de R\$ 500.000, alíquota de 15%: IR.
-16. LCI a 90% do CDI isenta (CDI de 13,65%): retorno anual.
+16. LCI isenta (emitida até 2026) a 90% do CDI, com CDI de 13,65%: retorno anual.
 
 *Nível 3 — Avançado*
 17. Discuta se comprar um imóvel para morar é um investimento.
@@ -282,7 +282,7 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 13. $1.000 / 0,75 = "R\$" 1.333,33$.
 14. $60\% + 30\% = 90\%$.
 15. $15\% times 300.000 = "R\$" 45.000$ (antes de isenções ou reduções).
-16. $0,90 times 13,65\% = 12,29\%$.
+16. O percentual incide sobre a taxa diária: *12,21%*. A multiplicação direta, $0,90 times 13,65\% = 12,29\%$, é uma aproximação. Com a retenção de 5% das emissões a partir de 2027: 11,60%.
 
 *Nível 3*
 17. Em parte: gera *consumo de moradia* (aluguel evitado) e eventual valorização; mas tem custo de oportunidade, iliquidez, concentração e custos, de modo que o retorno financeiro pode ser inferior a alternativas; é também uma decisão de segurança e estilo de vida.

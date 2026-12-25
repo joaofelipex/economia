@@ -1024,7 +1024,11 @@ inflacoes = [0.5, 0.7, 0.88, 0.67, 0.58, 0.16]
 acima_media = [x for x in inflacoes if x > sum(inflacoes) / len(inflacoes)]
 
 # Transformação
-taxas_reais = [selic - ipca for selic, ipca in zip(selic_list, ipca_list)]
+selic_list = [13.75, 11.75, 12.25]   # meta no fim de 2022, 2023 e 2024 (% ao ano)
+ipca_list = [5.79, 4.62, 4.83]       # IPCA de 2022, 2023 e 2024 (% no ano)
+taxas_reais = [((1 + s / 100) / (1 + i / 100) - 1) * 100
+               for s, i in zip(selic_list, ipca_list)]
+# aproximadamente [7.52, 6.82, 7.08]
 
 # Dicionário comprehension
 quadrados_dict = {x: x ** 2 for x in range(5)}
@@ -1211,8 +1215,8 @@ df = pd.read_excel("dados.xlsx", sheet_name="Planilha1")
 ```python
 from bcb import sgs
 
-# Códigos SGS: IPCA=433, SELIC=11, Desemprego=24369, Câmbio=1
-df = sgs.get({"IPCA": 433, "SELIC": 11}, start="2020-01-01")
+# Códigos SGS mensais: IPCA=433, SELIC (% ao ano)=4189, Desemprego=24369, Câmbio médio=3698
+df = sgs.get({"IPCA": 433, "SELIC": 4189}, start="2020-01-01")
 print(df.head())
 ```
 
@@ -1227,7 +1231,7 @@ df.sample(5)          # 5 amostras aleatórias
 df.shape              # (linhas, colunas)
 df.info()             # tipos + nulos + memória
 df.describe()         # estatísticas descritivas
-df.describe(include="object")  # para colunas de texto
+df.describe(exclude="number")  # para colunas de texto
 
 df.dtypes             # tipo de cada coluna
 df.columns            # nomes das colunas
@@ -1530,14 +1534,15 @@ Muda a frequência dos dados.
 
 ```python
 # Agregar por período
-df.resample("Y").mean()       # anual (year)
-df.resample("Q").mean()       # trimestral (quarter)
-df.resample("M").mean()       # mensal (month)
+# (até o pandas 2.1 os códigos eram "Y", "Q" e "M"; o pandas 3 não os aceita mais)
+df.resample("YE").mean()      # anual (year end)
+df.resample("QE").mean()      # trimestral (quarter end)
+df.resample("ME").mean()      # mensal (month end)
 df.resample("W").mean()       # semanal (week)
 df.resample("D").mean()       # diário
 
 # Agregações diferentes
-df.resample("Y").agg({
+df.resample("YE").agg({
     "pib": "mean",
     "inflacao": "max",
     "desemprego": "last"
@@ -1595,8 +1600,9 @@ print(df.tail(12))
 === Exercícios do Capítulo 10
 <exercícios-do-capítulo-10>
 + Baixe SELIC de 2015 a 2026. Calcule média móvel de 6 e 12 meses.
-+ Baixe IPCA e calcule inflação acumulada em 12 meses
-  (`.rolling(12).sum()`).
++ Baixe IPCA e calcule a inflação acumulada em 12 meses. Compare a soma
+  (`.rolling(12).sum()`) com o valor composto,
+  `(1 + ipca / 100).rolling(12).apply(np.prod)`.
 + Crie coluna com a diferença da SELIC mês a mês.
 + Reamostre IPCA para frequência trimestral com média.
 + Extraia apenas meses de dezembro de todos os anos e calcule a inflação
@@ -1711,8 +1717,8 @@ from bcb import sgs
 # Códigos comuns
 codigos = {
     "IPCA": 433,
-    "SELIC": 11,
-    "CAMBIO": 1,
+    "SELIC": 4189,          # % ao ano, média do mês
+    "CAMBIO": 3698,         # R$/US$, venda, média do mês
     "DESEMPREGO": 24369,
     "PIB_MENSAL": 4380,
 }
@@ -1723,6 +1729,13 @@ dados = sgs.get(codigos, start="2020-01-01")
 
 Onde encontrar códigos: - https:/\/www3.bcb.gov.br/sgspub/ - Pesquise
 por nome da série
+
+#atencao[
+  #strong[Confira sempre a unidade e a frequência da série.] A série 11, muito citada como "a Selic", é a taxa #strong[diária], em % ao dia
+  (0,050788 em dezembro de 2026), e não a taxa anual de 13,65%. Subtrair dela a inflação de 12 meses dá um "juro real" negativo e sem sentido.
+  Para a taxa em % ao ano, use a 4189 (média mensal), a 1178 (diária) ou a 432 (meta do Copom). Juntar séries diárias e mensais no mesmo
+  DataFrame também cria muitos `NaN`: prefira séries de mesma frequência ou use `resample` antes.
+]
 
 === 12.2 Banco Mundial (WDI)
 <banco-mundial-wdi>
@@ -1761,7 +1774,7 @@ df = wb.download(country=paises, indicator=indicadores,
 <exercícios-do-capítulo-12>
 + Baixe IPCA, SELIC e PIB mensal do BCB de 2010 a 2026.
 + Crie um DataFrame único com os três.
-+ Calcule juro real (SELIC - IPCA acumulado 12m).
++ Calcule o juro real pela equação de Fisher, com a SELIC em % ao ano (série 4189) e o IPCA acumulado em 12 meses.
 + Salve em CSV com ponto e vírgula e vírgula como decimal.
 
 #teoria("por que pandas é rápido, e como ler um arquivo \"à brasileira\"")[
@@ -1929,17 +1942,17 @@ fig.savefig("ipca_final.png", dpi=300, bbox_inches="tight")
 from bcb import sgs
 
 ipca = sgs.get({"IPCA": 433}, start="2020-01-01")
-selic = sgs.get({"SELIC": 11}, start="2020-01-01")
+selic = sgs.get({"SELIC": 4189}, start="2020-01-01")   # % ao ano, média do mês
 
 fig, ax1 = plt.subplots(figsize=(12, 5))
 
 ax1.plot(ipca.index, ipca["IPCA"], color="crimson", linewidth=1.5, label="IPCA")
-ax1.set_ylabel("IPCA (%)", color="crimson", fontsize=12)
+ax1.set_ylabel("IPCA (% no mês)", color="crimson", fontsize=12)
 ax1.tick_params(axis="y", labelcolor="crimson")
 
 ax2 = ax1.twinx()
 ax2.plot(selic.index, selic["SELIC"], color="navy", linewidth=1.5, label="SELIC")
-ax2.set_ylabel("SELIC (%)", color="navy", fontsize=12)
+ax2.set_ylabel("SELIC (% ao ano)", color="navy", fontsize=12)
 ax2.tick_params(axis="y", labelcolor="navy")
 
 ax1.set_title("IPCA e SELIC (2020-2026)", fontsize=14)
@@ -2084,19 +2097,20 @@ corr educ x pib: 0.371
 <publication-ready>
 ```python
 import matplotlib.pyplot as plt
-import matplotlib.ticker as ticker
+import matplotlib.dates as mdates
 from bcb import sgs
 import seaborn as sns
 
 sns.set_theme(style="whitegrid")
 
-ipca = sgs.get({"IPCA": 433}, start="2000-01-01")
-selic = sgs.get({"SELIC": 11}, start="2000-01-01")
+# As duas em % ao ano: IPCA acumulado em 12 meses e SELIC média do mês
+ipca = sgs.get({"IPCA": 13522}, start="2000-01-01")
+selic = sgs.get({"SELIC": 4189}, start="2000-01-01")
 
 fig, ax = plt.subplots(figsize=(12, 5.5))
 
 ax.plot(ipca.index, ipca["IPCA"], color="#CC3311",
-        linewidth=1.2, label="IPCA", alpha=0.85)
+        linewidth=1.2, label="IPCA (12 meses)", alpha=0.85)
 ax.plot(selic.index, selic["SELIC"], color="#0077BB",
         linewidth=1.2, label="SELIC", alpha=0.85)
 
@@ -2106,11 +2120,11 @@ ax.fill_between(ipca.index, ipca["IPCA"], 0,
 ax.axhline(0, color="gray", linewidth=0.5)
 ax.set_title("Brasil: Taxa SELIC e Inflação (IPCA) — 2000 a 2026",
              fontsize=14, fontweight="bold", pad=12)
-ax.set_ylabel("Percentual (%)", fontsize=12)
+ax.set_ylabel("% ao ano", fontsize=12)
 ax.legend(fontsize=11, frameon=True, fancybox=True)
 
-ax.xaxis.set_major_locator(ticker.MultipleLocator(2))
-ax.xaxis.set_major_formatter(ticker.DateFormatter("%Y"))
+ax.xaxis.set_major_locator(mdates.YearLocator(2))
+ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
 
 ax.grid(True, alpha=0.25, linestyle=":")
 ax.set_axisbelow(True)
@@ -2524,7 +2538,8 @@ modelo = PanelOLS.from_formula(
 ```python
 from linearmodels.panel import RandomEffects
 
-modelo = RandomEffects.from_formula("y ~ x1 + x2", data=df).fit()
+# o "1 +" inclui a constante, que o linearmodels não acrescenta sozinho
+modelo = RandomEffects.from_formula("y ~ 1 + x1 + x2", data=df).fit()
 ```
 
 === 19.5 Teste de Hausman
@@ -2532,10 +2547,19 @@ modelo = RandomEffects.from_formula("y ~ x1 + x2", data=df).fit()
 ```python
 from linearmodels.panel import compare
 
-fe = PanelOLS.from_formula("y ~ x1 + EntityEffects", data=df).fit()
-re = RandomEffects.from_formula("y ~ x1", data=df).fit()
+fe = PanelOLS.from_formula("y ~ x1 + x2 + EntityEffects", data=df).fit()
+re = RandomEffects.from_formula("y ~ 1 + x1 + x2", data=df).fit()
+print(compare({"FE": fe, "RE": re}))   # só põe os modelos lado a lado
 
-print(compare({"FE": fe, "RE": re}))
+# O compare() não calcula o teste. Versão por regressão (Mundlak): inclua as
+# médias de cada unidade e teste se os coeficientes delas são todos zero.
+medias = df[["x1", "x2"]].groupby(level=0).transform("mean")
+df["x1_media"], df["x2_media"] = medias["x1"], medias["x2"]
+mundlak = RandomEffects.from_formula(
+    "y ~ 1 + x1 + x2 + x1_media + x2_media", data=df
+).fit()
+teste = mundlak.wald_test(formula="x1_media = x2_media = 0")
+print(f"Hausman (Mundlak): {teste.stat:.2f} (p-valor: {teste.pval:.4f})")
 # Se p < 0.05: usar efeitos fixos
 # Se p > 0.05: usar efeitos aleatórios
 ```
@@ -2599,28 +2623,28 @@ Script completo que baixa dados do BCB, processa e gera relatório.
 from bcb import sgs
 import pandas as pd
 import matplotlib.pyplot as plt
-import matplotlib.ticker as ticker
 
 codigos = {
     "IPCA": 433,
-    "SELIC": 11,
+    "SELIC": 4189,          # % ao ano, média do mês
     "DESEMPREGO": 24369,
-    "CAMBIO": 1,
+    "CAMBIO": 3698,         # R$/US$, venda, média do mês
     "PIB": 4380
 }
 
 dados = sgs.get(codigos, start="2010-01-01")
 
 # Processar
-dados["IPCA_ACUM"] = dados["IPCA"].rolling(12).sum()
-dados["JURO_REAL"] = dados["SELIC"] - dados["IPCA_ACUM"]
+fator = 1 + dados["IPCA"] / 100
+dados["IPCA_ACUM"] = (fator.rolling(12).apply(lambda x: x.prod(), raw=True) - 1) * 100
+dados["JURO_REAL"] = ((1 + dados["SELIC"] / 100) / (1 + dados["IPCA_ACUM"] / 100) - 1) * 100
 dados["CAMBIO_VAR"] = dados["CAMBIO"].pct_change() * 100
 
 # Relatório
 print("=" * 60)
 print("RELATÓRIO MACROECONÔMICO - BRASIL")
 print("=" * 60)
-ultimos = dados.tail(1)
+ultimos = dados.dropna().tail(1)   # último mês com todas as séries divulgadas
 print(f"Data: {ultimos.index[0].date()}")
 print(f"IPCA mensal: {ultimos['IPCA'].values[0]:.2f}%")
 print(f"IPCA acum. 12m: {ultimos['IPCA_ACUM'].values[0]:.2f}%")
@@ -2632,15 +2656,15 @@ print(f"Câmbio: {ultimos['CAMBIO'].values[0]:.2f}")
 # Gráficos
 fig, axes = plt.subplots(3, 2, figsize=(14, 10))
 series = [
-    ("IPCA (mensal)", "crimson"),
-    ("SELIC", "navy"),
-    ("IPCA Acum. 12m", "darkred"),
-    ("Desemprego", "darkgreen"),
-    ("Câmbio (USD/BRL)", "purple"),
-    ("Juro Real", "orange")
+    ("IPCA", "IPCA (% no mês)", "crimson"),
+    ("SELIC", "SELIC (% ao ano)", "navy"),
+    ("IPCA_ACUM", "IPCA acumulado em 12 meses (%)", "darkred"),
+    ("DESEMPREGO", "Desemprego (%)", "darkgreen"),
+    ("CAMBIO", "Câmbio (R$/US$)", "purple"),
+    ("JURO_REAL", "Juro real (% ao ano)", "orange")
 ]
-for ax, (titulo, cor) in zip(axes.flatten(), series):
-    ax.plot(dados.index, dados[titulo], color=cor, linewidth=1.2)
+for ax, (coluna, titulo, cor) in zip(axes.flatten(), series):
+    ax.plot(dados.index, dados[coluna], color=cor, linewidth=1.2)
     ax.set_title(titulo, fontsize=12)
     ax.grid(True, alpha=0.3)
 fig.tight_layout()
@@ -2875,14 +2899,17 @@ Ambiente: Python 3.12.10 | pandas 2.2.3 | numpy 2.5.4 | statsmodels 0.15.0
     table.hline(),
     [IPCA (mensal)], [433],
     [IPCA (acum. 12m)], [13522],
-    [SELIC (meta)], [11],
-    [SELIC (efetiva)], [1178],
-    [Câmbio (USD)], [1],
+    [SELIC, meta do Copom (% ao ano, diária)], [432],
+    [SELIC efetiva (% ao ano, diária)], [1178],
+    [SELIC efetiva (% ao ano, média do mês)], [4189],
+    [SELIC efetiva (% ao #strong[dia])], [11],
+    [Câmbio R\$/US\$, venda (diária)], [1],
+    [Câmbio R\$/US\$, venda (média do mês)], [3698],
     [Desemprego], [24369],
     [PIB mensal], [4380],
-    [Produção industrial], [21855],
-    [Dívida líquida (%PIB)], [4538],
-    [Resultado primário], [4501],
+    [Produção industrial, índice geral], [21859],
+    [Dívida líquida do setor público (% PIB)], [4513],
+    [Resultado primário em 12 meses (% PIB; positivo = déficit)], [5793],
   )]
   , kind: table
   )

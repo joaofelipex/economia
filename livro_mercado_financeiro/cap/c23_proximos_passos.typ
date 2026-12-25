@@ -45,7 +45,7 @@ Os problemas abaixo combinam conceitos de vários capítulos e usam os números 
 
 == Gabarito dos Problemas Integradores
 
-1. CDB: $110\% times 0,825 = 90,75\%$ do CDI isento equivalente; a LCI paga 92%: *a LCI rende mais* (desconsiderando risco, carência e liquidez).
+1. CDB: $110\% times 0,825 = 90,75\%$ do CDI isento equivalente; a LCI paga 92%: *a LCI rende mais* (desconsiderando risco, carência e liquidez), se emitida até 2026. Na conta exata, o empate está em 91,9%; com a retenção de 5% das emissões a partir de 2027, sobe a 96,5%, e o CDB vence.
 2. $P = "R\$" 3.615,24$; total pago $130.148,62$; juros de *R\$ 30.148,62*.
 3. $1.000 / 1,074^(10) = 489,73$ e $1.000 / 1,084^(10) = 446,38$: queda de *8,85%*.
 4. $100.000 / 1,137^(300 / 252) = "R\$" 85.825,93$.
@@ -63,7 +63,7 @@ Os problemas abaixo combinam conceitos de vários capítulos e usam os números 
 
 *Situação.* Uma pessoa de 40 anos, com renda estável e perfil moderado, tem *R\$ 200.000*. *Metas:* (i) reserva de emergência de R\$ 30.000; (ii) R\$ 40.000 para uma entrada de imóvel em 3 anos; (iii) o restante para a aposentadoria (R\$ 130.000, horizonte de 25 anos).
 
-*Passo 1 — Alocação por meta.* Reserva: *Tesouro Selic* (R\$ 30.000; líquido de cerca de 11,1% ao ano). Meta de 3 anos: *LCI/LCA isenta* com vencimento próximo da data (R\$ 40.000; cerca de 12,5% líquidos, aproximadamente 92% do CDI). Aposentadoria: *IPCA+ longo* (50%: R\$ 65.000; cerca de 10,9% nominais líquidos, 7,5% + 5% de inflação com IR de 15%), *ações e FIIs* (30%: R\$ 39.000; retorno esperado de 14%, com volatilidade) e *exterior* (20%: R\$ 26.000; retorno esperado de 12% em reais).
+*Passo 1 — Alocação por meta.* Reserva: *Tesouro Selic* (R\$ 30.000; líquido de cerca de 11,1% ao ano). Meta de 3 anos: *LCI/LCA isenta* (emitida até 2026) com vencimento próximo da data (R\$ 40.000; cerca de 12,5% líquidos, aproximadamente 92% do CDI). Aposentadoria: *IPCA+ longo* (50%: R\$ 65.000; cerca de 10,9% nominais líquidos, 7,5% + 5% de inflação com IR de 15%), *ações e FIIs* (30%: R\$ 39.000; retorno esperado de 14%, com volatilidade) e *exterior* (20%: R\$ 26.000; retorno esperado de 12% em reais).
 
 *Passo 2 — Retorno esperado (hipotético).* $(30 times 11,1\% + 40 times 12,5\% + 65 times 10,94\% + 39 times 14\% + 26 times 12\%) / 200 = 12,0\%$ ao ano. É um número de *planejamento*, não uma previsão: depende de premissas de juros, inflação e câmbio.
 

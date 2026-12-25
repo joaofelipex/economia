@@ -376,7 +376,7 @@ O retorno que importa é o *real líquido*: depois do imposto e da inflação. O
 
 === O que a tabela ensina
 
-*O imposto incide sobre o ganho nominal, que inclui a inflação*: com inflação de 8%, o investidor paga imposto sobre 12% de ganho quando parte dele só repõe a inflação, e o retorno real líquido cai para 2,04%. Por isso aplicações *isentas* (LCI, LCA, poupança em certos casos) ou com *imposto deferido* (previdência PGBL) têm vantagem maior quando a inflação sobe, e *alíquotas regressivas* com prazo premiam quem fica. Para decisões de longo prazo, converta sempre as taxas para *real líquido* antes de comparar. Os números são ilustrativos.
+*O imposto incide sobre o ganho nominal, que inclui a inflação*: com inflação de 8%, o investidor paga imposto sobre 12% de ganho quando parte dele só repõe a inflação, e o retorno real líquido cai para 2,04%. Por isso aplicações *isentas* (LCI e LCA emitidas até 2026, poupança) ou com *imposto deferido* (previdência PGBL) têm vantagem maior quando a inflação sobe, e *alíquotas regressivas* com prazo premiam quem fica. Para decisões de longo prazo, converta sempre as taxas para *real líquido* antes de comparar. Os números são ilustrativos.
 
 == "Sem Juros" não é de Graça: a Taxa Embutida no Parcelamento
 

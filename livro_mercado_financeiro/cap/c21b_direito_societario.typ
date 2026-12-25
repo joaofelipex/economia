@@ -99,7 +99,7 @@ A *recuperação judicial* (Lei 11.101/2005, alterada pela Lei 14.112/2020) perm
 3. *Plano de recuperação* apresentado em 60 dias.
 4. *Assembleia de credores* (classes: trabalhistas, garantia real, quirografários e microempresas) vota o plano.
 5. *Homologação* pelo juiz; o cumprimento é fiscalizado por até dois anos.
-Se o plano é rejeitado ou descumprido, pode ocorrer a *falência*.
+Se o plano é rejeitado, os credores podem apresentar um plano alternativo (art. 56, §§ 4º a 7º); sem plano aprovado, ou com o descumprimento do plano, pode ocorrer a *falência*.
 
 *Ordem de pagamento na falência:* (1) créditos trabalhistas (até o limite legal de 150 salários mínimos por credor) e acidentários; (2) créditos com garantia real, até o valor do bem; (3) créditos tributários; (4) créditos quirografários; (5) multas; (6) créditos subordinados. *Despesas da massa* e restituições têm precedência. Detalhes e prioridades específicas exigem análise do texto legal e da jurisprudência.
 
@@ -187,7 +187,7 @@ Uma empresa em recuperação tem dívida de R\$ 2 bilhões: R\$ 200 milhões tra
   header: ([Episódio], [O que aconteceu], [Lição]),
   [Brasil, 2000 — Novo Mercado], [Criação do segmento com regras de governança para atrair investidores], [Direitos dos minoritários valorizam as empresas],
   [Brasil, 2008–2012 — Casos de abuso de controle e OPAs], [Processos na CVM e na Justiça envolvendo preço de OPA e direitos de minoritários], [Preço justo e transparência importam],
-  [Brasil, 2016 — OGX, Oi, Sete Brasil e outras], [Grandes recuperações judiciais, com dívida de dezenas de bilhões], [Credores têm perdas altas; classes e garantias definem recuperação],
+  [Brasil, 2013–2016 — OGX (2013), Oi e Sete Brasil (2016)], [Grandes recuperações judiciais, com dívida de dezenas de bilhões], [Credores têm perdas altas; classes e garantias definem recuperação],
   [Brasil, 2023 — Americanas], [Pedido de recuperação judicial após inconsistências contábeis; discussão sobre responsabilidade de administradores e controladores], [Responsabilidade por falhas de governança],
   [EUA, 2001 — Enron], [Falência após fraude; Lei Sarbanes-Oxley], [Governança, auditoria e conflitos de interesse],
   [Brasil, 2020 — Lei 14.112], [Reformou a recuperação judicial e a falência], [As regras evoluem; conferir a lei vigente],
@@ -211,7 +211,7 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 #tabela(
   columns: (auto, 1fr, 1fr),
   header: ([Procedimento], [Objetivo], [Resultado para credores]),
-  [Recuperação extrajudicial], [Acordo com credores sem processo longo], [Depende da adesão],
+  [Recuperação extrajudicial], [Acordo com credores sem processo longo], [Homologado com a adesão de mais da metade dos créditos de cada espécie abrangida, obriga também os demais credores dessas espécies],
   [Recuperação judicial], [Preservar empresa viável], [Renegociação com deságio e prazos],
   [Falência], [Liquidar ativos], [Pagamento pela ordem legal],
   [Execução individual], [Cobrar um credor], [Pode ser suspensa na recuperação],
@@ -231,7 +231,7 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 
 *Casos-limite*
 - *Ações com direitos especiais (golden share):* dão poder de veto ao Estado ou a um acionista.
-- *Classes de ações com voto plural:* permitem controle com menos capital; a lei brasileira restringe.
+- *Classes de ações com voto plural:* permitem controle com menos capital; a Lei 14.195/2021 passou a admiti-las no Brasil, com limite de 10 votos por ação e condições (art. 110-A da Lei 6.404/1976).
 - *Desconsideração da personalidade jurídica:* o patrimônio dos sócios responde em abuso ou confusão patrimonial.
 - *Conflito de interesses em operações com partes relacionadas:* exige aprovação independente.
 - *Créditos extraconcursais:* certos créditos pós-pedido têm prioridade.
@@ -292,7 +292,7 @@ Os resumos acima são fatos amplamente noticiados; confira detalhes em fontes pr
 *Nível 3*
 17. *Controle político:* poder de voto; *controle econômico:* participação nos fluxos de caixa. Com PN sem voto, o controlador pode ter 25% do capital e 51% do voto, separando o poder do investimento (o que cria riscos de agência).
 18. Quando o preço de emissão é menor que o valor por ação antes da emissão: $P_("novo") = (V + n S) / (N + n)$ cai abaixo de $P$ se $S < P$; quem não subscreve perde $N times (P - P_("novo"))$; se $S = P$, não há diluição.
-19. A *judicial* usa juiz e suspensão das execuções; vincula todos pela maioria por classe; é mais lenta e cara. A *extrajudicial* é um acordo com credores que aderem (com quórum), sem processo longo; vincula só aderentes e o quórum exigido.
+19. A *judicial* usa juiz e suspensão das execuções; vincula todos pela maioria por classe; é mais lenta e cara. A *extrajudicial* é um acordo negociado fora do processo e levado à homologação do juiz: sem quórum, vincula só quem aderiu; com a adesão de mais da metade dos créditos de cada espécie abrangida, obriga *todos* os credores dessas espécies (art. 163 da Lei 11.101/2005, redação da Lei 14.112/2020).
 20. Os administradores têm deveres de diligência e lealdade e podem responder por danos causados por culpa ou dolo, violação da lei ou do estatuto; a ação de responsabilidade pode ser proposta por acionistas; a aprovação de contas não elimina responsabilidade por fraude ou simulação.
 21. Pagamento de 40% do valor ao longo de 15 anos (R\$ 400 mil totais); se for 15 parcelas iguais de R\$ 26.667 ao fim de cada ano, o VP a 10% é $26.667 times 7,606 = 202.800$ (cerca de 20% do nominal).
 22. Entenda que a responsabilidade pode ser total e solidária; verifique renúncia ao benefício de ordem; limite do valor; vencimento antecipado; informações sobre o devedor; efeitos em patrimônio e família.

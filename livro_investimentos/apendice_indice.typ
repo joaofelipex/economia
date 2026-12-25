@@ -68,7 +68,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 
 #strong[circuit breaker] #h(0.4em) 16
 
-#strong[come-cotas] #h(0.4em) 112, 127, 129, 130, 131, 132, 133
+#strong[come-cotas] #h(0.4em) 112, 127, 130, 131, 132, 133
 
 #strong[compensação multilateral] #h(0.4em) 13, 16, 37, 84, 100, 115, 116, 119
 
@@ -167,7 +167,7 @@ Os números indicam as páginas em que o termo é tratado ou usado de forma rele
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[J]
 
-#strong[JCP (juros sobre capital próprio)] #h(0.4em) 78, 130, 131, 132, 133
+#strong[JCP (juros sobre capital próprio)] #h(0.4em) 78, 131, 132, 133
 
 #v(0.4em)
 #text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[L]

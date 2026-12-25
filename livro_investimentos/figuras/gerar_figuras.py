@@ -450,16 +450,19 @@ def fig_multiplos():
 # ---------------- Capítulo 20: tabela regressiva de IR e comparação líquida
 def fig_tabela_ir():
     faixas = ["Até 180\ndias", "181 a 360\ndias", "361 a 720\ndias", "Acima de\n720 dias"]; aliq = [22.5, 20.0, 17.5, 15.0]
-    cdi = 14.65; liq = [cdi * (1 - a / 100) for a in aliq]
+    cdi = 14.65; d = (1 + cdi / 100) ** (1 / 252) - 1
+    du = [124, 248, 496, 756]  # resgate em 180, 360 e 720 dias corridos e em 3 anos
+    liq = [100 * ((1 + ((1 + d) ** n - 1) * (1 - a / 100)) ** (252 / n) - 1) for n, a in zip(du, aliq)]
+    lci = lambda p: 100 * ((1 + p * d) ** 252 - 1)
     fig, (A, B) = plt.subplots(1, 2, figsize=(6.5, 3.3))
     A.bar(range(4), aliq, color=[LAR, AMB, TEAL, ESC], width=0.6)
     for i, a in enumerate(aliq): A.text(i, a + 0.5, pt(a, 1) + "%", ha="center", fontsize=8.5, color=ESC)
     A.set_xticks(range(4)); A.set_xticklabels(faixas, fontsize=8); A.set_ylim(0, 27); A.set_ylabel("Alíquota de IR sobre o rendimento (%)"); A.grid(axis="x", visible=False); A.yaxis.set_major_formatter(F(0)); titulo(A, "Tabela regressiva")
     B.bar(range(4), liq, color=[LAR, AMB, TEAL, ESC], width=0.6)
     for i, v in enumerate(liq): B.text(i, v + 0.12, pt(v, 2) + "%", ha="center", fontsize=8.5, color=ESC)
-    B.axhline(0.90 * cdi, color=VERDE, lw=1.4, ls="--"); B.axhline(0.92 * cdi, color=ROXO, lw=1.4, ls=":")
-    B.text(-0.45, 0.90 * cdi - 0.5, "LCI 90% do CDI (isenta): 13,19%", fontsize=7.6, color=VERDE, ha="left"); B.text(-0.45, 0.92 * cdi + 0.12, "LCI 92% do CDI: 13,48%", fontsize=7.6, color=ROXO, ha="left")
-    B.set_xticks(range(4)); B.set_xticklabels(faixas, fontsize=8); B.set_ylim(9, 14.4); B.set_ylabel("CDB 100% do CDI, líquido (% a.a.)"); B.grid(axis="x", visible=False); B.yaxis.set_major_formatter(F(0)); titulo(B, "Líquido de um CDB (CDI = 14,65%)")
+    B.axhline(lci(0.90), color=VERDE, lw=1.4, ls="--"); B.axhline(lci(0.92), color=ROXO, lw=1.4, ls=":")
+    B.text(-0.45, lci(0.90) - 0.32, "LCI 90% do CDI (isenta): 13,09%", fontsize=7.6, color=VERDE, ha="left"); B.text(-0.45, lci(0.92) + 0.12, "LCI 92% do CDI (isenta): 13,40%", fontsize=7.6, color=ROXO, ha="left")
+    B.set_xticks(range(4)); B.set_xticklabels(["180\ndias", "360\ndias", "720\ndias", "3 anos"], fontsize=8); B.set_ylim(9, 14.4); B.set_ylabel("CDB 100% do CDI, líquido (% a.a.)"); B.grid(axis="x", visible=False); B.yaxis.set_major_formatter(F(0)); titulo(B, "Líquido de um CDB (CDI = 14,65%)")
     fig.tight_layout(); salvar(fig, "fig32_tabela_ir")
 
 # ---------------- Capítulo 11: estudo de evento (CAR)
