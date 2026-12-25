@@ -1428,7 +1428,7 @@ z
 L 153.706297 78.539774 
 L 419.314297 78.539774 
 L 419.314297 78.539774 
-" clip-path="url(#p9a11d4d405)" style="fill: none; stroke: #2563eb; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p9a11d4d405)" style="fill: none; stroke: #3b6ea8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_32">
     <path d="M 39.874297 175.821283 
@@ -1436,14 +1436,14 @@ L 153.706297 175.821283
 L 229.594297 110.966943 
 L 419.314297 110.966943 
 L 419.314297 110.966943 
-" clip-path="url(#p9a11d4d405)" style="fill: none; stroke: #f59e0b; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p9a11d4d405)" style="fill: none; stroke: #b8902f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_33">
     <path d="M 39.874297 175.821283 
 L 229.594297 175.821283 
 L 419.314297 13.685434 
 L 419.314297 13.685434 
-" clip-path="url(#p9a11d4d405)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p9a11d4d405)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_34">
     <path d="M 153.706297 179.064 
@@ -1467,7 +1467,7 @@ L 419.314297 179.064
    </g>
    <g id="text_18">
     <!-- Credores -->
-    <g style="fill: #2563eb" transform="translate(182.350738 72.05434) scale(0.09 -0.09)">
+    <g style="fill: #3b6ea8" transform="translate(182.350738 72.05434) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-4" d="M 2163 -77 
 Q 1766 -77 1433 70 
@@ -1511,7 +1511,7 @@ z
    </g>
    <g id="text_19">
     <!-- Preferencialistas -->
-    <g style="fill: #b45309" transform="translate(308.568538 123.937811) scale(0.09 -0.09)">
+    <g style="fill: #8a6a1c" transform="translate(308.568538 123.937811) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-11" d="M 576 0 
 L 576 4198 
@@ -1581,7 +1581,7 @@ z
    </g>
    <g id="text_20">
     <!-- Ordinaristas -->
-    <g style="fill: #0f766e" transform="translate(358.486391 23.413585) scale(0.09 -0.09)">
+    <g style="fill: #1f3a5f" transform="translate(358.486391 23.413585) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-10" d="M 2125 -77 
 Q 1728 -77 1398 76 

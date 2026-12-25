@@ -1175,19 +1175,19 @@ L 207.962662 45.941739
 L 211.571314 41.328225 
 L 215.179966 36.281953 
 L 215.179966 36.281953 
-" clip-path="url(#p585b48f05a)" style="fill: none; stroke: #f59e0b; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p585b48f05a)" style="fill: none; stroke: #b8902f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_28">
     <path d="M 35.649531 115.129953 
 L 215.179966 115.129953 
 L 215.179966 115.129953 
-" clip-path="url(#p585b48f05a)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p585b48f05a)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_29">
     <path d="M 35.649531 148.921953 
 L 215.179966 148.921953 
 L 215.179966 148.921953 
-" clip-path="url(#p585b48f05a)" style="fill: none; stroke: #2563eb; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p585b48f05a)" style="fill: none; stroke: #3b6ea8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="patch_3">
     <path d="M 35.649531 199.609953 
@@ -1201,7 +1201,7 @@ L 215.179966 199.609953
    </g>
    <g id="text_16">
     <!-- $r_e$ -->
-    <g style="fill: #b45309" transform="translate(217.744687 38.656953) scale(0.095 -0.095)">
+    <g style="fill: #8a6a1c" transform="translate(217.744687 38.656953) scale(0.095 -0.095)">
      <defs>
       <path id="DejaVuSans-Oblique-55" d="M 2853 2969 
 Q 2766 3016 2653 3041 
@@ -1259,7 +1259,7 @@ z
    </g>
    <g id="text_17">
     <!-- WACC -->
-    <g style="fill: #0f766e" transform="translate(217.744687 117.504953) scale(0.095 -0.095)">
+    <g style="fill: #1f3a5f" transform="translate(217.744687 117.504953) scale(0.095 -0.095)">
      <defs>
       <path id="SourceSansPro-Regular-18" d="M 1037 0 
 L 147 4198 
@@ -1322,7 +1322,7 @@ z
    </g>
    <g id="text_18">
     <!-- $r_d$ -->
-    <g style="fill: #2563eb" transform="translate(217.744687 151.296953) scale(0.095 -0.095)">
+    <g style="fill: #3b6ea8" transform="translate(217.744687 151.296953) scale(0.095 -0.095)">
      <defs>
       <path id="DejaVuSans-Oblique-47" d="M 2675 525 
 Q 2444 222 2128 65 
@@ -1363,7 +1363,7 @@ z
    </g>
    <g id="text_19">
     <!-- Sem impostos -->
-    <g style="fill: #134e4a" transform="translate(35.649531 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(35.649531 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-69" d="M 1831 -47 
 C 2663 -47 3331 456 3331 1263 
@@ -1804,19 +1804,19 @@ L 444.058716 60.672434
 L 447.667368 56.973026 
 L 448.569531 55.993953 
 L 448.569531 55.993953 
-" clip-path="url(#p49a01bb661)" style="fill: none; stroke: #f59e0b; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p49a01bb661)" style="fill: none; stroke: #b8902f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_57">
     <path d="M 269.039096 115.129953 
 L 448.569531 129.913953 
 L 448.569531 129.913953 
-" clip-path="url(#p49a01bb661)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p49a01bb661)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_58">
     <path d="M 269.039096 161.593953 
 L 448.569531 161.593953 
 L 448.569531 161.593953 
-" clip-path="url(#p49a01bb661)" style="fill: none; stroke: #2563eb; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p49a01bb661)" style="fill: none; stroke: #3b6ea8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="patch_6">
     <path d="M 269.039096 199.609953 
@@ -1830,14 +1830,14 @@ L 448.569531 199.609953
    </g>
    <g id="text_29">
     <!-- $r_e$ -->
-    <g style="fill: #b45309" transform="translate(451.134252 58.368953) scale(0.095 -0.095)">
+    <g style="fill: #8a6a1c" transform="translate(451.134252 58.368953) scale(0.095 -0.095)">
      <use xlink:href="#DejaVuSans-Oblique-55"/>
      <use xlink:href="#DejaVuSans-Oblique-48" transform="translate(41.113281 -14.999951) scale(0.7)"/>
     </g>
    </g>
    <g id="text_30">
     <!-- WACC -->
-    <g style="fill: #0f766e" transform="translate(451.134252 132.288953) scale(0.095 -0.095)">
+    <g style="fill: #1f3a5f" transform="translate(451.134252 132.288953) scale(0.095 -0.095)">
      <use xlink:href="#SourceSansPro-Regular-18"/>
      <use xlink:href="#SourceSansPro-Regular-2" transform="translate(78.59375 0)"/>
      <use xlink:href="#SourceSansPro-Regular-4" transform="translate(132 0)"/>
@@ -1846,7 +1846,7 @@ L 448.569531 199.609953
    </g>
    <g id="text_31">
     <!-- $r_d(1-t)$ -->
-    <g style="fill: #2563eb" transform="translate(451.134252 164.016453) scale(0.095 -0.095)">
+    <g style="fill: #3b6ea8" transform="translate(451.134252 164.016453) scale(0.095 -0.095)">
      <defs>
       <path id="DejaVuSans-b" d="M 1984 4856 
 Q 1566 4138 1362 3434 
@@ -1932,7 +1932,7 @@ z
    </g>
    <g id="text_32">
     <!-- Com imposto de 25% -->
-    <g style="fill: #134e4a" transform="translate(269.039096 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(269.039096 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-14" d="M 2400 -59 
 C 3272 -59 3950 378 4300 1191 

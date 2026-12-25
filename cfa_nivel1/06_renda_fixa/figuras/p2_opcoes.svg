@@ -1314,7 +1314,7 @@ L 245.611207 171.712223
 L 250.886513 174.320358 
 L 256.161818 176.880885 
 L 261.437124 179.394795 
-" clip-path="url(#p169531a824)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p169531a824)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_32">
     <path d="M 50.424908 84.577616 
@@ -1358,7 +1358,7 @@ L 245.611207 172.569344
 L 250.886513 175.084667 
 L 256.161818 177.563215 
 L 261.437124 180.005085 
-" clip-path="url(#p169531a824)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #ea580c; stroke-width: 2"/>
+" clip-path="url(#p169531a824)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #a4501e; stroke-width: 2"/>
    </g>
    <g id="line2d_33">
     <path d="M 39.874297 109.714111 
@@ -1377,7 +1377,7 @@ L 271.987734 187.500938
    </g>
    <g id="text_18">
     <!-- Título com opção de resgate (call) -->
-    <g style="fill: #134e4a" transform="translate(39.874297 14.592188) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(39.874297 14.592188) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-6e" d="M 1547 0 
 L 2219 0 
@@ -1752,7 +1752,7 @@ z
      <path d="M 202.006172 33.642187 
 L 210.506172 33.642187 
 L 219.006172 33.642187 
-" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_19">
      <!-- sem opção -->
@@ -1903,7 +1903,7 @@ z
      <path d="M 202.006172 46.655156 
 L 210.506172 46.655156 
 L 219.006172 46.655156 
-" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #ea580c; stroke-width: 2"/>
+" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #a4501e; stroke-width: 2"/>
     </g>
     <g id="text_20">
      <!-- resgatável -->
@@ -2398,7 +2398,7 @@ L 492.024645 171.712223
 L 497.29995 174.320358 
 L 502.575256 176.880885 
 L 507.850561 179.394795 
-" clip-path="url(#p4ec1ed6b26)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p4ec1ed6b26)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_67">
     <path d="M 296.838345 30.08804 
@@ -2442,7 +2442,7 @@ L 492.024645 133.623041
 L 497.29995 134.865581 
 L 502.575256 136.07117 
 L 507.850561 137.262172 
-" clip-path="url(#p4ec1ed6b26)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #2563eb; stroke-width: 2"/>
+" clip-path="url(#p4ec1ed6b26)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #3b6ea8; stroke-width: 2"/>
    </g>
    <g id="line2d_68">
     <path d="M 286.287734 109.714111 
@@ -2461,7 +2461,7 @@ L 518.401172 187.500938
    </g>
    <g id="text_30">
     <!-- Título com opção de venda (put) -->
-    <g style="fill: #134e4a" transform="translate(286.287734 14.592188) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(286.287734 14.592188) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-122" d="M 1294 0 
 L 1831 0 
@@ -2527,7 +2527,7 @@ z
      <path d="M 413.756875 33.642188 
 L 422.256875 33.642188 
 L 430.756875 33.642188 
-" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_31">
      <!-- sem opção -->
@@ -2547,7 +2547,7 @@ L 430.756875 33.642188
      <path d="M 413.756875 46.392188 
 L 422.256875 46.392188 
 L 430.756875 46.392188 
-" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #2563eb; stroke-width: 2"/>
+" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #3b6ea8; stroke-width: 2"/>
     </g>
     <g id="text_32">
      <!-- com opção de venda -->

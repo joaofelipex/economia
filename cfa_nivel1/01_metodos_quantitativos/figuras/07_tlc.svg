@@ -885,7 +885,7 @@ z
    </g>
    <g id="FillBetweenPolyCollection_1">
     <defs>
-     <path id="maf32110bbb" d="M 47.71821 -35.978437 
+     <path id="mb3fbcf8288" d="M 47.71821 -35.978437 
 L 47.71821 -158.851577 
 L 48.117074 -157.626531 
 L 48.515938 -156.413699 
@@ -1888,10 +1888,10 @@ L 48.515938 -35.978437
 L 48.117074 -35.978437 
 L 47.71821 -35.978437 
 z
-" style="stroke: #0f766e; stroke-opacity: 0.15"/>
+" style="stroke: #1f3a5f; stroke-opacity: 0.15"/>
     </defs>
     <g clip-path="url(#p155ef08bc2)">
-     <use xlink:href="#maf32110bbb" x="0" y="187.197188" style="fill: #0f766e; fill-opacity: 0.15; stroke: #0f766e; stroke-opacity: 0.15"/>
+     <use xlink:href="#mb3fbcf8288" x="0" y="187.197188" style="fill: #1f3a5f; fill-opacity: 0.15; stroke: #1f3a5f; stroke-opacity: 0.15"/>
     </g>
    </g>
    <g id="line2d_25">
@@ -1933,12 +1933,12 @@ L 219.229574 149.565844
 L 234.785256 150.100513 
 L 246.751165 150.390837 
 L 246.751165 150.390837 
-" clip-path="url(#p155ef08bc2)" style="fill: none; stroke: #134e4a; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p155ef08bc2)" style="fill: none; stroke: #0e1f38; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_26">
     <path d="M 87.524801 151.21875 
 L 87.524801 22.201953 
-" clip-path="url(#p155ef08bc2)" style="fill: none; stroke-dasharray: 4.81,2.08; stroke-dashoffset: 0; stroke: #f59e0b; stroke-width: 1.3"/>
+" clip-path="url(#p155ef08bc2)" style="fill: none; stroke-dasharray: 4.81,2.08; stroke-dashoffset: 0; stroke: #b8902f; stroke-width: 1.3"/>
    </g>
    <g id="patch_3">
     <path d="M 37.766563 151.21875 
@@ -1952,7 +1952,7 @@ L 256.702812 151.21875
    </g>
    <g id="text_15">
     <!-- média = 1 -->
-    <g style="fill: #b45309" transform="translate(90.709328 40.632924) scale(0.085 -0.085)">
+    <g style="fill: #8a6a1c" transform="translate(90.709328 40.632924) scale(0.085 -0.085)">
      <defs>
       <path id="SourceSansPro-Regular-28" d="M 525 0 
 L 525 3110 
@@ -2051,7 +2051,7 @@ z
    </g>
    <g id="text_16">
     <!-- População -->
-    <g style="fill: #134e4a" transform="translate(37.766563 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(37.766563 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-62" d="M 613 0 
 L 1281 0 
@@ -2588,7 +2588,7 @@ L 478.495483 150.137101
 L 490.062528 150.569852 
 L 494.051165 150.676499 
 L 494.051165 150.676499 
-" clip-path="url(#p2772f232d4)" style="fill: none; stroke: #f59e0b; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p2772f232d4)" style="fill: none; stroke: #b8902f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_54">
     <path d="M 295.01821 151.21875 
@@ -2649,7 +2649,7 @@ L 434.221619 151.153927
 L 448.979574 151.215043 
 L 494.051165 151.21875 
 L 494.051165 151.21875 
-" clip-path="url(#p2772f232d4)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p2772f232d4)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_55">
     <path d="M 295.01821 151.218723 
@@ -2726,7 +2726,7 @@ L 504.002812 151.21875
    </g>
    <g id="text_31">
     <!-- Médias amostrais -->
-    <g style="fill: #134e4a" transform="translate(285.066562 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(285.066562 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-4a" d="M 4075 4416 
 L 2800 1128 
@@ -2893,7 +2893,7 @@ z
      <path d="M 361.279562 32.317078 
 L 368.879562 32.317078 
 L 376.479562 32.317078 
-" style="fill: none; stroke: #f59e0b; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #b8902f; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_32">
      <!-- médias de amostras com n = 5 -->
@@ -2963,7 +2963,7 @@ z
      <path d="M 361.279562 43.952203 
 L 368.879562 43.952203 
 L 376.479562 43.952203 
-" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_33">
      <!-- médias de amostras com n = 30 -->

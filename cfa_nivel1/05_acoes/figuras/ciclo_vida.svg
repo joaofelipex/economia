@@ -265,7 +265,7 @@ L 452.145564 52.887917
 L 461.319699 56.213564 
 L 464.76 57.527542 
 L 464.76 57.527542 
-" clip-path="url(#p134e919941)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p134e919941)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
     <path d="M 7.2 173.273144 
@@ -342,7 +342,7 @@ L 445.264962 140.79486
 L 456.732632 143.874419 
 L 464.76 146.172338 
 L 464.76 146.172338 
-" clip-path="url(#p134e919941)" style="fill: none; stroke: #f59e0b; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p134e919941)" style="fill: none; stroke: #b8902f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
     <path d="M 7.2 172.728 
@@ -381,7 +381,7 @@ L 464.76 190.152
    </g>
    <g id="text_2">
     <!-- Embrionária -->
-    <g style="fill: #134e4a" transform="translate(29.591156 17.364) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(29.591156 17.364) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-6" d="M 576 0 
 L 576 4198 
@@ -580,7 +580,7 @@ z
    </g>
    <g id="text_3">
     <!-- Crescimento -->
-    <g style="fill: #134e4a" transform="translate(134.512144 17.364) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(134.512144 17.364) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-4" d="M 2163 -77 
 Q 1766 -77 1433 70 
@@ -722,7 +722,7 @@ z
    </g>
    <g id="text_4">
     <!-- Consolidação -->
-    <g style="fill: #134e4a" transform="translate(221.889937 17.364) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(221.889937 17.364) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-27" d="M 1082 -77 
 Q 781 -77 653 102 
@@ -891,7 +891,7 @@ z
    </g>
    <g id="text_5">
     <!-- Maturidade -->
-    <g style="fill: #134e4a" transform="translate(303.595059 17.364) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(303.595059 17.364) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-e" d="M 576 0 
 L 576 4198 
@@ -957,7 +957,7 @@ z
    </g>
    <g id="text_6">
     <!-- Declínio -->
-    <g style="fill: #134e4a" transform="translate(403.691344 17.364) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(403.691344 17.364) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-5" d="M 576 0 
 L 576 4198 
@@ -1009,7 +1009,7 @@ z
      <path d="M 14.85 40.20424 
 L 23.35 40.20424 
 L 31.85 40.20424 
-" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_7">
      <!-- Vendas -->
@@ -1043,7 +1043,7 @@ z
      <path d="M 14.85 52.95424 
 L 23.35 52.95424 
 L 31.85 52.95424 
-" style="fill: none; stroke: #f59e0b; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #b8902f; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_8">
      <!-- Lucro agregado -->

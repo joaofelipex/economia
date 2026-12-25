@@ -1429,7 +1429,7 @@ L 101.129581 697.461153
 L 101.129581 54.357153 
 L 58.731328 54.357153 
 z
-" clip-path="url(#p540320ff84)" style="fill: #134e4a; stroke: #134e4a; stroke-width: 1.5; stroke-linejoin: miter"/>
+" clip-path="url(#p540320ff84)" style="fill: #0e1f38; stroke: #0e1f38; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 131.831765 697.461153 
@@ -1437,7 +1437,7 @@ L 174.230018 697.461153
 L 174.230018 79.091922 
 L 131.831765 79.091922 
 z
-" clip-path="url(#p540320ff84)" style="fill: #0f766e; stroke: #0f766e; stroke-width: 1.5; stroke-linejoin: miter"/>
+" clip-path="url(#p540320ff84)" style="fill: #1f3a5f; stroke: #1f3a5f; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 204.932201 697.461153 
@@ -1445,7 +1445,7 @@ L 247.330455 697.461153
 L 247.330455 107.949153 
 L 204.932201 107.949153 
 z
-" clip-path="url(#p540320ff84)" style="fill: #0f766e; stroke: #0f766e; stroke-width: 1.5; stroke-linejoin: miter"/>
+" clip-path="url(#p540320ff84)" style="fill: #1f3a5f; stroke: #1f3a5f; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 278.032638 697.461153 
@@ -1453,7 +1453,7 @@ L 320.430891 697.461153
 L 320.430891 121.443542 
 L 278.032638 121.443542 
 z
-" clip-path="url(#p540320ff84)" style="fill: #0f766e; stroke: #0f766e; stroke-width: 1.5; stroke-linejoin: miter"/>
+" clip-path="url(#p540320ff84)" style="fill: #1f3a5f; stroke: #1f3a5f; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 351.133075 697.461153 
@@ -1461,7 +1461,7 @@ L 393.531328 697.461153
 L 393.531328 104.376353 
 L 351.133075 104.376353 
 z
-" clip-path="url(#p540320ff84)" style="fill: url(#hacb2725f10); stroke: #ea580c; stroke-width: 1.5; stroke-linejoin: miter"/>
+" clip-path="url(#p540320ff84)" style="fill: url(#h84bd64c4ef); stroke: #a4501e; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_18">
     <path d="M 41.991328 107.949153 
@@ -1480,7 +1480,7 @@ L 410.271328 182.977953
    </g>
    <g id="text_13">
     <!-- 2,000 -->
-    <g style="fill: #134e4a" transform="translate(69.459517 50.498529) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(69.459517 50.498529) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Semibold-441" d="M 243 0 
 L 243 429 
@@ -1564,7 +1564,7 @@ z
    </g>
    <g id="text_14">
     <!-- 1,923 -->
-    <g style="fill: #134e4a" transform="translate(142.559954 75.233298) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(142.559954 75.233298) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Semibold-440" d="M 474 0 
 L 474 602 
@@ -1670,7 +1670,7 @@ z
    </g>
    <g id="text_15">
     <!-- 1,833 -->
-    <g style="fill: #134e4a" transform="translate(215.660391 104.090529) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(215.660391 104.090529) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Semibold-447" d="M 1645 -77 
 Q 1344 -77 1091 6 
@@ -1741,7 +1741,7 @@ z
    </g>
    <g id="text_16">
     <!-- 1,791 -->
-    <g style="fill: #134e4a" transform="translate(288.760827 117.584918) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(288.760827 117.584918) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Semibold-446" d="M 1075 0 
 Q 1101 544 1171 995 
@@ -1769,7 +1769,7 @@ z
    </g>
    <g id="text_17">
     <!-- 1,844 -->
-    <g style="fill: #134e4a" transform="translate(361.861264 100.517729) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(361.861264 100.517729) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Semibold-443" d="M 1914 0 
 L 1914 1050 
@@ -1813,7 +1813,7 @@ z
 " style="fill: #ffffff"/>
     </g>
     <!-- não entra -->
-    <g style="fill: #ea580c" transform="translate(355.327553 173.331393) scale(0.085 -0.085)">
+    <g style="fill: #a4501e" transform="translate(355.327553 173.331393) scale(0.085 -0.085)">
      <defs>
       <path id="SourceSansPro-Regular-fb" d="M 1242 -77 
 Q 851 -77 592 153 
@@ -1888,7 +1888,7 @@ z
    </g>
    <g id="text_19">
     <!-- O título só entra se reduzir o EPS já calculado -->
-    <g style="fill: #134e4a" transform="translate(41.991328 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(41.991328 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-53" d="M 2403 -59 
 C 3834 -59 4500 1006 4500 2209 
@@ -2284,7 +2284,7 @@ z
   </clipPath>
  </defs>
  <defs>
-  <pattern id="hacb2725f10" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+  <pattern id="h84bd64c4ef" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
    <rect x="0" y="0" width="73" height="73" fill="#ffffff"/>
    <path d="M -36 36 
 L 36 -36 
@@ -2324,7 +2324,7 @@ M 32 104
 L 104 32 
 M 36 108 
 L 108 36 
-" style="fill: #ea580c; stroke: #ea580c; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter"/>
+" style="fill: #a4501e; stroke: #a4501e; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter"/>
   </pattern>
  </defs>
 </svg>

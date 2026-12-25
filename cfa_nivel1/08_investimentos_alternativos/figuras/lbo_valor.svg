@@ -1461,7 +1461,7 @@ L 99.01255 173.52
 L 99.01255 117.496421 
 L 56.614297 117.496421 
 z
-" clip-path="url(#pe17d410691)" style="fill: #134e4a"/>
+" clip-path="url(#pe17d410691)" style="fill: #0e1f38"/>
    </g>
    <g id="patch_4">
     <path d="M 129.714734 117.496421 
@@ -1469,7 +1469,7 @@ L 172.112987 117.496421
 L 172.112987 70.810105 
 L 129.714734 70.810105 
 z
-" clip-path="url(#pe17d410691)" style="fill: #0f766e"/>
+" clip-path="url(#pe17d410691)" style="fill: #1f3a5f"/>
    </g>
    <g id="patch_5">
     <path d="M 202.81517 70.810105 
@@ -1477,7 +1477,7 @@ L 245.213424 70.810105
 L 245.213424 59.138526 
 L 202.81517 59.138526 
 z
-" clip-path="url(#pe17d410691)" style="fill: #f59e0b"/>
+" clip-path="url(#pe17d410691)" style="fill: #b8902f"/>
    </g>
    <g id="patch_6">
     <path d="M 275.915607 59.138526 
@@ -1485,7 +1485,7 @@ L 318.31386 59.138526
 L 318.31386 24.123789 
 L 275.915607 24.123789 
 z
-" clip-path="url(#pe17d410691)" style="fill: #2563eb"/>
+" clip-path="url(#pe17d410691)" style="fill: #3b6ea8"/>
    </g>
    <g id="patch_7">
     <path d="M 349.016044 173.52 
@@ -1493,7 +1493,7 @@ L 391.414297 173.52
 L 391.414297 24.123789 
 L 349.016044 24.123789 
 z
-" clip-path="url(#pe17d410691)" style="fill: #134e4a"/>
+" clip-path="url(#pe17d410691)" style="fill: #0e1f38"/>
    </g>
    <g id="line2d_18">
     <path d="M 99.01255 117.496421 
@@ -1527,7 +1527,7 @@ L 408.154297 173.52
    </g>
    <g id="text_13">
     <!-- 192 -->
-    <g style="fill: #134e4a" transform="translate(71.103502 114.870316) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(71.103502 114.870316) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-448" d="M 1504 1984 
 Q 1709 1984 1936 2112 
@@ -1577,7 +1577,7 @@ z
    </g>
    <g id="text_14">
     <!-- +160 -->
-    <g style="fill: #134e4a" transform="translate(141.967298 68.184) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(141.967298 68.184) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-6d4" d="M 1382 666 
 L 1382 1914 
@@ -1643,7 +1643,7 @@ z
    </g>
    <g id="text_15">
     <!-- +40 -->
-    <g style="fill: #134e4a" transform="translate(217.304375 56.512421) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(217.304375 56.512421) scale(0.09 -0.09)">
      <use xlink:href="#SourceSansPro-Regular-6d4"/>
      <use xlink:href="#SourceSansPro-Regular-443" transform="translate(49.703125 0)"/>
      <use xlink:href="#SourceSansPro-Regular-43f" transform="translate(99.40625 0)"/>
@@ -1651,7 +1651,7 @@ z
    </g>
    <g id="text_16">
     <!-- +120 -->
-    <g style="fill: #134e4a" transform="translate(288.168171 21.497684) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(288.168171 21.497684) scale(0.09 -0.09)">
      <use xlink:href="#SourceSansPro-Regular-6d4"/>
      <use xlink:href="#SourceSansPro-Regular-440" transform="translate(49.703125 0)"/>
      <use xlink:href="#SourceSansPro-Regular-441" transform="translate(99.40625 0)"/>
@@ -1660,7 +1660,7 @@ z
    </g>
    <g id="text_17">
     <!-- 512 -->
-    <g style="fill: #134e4a" transform="translate(363.505248 21.497684) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(363.505248 21.497684) scale(0.09 -0.09)">
      <use xlink:href="#SourceSansPro-Regular-444"/>
      <use xlink:href="#SourceSansPro-Regular-440" transform="translate(49.703125 0)"/>
      <use xlink:href="#SourceSansPro-Regular-441" transform="translate(99.40625 0)"/>

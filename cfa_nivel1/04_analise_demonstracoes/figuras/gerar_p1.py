@@ -21,8 +21,8 @@ dados = [("Ipê Varejo", [("Caixa e aplicações", 8), ("Contas a receber", 5), 
           [("Fornecedores", 26), ("Dívida de curto prazo", 8), ("Outros circulantes", 8), ("Dívida de longo prazo", 25), ("Outros não circulantes", 8), ("Patrimônio líquido", 25)]),
          ("Nuvem Software", [("Caixa e aplicações", 35), ("Contas a receber", 14), ("Outros circulantes", 3), ("Imobilizado", 6), ("Ágio e intangíveis", 40), ("Outros", 2)],
           [("Fornecedores", 5), ("Receita diferida", 20), ("Outros circulantes", 5), ("Dívida de longo prazo", 10), ("Outros não circulantes", 2), ("Patrimônio líquido", 58)])]
-cA = {"Caixa e aplicações": "#99f6e4", "Contas a receber": "#5eead4", "Estoques": "#2dd4bf", "Outros circulantes": "#ccfbf1", "Imobilizado": "#fde68a", "Ágio e intangíveis": "#fdba74", "Outros": "#fef3c7"}
-cP = {"Fornecedores": "#bfdbfe", "Receita diferida": "#93c5fd", "Dívida de curto prazo": "#c4b5fd", "Outros circulantes": "#dbeafe", "Dívida de longo prazo": "#a78bfa", "Outros não circulantes": "#e9d5ff", "Patrimônio líquido": "#86efac"}
+cA = {"Caixa e aplicações": "#c3d0e3", "Contas a receber": "#8aa0c2", "Estoques": "#5f7aa3", "Outros circulantes": "#dde4ef", "Imobilizado": "#fde68a", "Ágio e intangíveis": "#fdba74", "Outros": "#fef3c7"}
+cP = {"Fornecedores": "#bfdbfe", "Receita diferida": "#93c5fd", "Dívida de curto prazo": "#c4b5fd", "Outros circulantes": "#dbeafe", "Dívida de longo prazo": "#a78bfa", "Outros não circulantes": "#e9d5ff", "Patrimônio líquido": "#9cc3b5"}
 for ax, (nome, a, p) in zip(axs, dados):
     for x, itens, c in ((0, a, cA), (1, p, cP)):
         y = 100

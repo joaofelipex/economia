@@ -39,7 +39,7 @@ fig.tight_layout(); salvar(fig, PASTA, "payoffs")
 s = np.linspace(0.98, 1.28, 300)
 fig, ax = plt.subplots(figsize=(6.6, 3.3))
 ax.plot(s, 2 * s, color=CINZA, lw=1.7, ls="--"); ax.plot(s, 0 * s + 2.248, color=AMB); ax.plot(s, 2 * np.maximum(s, 1.12) - 0.036, color=TEAL)
-ax.text(1.052, 2.055, "Sem proteção", color=CINZA, fontsize=9); ax.text(0.985, 2.262, "Venda a termo", color="#b45309", fontsize=9); ax.text(1.197, 2.29, "Put comprada\n(líquida do prêmio)", color=TEAL, fontsize=9, va="center")
+ax.text(1.052, 2.055, "Sem proteção", color=CINZA, fontsize=9); ax.text(0.985, 2.262, "Venda a termo", color="#8a6a1c", fontsize=9); ax.text(1.197, 2.29, "Put comprada\n(líquida do prêmio)", color=TEAL, fontsize=9, va="center")
 ax.set_xlabel("Câmbio à vista em seis meses (\\$/€)"); ax.set_ylabel("Receita (\\$ milhões)"); ax.xaxis.set_major_formatter(F(2)); ax.yaxis.set_major_formatter(F(2))
 salvar(fig, PASTA, "hedge_cambial")
 
@@ -57,7 +57,7 @@ from scipy.interpolate import PchipInterpolator
 sp = PchipInterpolator(xp, yp)(t)
 fig, (a, b) = plt.subplots(2, 1, figsize=(6.8, 4.6), sharex=True, gridspec_kw={"height_ratios": [1.25, 1]})
 vp = 63 * 1.05 ** -(1 - t); a.plot(t, sp, color=TEAL); a.plot(t, vp, color=AMB); a.plot([1], [63], "o", color=AMB, ms=5)
-a.text(0.60, 68.3, "Preço à vista $S_t$", color=TEAL, fontsize=9, ha="center"); a.text(0.12, 61.3, "VP do preço a termo", color="#b45309", fontsize=9, ha="center"); a.set_ylim(56, 70); a.yaxis.set_major_formatter(F())
+a.text(0.60, 68.3, "Preço à vista $S_t$", color=TEAL, fontsize=9, ha="center"); a.text(0.12, 61.3, "VP do preço a termo", color="#8a6a1c", fontsize=9, ha="center"); a.set_ylim(56, 70); a.yaxis.set_major_formatter(F())
 a.fill_between(t, sp, vp, where=sp > vp, color=TEAL, alpha=.12, lw=0); a.fill_between(t, sp, vp, where=sp < vp, color=LAR, alpha=.12, lw=0)
 v = sp - vp; b.axhline(0, color=CINZA, lw=.9); b.plot(t, v, color=ESC)
 for x0, tx, dy, ha in ((0, "0", .8, "left"), (.25, "−2,74", -1.6, "center"), (.5, "4,52", .9, "right"), (1, "−2,00", -1.7, "center")):
@@ -94,13 +94,13 @@ axs[0].legend(loc="upper left", bbox_to_anchor=(0, .86)); axs[0].set_ylabel("Val
 # 9. paridade: duas carteiras iguais; 10. firma como opção
 S = np.linspace(40, 120, 300)
 fig, axs = plt.subplots(1, 2, figsize=(7.6, 3.2), sharey=True)
-axs[0].stackplot(S, S, np.maximum(80 - S, 0), colors=["#99c9c4", "#fcd9a0"]); axs[1].stackplot(S, 0 * S + 80, np.maximum(S - 80, 0), colors=["#c7ccd4", "#a9c0f5"])
+axs[0].stackplot(S, S, np.maximum(80 - S, 0), colors=["#a8b8d0", "#fcd9a0"]); axs[1].stackplot(S, 0 * S + 80, np.maximum(S - 80, 0), colors=["#c7ccd4", "#a9c0f5"])
 for ax, t in zip(axs, ("Put protetora", "Call fiduciária")): ax.plot(S, np.maximum(S, 80), color=ESC); titulo(ax, t); ax.set_xlabel("Preço do ativo no vencimento"); ax.set_ylim(0, 125); ax.set_xlim(40, 120); ax.xaxis.set_major_formatter(F()); ax.yaxis.set_major_formatter(F())
 axs[0].text(90, 32, "Ativo", ha="center", fontsize=9.5, color=ESC); axs[0].text(50, 64, "Put", ha="center", fontsize=9.5, color="#92400e"); axs[1].text(80, 36, "Título que paga X", ha="center", fontsize=9.5, color=ESC); axs[1].text(109, 90, "Call", ha="center", fontsize=9.5, color="#1e3a8a"); axs[0].set_ylabel("Valor no vencimento")
 fig.tight_layout(); salvar(fig, PASTA, "paridade")
 A = np.linspace(0, 800, 400); D = 420
 fig, ax = plt.subplots(figsize=(6.4, 3.2)); ax.plot(A, np.maximum(A - D, 0), color=TEAL); ax.plot(A, np.minimum(A, D), color=AMB); ax.axvline(D, color=CINZA, lw=.9, ls=":")
-ax.text(700, 130, "Acionistas:\ncall sobre os ativos", color=TEAL, fontsize=9, ha="center", va="top"); ax.text(690, 440, "Credores: dívida\nsem risco menos put", color="#b45309", fontsize=9, ha="center"); ax.text(D - 8, 20, "Dívida = 420", ha="right", fontsize=8.8, color="#4b5563")
+ax.text(700, 130, "Acionistas:\ncall sobre os ativos", color=TEAL, fontsize=9, ha="center", va="top"); ax.text(690, 440, "Credores: dívida\nsem risco menos put", color="#8a6a1c", fontsize=9, ha="center"); ax.text(D - 8, 20, "Dívida = 420", ha="right", fontsize=8.8, color="#4b5563")
 ax.set_xlabel("Valor dos ativos no vencimento da dívida"); ax.set_ylabel("Valor recebido"); ax.xaxis.set_major_formatter(F()); ax.yaxis.set_major_formatter(F()); ax.set_ylim(-10, 530); salvar(fig, PASTA, "firma_opcao")
 
 # 11. árvore binomial

@@ -593,7 +593,7 @@ L 65.060872 165.9
 L 65.060872 61.991957 
 L 32.997315 61.991957 
 z
-" clip-path="url(#pf08c6d8f5e)" style="fill: #0f766e"/>
+" clip-path="url(#pf08c6d8f5e)" style="fill: #1f3a5f"/>
    </g>
    <g id="patch_4">
     <path d="M 91.294691 165.9 
@@ -601,7 +601,7 @@ L 123.358247 165.9
 L 123.358247 67.582104 
 L 91.294691 67.582104 
 z
-" clip-path="url(#pf08c6d8f5e)" style="fill: #0f766e"/>
+" clip-path="url(#pf08c6d8f5e)" style="fill: #1f3a5f"/>
    </g>
    <g id="patch_5">
     <path d="M 149.592066 165.9 
@@ -609,7 +609,7 @@ L 181.655622 165.9
 L 181.655622 73.619463 
 L 149.592066 73.619463 
 z
-" clip-path="url(#pf08c6d8f5e)" style="fill: #0f766e"/>
+" clip-path="url(#pf08c6d8f5e)" style="fill: #1f3a5f"/>
    </g>
    <g id="patch_6">
     <path d="M 207.889441 165.9 
@@ -617,12 +617,12 @@ L 239.952997 165.9
 L 239.952997 80.13981 
 L 207.889441 80.13981 
 z
-" clip-path="url(#pf08c6d8f5e)" style="fill: #0f766e"/>
+" clip-path="url(#pf08c6d8f5e)" style="fill: #1f3a5f"/>
    </g>
    <g id="line2d_21">
     <path d="M 22.649531 70.833333 
 L 250.300781 70.833333 
-" clip-path="url(#pf08c6d8f5e)" style="fill: none; stroke: #f59e0b; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pf08c6d8f5e)" style="fill: none; stroke: #b8902f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="patch_7">
     <path d="M 22.649531 165.9 
@@ -745,7 +745,7 @@ z
    </g>
    <g id="text_18">
     <!-- Despesa anual (mil $) -->
-    <g style="fill: #134e4a" transform="translate(22.649531 15.3) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(22.649531 15.3) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-19" d="M 613 0 
 L 1856 0 
@@ -990,7 +990,7 @@ z
      <path d="M 30.299531 34.35 
 L 38.799531 34.35 
 L 47.299531 34.35 
-" style="fill: none; stroke: #f59e0b; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #b8902f; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_19">
      <!-- Operacional (US GAAP): linear -->
@@ -1431,7 +1431,7 @@ L 47.299531 50.075
 L 47.299531 44.125 
 L 30.299531 44.125 
 z
-" style="fill: #0f766e"/>
+" style="fill: #1f3a5f"/>
     </g>
     <g id="text_20">
      <!-- Financeiro: juros e amortização -->
@@ -2086,9 +2086,9 @@ L 352.836236 69.191045
 L 404.575156 98.980644 
 L 456.314077 131.153411 
 L 508.052997 165.9 
-" clip-path="url(#p8aeb24578e)" style="fill: none; stroke: #2563eb; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p8aeb24578e)" style="fill: none; stroke: #3b6ea8; stroke-width: 2; stroke-linecap: square"/>
     <defs>
-     <path id="mbecc8c6dd6" d="M 0 2 
+     <path id="m869c0ab67f" d="M 0 2 
 C 0.530406 2 1.03916 1.789267 1.414214 1.414214 
 C 1.789267 1.03916 2 0.530406 2 0 
 C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214 
@@ -2098,14 +2098,14 @@ C -1.789267 -1.03916 -2 -0.530406 -2 0
 C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214 
 C -1.03916 1.789267 -0.530406 2 0 2 
 z
-" style="stroke: #2563eb"/>
+" style="stroke: #3b6ea8"/>
     </defs>
     <g clip-path="url(#p8aeb24578e)">
-     <use xlink:href="#mbecc8c6dd6" x="301.097315" y="41.608082" style="fill: #2563eb; stroke: #2563eb"/>
-     <use xlink:href="#mbecc8c6dd6" x="352.836236" y="69.191045" style="fill: #2563eb; stroke: #2563eb"/>
-     <use xlink:href="#mbecc8c6dd6" x="404.575156" y="98.980644" style="fill: #2563eb; stroke: #2563eb"/>
-     <use xlink:href="#mbecc8c6dd6" x="456.314077" y="131.153411" style="fill: #2563eb; stroke: #2563eb"/>
-     <use xlink:href="#mbecc8c6dd6" x="508.052997" y="165.9" style="fill: #2563eb; stroke: #2563eb"/>
+     <use xlink:href="#m869c0ab67f" x="301.097315" y="41.608082" style="fill: #3b6ea8; stroke: #3b6ea8"/>
+     <use xlink:href="#m869c0ab67f" x="352.836236" y="69.191045" style="fill: #3b6ea8; stroke: #3b6ea8"/>
+     <use xlink:href="#m869c0ab67f" x="404.575156" y="98.980644" style="fill: #3b6ea8; stroke: #3b6ea8"/>
+     <use xlink:href="#m869c0ab67f" x="456.314077" y="131.153411" style="fill: #3b6ea8; stroke: #3b6ea8"/>
+     <use xlink:href="#m869c0ab67f" x="508.052997" y="165.9" style="fill: #3b6ea8; stroke: #3b6ea8"/>
     </g>
    </g>
    <g id="line2d_50">
@@ -2114,21 +2114,21 @@ L 352.836236 72.681062
 L 404.575156 103.754041 
 L 456.314077 134.827021 
 L 508.052997 165.9 
-" clip-path="url(#p8aeb24578e)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p8aeb24578e)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
     <defs>
-     <path id="m652f9ee3a9" d="M -2 2 
+     <path id="md90c6144ab" d="M -2 2 
 L 2 2 
 L 2 -2 
 L -2 -2 
 z
-" style="stroke: #0f766e; stroke-linejoin: miter"/>
+" style="stroke: #1f3a5f; stroke-linejoin: miter"/>
     </defs>
     <g clip-path="url(#p8aeb24578e)">
-     <use xlink:href="#m652f9ee3a9" x="301.097315" y="41.608082" style="fill: #0f766e; stroke: #0f766e; stroke-linejoin: miter"/>
-     <use xlink:href="#m652f9ee3a9" x="352.836236" y="72.681062" style="fill: #0f766e; stroke: #0f766e; stroke-linejoin: miter"/>
-     <use xlink:href="#m652f9ee3a9" x="404.575156" y="103.754041" style="fill: #0f766e; stroke: #0f766e; stroke-linejoin: miter"/>
-     <use xlink:href="#m652f9ee3a9" x="456.314077" y="134.827021" style="fill: #0f766e; stroke: #0f766e; stroke-linejoin: miter"/>
-     <use xlink:href="#m652f9ee3a9" x="508.052997" y="165.9" style="fill: #0f766e; stroke: #0f766e; stroke-linejoin: miter"/>
+     <use xlink:href="#md90c6144ab" x="301.097315" y="41.608082" style="fill: #1f3a5f; stroke: #1f3a5f; stroke-linejoin: miter"/>
+     <use xlink:href="#md90c6144ab" x="352.836236" y="72.681062" style="fill: #1f3a5f; stroke: #1f3a5f; stroke-linejoin: miter"/>
+     <use xlink:href="#md90c6144ab" x="404.575156" y="103.754041" style="fill: #1f3a5f; stroke: #1f3a5f; stroke-linejoin: miter"/>
+     <use xlink:href="#md90c6144ab" x="456.314077" y="134.827021" style="fill: #1f3a5f; stroke: #1f3a5f; stroke-linejoin: miter"/>
+     <use xlink:href="#md90c6144ab" x="508.052997" y="165.9" style="fill: #1f3a5f; stroke: #1f3a5f; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="patch_11">
@@ -2143,7 +2143,7 @@ L 518.400781 165.9
    </g>
    <g id="text_35">
     <!-- Saldos no balanço (mil $) -->
-    <g style="fill: #134e4a" transform="translate(290.749531 15.3) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(290.749531 15.3) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-69" d="M 1831 -47 
 C 2663 -47 3331 456 3331 1263 
@@ -2266,9 +2266,9 @@ z
      <path d="M 395.492109 34.35 
 L 403.992109 34.35 
 L 412.492109 34.35 
-" style="fill: none; stroke: #2563eb; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #3b6ea8; stroke-width: 2; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#mbecc8c6dd6" x="403.992109" y="34.35" style="fill: #2563eb; stroke: #2563eb"/>
+      <use xlink:href="#m869c0ab67f" x="403.992109" y="34.35" style="fill: #3b6ea8; stroke: #3b6ea8"/>
      </g>
     </g>
     <g id="text_36">
@@ -2304,9 +2304,9 @@ z
      <path d="M 395.492109 47.1 
 L 403.992109 47.1 
 L 412.492109 47.1 
-" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#m652f9ee3a9" x="403.992109" y="47.1" style="fill: #0f766e; stroke: #0f766e; stroke-linejoin: miter"/>
+      <use xlink:href="#md90c6144ab" x="403.992109" y="47.1" style="fill: #1f3a5f; stroke: #1f3a5f; stroke-linejoin: miter"/>
      </g>
     </g>
     <g id="text_37">

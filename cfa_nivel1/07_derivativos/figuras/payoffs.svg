@@ -751,7 +751,7 @@ L 158.070846 94.000684
 L 158.617904 93.831984 
 L 267.482443 26.689374 
 L 267.482443 26.689374 
-" clip-path="url(#p40e0d10672)" style="fill: none; stroke-dasharray: 6.29,2.72; stroke-dashoffset: 0; stroke: #f59e0b; stroke-width: 1.7"/>
+" clip-path="url(#p40e0d10672)" style="fill: none; stroke-dasharray: 6.29,2.72; stroke-dashoffset: 0; stroke: #b8902f; stroke-width: 1.7"/>
    </g>
    <g id="line2d_31">
     <path d="M 49.206307 108.36043 
@@ -759,11 +759,11 @@ L 158.070846 108.36043
 L 158.617904 108.19173 
 L 267.482443 41.04912 
 L 267.482443 41.04912 
-" clip-path="url(#p40e0d10672)" style="fill: none; stroke: #0f766e; stroke-width: 2.2; stroke-linecap: square"/>
+" clip-path="url(#p40e0d10672)" style="fill: none; stroke: #1f3a5f; stroke-width: 2.2; stroke-linecap: square"/>
    </g>
    <g id="line2d_32">
     <defs>
-     <path id="m78368e158d" d="M 0 2.5 
+     <path id="m4bc9173f63" d="M 0 2.5 
 C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
 C 2.236584 1.29895 2.5 0.663008 2.5 0 
 C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
@@ -773,10 +773,10 @@ C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0
 C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
 C -1.29895 2.236584 -0.663008 2.5 0 2.5 
 z
-" style="stroke: #134e4a"/>
+" style="stroke: #0e1f38"/>
     </defs>
     <g clip-path="url(#p40e0d10672)">
-     <use xlink:href="#m78368e158d" x="181.627163" y="94.000684" style="fill: #134e4a; stroke: #134e4a"/>
+     <use xlink:href="#m4bc9173f63" x="181.627163" y="94.000684" style="fill: #0e1f38; stroke: #0e1f38"/>
     </g>
    </g>
    <g id="patch_3">
@@ -796,7 +796,7 @@ Q 198.944169 108.75272 183.148982 95.297093
    </g>
    <g id="text_9">
     <!-- Equilíbrio 53,20 -->
-    <g style="fill: #134e4a" transform="translate(196.178905 132.143759) scale(0.085 -0.085)">
+    <g style="fill: #0e1f38" transform="translate(196.178905 132.143759) scale(0.085 -0.085)">
      <defs>
       <path id="SourceSansPro-Regular-6" d="M 576 0 
 L 576 4198 
@@ -1000,7 +1000,7 @@ z
    </g>
    <g id="text_10">
     <!-- Call comprada -->
-    <g style="fill: #134e4a" transform="translate(38.2925 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(38.2925 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-14" d="M 2400 -59 
 C 3272 -59 3950 378 4300 1191 
@@ -1167,7 +1167,7 @@ z
      <path d="M 45.9425 33.251953 
 L 54.4425 33.251953 
 L 62.9425 33.251953 
-" style="fill: none; stroke-dasharray: 6.29,2.72; stroke-dashoffset: 0; stroke: #f59e0b; stroke-width: 1.7"/>
+" style="fill: none; stroke-dasharray: 6.29,2.72; stroke-dashoffset: 0; stroke: #b8902f; stroke-width: 1.7"/>
     </g>
     <g id="text_11">
      <!-- Payoff -->
@@ -1272,7 +1272,7 @@ z
      <path d="M 45.9425 46.001953 
 L 54.4425 46.001953 
 L 62.9425 46.001953 
-" style="fill: none; stroke: #0f766e; stroke-width: 2.2; stroke-linecap: square"/>
+" style="fill: none; stroke: #1f3a5f; stroke-width: 2.2; stroke-linecap: square"/>
     </g>
     <g id="text_12">
      <!-- Lucro -->
@@ -1518,7 +1518,7 @@ L 412.474596 94.000684
 L 413.021654 94.169384 
 L 521.886193 161.311993 
 L 521.886193 161.311993 
-" clip-path="url(#p25b01710bc)" style="fill: none; stroke-dasharray: 6.29,2.72; stroke-dashoffset: 0; stroke: #f59e0b; stroke-width: 1.7"/>
+" clip-path="url(#p25b01710bc)" style="fill: none; stroke-dasharray: 6.29,2.72; stroke-dashoffset: 0; stroke: #b8902f; stroke-width: 1.7"/>
    </g>
    <g id="line2d_65">
     <path d="M 303.610057 79.640937 
@@ -1526,11 +1526,11 @@ L 412.474596 79.640937
 L 413.021654 79.809638 
 L 521.886193 146.952247 
 L 521.886193 146.952247 
-" clip-path="url(#p25b01710bc)" style="fill: none; stroke: #0f766e; stroke-width: 2.2; stroke-linecap: square"/>
+" clip-path="url(#p25b01710bc)" style="fill: none; stroke: #1f3a5f; stroke-width: 2.2; stroke-linecap: square"/>
    </g>
    <g id="line2d_66">
     <g clip-path="url(#p25b01710bc)">
-     <use xlink:href="#m78368e158d" x="436.030913" y="94.000684" style="fill: #134e4a; stroke: #134e4a"/>
+     <use xlink:href="#m4bc9173f63" x="436.030913" y="94.000684" style="fill: #0e1f38; stroke: #0e1f38"/>
     </g>
    </g>
    <g id="patch_7">
@@ -1550,7 +1550,7 @@ Q 453.56962 78.115009 437.513404 92.657918
    </g>
    <g id="text_13">
     <!-- Equilíbrio 53,20 -->
-    <g style="fill: #134e4a" transform="translate(450.582655 58.101318) scale(0.085 -0.085)">
+    <g style="fill: #0e1f38" transform="translate(450.582655 58.101318) scale(0.085 -0.085)">
      <use xlink:href="#SourceSansPro-Regular-6"/>
      <use xlink:href="#SourceSansPro-Regular-2c" transform="translate(51.703125 0)"/>
      <use xlink:href="#SourceSansPro-Regular-30" transform="translate(107.203125 0)"/>
@@ -1571,7 +1571,7 @@ Q 453.56962 78.115009 437.513404 92.657918
    </g>
    <g id="text_14">
     <!-- Call vendida -->
-    <g style="fill: #134e4a" transform="translate(292.69625 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(292.69625 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-122" d="M 1294 0 
 L 1831 0 
@@ -2151,7 +2151,7 @@ L 158.070846 266.731398
 L 158.617904 266.900098 
 L 267.482443 266.900098 
 L 267.482443 266.900098 
-" clip-path="url(#p5f4c9f8ada)" style="fill: none; stroke-dasharray: 6.29,2.72; stroke-dashoffset: 0; stroke: #f59e0b; stroke-width: 1.7"/>
+" clip-path="url(#p5f4c9f8ada)" style="fill: none; stroke-dasharray: 6.29,2.72; stroke-dashoffset: 0; stroke: #b8902f; stroke-width: 1.7"/>
    </g>
    <g id="line2d_97">
     <path d="M 49.206307 210.358597 
@@ -2159,11 +2159,11 @@ L 158.070846 277.501207
 L 158.617904 277.669907 
 L 267.482443 277.669907 
 L 267.482443 277.669907 
-" clip-path="url(#p5f4c9f8ada)" style="fill: none; stroke: #0f766e; stroke-width: 2.2; stroke-linecap: square"/>
+" clip-path="url(#p5f4c9f8ada)" style="fill: none; stroke: #1f3a5f; stroke-width: 2.2; stroke-linecap: square"/>
    </g>
    <g id="line2d_98">
     <g clip-path="url(#p5f4c9f8ada)">
-     <use xlink:href="#m78368e158d" x="140.882284" y="266.900098" style="fill: #134e4a; stroke: #134e4a"/>
+     <use xlink:href="#m4bc9173f63" x="140.882284" y="266.900098" style="fill: #0e1f38; stroke: #0e1f38"/>
     </g>
    </g>
    <g id="patch_11">
@@ -2183,7 +2183,7 @@ Q 123.565278 281.652134 139.360465 268.196507
    </g>
    <g id="text_31">
     <!-- Equilíbrio 47,60 -->
-    <g style="fill: #134e4a" transform="translate(71.181479 305.043173) scale(0.085 -0.085)">
+    <g style="fill: #0e1f38" transform="translate(71.181479 305.043173) scale(0.085 -0.085)">
      <defs>
       <path id="SourceSansPro-Regular-446" d="M 1133 0 
 Q 1158 576 1235 1056 
@@ -2222,7 +2222,7 @@ z
    </g>
    <g id="text_32">
     <!-- Put comprada -->
-    <g style="fill: #134e4a" transform="translate(38.2925 187.101367) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(38.2925 187.101367) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-62" d="M 613 0 
 L 1281 0 
@@ -2565,7 +2565,7 @@ L 412.474596 267.068798
 L 413.021654 266.900098 
 L 521.886193 266.900098 
 L 521.886193 266.900098 
-" clip-path="url(#p8aab25a7b7)" style="fill: none; stroke-dasharray: 6.29,2.72; stroke-dashoffset: 0; stroke: #f59e0b; stroke-width: 1.7"/>
+" clip-path="url(#p8aab25a7b7)" style="fill: none; stroke-dasharray: 6.29,2.72; stroke-dashoffset: 0; stroke: #b8902f; stroke-width: 1.7"/>
    </g>
    <g id="line2d_129">
     <path d="M 303.610057 323.441598 
@@ -2573,11 +2573,11 @@ L 412.474596 256.298988
 L 413.021654 256.130288 
 L 521.886193 256.130288 
 L 521.886193 256.130288 
-" clip-path="url(#p8aab25a7b7)" style="fill: none; stroke: #0f766e; stroke-width: 2.2; stroke-linecap: square"/>
+" clip-path="url(#p8aab25a7b7)" style="fill: none; stroke: #1f3a5f; stroke-width: 2.2; stroke-linecap: square"/>
    </g>
    <g id="line2d_130">
     <g clip-path="url(#p8aab25a7b7)">
-     <use xlink:href="#m78368e158d" x="395.286034" y="266.900098" style="fill: #134e4a; stroke: #134e4a"/>
+     <use xlink:href="#m4bc9173f63" x="395.286034" y="266.900098" style="fill: #0e1f38; stroke: #0e1f38"/>
     </g>
    </g>
    <g id="patch_15">
@@ -2597,7 +2597,7 @@ Q 377.747326 251.014423 393.803543 265.557332
    </g>
    <g id="text_41">
     <!-- Equilíbrio 47,60 -->
-    <g style="fill: #134e4a" transform="translate(325.585229 231.000732) scale(0.085 -0.085)">
+    <g style="fill: #0e1f38" transform="translate(325.585229 231.000732) scale(0.085 -0.085)">
      <use xlink:href="#SourceSansPro-Regular-6"/>
      <use xlink:href="#SourceSansPro-Regular-2c" transform="translate(51.703125 0)"/>
      <use xlink:href="#SourceSansPro-Regular-30" transform="translate(107.203125 0)"/>
@@ -2618,7 +2618,7 @@ Q 377.747326 251.014423 393.803543 265.557332
    </g>
    <g id="text_42">
     <!-- Put vendida -->
-    <g style="fill: #134e4a" transform="translate(292.69625 187.101367) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(292.69625 187.101367) scale(0.1 -0.1)">
      <use xlink:href="#HankenGrotesk-SemiBold-62"/>
      <use xlink:href="#HankenGrotesk-SemiBold-113" transform="translate(55.421875 0)"/>
      <use xlink:href="#HankenGrotesk-SemiBold-10e" transform="translate(111.53125 0)"/>

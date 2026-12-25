@@ -1198,7 +1198,7 @@ L 262.464901 67.242813
 L 264.690739 66.254425 
 L 266.916577 65.266036 
 L 269.142415 64.277648 
-" clip-path="url(#pba118ce58b)" style="fill: none; stroke: #f59e0b; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pba118ce58b)" style="fill: none; stroke: #b8902f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_28">
     <path d="M 48.78446 175.718441 
@@ -1301,7 +1301,7 @@ L 262.464901 49.204725
 L 264.690739 47.886873 
 L 266.916577 46.569022 
 L 269.142415 45.251171 
-" clip-path="url(#pba118ce58b)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pba118ce58b)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_29">
     <path d="M 48.78446 186.590714 
@@ -1404,7 +1404,7 @@ L 262.464901 34.774254
 L 264.690739 33.192832 
 L 266.916577 31.611411 
 L 269.142415 30.029989 
-" clip-path="url(#pba118ce58b)" style="fill: none; stroke: #2563eb; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pba118ce58b)" style="fill: none; stroke: #3b6ea8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_30">
     <path d="M 37.766563 121.357079 
@@ -1428,7 +1428,7 @@ Q 154.837836 137.381798 141.929092 122.852694
    </g>
    <g id="text_16">
     <!-- ROE = r: -->
-    <g style="fill: #134e4a" transform="translate(164.472386 161.782305) scale(0.085 -0.085)">
+    <g style="fill: #0e1f38" transform="translate(164.472386 161.782305) scale(0.085 -0.085)">
      <defs>
       <path id="SourceSansPro-Regular-6d9" d="M 218 2599 
 L 218 2995 
@@ -1492,7 +1492,7 @@ z
      <use xlink:href="#SourceSansPro-Regular-477" transform="translate(302.921875 0)"/>
     </g>
     <!-- P/B = 1 -->
-    <g style="fill: #134e4a" transform="translate(164.472386 170.282305) scale(0.085 -0.085)">
+    <g style="fill: #0e1f38" transform="translate(164.472386 170.282305) scale(0.085 -0.085)">
      <use xlink:href="#SourceSansPro-Regular-11"/>
      <use xlink:href="#SourceSansPro-Regular-49d" transform="translate(49.09375 0)"/>
      <use xlink:href="#SourceSansPro-Regular-3" transform="translate(84.09375 0)"/>
@@ -1504,7 +1504,7 @@ z
    </g>
    <g id="text_17">
     <!-- P/B e rentabilidade -->
-    <g style="fill: #134e4a" transform="translate(37.766563 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(37.766563 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-62" d="M 613 0 
 L 1281 0 
@@ -1726,7 +1726,7 @@ z
    </g>
    <g id="line2d_31">
     <defs>
-     <path id="m60b8691cb4" d="M 0 3 
+     <path id="mec3aebfd83" d="M 0 3 
 C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
 C 2.683901 1.55874 3 0.795609 3 0 
 C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
@@ -1736,10 +1736,10 @@ C -2.683901 -1.55874 -3 -0.795609 -3 0
 C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
 C -1.55874 2.683901 -0.795609 3 0 3 
 z
-" style="stroke: #134e4a"/>
+" style="stroke: #0e1f38"/>
     </defs>
     <g clip-path="url(#pba118ce58b)">
-     <use xlink:href="#m60b8691cb4" x="140.600275" y="121.357079" style="fill: #134e4a; stroke: #134e4a"/>
+     <use xlink:href="#mec3aebfd83" x="140.600275" y="121.357079" style="fill: #0e1f38; stroke: #0e1f38"/>
     </g>
    </g>
    <g id="legend_1">
@@ -1747,7 +1747,7 @@ z
      <path d="M 45.416563 33.251953 
 L 53.916563 33.251953 
 L 62.416563 33.251953 
-" style="fill: none; stroke: #f59e0b; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #b8902f; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_18">
      <!-- g = 3% -->
@@ -1883,7 +1883,7 @@ z
      <path d="M 45.416563 46.001953 
 L 53.916563 46.001953 
 L 62.416563 46.001953 
-" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_19">
      <!-- g = 5% -->
@@ -1900,7 +1900,7 @@ L 62.416563 46.001953
      <path d="M 45.416563 58.751953 
 L 53.916563 58.751953 
 L 62.416563 58.751953 
-" style="fill: none; stroke: #2563eb; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #3b6ea8; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_20">
      <!-- g = 6% -->
@@ -2537,7 +2537,7 @@ L 558.307401 47.772238
 L 560.533239 42.248708 
 L 562.759077 36.347961 
 L 564.984915 30.029989 
-" clip-path="url(#pb1cd4e8077)" style="fill: none; stroke: #f59e0b; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pb1cd4e8077)" style="fill: none; stroke: #b8902f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_62">
     <path d="M 344.62696 181.415153 
@@ -2640,7 +2640,7 @@ L 558.307401 127.202081
 L 560.533239 125.70213 
 L 562.759077 124.150073 
 L 564.984915 122.543145 
-" clip-path="url(#pb1cd4e8077)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pb1cd4e8077)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_63">
     <path d="M 344.62696 186.590714 
@@ -2743,7 +2743,7 @@ L 558.307401 155.486854
 L 560.533239 154.801021 
 L 562.759077 154.099213 
 L 564.984915 153.380863 
-" clip-path="url(#pb1cd4e8077)" style="fill: none; stroke: #2563eb; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pb1cd4e8077)" style="fill: none; stroke: #3b6ea8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="patch_7">
     <path d="M 333.609062 194.41875 
@@ -2757,7 +2757,7 @@ L 576.002813 194.41875
    </g>
    <g id="text_36">
     <!-- P/E e crescimento -->
-    <g style="fill: #134e4a" transform="translate(333.609062 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(333.609062 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-21" d="M 613 0 
 L 3534 0 
@@ -2862,7 +2862,7 @@ z
      <path d="M 341.259062 33.251953 
 L 349.759062 33.251953 
 L 358.259062 33.251953 
-" style="fill: none; stroke: #f59e0b; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #b8902f; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_37">
      <!-- r = 9% -->
@@ -2921,7 +2921,7 @@ z
      <path d="M 341.259062 46.001953 
 L 349.759062 46.001953 
 L 358.259062 46.001953 
-" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_38">
      <!-- r = 11% -->
@@ -2939,7 +2939,7 @@ L 358.259062 46.001953
      <path d="M 341.259062 58.751953 
 L 349.759062 58.751953 
 L 358.259062 58.751953 
-" style="fill: none; stroke: #2563eb; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #3b6ea8; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_39">
      <!-- r = 13% -->

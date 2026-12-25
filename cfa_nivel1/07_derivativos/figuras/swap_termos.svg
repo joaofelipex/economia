@@ -634,7 +634,7 @@ L 147.663141 179.064
 L 147.663141 86.994 
 L 76.308891 86.994 
 z
-" clip-path="url(#p3110a11c1b)" style="fill: #ea580c; opacity: 0.85"/>
+" clip-path="url(#p3110a11c1b)" style="fill: #a4501e; opacity: 0.85"/>
    </g>
    <g id="patch_4">
     <path d="M 191.396391 179.064 
@@ -642,7 +642,7 @@ L 262.750641 179.064
 L 262.750641 50.058585 
 L 191.396391 50.058585 
 z
-" clip-path="url(#p3110a11c1b)" style="fill: #0f766e; opacity: 0.85"/>
+" clip-path="url(#p3110a11c1b)" style="fill: #1f3a5f; opacity: 0.85"/>
    </g>
    <g id="patch_5">
     <path d="M 306.483891 179.064 
@@ -650,12 +650,12 @@ L 377.838141 179.064
 L 377.838141 31.607757 
 L 306.483891 31.607757 
 z
-" clip-path="url(#p3110a11c1b)" style="fill: #0f766e; opacity: 0.85"/>
+" clip-path="url(#p3110a11c1b)" style="fill: #1f3a5f; opacity: 0.85"/>
    </g>
    <g id="line2d_16">
     <path d="M 31.424766 57.028284 
 L 399.704766 57.028284 
-" clip-path="url(#p3110a11c1b)" style="fill: none; stroke-dasharray: 6.66,2.88; stroke-dashoffset: 0; stroke: #134e4a; stroke-width: 1.8"/>
+" clip-path="url(#p3110a11c1b)" style="fill: none; stroke-dasharray: 6.66,2.88; stroke-dashoffset: 0; stroke: #0e1f38; stroke-width: 1.8"/>
    </g>
    <g id="patch_6">
     <path d="M 31.424766 179.064 
@@ -669,7 +669,7 @@ L 399.704766 179.064
    </g>
    <g id="text_11">
     <!-- 3,00% -->
-    <g style="fill: #134e4a" transform="translate(100.039219 83.925) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(100.039219 83.925) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Semibold-442" d="M 1536 -77 
 Q 1037 -77 704 89 
@@ -1078,7 +1078,7 @@ z
    </g>
    <g id="text_13">
     <!-- 4,20% -->
-    <g style="fill: #134e4a" transform="translate(215.126719 46.989585) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(215.126719 46.989585) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Semibold-443" d="M 1914 0 
 L 1914 1050 
@@ -1271,7 +1271,7 @@ z
    </g>
    <g id="text_15">
     <!-- 4,80% -->
-    <g style="fill: #134e4a" transform="translate(330.214219 28.538757) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(330.214219 28.538757) scale(0.09 -0.09)">
      <use xlink:href="#SourceSansPro-Semibold-443"/>
      <use xlink:href="#SourceSansPro-Semibold-476" transform="translate(51.296875 0)"/>
      <use xlink:href="#SourceSansPro-Semibold-447" transform="translate(78.796875 0)"/>
@@ -1302,7 +1302,7 @@ z
    </g>
    <g id="text_17">
     <!-- Taxa fixa do swap: 3,98% -->
-    <g style="fill: #134e4a" transform="translate(34.877391 53.959284) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(34.877391 53.959284) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-21" d="M 614 0 
 L 614 2682 

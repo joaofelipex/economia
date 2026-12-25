@@ -1368,7 +1368,7 @@ L 267.676953 55.6848
 L 267.676953 37.3392 
 L 61.216953 37.3392 
 z
-" clip-path="url(#p63de4e1dc3)" style="fill: #0f766e"/>
+" clip-path="url(#p63de4e1dc3)" style="fill: #1f3a5f"/>
    </g>
    <g id="patch_4">
     <path d="M 61.216953 99.3648 
@@ -1376,7 +1376,7 @@ L 267.676953 99.3648
 L 267.676953 81.0192 
 L 61.216953 81.0192 
 z
-" clip-path="url(#p63de4e1dc3)" style="fill: #0f766e"/>
+" clip-path="url(#p63de4e1dc3)" style="fill: #1f3a5f"/>
    </g>
    <g id="patch_5">
     <path d="M 267.676953 99.3648 
@@ -1384,7 +1384,7 @@ L 308.968953 99.3648
 L 308.968953 81.0192 
 L 267.676953 81.0192 
 z
-" clip-path="url(#p63de4e1dc3)" style="fill: #f59e0b"/>
+" clip-path="url(#p63de4e1dc3)" style="fill: #b8902f"/>
    </g>
    <g id="patch_6">
     <path d="M 61.216953 143.0448 
@@ -1392,7 +1392,7 @@ L 267.676953 143.0448
 L 267.676953 124.6992 
 L 61.216953 124.6992 
 z
-" clip-path="url(#p63de4e1dc3)" style="fill: #0f766e"/>
+" clip-path="url(#p63de4e1dc3)" style="fill: #1f3a5f"/>
    </g>
    <g id="patch_7">
     <path d="M 267.676953 143.0448 
@@ -1400,12 +1400,12 @@ L 432.844953 143.0448
 L 432.844953 124.6992 
 L 267.676953 124.6992 
 z
-" clip-path="url(#p63de4e1dc3)" style="fill: #2563eb"/>
+" clip-path="url(#p63de4e1dc3)" style="fill: #3b6ea8"/>
    </g>
    <g id="line2d_15">
     <path d="M 267.676953 151.344 
 L 267.676953 22.488 
-" clip-path="url(#p63de4e1dc3)" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #134e4a; stroke-width: 1.2"/>
+" clip-path="url(#p63de4e1dc3)" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #0e1f38; stroke-width: 1.2"/>
    </g>
    <g id="patch_8">
     <path d="M 61.216953 151.344 
@@ -1419,7 +1419,7 @@ L 474.136953 151.344
    </g>
    <g id="text_16">
     <!-- vencimento previsto, sem pagamento -->
-    <g style="fill: #134e4a" transform="translate(201.058203 18.12) scale(0.085 -0.085)">
+    <g style="fill: #0e1f38" transform="translate(201.058203 18.12) scale(0.085 -0.085)">
      <defs>
       <path id="SourceSansPro-Regular-31" d="M 1197 0 
 L 77 3110 
@@ -1519,7 +1519,7 @@ z
    </g>
    <g id="text_17">
     <!-- default imediato; conjunto pode ser vendido às pressas -->
-    <g style="fill: #ea580c" transform="translate(273.870753 48.768484) scale(0.085 -0.085)">
+    <g style="fill: #a4501e" transform="translate(273.870753 48.768484) scale(0.085 -0.085)">
      <defs>
       <path id="SourceSansPro-Regular-21" d="M 614 0 
 L 614 2682 
@@ -1692,7 +1692,7 @@ z
    </g>
    <g id="text_18">
     <!-- até a data estendida (em geral, 1 ano) -->
-    <g style="fill: #b45309" transform="translate(315.162753 92.448484) scale(0.085 -0.085)">
+    <g style="fill: #8a6a1c" transform="translate(315.162753 92.448484) scale(0.085 -0.085)">
      <defs>
       <path id="SourceSansPro-Regular-11d" d="M 1786 -77 
 Q 1472 -77 1200 35 

@@ -1263,7 +1263,7 @@ z
    </g>
    <g id="FillBetweenPolyCollection_1">
     <defs>
-     <path id="m61782a0e3f" d="M 35.649531 -129.922441 
+     <path id="made940e712" d="M 35.649531 -129.922441 
 L 35.649531 -35.978437 
 L 41.702413 -35.978437 
 L 47.755294 -35.978437 
@@ -1389,12 +1389,12 @@ z
 "/>
     </defs>
     <g clip-path="url(#pb4d8240023)">
-     <use xlink:href="#m61782a0e3f" x="0" y="241.132391" style="fill: #0f766e; fill-opacity: 0.18"/>
+     <use xlink:href="#made940e712" x="0" y="241.132391" style="fill: #1f3a5f; fill-opacity: 0.18"/>
     </g>
    </g>
    <g id="FillBetweenPolyCollection_2">
     <defs>
-     <path id="m2367bdb1ad" d="M 35.649531 -207.495937 
+     <path id="m7a8b076d0a" d="M 35.649531 -207.495937 
 L 35.649531 -129.922441 
 L 41.702413 -129.922441 
 L 47.755294 -129.922441 
@@ -1520,7 +1520,7 @@ z
 "/>
     </defs>
     <g clip-path="url(#pb4d8240023)">
-     <use xlink:href="#m2367bdb1ad" x="0" y="241.132391" style="fill: #f59e0b; fill-opacity: 0.35"/>
+     <use xlink:href="#m7a8b076d0a" x="0" y="241.132391" style="fill: #b8902f; fill-opacity: 0.35"/>
     </g>
    </g>
    <g id="line2d_27">
@@ -1584,12 +1584,12 @@ L 374.610887 109.306404
 L 380.663769 109.338904 
 L 386.71665 109.370312 
 L 392.769531 109.400683 
-" clip-path="url(#pb4d8240023)" style="fill: none; stroke: #134e4a; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pb4d8240023)" style="fill: none; stroke: #0e1f38; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_28">
     <path d="M 35.649531 111.209949 
 L 392.769531 111.209949 
-" clip-path="url(#pb4d8240023)" style="fill: none; stroke-dasharray: 5.18,2.24; stroke-dashoffset: 0; stroke: #0f766e; stroke-width: 1.4"/>
+" clip-path="url(#pb4d8240023)" style="fill: none; stroke-dasharray: 5.18,2.24; stroke-dashoffset: 0; stroke: #1f3a5f; stroke-width: 1.4"/>
    </g>
    <g id="patch_3">
     <path d="M 35.649531 205.153953 
@@ -1603,7 +1603,7 @@ L 392.769531 205.153953
    </g>
    <g id="text_16">
     <!-- Risco sistemático: permanece -->
-    <g style="fill: #134e4a" transform="translate(149.537778 162.274578) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(149.537778 162.274578) scale(0.1 -0.1)">
      <defs>
       <path id="SourceSansPro-Regular-13" d="M 576 0 
 L 576 4198 
@@ -1819,7 +1819,7 @@ z
    </g>
    <g id="text_18">
     <!-- O que a diversificação elimina e o que ela não elimina -->
-    <g style="fill: #134e4a" transform="translate(35.649531 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(35.649531 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-53" d="M 2403 -59 
 C 3834 -59 4500 1006 4500 2209 

@@ -39,7 +39,7 @@ def pesos():
 def replicacao():
     fig, ax = plt.subplots(figsize=(7.2, 3.2)); ax.set_xlim(0, 10); ax.set_ylim(0, 4.4); ax.axis("off")
     caixa(ax, .2, 1.55, 2.7, 1.3, "Hoje\nAção: 50\n0,40 × 50 − c", tam=9.5)
-    caixa(ax, 5.6, 2.75, 4.2, 1.3, "Alta: ação 60, opção 6\n0,40 × 60 − 6 = 18", VERDE, "#ecfdf5", 9.5)
+    caixa(ax, 5.6, 2.75, 4.2, 1.3, "Alta: ação 60, opção 6\n0,40 × 60 − 6 = 18", VERDE, "#f1f6f4", 9.5)
     caixa(ax, 5.6, .35, 4.2, 1.3, "Baixa: ação 45, opção 0\n0,40 × 45 − 0 = 18", LAR, "#fff7ed", 9.5)
     seta(ax, (3.0, 2.45), (5.5, 3.4)); seta(ax, (3.0, 1.95), (5.5, 1.0))
     ax.text(4.55, 2.2, "18 ÷ 1,04 = 17,31\nc = 20 − 17,31 = 2,69", ha="left", va="center", fontsize=9.5, color=ESC, fontweight="bold")
@@ -69,7 +69,7 @@ def correlacao():
 def arvore():
     fig, ax = plt.subplots(figsize=(7.6, 3.7)); ax.set_xlim(0, 11.2); ax.set_ylim(0, 6); ax.axis("off")
     caixa(ax, .1, 2.45, 2.3, 1.1, "Valor esperado\n4,02", tam=9.5)
-    caixa(ax, 4.1, 4.0, 2.4, 1.1, "Minério sobe\nmédia 4,70", VERDE, "#ecfdf5", 9.5); caixa(ax, 4.1, .9, 2.4, 1.1, "Minério cai\nmédia 3,00", LAR, "#fff7ed", 9.5)
+    caixa(ax, 4.1, 4.0, 2.4, 1.1, "Minério sobe\nmédia 4,70", VERDE, "#f1f6f4", 9.5); caixa(ax, 4.1, .9, 2.4, 1.1, "Minério cai\nmédia 3,00", LAR, "#fff7ed", 9.5)
     seta(ax, (2.45, 3.3), (4.05, 4.5)); seta(ax, (2.45, 2.7), (4.05, 1.5))
     ax.text(2.95, 4.15, "0,6", fontsize=10, color=ESC, ha="center"); ax.text(2.95, 1.75, "0,4", fontsize=10, color=ESC, ha="center")
     for y0, y1, p, v, c in ((4.75, 5.35, "0,7", "5,00", "0,42"), (4.35, 3.8, "0,3", "4,00", "0,18"), (1.65, 2.25, "0,5", "3,50", "0,20"), (1.25, .7, "0,5", "2,50", "0,20")):
@@ -83,7 +83,7 @@ def lognormal():
     a.plot(x, norm.pdf(x, 8, 20), color=TEAL); a.fill_between(x, norm.pdf(x, 8, 20), color=TEAL, alpha=.16); a.axvline(8, color=LAR, lw=1.6); a.text(11, .0212, "Média = mediana = 8%", color=LAR, fontsize=8.8)
     titulo(a, "Retorno contínuo"); a.set_xlabel("%"); a.set_ylim(0, .0228)
     s = np.linspace(1, 220, 500); f = lognorm.pdf(s, .2, 0, 100 * np.exp(.08)); b.plot(s, f, color=AZUL); b.fill_between(s, f, color=AZUL, alpha=.14)
-    b.axvline(108.33, color=AMB, lw=1.6); b.axvline(110.52, color=LAR, lw=1.6); b.text(104.5, .0208, "Mediana 108,33", color="#b45309", fontsize=8.8, ha="right"); b.text(114, .0208, "Média 110,52", color=LAR, fontsize=8.8)
+    b.axvline(108.33, color=AMB, lw=1.6); b.axvline(110.52, color=LAR, lw=1.6); b.text(104.5, .0208, "Mediana 108,33", color="#8a6a1c", fontsize=8.8, ha="right"); b.text(114, .0208, "Média 110,52", color=LAR, fontsize=8.8)
     titulo(b, "Preço em um ano"); b.set_xlabel("$"); b.set_ylim(0, .0225)
     for ax in axs: ax.set_yticks([]); ax.grid(axis="y", visible=False)
     fig.tight_layout(); salvar(fig, PASTA, "m06_lognormal")

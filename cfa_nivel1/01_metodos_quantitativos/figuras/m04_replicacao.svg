@@ -39,7 +39,7 @@ Q 14.43168 68.8896 14.43168 71.3088
 L 14.43168 120.4992 
 Q 14.43168 122.9184 16.84224 122.9184 
 z
-" clip-path="url(#pe748f17420)" style="fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pe748f17420)" style="fill: #f1f4f9; stroke: #1f3a5f; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 233.79264 74.5344 
@@ -52,7 +52,7 @@ Q 231.38208 20.5056 231.38208 22.9248
 L 231.38208 72.1152 
 Q 231.38208 74.5344 233.79264 74.5344 
 z
-" clip-path="url(#pe748f17420)" style="fill: #ecfdf5; stroke: #059669; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pe748f17420)" style="fill: #f1f6f4; stroke: #2f6b5e; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 233.79264 171.3024 
@@ -65,7 +65,7 @@ Q 231.38208 117.2736 231.38208 119.6928
 L 231.38208 168.8832 
 Q 231.38208 171.3024 233.79264 171.3024 
 z
-" clip-path="url(#pe748f17420)" style="fill: #fff7ed; stroke: #ea580c; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pe748f17420)" style="fill: #fff7ed; stroke: #a4501e; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 129.594698 85.112112 
@@ -89,7 +89,7 @@ z
    </g>
    <g id="text_1">
     <!-- Hoje -->
-    <g style="fill: #134e4a" transform="translate(59.704128 87.45234) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(59.704128 87.45234) scale(0.095 -0.095)">
      <defs>
       <path id="HankenGrotesk-SemiBold-33" d="M 613 0 
 L 1284 0 
@@ -161,7 +161,7 @@ z
      <use xlink:href="#HankenGrotesk-SemiBold-b2" transform="translate(153.359375 0)"/>
     </g>
     <!-- Ação: 50 -->
-    <g style="fill: #134e4a" transform="translate(50.904011 97.805855) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(50.904011 97.805855) scale(0.095 -0.095)">
      <defs>
       <path id="HankenGrotesk-SemiBold-1" d="M 97 0 
 L 831 0 
@@ -291,7 +291,7 @@ z
      <use xlink:href="#HankenGrotesk-SemiBold-141" transform="translate(333.59375 0)"/>
     </g>
     <!-- 0,40 × 50 − c -->
-    <g style="fill: #134e4a" transform="translate(42.005925 108.159371) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(42.005925 108.159371) scale(0.095 -0.095)">
      <defs>
       <path id="HankenGrotesk-SemiBold-14d" d="M 447 -959 
 L 881 -959 
@@ -372,7 +372,7 @@ z
    </g>
    <g id="text_2">
     <!-- Alta: ação 60, opção 6 -->
-    <g style="fill: #134e4a" transform="translate(269.505708 44.245098) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(269.505708 44.245098) scale(0.095 -0.095)">
      <defs>
       <path id="HankenGrotesk-SemiBold-e2" d="M 1100 -59 
 C 1263 -59 1472 -31 1625 0 
@@ -486,7 +486,7 @@ z
      <use xlink:href="#HankenGrotesk-SemiBold-147" transform="translate(933.1875 0)"/>
     </g>
     <!-- 0,40 × 60 − 6 = 18 -->
-    <g style="fill: #134e4a" transform="translate(277.947348 54.598613) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(277.947348 54.598613) scale(0.095 -0.095)">
      <defs>
       <path id="HankenGrotesk-SemiBold-187" d="M 738 2497 
 L 3281 2497 
@@ -559,7 +559,7 @@ z
    </g>
    <g id="text_3">
     <!-- Baixa: ação 45, opção 0 -->
-    <g style="fill: #134e4a" transform="translate(266.647544 141.013098) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(266.647544 141.013098) scale(0.095 -0.095)">
      <defs>
       <path id="HankenGrotesk-SemiBold-13" d="M 613 0 
 L 2047 0 
@@ -639,7 +639,7 @@ z
      <use xlink:href="#HankenGrotesk-SemiBold-141" transform="translate(993.359375 0)"/>
     </g>
     <!-- 0,40 × 45 − 0 = 18 -->
-    <g style="fill: #134e4a" transform="translate(277.947348 151.366613) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(277.947348 151.366613) scale(0.095 -0.095)">
      <use xlink:href="#HankenGrotesk-SemiBold-141"/>
      <use xlink:href="#HankenGrotesk-SemiBold-14d" transform="translate(56.640625 0)"/>
      <use xlink:href="#HankenGrotesk-SemiBold-145" transform="translate(87.15625 0)"/>
@@ -662,7 +662,7 @@ z
    </g>
    <g id="text_4">
     <!-- 18 ÷ 1,04 = 17,31 -->
-    <g style="fill: #134e4a" transform="translate(190.0008 93.529) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(190.0008 93.529) scale(0.095 -0.095)">
      <defs>
       <path id="SourceSansPro-Bold-440" d="M 448 0 
 L 448 762 
@@ -921,7 +921,7 @@ z
      <use xlink:href="#SourceSansPro-Bold-440" transform="translate(667.96875 0)"/>
     </g>
     <!-- c = 20 − 17,31 = 2,69 -->
-    <g style="fill: #134e4a" transform="translate(190.0008 103.029) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(190.0008 103.029) scale(0.095 -0.095)">
      <defs>
       <path id="SourceSansPro-Bold-1e" d="M 1798 -77 
 Q 1466 -77 1181 35 

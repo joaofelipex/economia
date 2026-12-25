@@ -150,7 +150,7 @@ No sentido oposto, a governança eficaz traz *eficiência operacional*, porque a
   Economia anual antes de impostos: $500 times "0,0060" = "3,0"$ milhões. Com imposto de 25%, sobram \$~2,25 milhões por ano para os acionistas. Se a economia durasse para sempre e fosse descontada a 7,5%, valeria $"2,25"\/"0,075" = 30$ milhões. O ganho deve ser comparado com o custo das mudanças. E um cuidado: a queda do #emph[spread] pode ter outras causas, como a melhora do mercado de crédito, e a atribuição à governança é uma hipótese do analista.
 ]
 
-#caixa("Roteiro do analista", rgb("#475569"), rgb("#f8fafc"))[
+#caixa("Roteiro do analista", rgb("#4a5568"), rgb("#f5f6f8"))[
   Ao avaliar a governança de um emissor, pergunte: quem controla os votos, e com que parcela do capital? O conselho tem independentes em número suficiente e com experiência no setor? De que métrica depende o bônus? Há negócios frequentes com partes relacionadas? O auditor mudou, ou fez ressalvas? As cláusulas da dívida oferecem proteção efetiva? Que defesas contra aquisição existem?
 ]
 

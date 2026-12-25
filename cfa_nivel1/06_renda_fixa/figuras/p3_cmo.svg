@@ -1128,7 +1128,7 @@ z
    </g>
    <g id="FillBetweenPolyCollection_1">
     <defs>
-     <path id="m6a5bee75f4" d="M 38.410207 -156.884465 
+     <path id="m0f2964f002" d="M 38.410207 -156.884465 
 L 38.410207 -35.7 
 L 38.732029 -35.7 
 L 38.732029 -35.7 
@@ -2562,12 +2562,12 @@ z
 "/>
     </defs>
     <g clip-path="url(#pb95047d6f5)">
-     <use xlink:href="#m6a5bee75f4" x="0" y="208.798828" style="fill: #0f766e"/>
+     <use xlink:href="#m0f2964f002" x="0" y="208.798828" style="fill: #1f3a5f"/>
     </g>
    </g>
    <g id="FillBetweenPolyCollection_2">
     <defs>
-     <path id="m93333d6a70" d="M 38.410207 -35.7 
+     <path id="md330ff8fb0" d="M 38.410207 -35.7 
 L 38.410207 -35.7 
 L 38.732029 -35.7 
 L 38.732029 -35.7 
@@ -4001,12 +4001,12 @@ z
 "/>
     </defs>
     <g clip-path="url(#pb95047d6f5)">
-     <use xlink:href="#m93333d6a70" x="0" y="208.798828" style="fill: #f59e0b"/>
+     <use xlink:href="#md330ff8fb0" x="0" y="208.798828" style="fill: #b8902f"/>
     </g>
    </g>
    <g id="FillBetweenPolyCollection_3">
     <defs>
-     <path id="m11a59acc8f" d="M 38.410207 -35.7 
+     <path id="md6e2ce7d23" d="M 38.410207 -35.7 
 L 38.410207 -35.7 
 L 38.732029 -35.7 
 L 38.732029 -35.7 
@@ -5440,7 +5440,7 @@ z
 "/>
     </defs>
     <g clip-path="url(#pb95047d6f5)">
-     <use xlink:href="#m11a59acc8f" x="0" y="208.798828" style="fill: #2563eb"/>
+     <use xlink:href="#md6e2ce7d23" x="0" y="208.798828" style="fill: #3b6ea8"/>
     </g>
    </g>
    <g id="patch_3">
@@ -5566,7 +5566,7 @@ z
    </g>
    <g id="text_18">
     <!-- CMO sequencial -->
-    <g style="fill: #134e4a" transform="translate(37.766563 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(37.766563 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-14" d="M 2400 -59 
 C 3272 -59 3950 378 4300 1191 
@@ -6024,7 +6024,7 @@ L 542.978438 35.919851
    </g>
    <g id="FillBetweenPolyCollection_4">
     <defs>
-     <path id="m917a3dd99b" d="M 311.910207 -108.055743 
+     <path id="m2aec5d6f30" d="M 311.910207 -108.055743 
 L 311.910207 -35.7 
 L 312.553851 -35.7 
 L 313.197495 -35.7 
@@ -6744,12 +6744,12 @@ z
 "/>
     </defs>
     <g clip-path="url(#p979d465530)">
-     <use xlink:href="#m917a3dd99b" x="0" y="208.798828" style="fill: #0f766e"/>
+     <use xlink:href="#m2aec5d6f30" x="0" y="208.798828" style="fill: #1f3a5f"/>
     </g>
    </g>
    <g id="FillBetweenPolyCollection_5">
     <defs>
-     <path id="ma4a6479070" d="M 311.910207 -169.398824 
+     <path id="m07256e56c7" d="M 311.910207 -169.398824 
 L 311.910207 -108.055743 
 L 312.553851 -107.756999 
 L 313.197495 -107.459536 
@@ -7469,7 +7469,7 @@ z
 "/>
     </defs>
     <g clip-path="url(#p979d465530)">
-     <use xlink:href="#ma4a6479070" x="0" y="208.798828" style="fill: #ea580c"/>
+     <use xlink:href="#m07256e56c7" x="0" y="208.798828" style="fill: #a4501e"/>
     </g>
    </g>
    <g id="patch_6">
@@ -7519,11 +7519,11 @@ z
    <g id="patch_8">
     <path d="M 387.582383 65.466652 
 Q 367.656416 77.608918 347.73045 89.751184 
-" style="fill: none; stroke: #ea580c; stroke-linecap: round"/>
+" style="fill: none; stroke: #a4501e; stroke-linecap: round"/>
    </g>
    <g id="text_33">
     <!-- suporte -->
-    <g style="fill: #ea580c" transform="translate(384.64199 59.926172) scale(0.1 -0.1)">
+    <g style="fill: #a4501e" transform="translate(384.64199 59.926172) scale(0.1 -0.1)">
      <defs>
       <path id="SourceSansPro-Regular-30" d="M 1434 -77 
 Q 934 -77 707 230 
@@ -7582,7 +7582,7 @@ z
    </g>
    <g id="text_34">
     <!-- CMO com PAC e suporte -->
-    <g style="fill: #134e4a" transform="translate(311.266562 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(311.266562 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-f0" d="M 1775 -59 
 C 2716 -59 3347 681 3347 1569 

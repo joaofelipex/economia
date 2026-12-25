@@ -1100,7 +1100,7 @@ L 300.845246 44.657538
 L 323.90118 31.767738 
 L 336.484314 24.827077 
 L 336.484314 24.827077 
-" clip-path="url(#p14f6912ade)" style="fill: none; stroke: #2563eb; stroke-width: 1.8; stroke-linecap: square"/>
+" clip-path="url(#p14f6912ade)" style="fill: none; stroke: #3b6ea8; stroke-width: 1.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_29">
     <path d="M 155.983444 157.030154 
@@ -1137,7 +1137,7 @@ L 307.86761 38.047385
 L 335.040905 25.488092 
 L 336.484314 24.827077 
 L 336.484314 24.827077 
-" clip-path="url(#p14f6912ade)" style="fill: none; stroke: #0f766e; stroke-width: 1.8; stroke-linecap: square"/>
+" clip-path="url(#p14f6912ade)" style="fill: none; stroke: #1f3a5f; stroke-width: 1.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_30">
     <path d="M 155.983444 157.030154 
@@ -1178,7 +1178,7 @@ L 274.88786 47.632108
 L 310.415585 34.4118 
 L 336.484314 24.827077 
 L 336.484314 24.827077 
-" clip-path="url(#p14f6912ade)" style="fill: none; stroke: #7c3aed; stroke-width: 1.8; stroke-linecap: square"/>
+" clip-path="url(#p14f6912ade)" style="fill: none; stroke: #6b5b95; stroke-width: 1.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_31">
     <path d="M 155.983444 157.030154 
@@ -1186,7 +1186,7 @@ L 35.950366 119.352277
 L 36.401618 119.021769 
 L 336.484314 24.827077 
 L 336.484314 24.827077 
-" clip-path="url(#p14f6912ade)" style="fill: none; stroke: #ea580c; stroke-width: 1.8; stroke-linecap: square"/>
+" clip-path="url(#p14f6912ade)" style="fill: none; stroke: #a4501e; stroke-width: 1.8; stroke-linecap: square"/>
    </g>
    <g id="patch_3">
     <path d="M 35.649531 179.064 
@@ -1200,7 +1200,7 @@ L 381.609531 179.064
    </g>
    <g id="text_16">
     <!-- Ações -->
-    <g style="fill: #134e4a" transform="translate(342.50101 27.077077) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(342.50101 27.077077) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-2" d="M 1299 2349 
 L 1101 1709 
@@ -1337,7 +1337,7 @@ z
    </g>
    <g id="text_17">
     <!-- Títulos -->
-    <g style="fill: #134e4a" transform="translate(160.495966 167.131219) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(160.495966 167.131219) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-15" d="M 1446 0 
 L 1446 3750 
@@ -1410,7 +1410,7 @@ z
    </g>
    <g id="line2d_32">
     <defs>
-     <path id="m60b8691cb4" d="M 0 3 
+     <path id="mec3aebfd83" d="M 0 3 
 C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
 C 2.683901 1.55874 3 0.795609 3 0 
 C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
@@ -1420,11 +1420,11 @@ C -2.683901 -1.55874 -3 -0.795609 -3 0
 C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
 C -1.55874 2.683901 -0.795609 3 0 3 
 z
-" style="stroke: #134e4a"/>
+" style="stroke: #0e1f38"/>
     </defs>
     <g clip-path="url(#p14f6912ade)">
-     <use xlink:href="#m60b8691cb4" x="336.484314" y="24.827077" style="fill: #134e4a; stroke: #134e4a"/>
-     <use xlink:href="#m60b8691cb4" x="155.983444" y="157.030154" style="fill: #134e4a; stroke: #134e4a"/>
+     <use xlink:href="#mec3aebfd83" x="336.484314" y="24.827077" style="fill: #0e1f38; stroke: #0e1f38"/>
+     <use xlink:href="#mec3aebfd83" x="155.983444" y="157.030154" style="fill: #0e1f38; stroke: #0e1f38"/>
     </g>
    </g>
    <g id="legend_1">
@@ -1501,7 +1501,7 @@ z
      <path d="M 325.142281 129.864 
 L 333.342281 129.864 
 L 341.542281 129.864 
-" style="fill: none; stroke: #2563eb; stroke-width: 1.8; stroke-linecap: square"/>
+" style="fill: none; stroke: #3b6ea8; stroke-width: 1.8; stroke-linecap: square"/>
     </g>
     <g id="text_19">
      <!-- ρ = 0,5 -->
@@ -1536,7 +1536,7 @@ z
      <path d="M 325.142281 142.164 
 L 333.342281 142.164 
 L 341.542281 142.164 
-" style="fill: none; stroke: #0f766e; stroke-width: 1.8; stroke-linecap: square"/>
+" style="fill: none; stroke: #1f3a5f; stroke-width: 1.8; stroke-linecap: square"/>
     </g>
     <g id="text_20">
      <!-- ρ = 0,1 -->
@@ -1554,7 +1554,7 @@ L 341.542281 142.164
      <path d="M 325.142281 154.464 
 L 333.342281 154.464 
 L 341.542281 154.464 
-" style="fill: none; stroke: #7c3aed; stroke-width: 1.8; stroke-linecap: square"/>
+" style="fill: none; stroke: #6b5b95; stroke-width: 1.8; stroke-linecap: square"/>
     </g>
     <g id="text_21">
      <!-- ρ = −0,5 -->
@@ -1582,7 +1582,7 @@ z
      <path d="M 325.142281 166.764 
 L 333.342281 166.764 
 L 341.542281 166.764 
-" style="fill: none; stroke: #ea580c; stroke-width: 1.8; stroke-linecap: square"/>
+" style="fill: none; stroke: #a4501e; stroke-width: 1.8; stroke-linecap: square"/>
     </g>
     <g id="text_22">
      <!-- ρ = −1 -->

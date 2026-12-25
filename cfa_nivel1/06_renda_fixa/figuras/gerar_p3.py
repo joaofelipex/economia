@@ -37,7 +37,7 @@ def estrutural():
 def securitizacao():
     fig, ax = tela(7.6, 3.7, 10.4, 5.2)
     caixa(ax, 0.2, 2.1, 2.1, 1.0, "Devedores\n(financiados)", CINZA, "#f9fafb"); caixa(ax, 3.0, 2.1, 2.1, 1.0, "Originador\ne vendedor", AZUL, "#eff6ff")
-    caixa(ax, 5.8, 2.1, 2.1, 1.0, "SPE\n(emissora)"); caixa(ax, 8.6, 3.3, 1.6, 0.75, "Sênior", VERDE, "#ecfdf5"); caixa(ax, 8.6, 2.25, 1.6, 0.75, "Mezanino", AMB, "#fffbeb"); caixa(ax, 8.6, 1.2, 1.6, 0.75, "Residual", LAR, "#fff7ed")
+    caixa(ax, 5.8, 2.1, 2.1, 1.0, "SPE\n(emissora)"); caixa(ax, 8.6, 3.3, 1.6, 0.75, "Sênior", VERDE, "#f1f6f4"); caixa(ax, 8.6, 2.25, 1.6, 0.75, "Mezanino", AMB, "#fffbeb"); caixa(ax, 8.6, 1.2, 1.6, 0.75, "Residual", LAR, "#fff7ed")
     caixa(ax, 5.8, 4.2, 2.1, 0.75, "Agente fiduciário", ROXO, "#f5f3ff"); caixa(ax, 3.0, 0.3, 2.1, 0.75, "Servicer (cobrança)", ROXO, "#f5f3ff", 8.5)
     seta(ax, (3.0, 2.75), (2.35, 2.75)); ax.text(2.67, 2.9, "crédito", fontsize=7.5, ha="center", color=CINZA)
     seta(ax, (5.15, 2.75), (5.75, 2.75)); ax.text(5.45, 3.2, "venda\nefetiva", fontsize=7.5, ha="center", color=CINZA)
@@ -53,7 +53,7 @@ def bullets():
     ax.plot([5, 5], [0, 2.95], color=ESC, ls="--", lw=1.2); ax.text(5, 3.05, "vencimento previsto, sem pagamento", ha="center", fontsize=8.5, color=ESC)
     ax.barh(2.4, 5, 0.42, color=TEAL); ax.barh(1.4, 5, 0.42, color=TEAL); ax.barh(1.4, 1, 0.42, left=5, color=AMB); ax.barh(0.4, 5, 0.42, color=TEAL); ax.barh(0.4, 4, 0.42, left=5, color=AZUL)
     ax.text(5.15, 2.4, "default imediato; conjunto pode ser vendido às pressas", va="center", fontsize=8.5, color=LAR)
-    ax.text(6.15, 1.4, "até a data estendida (em geral, 1 ano)", va="center", fontsize=8.5, color="#b45309")
+    ax.text(6.15, 1.4, "até a data estendida (em geral, 1 ano)", va="center", fontsize=8.5, color="#8a6a1c")
     ax.text(5.15, 0.4, "amortiza conforme o caixa do conjunto", va="center", fontsize=8.5, color="white")
     ax.set_yticks([2.4, 1.4, 0.4], ["Hard bullet", "Soft bullet", "Conditional\npass-through"]); ax.set_xticks(range(0, 11)); ax.set_xlim(0, 10); ax.set_ylim(0, 3.3)
     ax.grid(False); ax.set_xlabel("Anos desde a emissão"); salvar(fig, PASTA, "p3_covered_bonds")

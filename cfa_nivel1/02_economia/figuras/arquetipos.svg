@@ -691,7 +691,7 @@ L 377.0525 109.764
 L 377.0525 7.2 
 L 215.2325 7.2 
 z
-" clip-path="url(#p65e8871f51)" style="fill: #ecfdf5; stroke: #ffffff; stroke-width: 3; stroke-linejoin: miter"/>
+" clip-path="url(#p65e8871f51)" style="fill: #f1f6f4; stroke: #ffffff; stroke-width: 3; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 53.4125 212.328 
@@ -711,7 +711,7 @@ z
    </g>
    <g id="text_5">
     <!-- Bilateralismo -->
-    <g style="fill: #134e4a" transform="translate(102.174141 44.12304) scale(0.11 -0.11)">
+    <g style="fill: #0e1f38" transform="translate(102.174141 44.12304) scale(0.11 -0.11)">
      <defs>
       <path id="HankenGrotesk-SemiBold-13" d="M 613 0 
 L 2047 0 
@@ -1036,7 +1036,7 @@ z
    </g>
    <g id="text_7">
     <!-- Multilateralismo -->
-    <g style="fill: #134e4a" transform="translate(256.012266 44.12304) scale(0.11 -0.11)">
+    <g style="fill: #0e1f38" transform="translate(256.012266 44.12304) scale(0.11 -0.11)">
      <defs>
       <path id="HankenGrotesk-SemiBold-4a" d="M 4075 4416 
 L 2800 1128 
@@ -1232,7 +1232,7 @@ z
    </g>
    <g id="text_9">
     <!-- Autarquia -->
-    <g style="fill: #134e4a" transform="translate(110.407812 146.68704) scale(0.11 -0.11)">
+    <g style="fill: #0e1f38" transform="translate(110.407812 146.68704) scale(0.11 -0.11)">
      <defs>
       <path id="HankenGrotesk-SemiBold-1" d="M 97 0 
 L 831 0 
@@ -1441,7 +1441,7 @@ z
    </g>
    <g id="text_11">
     <!-- Hegemonia -->
-    <g style="fill: #134e4a" transform="translate(268.548828 146.68704) scale(0.11 -0.11)">
+    <g style="fill: #0e1f38" transform="translate(268.548828 146.68704) scale(0.11 -0.11)">
      <defs>
       <path id="HankenGrotesk-SemiBold-33" d="M 613 0 
 L 1284 0 

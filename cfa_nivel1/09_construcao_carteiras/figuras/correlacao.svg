@@ -1220,7 +1220,7 @@ L 200.253818 187.984878
 L 200.410665 191.259303 
 L 200.474147 191.986953 
 L 200.474147 191.986953 
-" clip-path="url(#pae0e2e3a09)" style="fill: none; stroke: #2563eb; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pae0e2e3a09)" style="fill: none; stroke: #3b6ea8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_33">
     <path d="M 337.827993 46.456953 
@@ -1259,7 +1259,7 @@ L 197.586256 187.621053
 L 199.706258 190.895478 
 L 200.474147 191.986953 
 L 200.474147 191.986953 
-" clip-path="url(#pae0e2e3a09)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pae0e2e3a09)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_34">
     <path d="M 337.827993 46.456953 
@@ -1304,7 +1304,7 @@ L 187.45578 185.801928
 L 197.336188 190.531653 
 L 200.474147 191.986953 
 L 200.474147 191.986953 
-" clip-path="url(#pae0e2e3a09)" style="fill: none; stroke: #f59e0b; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pae0e2e3a09)" style="fill: none; stroke: #b8902f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_35">
     <path d="M 337.827993 46.456953 
@@ -1312,7 +1312,7 @@ L 36.611008 140.323803
 L 35.855562 140.687628 
 L 200.474147 191.986953 
 L 200.474147 191.986953 
-" clip-path="url(#pae0e2e3a09)" style="fill: none; stroke: #ea580c; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pae0e2e3a09)" style="fill: none; stroke: #a4501e; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="patch_3">
     <path d="M 35.649531 216.241953 
@@ -1326,7 +1326,7 @@ L 392.769531 216.241953
    </g>
    <g id="text_18">
     <!-- Ativo 1 -->
-    <g style="fill: #134e4a" transform="translate(208.715377 198.050703) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(208.715377 198.050703) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-2" d="M 1299 2349 
 L 1101 1709 
@@ -1361,7 +1361,7 @@ z
    </g>
    <g id="text_19">
     <!-- Ativo 2 -->
-    <g style="fill: #134e4a" transform="translate(344.695685 48.882453) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(344.695685 48.882453) scale(0.09 -0.09)">
      <use xlink:href="#SourceSansPro-Regular-2"/>
      <use xlink:href="#SourceSansPro-Regular-2f" transform="translate(53 0)"/>
      <use xlink:href="#SourceSansPro-Regular-24" transform="translate(86.796875 0)"/>
@@ -1373,7 +1373,7 @@ z
    </g>
    <g id="text_20">
     <!-- A correlação molda o conjunto de oportunidades -->
-    <g style="fill: #134e4a" transform="translate(35.649531 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(35.649531 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-1" d="M 97 0 
 L 831 0 
@@ -1741,7 +1741,7 @@ z
    </g>
    <g id="PathCollection_1">
     <defs>
-     <path id="m60b8691cb4" d="M 0 3 
+     <path id="mec3aebfd83" d="M 0 3 
 C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
 C 2.683901 1.55874 3 0.795609 3 0 
 C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
@@ -1751,11 +1751,11 @@ C -2.683901 -1.55874 -3 -0.795609 -3 0
 C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
 C -1.55874 2.683901 -0.795609 3 0 3 
 z
-" style="stroke: #134e4a"/>
+" style="stroke: #0e1f38"/>
     </defs>
     <g clip-path="url(#pae0e2e3a09)">
-     <use xlink:href="#m60b8691cb4" x="200.474147" y="191.986953" style="fill: #134e4a; stroke: #134e4a"/>
-     <use xlink:href="#m60b8691cb4" x="337.827993" y="46.456953" style="fill: #134e4a; stroke: #134e4a"/>
+     <use xlink:href="#mec3aebfd83" x="200.474147" y="191.986953" style="fill: #0e1f38; stroke: #0e1f38"/>
+     <use xlink:href="#mec3aebfd83" x="337.827993" y="46.456953" style="fill: #0e1f38; stroke: #0e1f38"/>
     </g>
    </g>
    <g id="legend_1">
@@ -1848,7 +1848,7 @@ z
      <path d="M 43.299531 46.001953 
 L 51.799531 46.001953 
 L 60.299531 46.001953 
-" style="fill: none; stroke: #2563eb; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #3b6ea8; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_22">
      <!-- ρ = 0,5 -->
@@ -1883,7 +1883,7 @@ z
      <path d="M 43.299531 58.751953 
 L 51.799531 58.751953 
 L 60.299531 58.751953 
-" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_23">
      <!-- ρ = 0,2 -->
@@ -1901,7 +1901,7 @@ L 60.299531 58.751953
      <path d="M 106.957891 33.251953 
 L 115.457891 33.251953 
 L 123.957891 33.251953 
-" style="fill: none; stroke: #f59e0b; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #b8902f; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_24">
      <!-- ρ = −0,5 -->
@@ -1929,7 +1929,7 @@ z
      <path d="M 106.957891 46.001953 
 L 115.457891 46.001953 
 L 123.957891 46.001953 
-" style="fill: none; stroke: #ea580c; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #a4501e; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_25">
      <!-- ρ = −1 -->

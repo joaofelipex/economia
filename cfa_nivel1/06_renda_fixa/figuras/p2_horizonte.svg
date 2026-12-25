@@ -1142,7 +1142,7 @@ L 333.548627 98.307662
 L 364.056365 99.581046 
 L 392.769531 100.608475 
 L 392.769531 100.608475 
-" clip-path="url(#pc18ed80186)" style="fill: none; stroke: #2563eb; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pc18ed80186)" style="fill: none; stroke: #3b6ea8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_26">
     <path d="M 35.649531 176.544 
@@ -1180,7 +1180,7 @@ L 329.959481 98.679141
 L 360.46722 97.399038 
 L 392.769531 96.247141 
 L 392.769531 96.247141 
-" clip-path="url(#pc18ed80186)" style="fill: none; stroke: #ea580c; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pc18ed80186)" style="fill: none; stroke: #a4501e; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_27">
     <path d="M 35.649531 98.454965 
@@ -1190,7 +1190,7 @@ L 392.769531 98.454965
    <g id="line2d_28">
     <path d="M 335.893797 184.608 
 L 335.893797 7.2 
-" clip-path="url(#pc18ed80186)" style="fill: none; stroke-dasharray: 1.3,2.145; stroke-dashoffset: 0; stroke: #0f766e; stroke-width: 1.3"/>
+" clip-path="url(#pc18ed80186)" style="fill: none; stroke-dasharray: 1.3,2.145; stroke-dashoffset: 0; stroke: #1f3a5f; stroke-width: 1.3"/>
    </g>
    <g id="patch_3">
     <path d="M 35.649531 184.608 
@@ -1204,7 +1204,7 @@ L 392.769531 184.608
    </g>
    <g id="text_15">
     <!-- duração de Macaulay -->
-    <g style="fill: #0f766e" transform="translate(251.749385 43.492383) scale(0.09 -0.09)">
+    <g style="fill: #1f3a5f" transform="translate(251.749385 43.492383) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-113" d="M 1754 -77 
 Q 1446 -77 1177 32 
@@ -1414,7 +1414,7 @@ z
      <use xlink:href="#SourceSansPro-Regular-34" transform="translate(835.328125 0)"/>
     </g>
     <!-- 6,04 anos -->
-    <g style="fill: #0f766e" transform="translate(295.561104 52.492383) scale(0.09 -0.09)">
+    <g style="fill: #1f3a5f" transform="translate(295.561104 52.492383) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-476" d="M 429 -1088 
 L 301 -781 
@@ -1501,7 +1501,7 @@ z
      <path d="M 215.763578 155.55984 
 L 224.263578 155.55984 
 L 232.763578 155.55984 
-" style="fill: none; stroke: #2563eb; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #3b6ea8; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_17">
      <!-- juros caem para 5% -->
@@ -1594,7 +1594,7 @@ z
      <path d="M 215.763578 168.30984 
 L 224.263578 168.30984 
 L 232.763578 168.30984 
-" style="fill: none; stroke: #ea580c; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #a4501e; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_18">
      <!-- juros sobem para 7% -->

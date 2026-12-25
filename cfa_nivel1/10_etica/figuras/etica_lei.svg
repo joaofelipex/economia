@@ -39,7 +39,7 @@ C 79.633572 64.467339 70.4478 86.643753 70.4478 109.764
 C 70.4478 132.884247 79.633572 155.060661 95.982055 171.409145 
 C 112.330539 187.757628 134.506953 196.9434 157.6272 196.9434 
 z
-" clip-path="url(#pa8504368b7)" style="fill: #2563eb; opacity: 0.13; stroke: #2563eb; stroke-width: 1.5; stroke-linejoin: miter"/>
+" clip-path="url(#pa8504368b7)" style="fill: #3b6ea8; opacity: 0.13; stroke: #3b6ea8; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 267.0288 196.9434 
@@ -52,11 +52,11 @@ C 189.035172 64.467339 179.8494 86.643753 179.8494 109.764
 C 179.8494 132.884247 189.035172 155.060661 205.383655 171.409145 
 C 221.732139 187.757628 243.908553 196.9434 267.0288 196.9434 
 z
-" clip-path="url(#pa8504368b7)" style="fill: #0f766e; opacity: 0.16; stroke: #0f766e; stroke-width: 1.5; stroke-linejoin: miter"/>
+" clip-path="url(#pa8504368b7)" style="fill: #1f3a5f; opacity: 0.16; stroke: #1f3a5f; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- Conduta legal -->
-    <g style="fill: #2563eb" transform="translate(86.110322 15.747) scale(0.11 -0.11)">
+    <g style="fill: #3b6ea8" transform="translate(86.110322 15.747) scale(0.11 -0.11)">
      <defs>
       <path id="HankenGrotesk-SemiBold-14" d="M 2400 -59 
 C 3272 -59 3950 378 4300 1191 
@@ -256,7 +256,7 @@ z
    </g>
    <g id="text_2">
     <!-- Conduta ética -->
-    <g style="fill: #0f766e" transform="translate(270.471147 15.747) scale(0.11 -0.11)">
+    <g style="fill: #1f3a5f" transform="translate(270.471147 15.747) scale(0.11 -0.11)">
      <defs>
       <path id="HankenGrotesk-SemiBold-b3" d="M 1341 3516 
 L 1819 3516 

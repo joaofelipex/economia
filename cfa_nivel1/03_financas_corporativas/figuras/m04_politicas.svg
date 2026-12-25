@@ -1016,7 +1016,7 @@ z
    </g>
    <g id="FillBetweenPolyCollection_1">
     <defs>
-     <path id="m7e679b8d1b" d="M 39.874297 -113.316 
+     <path id="mace0d7a638" d="M 39.874297 -113.316 
 L 39.874297 -35.7 
 L 40.825274 -35.7 
 L 41.776252 -35.7 
@@ -1822,12 +1822,12 @@ z
 "/>
     </defs>
     <g clip-path="url(#pde64afc38f)">
-     <use xlink:href="#m7e679b8d1b" x="0" y="240.1275" style="fill: #ccfbf1"/>
+     <use xlink:href="#mace0d7a638" x="0" y="240.1275" style="fill: #dde4ef"/>
     </g>
    </g>
    <g id="FillBetweenPolyCollection_2">
     <defs>
-     <path id="maf8493c5d0" d="M 39.874297 -152.124 
+     <path id="m584dcbc260" d="M 39.874297 -152.124 
 L 39.874297 -113.316 
 L 40.825274 -113.403537 
 L 41.776252 -113.491074 
@@ -2633,7 +2633,7 @@ z
 "/>
     </defs>
     <g clip-path="url(#pde64afc38f)">
-     <use xlink:href="#maf8493c5d0" x="0" y="240.1275" style="fill: #99f6e4"/>
+     <use xlink:href="#m584dcbc260" x="0" y="240.1275" style="fill: #c3d0e3"/>
     </g>
    </g>
    <g id="FillBetweenPolyCollection_3">
@@ -3546,25 +3546,25 @@ L 413.608432 41.708329
 L 416.461365 41.677044 
 L 419.314297 41.4339 
 L 419.314297 41.4339 
-" clip-path="url(#pde64afc38f)" style="fill: none; stroke: #134e4a; stroke-width: 1.6; stroke-linecap: square"/>
+" clip-path="url(#pde64afc38f)" style="fill: none; stroke: #0e1f38; stroke-width: 1.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_22">
     <path d="M 39.874297 73.4505 
 L 419.314297 26.8809 
 L 419.314297 26.8809 
-" clip-path="url(#pde64afc38f)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #2563eb; stroke-width: 2"/>
+" clip-path="url(#pde64afc38f)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #3b6ea8; stroke-width: 2"/>
    </g>
    <g id="line2d_23">
     <path d="M 39.874297 88.0035 
 L 419.314297 41.4339 
 L 419.314297 41.4339 
-" clip-path="url(#pde64afc38f)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pde64afc38f)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_24">
     <path d="M 39.874297 109.3479 
 L 419.314297 62.7783 
 L 419.314297 62.7783 
-" clip-path="url(#pde64afc38f)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #ea580c; stroke-width: 2"/>
+" clip-path="url(#pde64afc38f)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #a4501e; stroke-width: 2"/>
    </g>
    <g id="patch_3">
     <path d="M 39.874297 204.4275 
@@ -3578,7 +3578,7 @@ L 419.314297 204.4275
    </g>
    <g id="text_13">
     <!-- conservadora -->
-    <g style="fill: #2563eb" transform="translate(424.373497 29.2559) scale(0.095 -0.095)">
+    <g style="fill: #3b6ea8" transform="translate(424.373497 29.2559) scale(0.095 -0.095)">
      <defs>
       <path id="SourceSansPro-Regular-1e" d="M 1754 -77 
 Q 1446 -77 1177 32 
@@ -3676,7 +3676,7 @@ z
    </g>
    <g id="text_14">
     <!-- moderada -->
-    <g style="fill: #0f766e" transform="translate(424.373497 43.8089) scale(0.095 -0.095)">
+    <g style="fill: #1f3a5f" transform="translate(424.373497 43.8089) scale(0.095 -0.095)">
      <use xlink:href="#SourceSansPro-Regular-28"/>
      <use xlink:href="#SourceSansPro-Regular-2a" transform="translate(82.90625 0)"/>
      <use xlink:href="#SourceSansPro-Regular-1f" transform="translate(137.109375 0)"/>
@@ -3689,7 +3689,7 @@ z
    </g>
    <g id="text_15">
     <!-- agressiva -->
-    <g style="fill: #ea580c" transform="translate(424.373497 65.1533) scale(0.095 -0.095)">
+    <g style="fill: #a4501e" transform="translate(424.373497 65.1533) scale(0.095 -0.095)">
      <defs>
       <path id="SourceSansPro-Regular-22" d="M 1574 -1434 
 Q 1286 -1434 1049 -1379 
@@ -3779,7 +3779,7 @@ z
    </g>
    <g id="text_16">
     <!-- Ativo fixo -->
-    <g style="fill: #134e4a" transform="translate(55.051897 165.6195) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(55.051897 165.6195) scale(0.095 -0.095)">
      <defs>
       <path id="SourceSansPro-Regular-21" d="M 614 0 
 L 614 2682 
@@ -3842,7 +3842,7 @@ z
    </g>
    <g id="text_17">
     <!-- Ativo circulante permanente -->
-    <g style="fill: #134e4a" transform="translate(261.214297 96.1997) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(261.214297 96.1997) scale(0.095 -0.095)">
      <defs>
       <path id="SourceSansPro-Regular-30" d="M 1434 -77 
 Q 934 -77 707 230 

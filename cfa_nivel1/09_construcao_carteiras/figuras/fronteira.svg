@@ -1193,7 +1193,7 @@ L 345.139297 49.211242
 L 378.529768 36.317482 
 L 379.550014 35.926762 
 L 379.550014 35.926762 
-" clip-path="url(#pcfdcc55249)" style="fill: none; stroke: #0f766e; stroke-width: 2.6; stroke-linecap: square"/>
+" clip-path="url(#pcfdcc55249)" style="fill: none; stroke: #1f3a5f; stroke-width: 2.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_32">
     <path d="M 203.886131 191.824042 
@@ -1302,7 +1302,7 @@ L 158.657143 151.970602
 L 158.632093 151.579882 
 L 158.616749 151.189162 
 L 158.611112 150.798442 
-" clip-path="url(#pcfdcc55249)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #0f766e; stroke-width: 2"/>
+" clip-path="url(#pcfdcc55249)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #1f3a5f; stroke-width: 2"/>
    </g>
    <g id="line2d_33">
     <path d="M 35.649531 206.866762 
@@ -1315,7 +1315,7 @@ L 226.113531 96.461515
 L 257.857531 78.06064 
 L 289.601531 59.659766 
 L 321.345531 41.258891 
-" clip-path="url(#pcfdcc55249)" style="fill: none; stroke: #f59e0b; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pcfdcc55249)" style="fill: none; stroke: #b8902f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="patch_3">
     <path d="M 35.649531 227.379562 
@@ -1329,7 +1329,7 @@ L 392.769531 227.379563
    </g>
    <g id="text_18">
     <!-- GMV -->
-    <g style="fill: #2563eb" transform="translate(166.943881 155.553335) scale(0.09 -0.09)">
+    <g style="fill: #3b6ea8" transform="translate(166.943881 155.553335) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Semibold-8" d="M 2285 -77 
 Q 1862 -77 1500 64 
@@ -1418,7 +1418,7 @@ z
    </g>
    <g id="text_19">
     <!-- Carteira de tangência -->
-    <g style="fill: #ea580c" transform="translate(87.12078 102.632613) scale(0.09 -0.09)">
+    <g style="fill: #a4501e" transform="translate(87.12078 102.632613) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Semibold-4" d="M 2202 -77 
 Q 1805 -77 1459 64 
@@ -1784,7 +1784,7 @@ z
    </g>
    <g id="text_20">
     <!-- Livre de risco -->
-    <g style="fill: #134e4a" transform="translate(43.982331 218.490682) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(43.982331 218.490682) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-d" d="M 576 0 
 L 576 4198 
@@ -1843,7 +1843,7 @@ z
    </g>
    <g id="text_21">
     <!-- Fronteira de mínima variância e fronteira eficiente -->
-    <g style="fill: #134e4a" transform="translate(35.649531 14.251562) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(35.649531 14.251562) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-2e" d="M 613 0 
 L 1284 0 
@@ -2197,7 +2197,7 @@ z
      <path d="M 260.953125 176.379563 
 L 269.453125 176.379563 
 L 277.953125 176.379563 
-" style="fill: none; stroke: #0f766e; stroke-width: 2.6; stroke-linecap: square"/>
+" style="fill: none; stroke: #1f3a5f; stroke-width: 2.6; stroke-linecap: square"/>
     </g>
     <g id="text_22">
      <!-- Fronteira eficiente -->
@@ -2263,7 +2263,7 @@ z
      <path d="M 260.953125 189.129563 
 L 269.453125 189.129563 
 L 277.953125 189.129563 
-" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #0f766e; stroke-width: 2"/>
+" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #1f3a5f; stroke-width: 2"/>
     </g>
     <g id="text_23">
      <!-- Trecho ineficiente -->
@@ -2325,7 +2325,7 @@ z
      <path d="M 260.953125 201.879563 
 L 269.453125 201.879563 
 L 277.953125 201.879563 
-" style="fill: none; stroke: #f59e0b; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #b8902f; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_24">
      <!-- CAL da carteira de tangência -->
@@ -2583,7 +2583,7 @@ z
    </g>
    <g id="PathCollection_3">
     <defs>
-     <path id="m174fc68e1c" d="M 0 3.162278 
+     <path id="mb7b106724a" d="M 0 3.162278 
 C 0.838646 3.162278 1.643056 2.82908 2.236068 2.236068 
 C 2.82908 1.643056 3.162278 0.838646 3.162278 0 
 C 3.162278 -0.838646 2.82908 -1.643056 2.236068 -2.236068 
@@ -2593,15 +2593,15 @@ C -2.82908 -1.643056 -3.162278 -0.838646 -3.162278 0
 C -3.162278 0.838646 -2.82908 1.643056 -2.236068 2.236068 
 C -1.643056 2.82908 -0.838646 3.162278 0 3.162278 
 z
-" style="stroke: #2563eb"/>
+" style="stroke: #3b6ea8"/>
     </defs>
     <g clip-path="url(#pcfdcc55249)">
-     <use xlink:href="#m174fc68e1c" x="158.611081" y="150.767015" style="fill: #2563eb; stroke: #2563eb"/>
+     <use xlink:href="#mb7b106724a" x="158.611081" y="150.767015" style="fill: #3b6ea8; stroke: #3b6ea8"/>
     </g>
    </g>
    <g id="PathCollection_4">
     <defs>
-     <path id="md9a3cdb696" d="M 0 3.162278 
+     <path id="m584f14f69e" d="M 0 3.162278 
 C 0.838646 3.162278 1.643056 2.82908 2.236068 2.236068 
 C 2.82908 1.643056 3.162278 0.838646 3.162278 0 
 C 3.162278 -0.838646 2.82908 -1.643056 2.236068 -2.236068 
@@ -2611,15 +2611,15 @@ C -2.82908 -1.643056 -3.162278 -0.838646 -3.162278 0
 C -3.162278 0.838646 -2.82908 1.643056 -2.236068 2.236068 
 C -1.643056 2.82908 -0.838646 3.162278 0 3.162278 
 z
-" style="stroke: #ea580c"/>
+" style="stroke: #a4501e"/>
     </defs>
     <g clip-path="url(#pcfdcc55249)">
-     <use xlink:href="#md9a3cdb696" x="191.87598" y="116.307813" style="fill: #ea580c; stroke: #ea580c"/>
+     <use xlink:href="#m584f14f69e" x="191.87598" y="116.307813" style="fill: #a4501e; stroke: #a4501e"/>
     </g>
    </g>
    <g id="PathCollection_5">
     <defs>
-     <path id="mcaea393859" d="M 0 2.738613 
+     <path id="m6dc2a26ba3" d="M 0 2.738613 
 C 0.726289 2.738613 1.422928 2.450055 1.936492 1.936492 
 C 2.450055 1.422928 2.738613 0.726289 2.738613 0 
 C 2.738613 -0.726289 2.450055 -1.422928 1.936492 -1.936492 
@@ -2629,10 +2629,10 @@ C -2.450055 -1.422928 -2.738613 -0.726289 -2.738613 0
 C -2.738613 0.726289 -2.450055 1.422928 -1.936492 1.936492 
 C -1.422928 2.450055 -0.726289 2.738613 0 2.738613 
 z
-" style="stroke: #134e4a"/>
+" style="stroke: #0e1f38"/>
     </defs>
     <g>
-     <use xlink:href="#mcaea393859" x="35.649531" y="206.866762" style="fill: #134e4a; stroke: #134e4a"/>
+     <use xlink:href="#m6dc2a26ba3" x="35.649531" y="206.866762" style="fill: #0e1f38; stroke: #0e1f38"/>
     </g>
    </g>
   </g>

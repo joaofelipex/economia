@@ -49,7 +49,7 @@ def convexidade():
     real = np.array([pv(4, x, 30) for x in y]); reta = p0 * (1 - D * (y - 0.05))
     ax.plot(100 * y, real, color=TEAL, label="preço verdadeiro"); ax.plot(100 * y, reta, color=LAR, ls="--", label="estimativa pela duração"); ax.fill_between(100 * y, reta, real, color=AMB, alpha=0.22, lw=0)
     ax.plot([5], [p0], "o", color=ESC); ax.annotate("rendimento atual", (5, p0), xytext=(5.3, 103), fontsize=9, color=ESC, arrowprops=dict(arrowstyle="->", color=CINZA))
-    ax.text(7.9, 23, "efeito convexidade", color="#b45309", fontsize=9, ha="center"); ax.annotate("", (7.9, 45), xytext=(7.9, 28), arrowprops=dict(arrowstyle="->", color="#b45309"))
+    ax.text(7.9, 23, "efeito convexidade", color="#8a6a1c", fontsize=9, ha="center"); ax.annotate("", (7.9, 45), xytext=(7.9, 28), arrowprops=dict(arrowstyle="->", color="#8a6a1c"))
     ax.set_xlabel("Rendimento até o vencimento (%)"); ax.set_ylabel("Preço por 100"); ax.set_ylim(15, 150); ax.set_xlim(2, 9); ax.legend(loc="upper right"); ax.xaxis.set_major_formatter(F(0)); salvar(fig, PASTA, "p2_convexidade")
 
 def arvore(y, cupom=5.0, n=10, m=12, sig=0.18, call=False, put=False, inicio=3, exercicio=100.0):

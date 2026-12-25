@@ -39,7 +39,7 @@ Q 162.882 14.9616 162.882 16.6248
 L 162.882 47.6712 
 Q 162.882 49.3344 164.556 49.3344 
 z
-" clip-path="url(#pcb45aa0765)" style="fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pcb45aa0765)" style="fill: #f1f4f9; stroke: #1f3a5f; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 50.166 115.8624 
@@ -52,7 +52,7 @@ Q 48.492 81.4896 48.492 83.1528
 L 48.492 114.1992 
 Q 48.492 115.8624 50.166 115.8624 
 z
-" clip-path="url(#pcb45aa0765)" style="fill: #eff6ff; stroke: #2563eb; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pcb45aa0765)" style="fill: #eff6ff; stroke: #3b6ea8; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 178.506 115.8624 
@@ -65,7 +65,7 @@ Q 176.832 81.4896 176.832 83.1528
 L 176.832 114.1992 
 Q 176.832 115.8624 178.506 115.8624 
 z
-" clip-path="url(#pcb45aa0765)" style="fill: #eff6ff; stroke: #2563eb; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pcb45aa0765)" style="fill: #eff6ff; stroke: #3b6ea8; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 312.426 115.8624 
@@ -78,7 +78,7 @@ Q 310.752 81.4896 310.752 83.1528
 L 310.752 114.1992 
 Q 310.752 115.8624 312.426 115.8624 
 z
-" clip-path="url(#pcb45aa0765)" style="fill: #eff6ff; stroke: #2563eb; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pcb45aa0765)" style="fill: #eff6ff; stroke: #3b6ea8; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 101.163604 79.745832 
@@ -121,7 +121,7 @@ Q 9.432 150.7896 9.432 152.4528
 L 9.432 186.2712 
 Q 9.432 187.9344 11.106 187.9344 
 z
-" clip-path="url(#pcb45aa0765)" style="fill: #fffbeb; stroke: #f59e0b; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pcb45aa0765)" style="fill: #fffbeb; stroke: #b8902f; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_10">
     <path d="M 105.966 187.9344 
@@ -134,7 +134,7 @@ Q 104.292 150.7896 104.292 152.4528
 L 104.292 186.2712 
 Q 104.292 187.9344 105.966 187.9344 
 z
-" clip-path="url(#pcb45aa0765)" style="fill: #fffbeb; stroke: #f59e0b; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pcb45aa0765)" style="fill: #fffbeb; stroke: #b8902f; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_11">
     <path d="M 200.826 187.9344 
@@ -147,7 +147,7 @@ Q 199.152 150.7896 199.152 152.4528
 L 199.152 186.2712 
 Q 199.152 187.9344 200.826 187.9344 
 z
-" clip-path="url(#pcb45aa0765)" style="fill: #fffbeb; stroke: #f59e0b; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pcb45aa0765)" style="fill: #fffbeb; stroke: #b8902f; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_12">
     <path d="M 49.055194 148.253349 
@@ -181,7 +181,7 @@ z
    </g>
    <g id="text_1">
     <!-- ROE -->
-    <g style="fill: #134e4a" transform="translate(204.252773 28.873098) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(204.252773 28.873098) scale(0.095 -0.095)">
      <defs>
       <path id="HankenGrotesk-SemiBold-65" d="M 613 0 
 L 1284 0 
@@ -238,7 +238,7 @@ z
      <use xlink:href="#HankenGrotesk-SemiBold-21" transform="translate(136.765625 0)"/>
     </g>
     <!-- 24,4% -->
-    <g style="fill: #134e4a" transform="translate(200.650195 39.226613) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(200.650195 39.226613) scale(0.095 -0.095)">
      <defs>
       <path id="HankenGrotesk-SemiBold-143" d="M 1359 609 
 C 2122 1053 3188 2088 3188 3125 
@@ -321,7 +321,7 @@ z
    </g>
    <g id="text_2">
     <!-- Margem líquida -->
-    <g style="fill: #134e4a" transform="translate(68.205234 95.573461) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(68.205234 95.573461) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-4a" d="M 4075 4416 
 L 2800 1128 
@@ -555,7 +555,7 @@ z
      <use xlink:href="#HankenGrotesk-SemiBold-93" transform="translate(638.71875 0)"/>
     </g>
     <!-- 9,0% -->
-    <g style="fill: #134e4a" transform="translate(89.547188 105.382055) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(89.547188 105.382055) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-14a" d="M 1844 4475 
 C 978 4475 275 3794 275 2959 
@@ -596,7 +596,7 @@ z
    </g>
    <g id="text_3">
     <!-- Giro do ativo -->
-    <g style="fill: #134e4a" transform="translate(199.113047 95.573461) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(199.113047 95.573461) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-2f" d="M 2400 -59 
 C 3025 -59 3513 222 3766 678 
@@ -675,7 +675,7 @@ z
      <use xlink:href="#HankenGrotesk-SemiBold-f0" transform="translate(515.703125 0)"/>
     </g>
     <!-- 1,286 -->
-    <g style="fill: #134e4a" transform="translate(213.105234 105.382055) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(213.105234 105.382055) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-142" d="M 1825 4416 
 L 1825 4109 
@@ -739,7 +739,7 @@ z
    </g>
    <g id="text_4">
     <!-- Alavancagem -->
-    <g style="fill: #134e4a" transform="translate(333.653906 95.573461) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(333.653906 95.573461) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-1" d="M 97 0 
 L 831 0 
@@ -799,7 +799,7 @@ z
      <use xlink:href="#HankenGrotesk-SemiBold-e8" transform="translate(503.453125 0)"/>
     </g>
     <!-- 2,105 -->
-    <g style="fill: #134e4a" transform="translate(348.462422 105.382055) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(348.462422 105.382055) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-146" d="M 1919 3006 
 C 1659 3006 1406 2941 1141 2775 
@@ -829,7 +829,7 @@ z
    </g>
    <g id="text_5">
     <!-- Ônus tributário -->
-    <g style="fill: #134e4a" transform="translate(19.459641 167.355896) scale(0.083 -0.083)">
+    <g style="fill: #0e1f38" transform="translate(19.459641 167.355896) scale(0.083 -0.083)">
      <defs>
       <path id="HankenGrotesk-SemiBold-56" d="M 1425 4734 
 L 1934 4734 
@@ -931,7 +931,7 @@ z
      <use xlink:href="#HankenGrotesk-SemiBold-f0" transform="translate(623.84375 0)"/>
     </g>
     <!-- 0,750 -->
-    <g style="fill: #134e4a" transform="translate(36.880563 176.4016) scale(0.083 -0.083)">
+    <g style="fill: #0e1f38" transform="translate(36.880563 176.4016) scale(0.083 -0.083)">
      <defs>
       <path id="HankenGrotesk-SemiBold-148" d="M 250 4416 
 L 250 3803 
@@ -953,7 +953,7 @@ z
    </g>
    <g id="text_6">
     <!-- Ônus dos juros -->
-    <g style="fill: #134e4a" transform="translate(115.181414 167.355896) scale(0.083 -0.083)">
+    <g style="fill: #0e1f38" transform="translate(115.181414 167.355896) scale(0.083 -0.083)">
      <defs>
       <path id="HankenGrotesk-SemiBold-dd" d="M 484 3734 
 L 1166 3734 
@@ -989,7 +989,7 @@ z
      <use xlink:href="#HankenGrotesk-SemiBold-108" transform="translate(613.671875 0)"/>
     </g>
     <!-- 0,857 -->
-    <g style="fill: #134e4a" transform="translate(131.736023 176.4016) scale(0.083 -0.083)">
+    <g style="fill: #0e1f38" transform="translate(131.736023 176.4016) scale(0.083 -0.083)">
      <use xlink:href="#HankenGrotesk-SemiBold-141"/>
      <use xlink:href="#HankenGrotesk-SemiBold-14d" transform="translate(56.640625 0)"/>
      <use xlink:href="#HankenGrotesk-SemiBold-149" transform="translate(87.75 0)"/>
@@ -999,7 +999,7 @@ z
    </g>
    <g id="text_7">
     <!-- Margem EBIT -->
-    <g style="fill: #134e4a" transform="translate(212.436094 166.50077) scale(0.083 -0.083)">
+    <g style="fill: #0e1f38" transform="translate(212.436094 166.50077) scale(0.083 -0.083)">
      <defs>
       <path id="HankenGrotesk-SemiBold-13" d="M 613 0 
 L 2047 0 
@@ -1057,7 +1057,7 @@ z
      <use xlink:href="#HankenGrotesk-SemiBold-6e" transform="translate(542.140625 0)"/>
     </g>
     <!-- 14,0% -->
-    <g style="fill: #134e4a" transform="translate(226.000758 175.546473) scale(0.083 -0.083)">
+    <g style="fill: #0e1f38" transform="translate(226.000758 175.546473) scale(0.083 -0.083)">
      <use xlink:href="#HankenGrotesk-SemiBold-142"/>
      <use xlink:href="#HankenGrotesk-SemiBold-145" transform="translate(57.328125 0)"/>
      <use xlink:href="#HankenGrotesk-SemiBold-14d" transform="translate(114.65625 0)"/>

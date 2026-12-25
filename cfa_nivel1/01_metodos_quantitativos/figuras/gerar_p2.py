@@ -9,7 +9,7 @@ PASTA = Path(__file__).resolve().parent
 # 7: teorema central do limite (população exponencial; média de n tem distribuição gama)
 fig, (a, b) = plt.subplots(1, 2, figsize=(7.2, 2.7))
 x = np.linspace(0, 5, 500); a.plot(x, np.exp(-x), color=ESC); a.fill_between(x, np.exp(-x), color=TEAL, alpha=.15)
-a.axvline(1, color=AMB, ls="--", lw=1.3); a.text(1.08, .9, "média = 1", color="#b45309", fontsize=8.5)
+a.axvline(1, color=AMB, ls="--", lw=1.3); a.text(1.08, .9, "média = 1", color="#8a6a1c", fontsize=8.5)
 titulo(a, "População"); a.set_xlabel("valor"); a.set_ylabel("densidade"); a.set_ylim(0, 1.05)
 x = np.linspace(0, 2.6, 500)
 b.plot(x, st.gamma.pdf(x, 5, scale=1/5), color=AMB, label="médias de amostras com n = 5")
@@ -47,7 +47,7 @@ a.plot(s[g], e[g], color=TEAL, lw=2.4, label="fronteira eficiente"); a.plot(s[~g
 x = np.linspace(0, 20, 50); a.plot(x, rf+x*5/np.sqrt(80), color=AMB, lw=2, label="linha de alocação (inclinação 0,56)")
 for px, py, t, dx, dy in ((7.6594, 6.6667, "mínima variância", .5, 0), (np.sqrt(80), 8, "tangência", .5, -.25), (20, 12, "Ações", .4, 0), (8, 6, "Títulos", .45, -.1)):
     a.plot(px, py, "o", color=ESC, ms=6, zorder=5); a.text(px+dx, py+dy, t, fontsize=8.8, color=ESC, ha="right" if dx < 0 else "left", va="center")
-a.plot(0, 3, "o", color=AMB, ms=6, zorder=5, clip_on=False); a.text(.4, 2.55, "ativo livre de risco, 3%", fontsize=8.8, color="#b45309", va="center")
+a.plot(0, 3, "o", color=AMB, ms=6, zorder=5, clip_on=False); a.text(.4, 2.55, "ativo livre de risco, 3%", fontsize=8.8, color="#8a6a1c", va="center")
 pa = 1.5625; a.plot(pa*np.sqrt(80), 3+5*pa, "s", color=LAR, ms=6, zorder=6); a.text(pa*np.sqrt(80)-.4, 11.25, "ótima para A = 4\n(toma emprestado)", fontsize=8.3, color=LAR, ha="right", va="center")
 a.plot(.78125*np.sqrt(80), 3+5*.78125, "s", color=AZUL, ms=6, zorder=6); a.text(.78125*np.sqrt(80)-.45, 7.75, "ótima para A = 8\n(empresta)", fontsize=8.3, color=AZUL, ha="right", va="center")
 a.set_xlim(0, 23); a.set_ylim(2, 14.6); a.set_xlabel("desvio-padrão (%)"); a.set_ylabel("retorno esperado (%)"); a.legend(loc="lower right", fontsize=8.2)

@@ -1099,7 +1099,7 @@ L 242.84504 111.793776
 L 246.28814 111.103231 
 L 249.73124 110.412686 
 L 253.174339 109.722141 
-" clip-path="url(#pdbc3a55184)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pdbc3a55184)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_26">
     <path d="M 50.031442 97.650391 
@@ -1162,7 +1162,7 @@ L 242.84504 71.870043
 L 246.28814 71.40968 
 L 249.73124 70.949316 
 L 253.174339 70.488953 
-" clip-path="url(#pdbc3a55184)" style="fill: none; stroke: #ea580c; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pdbc3a55184)" style="fill: none; stroke: #a4501e; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="patch_3">
     <path d="M 39.874297 173.098828 
@@ -1176,7 +1176,7 @@ L 263.331484 173.098828
    </g>
    <g id="text_15">
     <!-- Recessão -->
-    <g style="fill: #ea580c" transform="translate(153.860034 68.979984) scale(0.09 -0.09)">
+    <g style="fill: #a4501e" transform="translate(153.860034 68.979984) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-13" d="M 576 0 
 L 576 4198 
@@ -1305,7 +1305,7 @@ z
    </g>
    <g id="text_16">
     <!-- Expansão -->
-    <g style="fill: #0f766e" transform="translate(153.860034 144.931411) scale(0.09 -0.09)">
+    <g style="fill: #1f3a5f" transform="translate(153.860034 144.931411) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-6" d="M 576 0 
 L 576 4198 
@@ -1360,7 +1360,7 @@ z
    </g>
    <g id="text_17">
     <!-- Grau de investimento -->
-    <g style="fill: #134e4a" transform="translate(39.874297 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(39.874297 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-2f" d="M 2400 -59 
 C 3025 -59 3513 222 3766 678 
@@ -1936,7 +1936,7 @@ L 512.314727 125.365969
 L 515.757827 125.097424 
 L 519.200927 124.828879 
 L 522.644027 124.560333 
-" clip-path="url(#pc820eea1f1)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pc820eea1f1)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_52">
     <path d="M 319.501129 39.806589 
@@ -1999,7 +1999,7 @@ L 512.314727 91.532999
 L 515.757827 91.605848 
 L 519.200927 91.673818 
 L 522.644027 91.737234 
-" clip-path="url(#pc820eea1f1)" style="fill: none; stroke: #ea580c; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pc820eea1f1)" style="fill: none; stroke: #a4501e; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="patch_6">
     <path d="M 309.343984 173.098828 
@@ -2013,7 +2013,7 @@ L 532.801172 173.098828
    </g>
    <g id="text_31">
     <!-- Recessão -->
-    <g style="fill: #ea580c" transform="translate(400.758288 72.500911) scale(0.09 -0.09)">
+    <g style="fill: #a4501e" transform="translate(400.758288 72.500911) scale(0.09 -0.09)">
      <use xlink:href="#SourceSansPro-Regular-13"/>
      <use xlink:href="#SourceSansPro-Regular-20" transform="translate(55.90625 0)"/>
      <use xlink:href="#SourceSansPro-Regular-1e" transform="translate(105.5 0)"/>
@@ -2026,7 +2026,7 @@ L 532.801172 173.098828
    </g>
    <g id="text_32">
     <!-- Expansão -->
-    <g style="fill: #0f766e" transform="translate(423.329721 143.54819) scale(0.09 -0.09)">
+    <g style="fill: #1f3a5f" transform="translate(423.329721 143.54819) scale(0.09 -0.09)">
      <use xlink:href="#SourceSansPro-Regular-6"/>
      <use xlink:href="#SourceSansPro-Regular-33" transform="translate(49.609375 0)"/>
      <use xlink:href="#SourceSansPro-Regular-2b" transform="translate(94.203125 0)"/>
@@ -2039,7 +2039,7 @@ L 532.801172 173.098828
    </g>
    <g id="text_33">
     <!-- Grau especulativo -->
-    <g style="fill: #134e4a" transform="translate(309.343984 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(309.343984 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-101" d="M 497 -1294 
 L 1163 -1294 

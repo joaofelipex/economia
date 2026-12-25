@@ -1272,7 +1272,7 @@ z
    </g>
    <g id="FillBetweenPolyCollection_1">
     <defs>
-     <path id="ma157cc2206" d="M 39.874297 -211.873791 
+     <path id="m4c7a6ca3bc" d="M 39.874297 -211.873791 
 L 39.874297 -185.711642 
 L 42.425154 -184.788743 
 L 44.976011 -183.865844 
@@ -1560,7 +1560,7 @@ z
 "/>
     </defs>
     <g clip-path="url(#pfccbc48562)">
-     <use xlink:href="#ma157cc2206" x="0" y="226.130438" style="fill: #f59e0b; fill-opacity: 0.22"/>
+     <use xlink:href="#m4c7a6ca3bc" x="0" y="226.130438" style="fill: #b8902f; fill-opacity: 0.22"/>
     </g>
    </g>
    <g id="line2d_31">
@@ -1595,17 +1595,17 @@ L 366.384011 139.632758
 L 384.240011 142.587664 
 L 396.994297 144.57428 
 L 396.994297 144.57428 
-" clip-path="url(#pfccbc48562)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pfccbc48562)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_32">
     <path d="M 39.874297 40.418795 
 L 396.994297 169.62468 
 L 396.994297 169.62468 
-" clip-path="url(#pfccbc48562)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #ea580c; stroke-width: 2"/>
+" clip-path="url(#pfccbc48562)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #a4501e; stroke-width: 2"/>
    </g>
    <g id="line2d_33">
     <defs>
-     <path id="m60b8691cb4" d="M 0 3 
+     <path id="mec3aebfd83" d="M 0 3 
 C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
 C 2.683901 1.55874 3 0.795609 3 0 
 C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
@@ -1615,10 +1615,10 @@ C -2.683901 -1.55874 -3 -0.795609 -3 0
 C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
 C -1.55874 2.683901 -0.795609 3 0 3 
 z
-" style="stroke: #134e4a"/>
+" style="stroke: #0e1f38"/>
     </defs>
     <g clip-path="url(#pfccbc48562)">
-     <use xlink:href="#m60b8691cb4" x="192.925725" y="95.792746" style="fill: #134e4a; stroke: #134e4a"/>
+     <use xlink:href="#mec3aebfd83" x="192.925725" y="95.792746" style="fill: #0e1f38; stroke: #0e1f38"/>
     </g>
    </g>
    <g id="patch_3">
@@ -1642,7 +1642,7 @@ L 197.885349 90.914852
    </g>
    <g id="text_18">
     <!-- rendimento atual -->
-    <g style="fill: #134e4a" transform="translate(208.230868 70.8944) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(208.230868 70.8944) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-30" d="M 1434 -77 
 Q 934 -77 707 230 
@@ -1700,7 +1700,7 @@ z
    </g>
    <g id="text_19">
     <!-- efeito convexidade -->
-    <g style="fill: #b45309" transform="translate(305.489268 179.3104) scale(0.09 -0.09)">
+    <g style="fill: #8a6a1c" transform="translate(305.489268 179.3104) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-21" d="M 614 0 
 L 614 2682 
@@ -1772,18 +1772,18 @@ z
    <g id="patch_6">
     <path d="M 340.87544 170.534851 
 Q 340.87544 161.015747 340.87544 152.614677 
-" style="fill: none; stroke: #b45309; stroke-linecap: round"/>
+" style="fill: none; stroke: #8a6a1c; stroke-linecap: round"/>
     <path d="M 338.87544 156.614677 
 L 340.87544 152.614677 
 L 342.87544 156.614677 
-" style="fill: none; stroke: #b45309; stroke-linecap: round"/>
+" style="fill: none; stroke: #8a6a1c; stroke-linecap: round"/>
    </g>
    <g id="legend_1">
     <g id="line2d_34">
      <path d="M 280.875 18.25 
 L 289.375 18.25 
 L 297.875 18.25 
-" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_20">
      <!-- preço verdadeiro -->
@@ -1810,7 +1810,7 @@ L 297.875 18.25
      <path d="M 280.875 31 
 L 289.375 31 
 L 297.875 31 
-" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #ea580c; stroke-width: 2"/>
+" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #a4501e; stroke-width: 2"/>
     </g>
     <g id="text_21">
      <!-- estimativa pela duração -->

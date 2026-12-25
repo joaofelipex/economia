@@ -10,7 +10,7 @@ fig, ax = plt.subplots(figsize=(6.4, 3.1))
 ax.plot(V, np.minimum(V, D), color=AZUL, label="Credores"); ax.plot(V, np.maximum(V - D, 0), color=AMB, label="Acionistas")
 ax.plot(V, V, color=CINZA, lw=1, ls=":", label="Valor total dos ativos")
 ax.axvline(D, color="#9ca3af", lw=0.9, ls="--"); ax.text(D + 2, 178, "valor devido = 100", fontsize=8.5, color="#374151")
-ax.text(152, 109, "Credores: teto em 100", color=AZUL, fontsize=9, ha="center"); ax.text(104, 58, "Acionistas:\nresíduo sem teto", color="#b45309", fontsize=9, ha="left", va="center")
+ax.text(152, 109, "Credores: teto em 100", color=AZUL, fontsize=9, ha="center"); ax.text(104, 58, "Acionistas:\nresíduo sem teto", color="#8a6a1c", fontsize=9, ha="left", va="center")
 ax.set(xlabel="Valor dos ativos no vencimento ($ milhões)", ylabel="Pagamento ($ milhões)", xlim=(0, 200), ylim=(-4, 205))
 salvar(fig, PASTA, "m02_payoff")
 
@@ -44,7 +44,7 @@ salvar(fig, PASTA, "m04_ciclo")
 # Módulo 4: políticas de financiamento
 t = np.linspace(0, 3, 400); fixo = 40 + 6 * t; perm = fixo + 20 + 2 * t; tot = perm + 11 * (1 - np.cos(2 * np.pi * t)) / 2
 fig, ax = plt.subplots(figsize=(6.8, 3.5))
-ax.fill_between(t, 0, fixo, color="#ccfbf1", lw=0); ax.fill_between(t, fixo, perm, color="#99f6e4", lw=0); ax.fill_between(t, perm, tot, color="#fde68a", lw=0)
+ax.fill_between(t, 0, fixo, color="#dde4ef", lw=0); ax.fill_between(t, fixo, perm, color="#c3d0e3", lw=0); ax.fill_between(t, perm, tot, color="#fde68a", lw=0)
 ax.plot(t, tot, color=ESC, lw=1.6)
 for y, s, c in ((perm + 7.5, "conservadora", AZUL), (perm, "moderada", TEAL), (perm - 11, "agressiva", LAR)):
     ax.plot(t, y, color=c, lw=2, ls="--" if s != "moderada" else "-"); ax.text(3.04, y[-1], s, color=c, va="center", fontsize=9.5)
@@ -59,7 +59,7 @@ r = np.linspace(0, 0.25, 200); fig, (a, b) = plt.subplots(1, 2, figsize=(7.4, 3.
 C, T = [-200, 150, 100], [-200, 20, 250]
 a.plot(r * 100, npv(r, C), color=AZUL); a.plot(r * 100, npv(r, T), color=AMB); a.axhline(0, color="#6b7280", lw=0.9)
 x = 2 / 13 * 100; a.plot(x, npv(x / 100, C), "o", color=ESC, ms=5); a.annotate("cruzamento\n15,4%", xy=(x, npv(x / 100, C)), xytext=(16.6, 24), fontsize=8.5, color=ESC, arrowprops=dict(arrowstyle="-", color=ESC, lw=0.8))
-a.text(1.0, 20, "Projeto C", color=AZUL, fontsize=9); a.text(3.2, 62, "Projeto T", color="#b45309", fontsize=9)
+a.text(1.0, 20, "Projeto C", color=AZUL, fontsize=9); a.text(3.2, 62, "Projeto T", color="#8a6a1c", fontsize=9)
 a.set(xlabel="Taxa de desconto (%)", ylabel="NPV ($)", xlim=(0, 25), ylim=(-30, 80)); titulo(a, "Conflito de ordenação")
 q = np.linspace(0, 0.6, 300); b.plot(q * 100, npv(q, [-100, 250, -154]), color=ROXO); b.axhline(0, color="#6b7280", lw=0.9)
 for z in (10, 40): b.plot(z, 0, "o", color=ESC, ms=5); b.text(z, 0.45 if z == 40 else 0.45, f"{z}%", fontsize=9, color=ESC, ha="left" if z == 40 else "right")
@@ -72,7 +72,7 @@ w = np.linspace(0, 0.7, 200); de = w / (1 - w)
 for ax, tx, s in ((axs[0], 0, "Sem impostos"), (axs[1], T, "Com imposto de 25%")):
     re = r0 + (r0 - rd) * (1 - tx) * de; wacc = (1 - w) * re + w * rd * (1 - tx)
     for y, c, n, dy in ((re, AMB, "$r_e$", 0), (wacc, TEAL, "WACC", 0), (np.full_like(w, rd * (1 - tx)), AZUL, "$r_d$" if tx == 0 else "$r_d(1-t)$", 0)):
-        ax.plot(w * 100, y * 100, color=c); ax.text(71, y[-1] * 100, n, color="#b45309" if c == AMB else c, va="center", fontsize=9.5)
+        ax.plot(w * 100, y * 100, color=c); ax.text(71, y[-1] * 100, n, color="#8a6a1c" if c == AMB else c, va="center", fontsize=9.5)
     ax.set(xlabel="Dívida sobre valor da empresa (%)", xlim=(0, 70), ylim=(0, 21)); ax.set_yticks([0, 5, 10, 15, 20]); titulo(ax, s)
 axs[0].set_ylabel("Custo (% ao ano)")
 salvar(fig, PASTA, "m06_mm")

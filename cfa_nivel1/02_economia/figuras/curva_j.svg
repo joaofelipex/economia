@@ -493,7 +493,7 @@ z
    <g id="line2d_3">
     <path d="M 46.135675 103.6656 
 L 95.172038 103.6656 
-" clip-path="url(#p8e60835d0c)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p8e60835d0c)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_4">
     <path d="M 95.172038 103.6656 
@@ -553,7 +553,7 @@ L 319.853705 24.70647
 L 331.33379 23.783638 
 L 340.353857 23.192645 
 L 340.353857 23.192645 
-" clip-path="url(#p8e60835d0c)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p8e60835d0c)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_5">
     <path d="M 31.424766 71.5104 
@@ -563,7 +563,7 @@ L 355.064766 71.5104
    <g id="line2d_6">
     <path d="M 95.172038 167.976 
 L 95.172038 7.2 
-" clip-path="url(#p8e60835d0c)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #ea580c"/>
+" clip-path="url(#p8e60835d0c)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #a4501e"/>
    </g>
    <g id="patch_3">
     <path d="M 31.424766 167.976 
@@ -577,7 +577,7 @@ L 355.064766 167.976
    </g>
    <g id="text_4">
     <!-- Depreciação -->
-    <g style="fill: #ea580c" transform="translate(98.849766 24.88536) scale(0.09 -0.09)">
+    <g style="fill: #a4501e" transform="translate(98.849766 24.88536) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-5" d="M 576 0 
 L 576 4198 

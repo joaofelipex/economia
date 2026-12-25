@@ -990,7 +990,7 @@ L 100.300923 170.136328
 L 100.300923 69.107974 
 L 56.076491 69.107974 
 z
-" clip-path="url(#pb1dee621e2)" style="fill: #0f766e"/>
+" clip-path="url(#pb1dee621e2)" style="fill: #1f3a5f"/>
    </g>
    <g id="patch_4">
     <path d="M 56.076491 69.107974 
@@ -998,7 +998,7 @@ L 100.300923 69.107974
 L 100.300923 33.928458 
 L 56.076491 33.928458 
 z
-" clip-path="url(#pb1dee621e2)" style="fill: #f59e0b"/>
+" clip-path="url(#pb1dee621e2)" style="fill: #b8902f"/>
    </g>
    <g id="patch_5">
     <path d="M 129.783878 170.136328 
@@ -1006,7 +1006,7 @@ L 174.00831 170.136328
 L 174.00831 65.361044 
 L 129.783878 65.361044 
 z
-" clip-path="url(#pb1dee621e2)" style="fill: #0f766e"/>
+" clip-path="url(#pb1dee621e2)" style="fill: #1f3a5f"/>
    </g>
    <g id="patch_6">
     <path d="M 129.783878 65.361044 
@@ -1014,7 +1014,7 @@ L 174.00831 65.361044
 L 174.00831 33.928458 
 L 129.783878 33.928458 
 z
-" clip-path="url(#pb1dee621e2)" style="fill: #f59e0b"/>
+" clip-path="url(#pb1dee621e2)" style="fill: #b8902f"/>
    </g>
    <g id="patch_7">
     <path d="M 203.491264 170.136328 
@@ -1022,7 +1022,7 @@ L 247.715696 170.136328
 L 247.715696 61.891663 
 L 203.491264 61.891663 
 z
-" clip-path="url(#pb1dee621e2)" style="fill: #0f766e"/>
+" clip-path="url(#pb1dee621e2)" style="fill: #1f3a5f"/>
    </g>
    <g id="patch_8">
     <path d="M 203.491264 61.891663 
@@ -1030,7 +1030,7 @@ L 247.715696 61.891663
 L 247.715696 33.928458 
 L 203.491264 33.928458 
 z
-" clip-path="url(#pb1dee621e2)" style="fill: #f59e0b"/>
+" clip-path="url(#pb1dee621e2)" style="fill: #b8902f"/>
    </g>
    <g id="patch_9">
     <path d="M 46.494531 170.136328 
@@ -1404,7 +1404,7 @@ z
    </g>
    <g id="text_16">
     <!-- Custos subindo de 10 para 13 -->
-    <g style="fill: #134e4a" transform="translate(46.494531 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(46.494531 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-14" d="M 2400 -59 
 C 3272 -59 3950 378 4300 1191 
@@ -1828,7 +1828,7 @@ L 325.404048 170.136328
 L 325.404048 63.695741 
 L 281.179616 63.695741 
 z
-" clip-path="url(#pd9294cb668)" style="fill: #0f766e"/>
+" clip-path="url(#pd9294cb668)" style="fill: #1f3a5f"/>
    </g>
    <g id="patch_13">
     <path d="M 281.179616 63.695741 
@@ -1836,7 +1836,7 @@ L 325.404048 63.695741
 L 325.404048 36.634575 
 L 281.179616 36.634575 
 z
-" clip-path="url(#pd9294cb668)" style="fill: #f59e0b"/>
+" clip-path="url(#pd9294cb668)" style="fill: #b8902f"/>
    </g>
    <g id="patch_14">
     <path d="M 354.887003 170.136328 
@@ -1844,7 +1844,7 @@ L 399.111435 170.136328
 L 399.111435 67.442672 
 L 354.887003 67.442672 
 z
-" clip-path="url(#pd9294cb668)" style="fill: #0f766e"/>
+" clip-path="url(#pd9294cb668)" style="fill: #1f3a5f"/>
    </g>
    <g id="patch_15">
     <path d="M 354.887003 67.442672 
@@ -1852,7 +1852,7 @@ L 399.111435 67.442672
 L 399.111435 36.634575 
 L 354.887003 36.634575 
 z
-" clip-path="url(#pd9294cb668)" style="fill: #f59e0b"/>
+" clip-path="url(#pd9294cb668)" style="fill: #b8902f"/>
    </g>
    <g id="patch_16">
     <path d="M 428.594389 170.136328 
@@ -1860,7 +1860,7 @@ L 472.818821 170.136328
 L 472.818821 70.912052 
 L 428.594389 70.912052 
 z
-" clip-path="url(#pd9294cb668)" style="fill: #0f766e"/>
+" clip-path="url(#pd9294cb668)" style="fill: #1f3a5f"/>
    </g>
    <g id="patch_17">
     <path d="M 428.594389 70.912052 
@@ -1868,7 +1868,7 @@ L 472.818821 70.912052
 L 472.818821 36.634575 
 L 428.594389 36.634575 
 z
-" clip-path="url(#pd9294cb668)" style="fill: #f59e0b"/>
+" clip-path="url(#pd9294cb668)" style="fill: #b8902f"/>
    </g>
    <g id="patch_18">
     <path d="M 271.597656 170.136328 
@@ -1942,7 +1942,7 @@ L 482.400781 170.136328
    </g>
    <g id="text_26">
     <!-- Custos caindo de 13 para 10 -->
-    <g style="fill: #134e4a" transform="translate(271.597656 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(271.597656 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-a7" d="M 1700 -59 
 C 2306 -59 2781 278 2981 847 
@@ -1995,7 +1995,7 @@ L 175.681836 210.039828
 L 175.681836 204.089828 
 L 158.681836 204.089828 
 z
-" style="fill: #0f766e; stroke: #0f766e; stroke-linejoin: miter"/>
+" style="fill: #1f3a5f; stroke: #1f3a5f; stroke-linejoin: miter"/>
    </g>
    <g id="text_27">
     <!-- Custo das vendas -->
@@ -2061,7 +2061,7 @@ L 277.95543 210.039828
 L 277.95543 204.089828 
 L 260.95543 204.089828 
 z
-" style="fill: #f59e0b; stroke: #f59e0b; stroke-linejoin: miter"/>
+" style="fill: #b8902f; stroke: #b8902f; stroke-linejoin: miter"/>
    </g>
    <g id="text_28">
     <!-- Estoque final -->

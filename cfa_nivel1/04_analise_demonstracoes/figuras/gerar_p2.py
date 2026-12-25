@@ -40,7 +40,7 @@ fig.tight_layout(w_pad=2.5); salvar(fig, PASTA, "p2_arrendamento")
 vc, bf = [1200, 900, 600, 300, 0], [1200, 600, 0, 0, 0]
 fig, (a, b) = plt.subplots(1, 2, figsize=(7.4, 2.8)); x = np.arange(5)
 a.plot(x, vc, color=TEAL, marker="o", ms=4); a.plot(x, bf, color=AMB, marker="s", ms=4); a.fill_between(x, bf, vc, color=TEAL, alpha=0.10)
-a.text(2.35, 640, "Valor contábil", color=TEAL, fontsize=8.5); a.text(0.95, 380, "Base fiscal", color="#b45309", fontsize=8.5, ha="right"); a.text(2.32, 130, "diferença\ntemporária", ha="center", fontsize=8, color=ESC)
+a.text(2.35, 640, "Valor contábil", color=TEAL, fontsize=8.5); a.text(0.95, 380, "Base fiscal", color="#8a6a1c", fontsize=8.5, ha="right"); a.text(2.32, 130, "diferença\ntemporária", ha="center", fontsize=8, color=ESC)
 a.set_xticks(x); a.set_xlabel("Fim do ano"); a.yaxis.set_major_formatter(F()); titulo(a, "Equipamento ($)")
 dtl = [(v - f) * 0.25 for v, f in zip(vc, bf)]
 b.bar(x, dtl, width=0.55, color=AZUL)
@@ -50,7 +50,7 @@ fig.tight_layout(w_pad=2.5); salvar(fig, PASTA, "p2_diferido")
 
 # Módulo 10: espectro
 fig, ax = quadro(7.4, 3.3, 14.8, 6.6)
-itens = [("1", "Útil, lucro\nsustentável", "#0f766e"), ("2", "Útil, lucro não\nsustentável", "#3f8f7f"), ("3", "Escolhas\nenviesadas", "#d9a300"), ("4", "Gerenciamento\nde resultados", "#e08a1e"), ("5", "Fora das\nnormas", "#d9480f"), ("6", "Transações\nfictícias", "#b91c1c")]
+itens = [("1", "Útil, lucro\nsustentável", "#1f3a5f"), ("2", "Útil, lucro não\nsustentável", "#4a6794"), ("3", "Escolhas\nenviesadas", "#b8902f"), ("4", "Gerenciamento\nde resultados", "#c08a3e"), ("5", "Fora das\nnormas", "#a4501e"), ("6", "Transações\nfictícias", "#8c2f39")]
 for i, (num, tx, c) in enumerate(itens):
     x0, h = 0.3 + i * 2.4, 4.6 - i * 0.55
     ax.add_patch(plt.Rectangle((x0, 0.9), 2.25, h, fc=c, ec="white")); ax.text(x0 + 1.125, 0.9 + h - 0.45, num, ha="center", va="center", color="white", fontsize=12, fontweight="bold", fontfamily="Hanken Grotesk")

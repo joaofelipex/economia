@@ -504,7 +504,7 @@ L 117.314433 22.251562
 L 117.314433 38.239262 
 L 17.5 38.239262 
 z
-" clip-path="url(#p19c83bfe8f)" style="fill: #99f6e4; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#p19c83bfe8f)" style="fill: #c3d0e3; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 17.5 38.239262 
@@ -512,7 +512,7 @@ L 117.314433 38.239262
 L 117.314433 48.231575 
 L 17.5 48.231575 
 z
-" clip-path="url(#p19c83bfe8f)" style="fill: #5eead4; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#p19c83bfe8f)" style="fill: #8aa0c2; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 17.5 48.231575 
@@ -520,7 +520,7 @@ L 117.314433 48.231575
 L 117.314433 112.182375 
 L 17.5 112.182375 
 z
-" clip-path="url(#p19c83bfe8f)" style="fill: #2dd4bf; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#p19c83bfe8f)" style="fill: #5f7aa3; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 17.5 112.182375 
@@ -528,7 +528,7 @@ L 117.314433 112.182375
 L 117.314433 118.177762 
 L 17.5 118.177762 
 z
-" clip-path="url(#p19c83bfe8f)" style="fill: #ccfbf1; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#p19c83bfe8f)" style="fill: #dde4ef; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 17.5 118.177762 
@@ -592,7 +592,7 @@ L 223.5 172.13625
 L 223.5 222.097812 
 L 123.685567 222.097812 
 z
-" clip-path="url(#p19c83bfe8f)" style="fill: #86efac; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#p19c83bfe8f)" style="fill: #9cc3b5; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_15">
     <path d="M 7.2 222.097812 
@@ -1773,7 +1773,7 @@ z
    </g>
    <g id="text_14">
     <!-- Ipê Varejo -->
-    <g style="fill: #134e4a" transform="translate(7.2 14.251562) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(7.2 14.251562) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-35" d="M 613 0 
 L 1284 0 
@@ -2001,7 +2001,7 @@ L 365.914433 22.251562
 L 365.914433 92.19775 
 L 266.1 92.19775 
 z
-" clip-path="url(#p4c3538217b)" style="fill: #99f6e4; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#p4c3538217b)" style="fill: #c3d0e3; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_18">
     <path d="M 266.1 92.19775 
@@ -2009,7 +2009,7 @@ L 365.914433 92.19775
 L 365.914433 120.176225 
 L 266.1 120.176225 
 z
-" clip-path="url(#p4c3538217b)" style="fill: #5eead4; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#p4c3538217b)" style="fill: #8aa0c2; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_19">
     <path d="M 266.1 120.176225 
@@ -2017,7 +2017,7 @@ L 365.914433 120.176225
 L 365.914433 126.171612 
 L 266.1 126.171612 
 z
-" clip-path="url(#p4c3538217b)" style="fill: #ccfbf1; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#p4c3538217b)" style="fill: #dde4ef; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_20">
     <path d="M 266.1 126.171612 
@@ -2089,7 +2089,7 @@ L 472.1 106.186987
 L 472.1 222.097812 
 L 372.285567 222.097812 
 z
-" clip-path="url(#p4c3538217b)" style="fill: #86efac; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#p4c3538217b)" style="fill: #9cc3b5; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_29">
     <path d="M 255.8 222.097812 
@@ -2419,7 +2419,7 @@ z
    </g>
    <g id="text_26">
     <!-- Nuvem Software -->
-    <g style="fill: #134e4a" transform="translate(255.8 14.251562) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(255.8 14.251562) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-4b" d="M 3259 4416 
 L 3259 1116 

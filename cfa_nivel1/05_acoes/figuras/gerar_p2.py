@@ -21,7 +21,7 @@ f.tight_layout(w_pad=2.5); salvar(f, PASTA, "multiplos_justificados")
 
 # Módulo 8: arquitetura do modelo
 f, ax = plt.subplots(figsize=(8.4, 3.7)); ax.set_xlim(0, 12); ax.set_ylim(0, 5.2); ax.axis("off")
-def cx(x, y, t, cor=TEAL, fundo="#f0fdfa", w=2.3, h=1.0): caixa(ax, x, y, w, h, t, cor, fundo, 8.6)
+def cx(x, y, t, cor=TEAL, fundo="#f1f4f9", w=2.3, h=1.0): caixa(ax, x, y, w, h, t, cor, fundo, 8.6)
 cx(0.1, 3.9, "Passado e\nestratégia", CINZA, "#f8fafc"); cx(3.2, 3.9, "Premissas\nda receita", AMB, "#fffbeb"); cx(6.3, 3.9, "Custos, giro,\ninvestimento", AMB, "#fffbeb"); cx(9.4, 3.9, "Dívida, dividendos,\nimposto", AMB, "#fffbeb", 2.5)
 cx(1.6, 2.0, "Resultado"); cx(4.85, 2.0, "Fluxo\nde caixa"); cx(8.1, 2.0, "Balanço")
 cx(0.1, 0.2, "FCFF ou FCFE", AZUL, "#eff6ff"); cx(3.2, 0.2, "Valor da\nempresa", AZUL, "#eff6ff"); cx(6.3, 0.2, "Valor\npor ação", AZUL, "#eff6ff"); cx(9.4, 0.2, "Sensibilidade\ne cenários", AZUL, "#eff6ff", 2.5)

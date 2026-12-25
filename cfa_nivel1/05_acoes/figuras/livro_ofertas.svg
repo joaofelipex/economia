@@ -34,7 +34,7 @@ L 282.427606 29.897788
 L 282.427606 12.874447 
 L 41.937465 12.874447 
 z
-" clip-path="url(#pf1d7075c02)" style="fill: #ea580c; opacity: 0.88"/>
+" clip-path="url(#pf1d7075c02)" style="fill: #a4501e; opacity: 0.88"/>
    </g>
    <g id="patch_3">
     <path d="M 41.937465 53.541318 
@@ -42,7 +42,7 @@ L 175.543099 53.541318
 L 175.543099 36.517976 
 L 41.937465 36.517976 
 z
-" clip-path="url(#pf1d7075c02)" style="fill: #ea580c; opacity: 0.88"/>
+" clip-path="url(#pf1d7075c02)" style="fill: #a4501e; opacity: 0.88"/>
    </g>
    <g id="patch_4">
     <path d="M 41.937465 77.184847 
@@ -50,7 +50,7 @@ L 122.100845 77.184847
 L 122.100845 60.161506 
 L 41.937465 60.161506 
 z
-" clip-path="url(#pf1d7075c02)" style="fill: #ea580c; opacity: 0.88"/>
+" clip-path="url(#pf1d7075c02)" style="fill: #a4501e; opacity: 0.88"/>
    </g>
    <g id="patch_5">
     <path d="M 41.937465 115.014494 
@@ -58,7 +58,7 @@ L 148.821972 115.014494
 L 148.821972 97.991153 
 L 41.937465 97.991153 
 z
-" clip-path="url(#pf1d7075c02)" style="fill: #0f766e; opacity: 0.88"/>
+" clip-path="url(#pf1d7075c02)" style="fill: #1f3a5f; opacity: 0.88"/>
    </g>
    <g id="patch_6">
     <path d="M 41.937465 138.658024 
@@ -66,7 +66,7 @@ L 202.264225 138.658024
 L 202.264225 121.634682 
 L 41.937465 121.634682 
 z
-" clip-path="url(#pf1d7075c02)" style="fill: #0f766e; opacity: 0.88"/>
+" clip-path="url(#pf1d7075c02)" style="fill: #1f3a5f; opacity: 0.88"/>
    </g>
    <g id="patch_7">
     <path d="M 41.937465 162.301553 
@@ -74,7 +74,7 @@ L 309.148732 162.301553
 L 309.148732 145.278212 
 L 41.937465 145.278212 
 z
-" clip-path="url(#pf1d7075c02)" style="fill: #0f766e; opacity: 0.88"/>
+" clip-path="url(#pf1d7075c02)" style="fill: #1f3a5f; opacity: 0.88"/>
    </g>
    <g id="line2d_1">
     <path d="M 7.2 87.588 
@@ -741,7 +741,7 @@ z
 " style="fill: #ffffff"/>
     </g>
     <!-- spread de 0,10; ponto médio de 50,15 -->
-    <g style="fill: #134e4a" transform="translate(162.862657 89.844484) scale(0.085 -0.085)">
+    <g style="fill: #0e1f38" transform="translate(162.862657 89.844484) scale(0.085 -0.085)">
      <defs>
       <path id="SourceSansPro-Regular-2b" d="M 525 -1312 
 L 525 3110 
@@ -1064,7 +1064,7 @@ z
    </g>
    <g id="text_14">
     <!-- Ordens de -->
-    <g style="fill: #ea580c" transform="translate(339.372036 42.779647) scale(0.09 -0.09)">
+    <g style="fill: #a4501e" transform="translate(339.372036 42.779647) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-10" d="M 2125 -77 
 Q 1728 -77 1398 76 
@@ -1115,7 +1115,7 @@ z
      <use xlink:href="#SourceSansPro-Regular-20" transform="translate(377.3125 0)"/>
     </g>
     <!-- venda (ask) -->
-    <g style="fill: #ea580c" transform="translate(337.032036 51.779647) scale(0.09 -0.09)">
+    <g style="fill: #a4501e" transform="translate(337.032036 51.779647) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-31" d="M 1197 0 
 L 77 3110 
@@ -1190,7 +1190,7 @@ z
    </g>
    <g id="text_15">
     <!-- Ordens de -->
-    <g style="fill: #0f766e" transform="translate(339.372036 127.896353) scale(0.09 -0.09)">
+    <g style="fill: #1f3a5f" transform="translate(339.372036 127.896353) scale(0.09 -0.09)">
      <use xlink:href="#SourceSansPro-Regular-10"/>
      <use xlink:href="#SourceSansPro-Regular-2d" transform="translate(66.40625 0)"/>
      <use xlink:href="#SourceSansPro-Regular-1f" transform="translate(100.109375 0)"/>
@@ -1202,7 +1202,7 @@ z
      <use xlink:href="#SourceSansPro-Regular-20" transform="translate(377.3125 0)"/>
     </g>
     <!-- compra (bid) -->
-    <g style="fill: #0f766e" transform="translate(334.516958 136.896353) scale(0.09 -0.09)">
+    <g style="fill: #1f3a5f" transform="translate(334.516958 136.896353) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-1e" d="M 1754 -77 
 Q 1446 -77 1177 32 

@@ -1277,7 +1277,7 @@ L 367.172563 167.148974
 L 397.862563 168.556137 
 L 402.977563 168.770202 
 L 402.977563 168.770202 
-" clip-path="url(#p0bb261bab7)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p0bb261bab7)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_35">
     <path d="M 38.789563 15.224487 
@@ -1325,7 +1325,7 @@ L 337.505563 176.328222
 L 376.379563 176.564512 
 L 402.977563 176.641144 
 L 402.977563 176.641144 
-" clip-path="url(#p0bb261bab7)" style="fill: none; stroke: #ea580c; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p0bb261bab7)" style="fill: none; stroke: #a4501e; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="patch_3">
     <path d="M 37.766563 176.7075 
@@ -1339,7 +1339,7 @@ L 406.046563 176.7075
    </g>
    <g id="text_19">
     <!-- CPR de 20% -->
-    <g style="fill: #ea580c" transform="translate(74.594563 51.9675) scale(0.09 -0.09)">
+    <g style="fill: #a4501e" transform="translate(74.594563 51.9675) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-4" d="M 2163 -77 
 Q 1766 -77 1433 70 
@@ -1491,7 +1491,7 @@ z
    </g>
    <g id="text_20">
     <!-- CPR de 6% -->
-    <g style="fill: #0f766e" transform="translate(167.892163 138.4539) scale(0.09 -0.09)">
+    <g style="fill: #1f3a5f" transform="translate(167.892163 138.4539) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-445" d="M 1715 -77 
 Q 1414 -77 1158 44 

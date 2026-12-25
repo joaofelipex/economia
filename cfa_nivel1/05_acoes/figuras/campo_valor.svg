@@ -1317,7 +1317,7 @@ L 405.794062 126.82833
 L 405.794062 112.586862 
 L 316.514062 112.586862 
 z
-" clip-path="url(#pce46e004ac)" style="fill: #0f766e"/>
+" clip-path="url(#pce46e004ac)" style="fill: #1f3a5f"/>
    </g>
    <g id="patch_5">
     <path d="M 294.194062 98.345394 
@@ -1325,7 +1325,7 @@ L 383.474062 98.345394
 L 383.474062 84.103927 
 L 294.194062 84.103927 
 z
-" clip-path="url(#pce46e004ac)" style="fill: #0f766e"/>
+" clip-path="url(#pce46e004ac)" style="fill: #1f3a5f"/>
    </g>
    <g id="patch_6">
     <path d="M 338.834062 69.862459 
@@ -1333,7 +1333,7 @@ L 442.994062 69.862459
 L 442.994062 55.620991 
 L 338.834062 55.620991 
 z
-" clip-path="url(#pce46e004ac)" style="fill: #0f766e"/>
+" clip-path="url(#pce46e004ac)" style="fill: #1f3a5f"/>
    </g>
    <g id="patch_7">
     <path d="M 323.954062 41.379523 
@@ -1341,12 +1341,12 @@ L 398.354062 41.379523
 L 398.354062 27.138055 
 L 323.954062 27.138055 
 z
-" clip-path="url(#pce46e004ac)" style="fill: #0f766e"/>
+" clip-path="url(#pce46e004ac)" style="fill: #1f3a5f"/>
    </g>
    <g id="line2d_16">
     <path d="M 309.074062 162.432 
 L 309.074062 20.017321 
-" clip-path="url(#pce46e004ac)" style="fill: none; stroke-dasharray: 5.92,2.56; stroke-dashoffset: 0; stroke: #ea580c; stroke-width: 1.6"/>
+" clip-path="url(#pce46e004ac)" style="fill: none; stroke-dasharray: 5.92,2.56; stroke-dashoffset: 0; stroke: #a4501e; stroke-width: 1.6"/>
    </g>
    <g id="patch_8">
     <path d="M 108.194063 162.432 
@@ -1493,7 +1493,7 @@ z
    </g>
    <g id="text_22">
     <!-- preço de mercado: 42 -->
-    <g style="fill: #ea580c" transform="translate(268.7175 16.599369) scale(0.09 -0.09)">
+    <g style="fill: #a4501e" transform="translate(268.7175 16.599369) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-28" d="M 525 0 
 L 525 3110 

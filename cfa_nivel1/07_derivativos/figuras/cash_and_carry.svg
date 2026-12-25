@@ -39,7 +39,7 @@ Q 9.9528 17.38248 9.9528 18.99024
 L 9.9528 54.36096 
 Q 9.9528 55.96872 12.0174 55.96872 
 z
-" clip-path="url(#pbf5ec18d3d)" style="fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pbf5ec18d3d)" style="fill: #f1f4f9; stroke: #1f3a5f; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 259.7694 55.96872 
@@ -52,7 +52,7 @@ Q 257.7048 17.38248 257.7048 18.99024
 L 257.7048 54.36096 
 Q 257.7048 55.96872 259.7694 55.96872 
 z
-" clip-path="url(#pbf5ec18d3d)" style="fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pbf5ec18d3d)" style="fill: #f1f4f9; stroke: #1f3a5f; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 12.0174 149.75472 
@@ -65,7 +65,7 @@ Q 9.9528 111.16848 9.9528 112.77624
 L 9.9528 148.14696 
 Q 9.9528 149.75472 12.0174 149.75472 
 z
-" clip-path="url(#pbf5ec18d3d)" style="fill: #fffbeb; stroke: #f59e0b; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pbf5ec18d3d)" style="fill: #fffbeb; stroke: #b8902f; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 259.7694 149.75472 
@@ -78,7 +78,7 @@ Q 257.7048 111.16848 257.7048 112.77624
 L 257.7048 148.14696 
 Q 257.7048 149.75472 259.7694 149.75472 
 z
-" clip-path="url(#pbf5ec18d3d)" style="fill: #fffbeb; stroke: #f59e0b; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pbf5ec18d3d)" style="fill: #fffbeb; stroke: #b8902f; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_1">
     <path d="M 69.138 87.588 
@@ -87,7 +87,7 @@ L 358.182 87.588
    </g>
    <g id="line2d_2">
     <defs>
-     <path id="mf413c0463d" d="M 0 3.5 
+     <path id="md75171c8b2" d="M 0 3.5 
 C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
 C 3.131218 1.81853 3.5 0.928211 3.5 0 
 C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
@@ -97,20 +97,20 @@ C -3.131218 -1.81853 -3.5 -0.928211 -3.5 0
 C -3.5 0.928211 -3.131218 1.81853 -2.474874 2.474874 
 C -1.81853 3.131218 -0.928211 3.5 0 3.5 
 z
-" style="stroke: #134e4a"/>
+" style="stroke: #0e1f38"/>
     </defs>
     <g clip-path="url(#pbf5ec18d3d)">
-     <use xlink:href="#mf413c0463d" x="69.138" y="87.588" style="fill: #134e4a; stroke: #134e4a"/>
+     <use xlink:href="#md75171c8b2" x="69.138" y="87.588" style="fill: #0e1f38; stroke: #0e1f38"/>
     </g>
    </g>
    <g id="line2d_3">
     <g clip-path="url(#pbf5ec18d3d)">
-     <use xlink:href="#mf413c0463d" x="358.182" y="87.588" style="fill: #134e4a; stroke: #134e4a"/>
+     <use xlink:href="#md75171c8b2" x="358.182" y="87.588" style="fill: #0e1f38; stroke: #0e1f38"/>
     </g>
    </g>
    <g id="text_1">
     <!-- Hoje -->
-    <g style="fill: #134e4a" transform="translate(59.723352 80.08512) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(59.723352 80.08512) scale(0.095 -0.095)">
      <defs>
       <path id="SourceSansPro-Semibold-9" d="M 531 0 
 L 531 4186 
@@ -224,7 +224,7 @@ z
    </g>
    <g id="text_2">
     <!-- Vencimento -->
-    <g style="fill: #134e4a" transform="translate(333.890203 80.08512) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(333.890203 80.08512) scale(0.095 -0.095)">
      <defs>
       <path id="SourceSansPro-Semibold-17" d="M 1280 0 
 L -26 4186 
@@ -371,7 +371,7 @@ z
    </g>
    <g id="text_3">
     <!-- Toma 240 emprestados -->
-    <g style="fill: #134e4a" transform="translate(43.069078 33.573061) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(43.069078 33.573061) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-6e" d="M 1547 0 
 L 2219 0 
@@ -612,7 +612,7 @@ z
      <use xlink:href="#HankenGrotesk-SemiBold-108" transform="translate(993.140625 0)"/>
     </g>
     <!-- Compra o ativo por 240 -->
-    <g style="fill: #134e4a" transform="translate(42.408844 43.381655) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(42.408844 43.381655) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-14" d="M 2400 -59 
 C 3272 -59 3950 378 4300 1191 
@@ -677,7 +677,7 @@ z
    </g>
    <g id="text_4">
     <!-- Entrega o ativo -->
-    <g style="fill: #134e4a" transform="translate(307.642641 33.573061) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(307.642641 33.573061) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-21" d="M 613 0 
 L 3534 0 
@@ -762,7 +762,7 @@ z
      <use xlink:href="#HankenGrotesk-SemiBold-f0" transform="translate(608.734375 0)"/>
     </g>
     <!-- Paga a dívida de 248,94 -->
-    <g style="fill: #134e4a" transform="translate(290.113734 43.381655) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(290.113734 43.381655) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-62" d="M 613 0 
 L 1281 0 
@@ -869,7 +869,7 @@ z
    </g>
    <g id="text_5">
     <!-- Vende a termo a 252 -->
-    <g style="fill: #134e4a" transform="translate(48.381891 127.359061) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(48.381891 127.359061) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-82" d="M 3388 4416 
 L 2116 1078 
@@ -921,7 +921,7 @@ z
      <use xlink:href="#HankenGrotesk-SemiBold-143" transform="translate(862.71875 0)"/>
     </g>
     <!-- Fluxo líquido: zero -->
-    <g style="fill: #134e4a" transform="translate(52.536656 137.167655) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(52.536656 137.167655) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-2e" d="M 613 0 
 L 1284 0 
@@ -1045,7 +1045,7 @@ z
    </g>
    <g id="text_6">
     <!-- Recebe 252 -->
-    <g style="fill: #134e4a" transform="translate(314.103656 127.359061) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(314.103656 127.359061) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-65" d="M 613 0 
 L 1284 0 
@@ -1112,7 +1112,7 @@ z
      <use xlink:href="#HankenGrotesk-SemiBold-143" transform="translate(463.390625 0)"/>
     </g>
     <!-- Lucro certo: 3,06 -->
-    <g style="fill: #134e4a" transform="translate(303.072328 137.167655) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(303.072328 137.167655) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-43" d="M 613 0 
 L 3216 0 

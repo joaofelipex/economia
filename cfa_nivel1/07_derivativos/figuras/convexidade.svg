@@ -1322,7 +1322,7 @@ L 277.706562 101.518323
     <path d="M 59.261222 29.922921 
 L 267.304403 173.113725 
 L 267.304403 173.113725 
-" clip-path="url(#pbb69a54e20)" style="fill: none; stroke: #f59e0b; stroke-width: 3.2; stroke-linecap: square"/>
+" clip-path="url(#pbb69a54e20)" style="fill: none; stroke: #b8902f; stroke-width: 3.2; stroke-linecap: square"/>
    </g>
    <g id="line2d_35">
     <path d="M 59.261222 29.388228 
@@ -1331,7 +1331,7 @@ L 163.805534 101.878086
 L 216.07769 137.719487 
 L 267.304403 172.586901 
 L 267.304403 172.586901 
-" clip-path="url(#pbb69a54e20)" style="fill: none; stroke: #0f766e; stroke-width: 1.5; stroke-linecap: square"/>
+" clip-path="url(#pbb69a54e20)" style="fill: none; stroke: #1f3a5f; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="patch_3">
     <path d="M 48.859063 180.3 
@@ -1345,7 +1345,7 @@ L 277.706562 180.3
    </g>
    <g id="text_19">
     <!-- Os dois quase coincidem -->
-    <g style="fill: #134e4a" transform="translate(48.859063 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(48.859063 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-53" d="M 2403 -59 
 C 3834 -59 4500 1006 4500 2209 
@@ -1574,7 +1574,7 @@ z
      <path d="M 56.509063 154.8 
 L 65.009062 154.8 
 L 73.509062 154.8 
-" style="fill: none; stroke: #f59e0b; stroke-width: 3.2; stroke-linecap: square"/>
+" style="fill: none; stroke: #b8902f; stroke-width: 3.2; stroke-linecap: square"/>
     </g>
     <g id="text_20">
      <!-- Futuro (linear) -->
@@ -1615,7 +1615,7 @@ z
      <path d="M 56.509063 167.55 
 L 65.009062 167.55 
 L 73.509062 167.55 
-" style="fill: none; stroke: #0f766e; stroke-width: 1.5; stroke-linecap: square"/>
+" style="fill: none; stroke: #1f3a5f; stroke-width: 1.5; stroke-linecap: square"/>
     </g>
     <g id="text_21">
      <!-- FRA -->
@@ -2046,7 +2046,7 @@ z
    </g>
    <g id="FillBetweenPolyCollection_1">
     <defs>
-     <path id="ma45db3e197" d="M 314.357472 -160.736249 
+     <path id="m0944b5b138" d="M 314.357472 -160.736249 
 L 314.357472 -35.7 
 L 315.402915 -35.7 
 L 316.448358 -35.7 
@@ -2452,7 +2452,7 @@ z
 "/>
     </defs>
     <g clip-path="url(#p92927b668f)">
-     <use xlink:href="#ma45db3e197" x="0" y="216" style="fill: #0f766e; fill-opacity: 0.12"/>
+     <use xlink:href="#m0944b5b138" x="0" y="216" style="fill: #1f3a5f; fill-opacity: 0.12"/>
     </g>
    </g>
    <g id="line2d_68">
@@ -2513,7 +2513,7 @@ L 514.037108 76.056232
 L 519.264324 64.395076 
 L 522.400653 57.103872 
 L 522.400653 57.103872 
-" clip-path="url(#p92927b668f)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p92927b668f)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="patch_6">
     <path d="M 303.955312 180.3 
@@ -2527,7 +2527,7 @@ L 532.802812 180.3
    </g>
    <g id="text_38">
     <!-- FRA menos futuro -->
-    <g style="fill: #134e4a" transform="translate(303.955312 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(303.955312 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-2e" d="M 613 0 
 L 1284 0 

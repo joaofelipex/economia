@@ -39,7 +39,7 @@ Q 10.229143 90.27684 10.229143 92.32812
 L 10.229143 127.19988 
 Q 10.229143 129.25116 12.501 129.25116 
 z
-" clip-path="url(#pc277cf29c8)" style="fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pc277cf29c8)" style="fill: #f1f4f9; stroke: #1f3a5f; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 163.958143 76.25976 
@@ -52,7 +52,7 @@ Q 161.686286 37.28544 161.686286 39.33672
 L 161.686286 74.20848 
 Q 161.686286 76.25976 163.958143 76.25976 
 z
-" clip-path="url(#pc277cf29c8)" style="fill: #ecfdf5; stroke: #059669; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pc277cf29c8)" style="fill: #f1f6f4; stroke: #2f6b5e; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 163.958143 182.24256 
@@ -65,7 +65,7 @@ Q 161.686286 143.26824 161.686286 145.31952
 L 161.686286 180.19128 
 Q 161.686286 182.24256 163.958143 182.24256 
 z
-" clip-path="url(#pc277cf29c8)" style="fill: #fff7ed; stroke: #ea580c; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pc277cf29c8)" style="fill: #fff7ed; stroke: #a4501e; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 101.620365 98.38831 
@@ -129,7 +129,7 @@ z
    </g>
    <g id="text_1">
     <!-- Valor esperado -->
-    <g style="fill: #134e4a" transform="translate(22.66231 106.489098) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(22.66231 106.489098) scale(0.095 -0.095)">
      <defs>
       <path id="HankenGrotesk-SemiBold-82" d="M 3388 4416 
 L 2116 1078 
@@ -287,7 +287,7 @@ z
      <use xlink:href="#HankenGrotesk-SemiBold-f0" transform="translate(615.34375 0)"/>
     </g>
     <!-- 4,02 -->
-    <g style="fill: #134e4a" transform="translate(44.888599 116.842613) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(44.888599 116.842613) scale(0.095 -0.095)">
      <defs>
       <path id="HankenGrotesk-SemiBold-145" d="M 2847 1656 
 L 2847 4416 
@@ -351,7 +351,7 @@ z
    </g>
    <g id="text_2">
     <!-- Minério sobe -->
-    <g style="fill: #134e4a" transform="translate(180.479894 53.497698) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(180.479894 53.497698) scale(0.095 -0.095)">
      <defs>
       <path id="HankenGrotesk-SemiBold-4a" d="M 4075 4416 
 L 2800 1128 
@@ -454,7 +454,7 @@ z
      <use xlink:href="#HankenGrotesk-SemiBold-b2" transform="translate(524.5625 0)"/>
     </g>
     <!-- média 4,70 -->
-    <g style="fill: #134e4a" transform="translate(184.141847 63.851213) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(184.141847 63.851213) scale(0.095 -0.095)">
      <defs>
       <path id="HankenGrotesk-SemiBold-e8" d="M 494 0 
 L 1141 0 
@@ -503,7 +503,7 @@ z
    </g>
    <g id="text_3">
     <!-- Minério cai -->
-    <g style="fill: #134e4a" transform="translate(184.481027 159.480498) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(184.481027 159.480498) scale(0.095 -0.095)">
      <defs>
       <path id="HankenGrotesk-SemiBold-a7" d="M 1700 -59 
 C 2306 -59 2781 278 2981 847 
@@ -532,7 +532,7 @@ z
      <use xlink:href="#HankenGrotesk-SemiBold-d2" transform="translate(467.234375 0)"/>
     </g>
     <!-- média 3,00 -->
-    <g style="fill: #134e4a" transform="translate(184.155206 169.834013) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(184.155206 169.834013) scale(0.095 -0.095)">
      <defs>
       <path id="HankenGrotesk-SemiBold-144" d="M 1797 -59 
 C 2659 -59 3403 413 3403 1284 
@@ -567,7 +567,7 @@ z
    </g>
    <g id="text_4">
     <!-- 0,6 -->
-    <g style="fill: #134e4a" transform="translate(112.684018 70.4478) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(112.684018 70.4478) scale(0.1 -0.1)">
      <defs>
       <path id="SourceSansPro-Regular-43f" d="M 1594 -77 
 Q 973 -77 627 473 
@@ -659,7 +659,7 @@ z
    </g>
    <g id="text_5">
     <!-- 0,4 -->
-    <g style="fill: #134e4a" transform="translate(112.684018 152.499) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(112.684018 152.499) scale(0.1 -0.1)">
      <defs>
       <path id="SourceSansPro-Regular-443" d="M 1946 0 
 L 1946 1126 
@@ -693,7 +693,7 @@ z
    </g>
    <g id="text_6">
     <!-- 0,7 -->
-    <g style="fill: #134e4a" transform="translate(275.500446 30.44784) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(275.500446 30.44784) scale(0.1 -0.1)">
      <defs>
       <path id="SourceSansPro-Regular-446" d="M 1133 0 
 Q 1158 576 1235 1056 
@@ -719,7 +719,7 @@ z
    </g>
    <g id="text_7">
     <!-- 5,00 -->
-    <g style="fill: #134e4a" transform="translate(323.366786 32.1722) scale(0.11 -0.11)">
+    <g style="fill: #0e1f38" transform="translate(323.366786 32.1722) scale(0.11 -0.11)">
      <defs>
       <path id="SourceSansPro-Bold-444" d="M 1581 -77 
 Q 1082 -77 736 86 
@@ -1033,7 +1033,7 @@ z
    </g>
    <g id="text_9">
     <!-- 0,3 -->
-    <g style="fill: #134e4a" transform="translate(275.500446 84.29394) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(275.500446 84.29394) scale(0.1 -0.1)">
      <defs>
       <path id="SourceSansPro-Regular-442" d="M 1510 -77 
 Q 1267 -77 1065 -29 
@@ -1086,7 +1086,7 @@ z
    </g>
    <g id="text_10">
     <!-- 4,00 -->
-    <g style="fill: #134e4a" transform="translate(323.366786 85.1636) scale(0.11 -0.11)">
+    <g style="fill: #0e1f38" transform="translate(323.366786 85.1636) scale(0.11 -0.11)">
      <defs>
       <path id="SourceSansPro-Bold-443" d="M 1882 0 
 L 1882 973 
@@ -1216,7 +1216,7 @@ z
    </g>
    <g id="text_12">
     <!-- 0,5 -->
-    <g style="fill: #134e4a" transform="translate(275.500446 136.43064) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(275.500446 136.43064) scale(0.1 -0.1)">
      <defs>
       <path id="SourceSansPro-Regular-444" d="M 1498 -77 
 Q 1254 -77 1052 -29 
@@ -1260,7 +1260,7 @@ z
    </g>
    <g id="text_13">
     <!-- 3,50 -->
-    <g style="fill: #134e4a" transform="translate(323.366786 138.155) scale(0.11 -0.11)">
+    <g style="fill: #0e1f38" transform="translate(323.366786 138.155) scale(0.11 -0.11)">
      <defs>
       <path id="SourceSansPro-Bold-442" d="M 1555 -77 
 Q 1056 -77 710 80 
@@ -1327,7 +1327,7 @@ z
    </g>
    <g id="text_15">
     <!-- 0,5 -->
-    <g style="fill: #134e4a" transform="translate(275.500446 190.27674) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(275.500446 190.27674) scale(0.1 -0.1)">
      <use xlink:href="#SourceSansPro-Regular-43f"/>
      <use xlink:href="#SourceSansPro-Regular-476" transform="translate(49.703125 0)"/>
      <use xlink:href="#SourceSansPro-Regular-444" transform="translate(74.609375 0)"/>
@@ -1335,7 +1335,7 @@ z
    </g>
    <g id="text_16">
     <!-- 2,50 -->
-    <g style="fill: #134e4a" transform="translate(323.366786 191.1464) scale(0.11 -0.11)">
+    <g style="fill: #0e1f38" transform="translate(323.366786 191.1464) scale(0.11 -0.11)">
      <defs>
       <path id="SourceSansPro-Bold-441" d="M 237 0 
 L 237 538 

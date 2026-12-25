@@ -1,10 +1,30 @@
-// Caixas e funções das apostilas CFA Nível I. Paleta e fontes vêm do livro de finanças corporativas.
-#import "../livro_financas_corporativas/estilo.typ": caixa, cor-destaque, cor-escura, cor-primaria, cor-suave, cor-texto, definicao, exemplo, fonte-texto, fonte-titulo, proposicao
+// Caixas e funções das apostilas CFA Nível I.
+// Tema: azul-marinho e dourado.
+#let fonte-texto = ("Libertinus Serif", "Source Serif 4")
+#let fonte-titulo = ("Hanken Grotesk", "Inter", "Source Sans Pro", "Liberation Sans")
+#let cor-primaria = rgb("#1f3a5f")
+#let cor-escura = rgb("#0e1f38")
+#let cor-destaque = rgb("#b8902f")
+#let cor-suave = rgb("#f1f4f9")
+#let cor-texto = rgb("#1c1f26")
 
-#let atencao(corpo) = caixa("Atenção", rgb("#ea580c"), rgb("#fff7ed"), corpo)
-#let mercado(corpo) = caixa("No mercado brasileiro", rgb("#b45309"), rgb("#fffbeb"), corpo)
-#let prova(corpo) = caixa("Na prova", rgb("#be123c"), rgb("#fff1f2"), corpo)
-#let calculadora(corpo) = caixa("Na calculadora (BA II Plus)", rgb("#475569"), rgb("#f8fafc"), corpo)
+// Quadro: filete superior na cor do tipo, título em versalete espaçado, sem cantos arredondados.
+#let caixa(titulo, cor, fundo, corpo) = block(
+  width: 100%, inset: (x: 12pt, top: 9pt, bottom: 10pt), fill: fundo,
+  stroke: (top: 1.8pt + cor, bottom: 0.5pt + cor.lighten(60%)),
+  above: 1.2em, below: 1.2em, breakable: true,
+)[
+  #block(sticky: true, below: 7pt)[#text(font: fonte-titulo, weight: "bold", fill: cor, size: 8.6pt, tracking: 0.8pt)[#upper(titulo)]]
+  #corpo
+]
+#let definicao(titulo, corpo) = caixa("Definição · " + titulo, rgb("#2c5282"), rgb("#f0f4fa"), corpo)
+#let proposicao(titulo, corpo) = caixa("Proposição · " + titulo, rgb("#5b4b8a"), rgb("#f4f2f8"), corpo)
+#let exemplo(titulo, corpo) = caixa("Exemplo · " + titulo, rgb("#2f6b5e"), rgb("#f1f6f4"), corpo)
+
+#let atencao(corpo) = caixa("Atenção", rgb("#a4501e"), rgb("#fbf3ec"), corpo)
+#let mercado(corpo) = caixa("No mercado brasileiro", rgb("#8a6a1c"), rgb("#faf6ea"), corpo)
+#let prova(corpo) = caixa("Na prova", rgb("#8c2f39"), rgb("#f9eff0"), corpo)
+#let calculadora(corpo) = caixa("Na calculadora (BA II Plus)", rgb("#4a5568"), rgb("#f5f6f8"), corpo)
 #let resumo(corpo) = caixa("Síntese do módulo", cor-primaria, cor-suave, corpo)
 #let objetivos(corpo) = caixa("O que você vai dominar", cor-primaria, cor-suave, corpo)
 
@@ -19,7 +39,9 @@
       #v(-0.25em)
       #grid(columns: (1.5em, 1fr), row-gutter: 0.55em, [A.], it.a, [B.], it.b, [C.], it.c)])
 ]
-#let _gabarito(n, it) = block(above: 0.75em, below: 0.75em)[
+#let _gabarito(n, it, junto: false) = block(above: 0.6em, below: 0.6em, breakable: false, sticky: junto)[
+  #set text(size: 9.8pt)
+  #set par(leading: 0.58em)
   #grid(columns: (3.1em, 1fr), column-gutter: 0.3em,
     text(font: fonte-titulo, weight: "bold", fill: cor-primaria)[#n. #it.r], it.e)
 ]
@@ -30,7 +52,7 @@
   if sys.inputs.at("cego", default: "") == "sim" { return }
   heading(level: 3)[Gabarito comentado]
   set text(size: 9.8pt)
-  for (i, it) in itens.enumerate(start: 1) { _gabarito(i, it) }
+  for (i, it) in itens.enumerate(start: 1) { _gabarito(i, it, junto: i == itens.len() - 1) }
 }
 #let prova-enunciados(itens, inicio: 1) = {
   // Simulado em inglês: hifenização inglesa e qualificadores sempre em itálico, como na prova.

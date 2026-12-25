@@ -36,16 +36,16 @@ L 386.532692 80.7
    <g id="line2d_2">
     <path d="M 48.513462 80.7 
 L 221.278846 80.7 
-" clip-path="url(#pbfda91c5c8)" style="fill: none; stroke: #0f766e; stroke-width: 5"/>
+" clip-path="url(#pbfda91c5c8)" style="fill: none; stroke: #1f3a5f; stroke-width: 5"/>
    </g>
    <g id="line2d_3">
     <path d="M 221.278846 80.7 
 L 358.364423 80.7 
-" clip-path="url(#pbfda91c5c8)" style="fill: none; stroke: #f59e0b; stroke-width: 5"/>
+" clip-path="url(#pbfda91c5c8)" style="fill: none; stroke: #b8902f; stroke-width: 5"/>
    </g>
    <g id="text_1">
     <!-- Declaração -->
-    <g style="fill: #134e4a" transform="translate(25.361547 49.2) scale(0.093 -0.093)">
+    <g style="fill: #0e1f38" transform="translate(25.361547 49.2) scale(0.093 -0.093)">
      <defs>
       <path id="HankenGrotesk-SemiBold-19" d="M 613 0 
 L 1856 0 
@@ -722,7 +722,7 @@ z
    </g>
    <g id="text_4">
     <!-- Última data com -->
-    <g style="fill: #134e4a" transform="translate(138.544448 49.2) scale(0.093 -0.093)">
+    <g style="fill: #0e1f38" transform="translate(138.544448 49.2) scale(0.093 -0.093)">
      <defs>
       <path id="HankenGrotesk-SemiBold-74" d="M 1844 4803 
 L 2322 4803 
@@ -1025,7 +1025,7 @@ z
    </g>
    <g id="text_7">
     <!-- Data ex e registro -->
-    <g style="fill: #134e4a" transform="translate(234.060534 49.2) scale(0.093 -0.093)">
+    <g style="fill: #0e1f38" transform="translate(234.060534 49.2) scale(0.093 -0.093)">
      <defs>
       <path id="HankenGrotesk-SemiBold-128" d="M 72 0 
 L 859 0 
@@ -1264,7 +1264,7 @@ z
    </g>
    <g id="text_10">
     <!-- Pagamento -->
-    <g style="fill: #134e4a" transform="translate(335.393423 49.2) scale(0.093 -0.093)">
+    <g style="fill: #0e1f38" transform="translate(335.393423 49.2) scale(0.093 -0.093)">
      <defs>
       <path id="HankenGrotesk-SemiBold-62" d="M 613 0 
 L 1281 0 
@@ -1391,7 +1391,7 @@ z
    </g>
    <g id="text_13">
     <!-- ação negociada com o dividendo -->
-    <g style="fill: #0f766e" transform="translate(62.054784 131.1) scale(0.09 -0.09)">
+    <g style="fill: #1f3a5f" transform="translate(62.054784 131.1) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-113" d="M 1754 -77 
 Q 1446 -77 1177 32 
@@ -1471,7 +1471,7 @@ z
    </g>
    <g id="text_14">
     <!-- ação negociada sem o dividendo -->
-    <g style="fill: #b45309" transform="translate(235.099309 131.1) scale(0.09 -0.09)">
+    <g style="fill: #8a6a1c" transform="translate(235.099309 131.1) scale(0.09 -0.09)">
      <use xlink:href="#SourceSansPro-Regular-1c"/>
      <use xlink:href="#SourceSansPro-Regular-113" transform="translate(50.40625 0)"/>
      <use xlink:href="#SourceSansPro-Regular-fb" transform="translate(95 0)"/>
@@ -1506,7 +1506,7 @@ z
    </g>
    <g id="line2d_4">
     <defs>
-     <path id="mee72d73a84" d="M 0 4.5 
+     <path id="m796c3c716c" d="M 0 4.5 
 C 1.193414 4.5 2.338109 4.025852 3.181981 3.181981 
 C 4.025852 2.338109 4.5 1.193414 4.5 0 
 C 4.5 -1.193414 4.025852 -2.338109 3.181981 -3.181981 
@@ -1516,25 +1516,25 @@ C -4.025852 -2.338109 -4.5 -1.193414 -4.5 0
 C -4.5 1.193414 -4.025852 2.338109 -3.181981 3.181981 
 C -2.338109 4.025852 -1.193414 4.5 0 4.5 
 z
-" style="stroke: #134e4a"/>
+" style="stroke: #0e1f38"/>
     </defs>
     <g clip-path="url(#pbfda91c5c8)">
-     <use xlink:href="#mee72d73a84" x="48.513462" y="80.7" style="fill: #134e4a; stroke: #134e4a"/>
+     <use xlink:href="#m796c3c716c" x="48.513462" y="80.7" style="fill: #0e1f38; stroke: #0e1f38"/>
     </g>
    </g>
    <g id="line2d_5">
     <g clip-path="url(#pbfda91c5c8)">
-     <use xlink:href="#mee72d73a84" x="172.453846" y="80.7" style="fill: #134e4a; stroke: #134e4a"/>
+     <use xlink:href="#m796c3c716c" x="172.453846" y="80.7" style="fill: #0e1f38; stroke: #0e1f38"/>
     </g>
    </g>
    <g id="line2d_6">
     <g clip-path="url(#pbfda91c5c8)">
-     <use xlink:href="#mee72d73a84" x="270.103846" y="80.7" style="fill: #134e4a; stroke: #134e4a"/>
+     <use xlink:href="#m796c3c716c" x="270.103846" y="80.7" style="fill: #0e1f38; stroke: #0e1f38"/>
     </g>
    </g>
    <g id="line2d_7">
     <g clip-path="url(#pbfda91c5c8)">
-     <use xlink:href="#mee72d73a84" x="358.364423" y="80.7" style="fill: #134e4a; stroke: #134e4a"/>
+     <use xlink:href="#m796c3c716c" x="358.364423" y="80.7" style="fill: #0e1f38; stroke: #0e1f38"/>
     </g>
    </g>
   </g>

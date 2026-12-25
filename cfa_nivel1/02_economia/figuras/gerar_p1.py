@@ -34,7 +34,7 @@ t = np.linspace(0, 4, 400); gap = -np.cos(np.pi * t / 2)
 ax = axs[0]; ax.plot(t, 100 + 3 * t, color=CINZA, ls="--", lw=1.4); ax.plot(t, 100 + 3 * t + 4.5 * gap, color=TEAL)
 ax.text(3.98, 113.2, "Produto potencial", color=CINZA, ha="right", fontsize=8.5); ax.text(0.98, 107.2, "Produto efetivo", color=TEAL, ha="right", fontsize=8.5)
 ax.set_yticks([]); ax.set_ylabel("Produto real"); ax.set_ylim(94, 119)
-for i, (n, c) in enumerate((("Recuperação", "#ecfdf5"), ("Expansão", "#d1fae5"), ("Desaceleração", "#fef3c7"), ("Contração", "#ffedd5"))):
+for i, (n, c) in enumerate((("Recuperação", "#f1f6f4"), ("Expansão", "#dcebe6"), ("Desaceleração", "#fef3c7"), ("Contração", "#ffedd5"))):
     for x in axs: x.axvspan(i, i + 1, color=c, lw=0)
     ax.text(i + 0.5, 117, n, ha="center", color=ESC, fontsize=9, fontweight="semibold")
 ax = axs[1]; ax.plot(t, gap, color=LAR); ax.axhline(0, color=CINZA, lw=1); ax.set_ylabel("Hiato"); ax.set_yticks([0]); ax.set_xticks([]); ax.set_ylim(-1.3, 1.3)
@@ -57,7 +57,7 @@ salvar(fig, PASTA, "transmissao")
 
 # 5. Arquétipos de países
 fig, ax = plt.subplots(figsize=(5.8, 3.7)); ax.grid(False); ax.set_xlim(0, 2); ax.set_ylim(0, 2)
-for (x, y, n, d, c) in ((0, 1, "Bilateralismo", "acordos dois a dois,\num parceiro por vez", "#eff6ff"), (1, 1, "Multilateralismo", "regras comuns e\nintegração ampla", "#ecfdf5"),
+for (x, y, n, d, c) in ((0, 1, "Bilateralismo", "acordos dois a dois,\num parceiro por vez", "#eff6ff"), (1, 1, "Multilateralismo", "regras comuns e\nintegração ampla", "#f1f6f4"),
                         (0, 0, "Autarquia", "autossuficiência,\npouco comércio e finanças", "#f3f4f6"), (1, 0, "Hegemonia", "influência global e\nregras próprias", "#fff7ed")):
     ax.add_patch(plt.Rectangle((x, y), 1, 1, fc=c, ec="white", lw=3)); ax.text(x + 0.5, y + 0.64, n, ha="center", color=ESC, fontsize=11, fontweight="semibold", fontfamily="Hanken Grotesk")
     ax.text(x + 0.5, y + 0.3, d, ha="center", color="#374151", fontsize=9)
@@ -69,7 +69,7 @@ salvar(fig, PASTA, "arquetipos")
 fig, ax = plt.subplots(figsize=(6.6, 3.9)); P = np.linspace(12, 34, 50)
 D = lambda p: 500 - 10 * p
 S = lambda p: 50 + 5 * p
-ax.fill([0, S(20), S(24), 0], [20, 20, 24, 24], color="#ccfbf1"); ax.fill([S(20), S(24), S(24)], [20, 20, 24], color="#fdba74"); ax.fill([D(24), D(24), D(20)], [20, 24, 20], color="#fdba74")
+ax.fill([0, S(20), S(24), 0], [20, 20, 24, 24], color="#dde4ef"); ax.fill([S(20), S(24), S(24)], [20, 20, 24], color="#fdba74"); ax.fill([D(24), D(24), D(20)], [20, 24, 20], color="#fdba74")
 ax.fill([S(24), D(24), D(24), S(24)], [20, 20, 24, 24], color="#dbeafe")
 ax.plot(D(P), P, color=TEAL); ax.plot(S(P), P, color=AZUL); ax.plot([0, 360], [20, 20], color=CINZA, lw=1.3); ax.plot([0, 360], [24, 24], color=LAR, lw=1.3)
 ax.text(364, 20, "Preço mundial: 20", va="center", fontsize=8.5, color=CINZA); ax.text(364, 24, "Com tarifa: 24", va="center", fontsize=8.5, color=LAR)

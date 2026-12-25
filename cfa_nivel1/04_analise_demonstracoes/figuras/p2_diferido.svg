@@ -749,7 +749,7 @@ L 253.473281 29.454545
    </g>
    <g id="FillBetweenPolyCollection_1">
     <defs>
-     <path id="m4d273e9dc0" d="M 43.227784 -164.945455 
+     <path id="m528a70c8f9" d="M 43.227784 -164.945455 
 L 43.227784 -164.945455 
 L 93.286236 -103.4 
 L 143.344688 -41.854545 
@@ -762,10 +762,10 @@ L 143.344688 -103.4
 L 93.286236 -134.172727 
 L 43.227784 -164.945455 
 z
-" style="stroke: #0f766e; stroke-opacity: 0.1"/>
+" style="stroke: #1f3a5f; stroke-opacity: 0.1"/>
     </defs>
     <g clip-path="url(#p5024208a3d)">
-     <use xlink:href="#m4d273e9dc0" x="0" y="194.4" style="fill: #0f766e; fill-opacity: 0.1; stroke: #0f766e; stroke-opacity: 0.1"/>
+     <use xlink:href="#m528a70c8f9" x="0" y="194.4" style="fill: #1f3a5f; fill-opacity: 0.1; stroke: #1f3a5f; stroke-opacity: 0.1"/>
     </g>
    </g>
    <g id="line2d_25">
@@ -774,9 +774,9 @@ L 93.286236 60.227273
 L 143.344688 91 
 L 193.403139 121.772727 
 L 243.461591 152.545455 
-" clip-path="url(#p5024208a3d)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p5024208a3d)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
     <defs>
-     <path id="meb608b5461" d="M 0 2 
+     <path id="m08b56ca37a" d="M 0 2 
 C 0.530406 2 1.03916 1.789267 1.414214 1.414214 
 C 1.789267 1.03916 2 0.530406 2 0 
 C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214 
@@ -786,14 +786,14 @@ C -1.789267 -1.03916 -2 -0.530406 -2 0
 C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214 
 C -1.03916 1.789267 -0.530406 2 0 2 
 z
-" style="stroke: #0f766e"/>
+" style="stroke: #1f3a5f"/>
     </defs>
     <g clip-path="url(#p5024208a3d)">
-     <use xlink:href="#meb608b5461" x="43.227784" y="29.454545" style="fill: #0f766e; stroke: #0f766e"/>
-     <use xlink:href="#meb608b5461" x="93.286236" y="60.227273" style="fill: #0f766e; stroke: #0f766e"/>
-     <use xlink:href="#meb608b5461" x="143.344688" y="91" style="fill: #0f766e; stroke: #0f766e"/>
-     <use xlink:href="#meb608b5461" x="193.403139" y="121.772727" style="fill: #0f766e; stroke: #0f766e"/>
-     <use xlink:href="#meb608b5461" x="243.461591" y="152.545455" style="fill: #0f766e; stroke: #0f766e"/>
+     <use xlink:href="#m08b56ca37a" x="43.227784" y="29.454545" style="fill: #1f3a5f; stroke: #1f3a5f"/>
+     <use xlink:href="#m08b56ca37a" x="93.286236" y="60.227273" style="fill: #1f3a5f; stroke: #1f3a5f"/>
+     <use xlink:href="#m08b56ca37a" x="143.344688" y="91" style="fill: #1f3a5f; stroke: #1f3a5f"/>
+     <use xlink:href="#m08b56ca37a" x="193.403139" y="121.772727" style="fill: #1f3a5f; stroke: #1f3a5f"/>
+     <use xlink:href="#m08b56ca37a" x="243.461591" y="152.545455" style="fill: #1f3a5f; stroke: #1f3a5f"/>
     </g>
    </g>
    <g id="line2d_26">
@@ -802,21 +802,21 @@ L 93.286236 91
 L 143.344688 152.545455 
 L 193.403139 152.545455 
 L 243.461591 152.545455 
-" clip-path="url(#p5024208a3d)" style="fill: none; stroke: #f59e0b; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p5024208a3d)" style="fill: none; stroke: #b8902f; stroke-width: 2; stroke-linecap: square"/>
     <defs>
-     <path id="mfd5b1c1aa8" d="M -2 2 
+     <path id="mfaa39b1646" d="M -2 2 
 L 2 2 
 L 2 -2 
 L -2 -2 
 z
-" style="stroke: #f59e0b; stroke-linejoin: miter"/>
+" style="stroke: #b8902f; stroke-linejoin: miter"/>
     </defs>
     <g clip-path="url(#p5024208a3d)">
-     <use xlink:href="#mfd5b1c1aa8" x="43.227784" y="29.454545" style="fill: #f59e0b; stroke: #f59e0b; stroke-linejoin: miter"/>
-     <use xlink:href="#mfd5b1c1aa8" x="93.286236" y="91" style="fill: #f59e0b; stroke: #f59e0b; stroke-linejoin: miter"/>
-     <use xlink:href="#mfd5b1c1aa8" x="143.344688" y="152.545455" style="fill: #f59e0b; stroke: #f59e0b; stroke-linejoin: miter"/>
-     <use xlink:href="#mfd5b1c1aa8" x="193.403139" y="152.545455" style="fill: #f59e0b; stroke: #f59e0b; stroke-linejoin: miter"/>
-     <use xlink:href="#mfd5b1c1aa8" x="243.461591" y="152.545455" style="fill: #f59e0b; stroke: #f59e0b; stroke-linejoin: miter"/>
+     <use xlink:href="#mfaa39b1646" x="43.227784" y="29.454545" style="fill: #b8902f; stroke: #b8902f; stroke-linejoin: miter"/>
+     <use xlink:href="#mfaa39b1646" x="93.286236" y="91" style="fill: #b8902f; stroke: #b8902f; stroke-linejoin: miter"/>
+     <use xlink:href="#mfaa39b1646" x="143.344688" y="152.545455" style="fill: #b8902f; stroke: #b8902f; stroke-linejoin: miter"/>
+     <use xlink:href="#mfaa39b1646" x="193.403139" y="152.545455" style="fill: #b8902f; stroke: #b8902f; stroke-linejoin: miter"/>
+     <use xlink:href="#mfaa39b1646" x="243.461591" y="152.545455" style="fill: #b8902f; stroke: #b8902f; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="patch_3">
@@ -831,7 +831,7 @@ L 253.473281 158.7
    </g>
    <g id="text_14">
     <!-- Valor contábil -->
-    <g style="fill: #0f766e" transform="translate(160.865146 86.89697) scale(0.085 -0.085)">
+    <g style="fill: #1f3a5f" transform="translate(160.865146 86.89697) scale(0.085 -0.085)">
      <defs>
       <path id="SourceSansPro-Regular-17" d="M 1344 0 
 L 0 4198 
@@ -1030,7 +1030,7 @@ z
    </g>
    <g id="text_15">
     <!-- Base fiscal -->
-    <g style="fill: #b45309" transform="translate(53.646282 113.566667) scale(0.085 -0.085)">
+    <g style="fill: #8a6a1c" transform="translate(53.646282 113.566667) scale(0.085 -0.085)">
      <defs>
       <path id="SourceSansPro-Regular-3" d="M 576 0 
 L 576 4198 
@@ -1181,7 +1181,7 @@ z
    </g>
    <g id="text_16">
     <!-- diferença -->
-    <g style="fill: #134e4a" transform="translate(143.727767 130.963106) scale(0.08 -0.08)">
+    <g style="fill: #0e1f38" transform="translate(143.727767 130.963106) scale(0.08 -0.08)">
      <defs>
       <path id="SourceSansPro-Regular-113" d="M 1754 -77 
 Q 1446 -77 1177 32 
@@ -1238,7 +1238,7 @@ z
      <use xlink:href="#SourceSansPro-Regular-1c" transform="translate(340.484375 0)"/>
     </g>
     <!-- temporária -->
-    <g style="fill: #134e4a" transform="translate(140.683392 139.210606) scale(0.08 -0.08)">
+    <g style="fill: #0e1f38" transform="translate(140.683392 139.210606) scale(0.08 -0.08)">
      <defs>
       <path id="SourceSansPro-Regular-2b" d="M 525 -1312 
 L 525 3110 
@@ -1292,7 +1292,7 @@ z
    </g>
    <g id="text_17">
     <!-- Equipamento ($) -->
-    <g style="fill: #134e4a" transform="translate(33.216094 15.3) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(33.216094 15.3) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-21" d="M 613 0 
 L 3534 0 
@@ -1859,7 +1859,7 @@ L 332.362183 158.7
 L 332.362183 158.7 
 L 308.158097 158.7 
 z
-" clip-path="url(#p8636da94b8)" style="fill: #2563eb"/>
+" clip-path="url(#p8636da94b8)" style="fill: #3b6ea8"/>
    </g>
    <g id="patch_7">
     <path d="M 352.165527 158.7 
@@ -1867,7 +1867,7 @@ L 376.369613 158.7
 L 376.369613 100.671429 
 L 352.165527 100.671429 
 z
-" clip-path="url(#p8636da94b8)" style="fill: #2563eb"/>
+" clip-path="url(#p8636da94b8)" style="fill: #3b6ea8"/>
    </g>
    <g id="patch_8">
     <path d="M 396.172957 158.7 
@@ -1875,7 +1875,7 @@ L 420.377043 158.7
 L 420.377043 42.642857 
 L 396.172957 42.642857 
 z
-" clip-path="url(#p8636da94b8)" style="fill: #2563eb"/>
+" clip-path="url(#p8636da94b8)" style="fill: #3b6ea8"/>
    </g>
    <g id="patch_9">
     <path d="M 440.180387 158.7 
@@ -1883,7 +1883,7 @@ L 464.384473 158.7
 L 464.384473 100.671429 
 L 440.180387 100.671429 
 z
-" clip-path="url(#p8636da94b8)" style="fill: #2563eb"/>
+" clip-path="url(#p8636da94b8)" style="fill: #3b6ea8"/>
    </g>
    <g id="patch_10">
     <path d="M 484.187817 158.7 
@@ -1891,7 +1891,7 @@ L 508.391903 158.7
 L 508.391903 158.7 
 L 484.187817 158.7 
 z
-" clip-path="url(#p8636da94b8)" style="fill: #2563eb"/>
+" clip-path="url(#p8636da94b8)" style="fill: #3b6ea8"/>
    </g>
    <g id="patch_11">
     <path d="M 298.146406 158.7 
@@ -1939,7 +1939,7 @@ L 518.403594 158.7
    </g>
    <g id="text_37">
     <!-- Passivo fiscal diferido ($) -->
-    <g style="fill: #134e4a" transform="translate(298.146406 15.3) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(298.146406 15.3) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-62" d="M 613 0 
 L 1281 0 

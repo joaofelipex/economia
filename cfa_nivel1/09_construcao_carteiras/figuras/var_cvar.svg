@@ -1040,7 +1040,7 @@ z
    </g>
    <g id="FillBetweenPolyCollection_1">
     <defs>
-     <path id="m1b6fdcc146" d="M 102.634347 -36.152864 
+     <path id="m3b34d1a583" d="M 102.634347 -36.152864 
 L 102.634347 -35.978437 
 L 103.228489 -35.978437 
 L 103.822631 -35.978437 
@@ -1328,7 +1328,7 @@ z
 "/>
     </defs>
     <g clip-path="url(#p02ee55f0d7)">
-     <use xlink:href="#m1b6fdcc146" x="0" y="241.132391" style="fill: #ea580c; fill-opacity: 0.45"/>
+     <use xlink:href="#m3b34d1a583" x="0" y="241.132391" style="fill: #a4501e; fill-opacity: 0.45"/>
     </g>
    </g>
    <g id="line2d_29">
@@ -1416,17 +1416,17 @@ L 384.851914 204.35491
 L 392.575763 204.734061 
 L 399.111328 204.917191 
 L 399.111328 204.917191 
-" clip-path="url(#p02ee55f0d7)" style="fill: none; stroke: #134e4a; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p02ee55f0d7)" style="fill: none; stroke: #0e1f38; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_30">
     <path d="M 186.052189 205.153953 
 L 186.052189 95.890953 
-" clip-path="url(#p02ee55f0d7)" style="fill: none; stroke: #ea580c; stroke-width: 1.5; stroke-linecap: square"/>
+" clip-path="url(#p02ee55f0d7)" style="fill: none; stroke: #a4501e; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_31">
     <path d="M 169.153001 205.153953 
 L 169.153001 131.464953 
-" clip-path="url(#p02ee55f0d7)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #7c3aed; stroke-width: 1.5"/>
+" clip-path="url(#p02ee55f0d7)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #6b5b95; stroke-width: 1.5"/>
    </g>
    <g id="patch_3">
     <path d="M 41.991328 205.153953 
@@ -1440,7 +1440,7 @@ L 399.111328 205.153953
    </g>
    <g id="text_17">
     <!-- VaR de 5%: perda de 1,92% -->
-    <g style="fill: #ea580c" transform="translate(80.530749 92.333553) scale(0.095 -0.095)">
+    <g style="fill: #a4501e" transform="translate(80.530749 92.333553) scale(0.095 -0.095)">
      <defs>
       <path id="SourceSansPro-Regular-17" d="M 1344 0 
 L 0 4198 
@@ -1585,7 +1585,7 @@ z
    </g>
    <g id="text_18">
     <!-- CVaR: perda média de 2,43% -->
-    <g style="fill: #7c3aed" transform="translate(57.695545 127.907553) scale(0.095 -0.095)">
+    <g style="fill: #6b5b95" transform="translate(57.695545 127.907553) scale(0.095 -0.095)">
      <defs>
       <path id="SourceSansPro-Regular-4" d="M 2163 -77 
 Q 1766 -77 1433 70 
@@ -1737,7 +1737,7 @@ Q 162.444094 181.867596 177.636937 189.051232
    </g>
    <g id="text_20">
     <!-- VaR e CVaR na distribuição de retornos -->
-    <g style="fill: #134e4a" transform="translate(41.991328 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(41.991328 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-82" d="M 3388 4416 
 L 2116 1078 

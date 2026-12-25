@@ -1712,7 +1712,7 @@ L 41.430248 133.896203
 L 40.652272 134.250015 
 L 39.874297 134.603828 
 z
-" clip-path="url(#pc20fd10385)" style="fill: #99c9c4"/>
+" clip-path="url(#pc20fd10385)" style="fill: #a8b8d0"/>
    </g>
    <g id="FillBetweenPolyCollection_2">
     <path d="M 39.874297 81.708828 
@@ -2326,7 +2326,7 @@ L 155.792653 81.708828
 L 156.570628 81.531922 
 L 272.488984 28.813828 
 L 272.488984 28.813828 
-" clip-path="url(#pc20fd10385)" style="fill: none; stroke: #134e4a; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pc20fd10385)" style="fill: none; stroke: #0e1f38; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="patch_3">
     <path d="M 39.874297 187.498828 
@@ -2340,7 +2340,7 @@ L 272.488984 187.498828
    </g>
    <g id="text_19">
     <!-- Ativo -->
-    <g style="fill: #134e4a" transform="translate(175.193672 145.182828) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(175.193672 145.182828) scale(0.095 -0.095)">
      <defs>
       <path id="SourceSansPro-Regular-2" d="M 1299 2349 
 L 1101 1709 
@@ -2403,7 +2403,7 @@ z
    </g>
    <g id="text_21">
     <!-- Put protetora -->
-    <g style="fill: #134e4a" transform="translate(39.874297 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(39.874297 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-62" d="M 613 0 
 L 1281 0 
@@ -4080,7 +4080,7 @@ L 409.768278 81.708828
 L 410.546253 81.531922 
 L 526.464609 28.813828 
 L 526.464609 28.813828 
-" clip-path="url(#p60e98b0637)" style="fill: none; stroke: #134e4a; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p60e98b0637)" style="fill: none; stroke: #0e1f38; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="patch_6">
     <path d="M 293.849922 187.498828 
@@ -4094,7 +4094,7 @@ L 526.464609 187.498828
    </g>
    <g id="text_32">
     <!-- Título que paga X -->
-    <g style="fill: #134e4a" transform="translate(375.92832 139.893328) scale(0.095 -0.095)">
+    <g style="fill: #0e1f38" transform="translate(375.92832 139.893328) scale(0.095 -0.095)">
      <defs>
       <path id="SourceSansPro-Regular-15" d="M 1446 0 
 L 1446 3750 
@@ -4351,7 +4351,7 @@ z
    </g>
    <g id="text_34">
     <!-- Call fiduciária -->
-    <g style="fill: #134e4a" transform="translate(293.849922 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(293.849922 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-14" d="M 2400 -59 
 C 3272 -59 3950 378 4300 1191 

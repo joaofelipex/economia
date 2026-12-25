@@ -808,7 +808,7 @@ L 158.409531 146.5392
 L 174.777531 108.1008 
 L 35.649531 108.1008 
 z
-" clip-path="url(#pcd63ecdb6f)" style="fill: #ccfbf1; stroke: #ccfbf1; stroke-linejoin: miter"/>
+" clip-path="url(#pcd63ecdb6f)" style="fill: #dde4ef; stroke: #dde4ef; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 158.409531 146.5392 
@@ -883,7 +883,7 @@ L 177.616878 24.948343
 L 173.942429 20.633829 
 L 170.26798 16.319314 
 L 166.593531 12.0048 
-" clip-path="url(#pcd63ecdb6f)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pcd63ecdb6f)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_11">
     <path d="M 125.673531 223.416 
@@ -936,7 +936,7 @@ L 210.185858 24.948343
 L 212.023082 20.633829 
 L 213.860307 16.319314 
 L 215.697531 12.0048 
-" clip-path="url(#pcd63ecdb6f)" style="fill: none; stroke: #2563eb; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pcd63ecdb6f)" style="fill: none; stroke: #3b6ea8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_12">
     <path d="M 35.649531 146.5392 
@@ -946,7 +946,7 @@ L 330.273531 146.5392
    <g id="line2d_13">
     <path d="M 35.649531 108.1008 
 L 330.273531 108.1008 
-" clip-path="url(#pcd63ecdb6f)" style="fill: none; stroke: #ea580c; stroke-width: 1.3; stroke-linecap: square"/>
+" clip-path="url(#pcd63ecdb6f)" style="fill: none; stroke: #a4501e; stroke-width: 1.3; stroke-linecap: square"/>
    </g>
    <g id="line2d_14">
     <path d="M 158.409531 223.416 
@@ -1069,7 +1069,7 @@ z
    </g>
    <g id="text_13">
     <!-- Com tarifa: 24 -->
-    <g style="fill: #ea580c" transform="translate(333.547131 110.2258) scale(0.085 -0.085)">
+    <g style="fill: #a4501e" transform="translate(333.547131 110.2258) scale(0.085 -0.085)">
      <defs>
       <path id="SourceSansPro-Regular-4" d="M 2163 -77 
 Q 1766 -77 1433 70 
@@ -1140,7 +1140,7 @@ z
    </g>
    <g id="text_14">
     <!-- A -->
-    <g style="fill: #134e4a" transform="translate(94.239688 131.16384) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(94.239688 131.16384) scale(0.1 -0.1)">
      <defs>
       <path id="SourceSansPro-Semibold-2" d="M 1389 2227 
 L 1242 1715 
@@ -1169,7 +1169,7 @@ z
    </g>
    <g id="text_15">
     <!-- B -->
-    <g style="fill: #134e4a" transform="translate(166.063575 140.77344) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(166.063575 140.77344) scale(0.1 -0.1)">
      <defs>
       <path id="SourceSansPro-Semibold-3" d="M 531 0 
 L 531 4186 
@@ -1214,7 +1214,7 @@ z
    </g>
    <g id="text_16">
     <!-- C -->
-    <g style="fill: #134e4a" transform="translate(208.725844 131.16384) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(208.725844 131.16384) scale(0.1 -0.1)">
      <defs>
       <path id="SourceSansPro-Semibold-4" d="M 2202 -77 
 Q 1805 -77 1459 64 
@@ -1249,7 +1249,7 @@ z
    </g>
    <g id="text_17">
     <!-- D -->
-    <g style="fill: #134e4a" transform="translate(253.492531 140.77344) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(253.492531 140.77344) scale(0.1 -0.1)">
      <defs>
       <path id="SourceSansPro-Semibold-5" d="M 531 0 
 L 531 4186 
@@ -1278,7 +1278,7 @@ z
    </g>
    <g id="text_18">
     <!-- Demanda -->
-    <g style="fill: #0f766e" transform="translate(128.505325 23.8644) scale(0.09 -0.09)">
+    <g style="fill: #1f3a5f" transform="translate(128.505325 23.8644) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-5" d="M 576 0 
 L 576 4198 
@@ -1313,7 +1313,7 @@ z
    </g>
    <g id="text_19">
     <!-- Oferta interna -->
-    <g style="fill: #2563eb" transform="translate(217.334331 21.94248) scale(0.09 -0.09)">
+    <g style="fill: #3b6ea8" transform="translate(217.334331 21.94248) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-10" d="M 2125 -77 
 Q 1728 -77 1398 76 

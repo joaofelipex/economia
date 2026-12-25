@@ -1242,9 +1242,9 @@ L 195.522713 37.39886
 L 212.17617 35.065857 
 L 228.829626 33.091013 
 L 245.483082 31.419343 
-" clip-path="url(#p67b38dc166)" style="fill: none; stroke: #ea580c; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p67b38dc166)" style="fill: none; stroke: #a4501e; stroke-width: 2; stroke-linecap: square"/>
     <defs>
-     <path id="m1a9b17ff24" d="M 0 1.75 
+     <path id="m752609621b" d="M 0 1.75 
 C 0.464105 1.75 0.909265 1.565609 1.237437 1.237437 
 C 1.565609 0.909265 1.75 0.464105 1.75 0 
 C 1.75 -0.464105 1.565609 -0.909265 1.237437 -1.237437 
@@ -1254,22 +1254,22 @@ C -1.565609 -0.909265 -1.75 -0.464105 -1.75 0
 C -1.75 0.464105 -1.565609 0.909265 -1.237437 1.237437 
 C -0.909265 1.565609 -0.464105 1.75 0 1.75 
 z
-" style="stroke: #ea580c"/>
+" style="stroke: #a4501e"/>
     </defs>
     <g clip-path="url(#p67b38dc166)">
-     <use xlink:href="#m1a9b17ff24" x="45.641605" y="90.309766" style="fill: #ea580c; stroke: #ea580c"/>
-     <use xlink:href="#m1a9b17ff24" x="62.295062" y="79.853972" style="fill: #ea580c; stroke: #ea580c"/>
-     <use xlink:href="#m1a9b17ff24" x="78.948518" y="71.003333" style="fill: #ea580c; stroke: #ea580c"/>
-     <use xlink:href="#m1a9b17ff24" x="95.601974" y="63.51143" style="fill: #ea580c; stroke: #ea580c"/>
-     <use xlink:href="#m1a9b17ff24" x="112.255431" y="57.16967" style="fill: #ea580c; stroke: #ea580c"/>
-     <use xlink:href="#m1a9b17ff24" x="128.908887" y="51.801486" style="fill: #ea580c; stroke: #ea580c"/>
-     <use xlink:href="#m1a9b17ff24" x="145.562344" y="47.257417" style="fill: #ea580c; stroke: #ea580c"/>
-     <use xlink:href="#m1a9b17ff24" x="162.2158" y="43.410946" style="fill: #ea580c; stroke: #ea580c"/>
-     <use xlink:href="#m1a9b17ff24" x="178.869257" y="40.154978" style="fill: #ea580c; stroke: #ea580c"/>
-     <use xlink:href="#m1a9b17ff24" x="195.522713" y="37.39886" style="fill: #ea580c; stroke: #ea580c"/>
-     <use xlink:href="#m1a9b17ff24" x="212.17617" y="35.065857" style="fill: #ea580c; stroke: #ea580c"/>
-     <use xlink:href="#m1a9b17ff24" x="228.829626" y="33.091013" style="fill: #ea580c; stroke: #ea580c"/>
-     <use xlink:href="#m1a9b17ff24" x="245.483082" y="31.419343" style="fill: #ea580c; stroke: #ea580c"/>
+     <use xlink:href="#m752609621b" x="45.641605" y="90.309766" style="fill: #a4501e; stroke: #a4501e"/>
+     <use xlink:href="#m752609621b" x="62.295062" y="79.853972" style="fill: #a4501e; stroke: #a4501e"/>
+     <use xlink:href="#m752609621b" x="78.948518" y="71.003333" style="fill: #a4501e; stroke: #a4501e"/>
+     <use xlink:href="#m752609621b" x="95.601974" y="63.51143" style="fill: #a4501e; stroke: #a4501e"/>
+     <use xlink:href="#m752609621b" x="112.255431" y="57.16967" style="fill: #a4501e; stroke: #a4501e"/>
+     <use xlink:href="#m752609621b" x="128.908887" y="51.801486" style="fill: #a4501e; stroke: #a4501e"/>
+     <use xlink:href="#m752609621b" x="145.562344" y="47.257417" style="fill: #a4501e; stroke: #a4501e"/>
+     <use xlink:href="#m752609621b" x="162.2158" y="43.410946" style="fill: #a4501e; stroke: #a4501e"/>
+     <use xlink:href="#m752609621b" x="178.869257" y="40.154978" style="fill: #a4501e; stroke: #a4501e"/>
+     <use xlink:href="#m752609621b" x="195.522713" y="37.39886" style="fill: #a4501e; stroke: #a4501e"/>
+     <use xlink:href="#m752609621b" x="212.17617" y="35.065857" style="fill: #a4501e; stroke: #a4501e"/>
+     <use xlink:href="#m752609621b" x="228.829626" y="33.091013" style="fill: #a4501e; stroke: #a4501e"/>
+     <use xlink:href="#m752609621b" x="245.483082" y="31.419343" style="fill: #a4501e; stroke: #a4501e"/>
     </g>
    </g>
    <g id="line2d_26">
@@ -1350,7 +1350,7 @@ z
    </g>
    <g id="text_16">
     <!-- quem rola vende barato -->
-    <g style="fill: #ea580c" transform="translate(125.578196 71.107109) scale(0.085 -0.085)">
+    <g style="fill: #a4501e" transform="translate(125.578196 71.107109) scale(0.085 -0.085)">
      <defs>
       <path id="SourceSansPro-Regular-2c" d="M 2496 -1312 
 L 2496 -205 
@@ -1463,7 +1463,7 @@ z
      <use xlink:href="#SourceSansPro-Regular-2a" transform="translate(939.890625 0)"/>
     </g>
     <!-- e compra caro -->
-    <g style="fill: #ea580c" transform="translate(125.578196 79.607109) scale(0.085 -0.085)">
+    <g style="fill: #a4501e" transform="translate(125.578196 79.607109) scale(0.085 -0.085)">
      <use xlink:href="#SourceSansPro-Regular-20"/>
      <use xlink:href="#SourceSansPro-Regular-1" transform="translate(49.59375 0)"/>
      <use xlink:href="#SourceSansPro-Regular-1e" transform="translate(69.59375 0)"/>
@@ -1481,7 +1481,7 @@ z
    </g>
    <g id="text_17">
     <!-- Contango -->
-    <g style="fill: #134e4a" transform="translate(35.649531 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(35.649531 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-14" d="M 2400 -59 
 C 3272 -59 3950 378 4300 1191 
@@ -1841,9 +1841,9 @@ L 429.648338 143.220671
 L 446.301795 145.553674 
 L 462.955251 147.528518 
 L 479.608707 149.200188 
-" clip-path="url(#p11b0e4008c)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p11b0e4008c)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
     <defs>
-     <path id="m529c2da4db" d="M 0 1.75 
+     <path id="md231af1d57" d="M 0 1.75 
 C 0.464105 1.75 0.909265 1.565609 1.237437 1.237437 
 C 1.565609 0.909265 1.75 0.464105 1.75 0 
 C 1.75 -0.464105 1.565609 -0.909265 1.237437 -1.237437 
@@ -1853,22 +1853,22 @@ C -1.565609 -0.909265 -1.75 -0.464105 -1.75 0
 C -1.75 0.464105 -1.565609 0.909265 -1.237437 1.237437 
 C -0.909265 1.565609 -0.464105 1.75 0 1.75 
 z
-" style="stroke: #0f766e"/>
+" style="stroke: #1f3a5f"/>
     </defs>
     <g clip-path="url(#p11b0e4008c)">
-     <use xlink:href="#m529c2da4db" x="279.76723" y="90.309766" style="fill: #0f766e; stroke: #0f766e"/>
-     <use xlink:href="#m529c2da4db" x="296.420687" y="100.76556" style="fill: #0f766e; stroke: #0f766e"/>
-     <use xlink:href="#m529c2da4db" x="313.074143" y="109.616198" style="fill: #0f766e; stroke: #0f766e"/>
-     <use xlink:href="#m529c2da4db" x="329.727599" y="117.108102" style="fill: #0f766e; stroke: #0f766e"/>
-     <use xlink:href="#m529c2da4db" x="346.381056" y="123.449861" style="fill: #0f766e; stroke: #0f766e"/>
-     <use xlink:href="#m529c2da4db" x="363.034512" y="128.818045" style="fill: #0f766e; stroke: #0f766e"/>
-     <use xlink:href="#m529c2da4db" x="379.687969" y="133.362114" style="fill: #0f766e; stroke: #0f766e"/>
-     <use xlink:href="#m529c2da4db" x="396.341425" y="137.208586" style="fill: #0f766e; stroke: #0f766e"/>
-     <use xlink:href="#m529c2da4db" x="412.994882" y="140.464554" style="fill: #0f766e; stroke: #0f766e"/>
-     <use xlink:href="#m529c2da4db" x="429.648338" y="143.220671" style="fill: #0f766e; stroke: #0f766e"/>
-     <use xlink:href="#m529c2da4db" x="446.301795" y="145.553674" style="fill: #0f766e; stroke: #0f766e"/>
-     <use xlink:href="#m529c2da4db" x="462.955251" y="147.528518" style="fill: #0f766e; stroke: #0f766e"/>
-     <use xlink:href="#m529c2da4db" x="479.608707" y="149.200188" style="fill: #0f766e; stroke: #0f766e"/>
+     <use xlink:href="#md231af1d57" x="279.76723" y="90.309766" style="fill: #1f3a5f; stroke: #1f3a5f"/>
+     <use xlink:href="#md231af1d57" x="296.420687" y="100.76556" style="fill: #1f3a5f; stroke: #1f3a5f"/>
+     <use xlink:href="#md231af1d57" x="313.074143" y="109.616198" style="fill: #1f3a5f; stroke: #1f3a5f"/>
+     <use xlink:href="#md231af1d57" x="329.727599" y="117.108102" style="fill: #1f3a5f; stroke: #1f3a5f"/>
+     <use xlink:href="#md231af1d57" x="346.381056" y="123.449861" style="fill: #1f3a5f; stroke: #1f3a5f"/>
+     <use xlink:href="#md231af1d57" x="363.034512" y="128.818045" style="fill: #1f3a5f; stroke: #1f3a5f"/>
+     <use xlink:href="#md231af1d57" x="379.687969" y="133.362114" style="fill: #1f3a5f; stroke: #1f3a5f"/>
+     <use xlink:href="#md231af1d57" x="396.341425" y="137.208586" style="fill: #1f3a5f; stroke: #1f3a5f"/>
+     <use xlink:href="#md231af1d57" x="412.994882" y="140.464554" style="fill: #1f3a5f; stroke: #1f3a5f"/>
+     <use xlink:href="#md231af1d57" x="429.648338" y="143.220671" style="fill: #1f3a5f; stroke: #1f3a5f"/>
+     <use xlink:href="#md231af1d57" x="446.301795" y="145.553674" style="fill: #1f3a5f; stroke: #1f3a5f"/>
+     <use xlink:href="#md231af1d57" x="462.955251" y="147.528518" style="fill: #1f3a5f; stroke: #1f3a5f"/>
+     <use xlink:href="#md231af1d57" x="479.608707" y="149.200188" style="fill: #1f3a5f; stroke: #1f3a5f"/>
     </g>
    </g>
    <g id="line2d_52">
@@ -1906,7 +1906,7 @@ L 489.600781 158.417578
    </g>
    <g id="text_25">
     <!-- quem rola vende caro -->
-    <g style="fill: #0f766e" transform="translate(283.097921 143.643984) scale(0.085 -0.085)">
+    <g style="fill: #1f3a5f" transform="translate(283.097921 143.643984) scale(0.085 -0.085)">
      <use xlink:href="#SourceSansPro-Regular-2c"/>
      <use xlink:href="#SourceSansPro-Regular-30" transform="translate(55.5 0)"/>
      <use xlink:href="#SourceSansPro-Regular-20" transform="translate(109.90625 0)"/>
@@ -1929,7 +1929,7 @@ L 489.600781 158.417578
      <use xlink:href="#SourceSansPro-Regular-2a" transform="translate(850.609375 0)"/>
     </g>
     <!-- e compra barato -->
-    <g style="fill: #0f766e" transform="translate(283.097921 152.143984) scale(0.085 -0.085)">
+    <g style="fill: #1f3a5f" transform="translate(283.097921 152.143984) scale(0.085 -0.085)">
      <use xlink:href="#SourceSansPro-Regular-20"/>
      <use xlink:href="#SourceSansPro-Regular-1" transform="translate(49.59375 0)"/>
      <use xlink:href="#SourceSansPro-Regular-1e" transform="translate(69.59375 0)"/>
@@ -1949,7 +1949,7 @@ L 489.600781 158.417578
    </g>
    <g id="text_26">
     <!-- Backwardation -->
-    <g style="fill: #134e4a" transform="translate(269.775156 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(269.775156 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-13" d="M 613 0 
 L 2047 0 

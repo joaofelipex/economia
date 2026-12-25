@@ -52,7 +52,7 @@ Q 128.715231 89.2512 128.715231 91.618062
 L 128.715231 127.909938 
 Q 128.715231 130.2768 131.161846 130.2768 
 z
-" clip-path="url(#pc277cf29c8)" style="fill: #eff6ff; stroke: #2563eb; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pc277cf29c8)" style="fill: #eff6ff; stroke: #3b6ea8; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 245.337231 130.2768 
@@ -65,7 +65,7 @@ Q 242.890615 89.2512 242.890615 91.618062
 L 242.890615 127.909938 
 Q 242.890615 130.2768 245.337231 130.2768 
 z
-" clip-path="url(#pc277cf29c8)" style="fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pc277cf29c8)" style="fill: #f1f4f9; stroke: #1f3a5f; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 359.512615 82.939569 
@@ -78,7 +78,7 @@ Q 357.066 51.775892 357.066 54.142754
 L 357.066 80.572708 
 Q 357.066 82.939569 359.512615 82.939569 
 z
-" clip-path="url(#pc277cf29c8)" style="fill: #ecfdf5; stroke: #059669; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pc277cf29c8)" style="fill: #f1f6f4; stroke: #2f6b5e; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 359.512615 124.359646 
@@ -91,7 +91,7 @@ Q 357.066 93.195969 357.066 95.562831
 L 357.066 121.992785 
 Q 357.066 124.359646 359.512615 124.359646 
 z
-" clip-path="url(#pc277cf29c8)" style="fill: #fffbeb; stroke: #f59e0b; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pc277cf29c8)" style="fill: #fffbeb; stroke: #b8902f; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 359.512615 165.779723 
@@ -104,7 +104,7 @@ Q 357.066 134.616046 357.066 136.982908
 L 357.066 163.412862 
 Q 357.066 165.779723 359.512615 165.779723 
 z
-" clip-path="url(#pc277cf29c8)" style="fill: #fff7ed; stroke: #ea580c; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pc277cf29c8)" style="fill: #fff7ed; stroke: #a4501e; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_8">
     <path d="M 245.337231 47.436646 
@@ -117,7 +117,7 @@ Q 242.890615 16.272969 242.890615 18.639831
 L 242.890615 45.069785 
 Q 242.890615 47.436646 245.337231 47.436646 
 z
-" clip-path="url(#pc277cf29c8)" style="fill: #f5f3ff; stroke: #7c3aed; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pc277cf29c8)" style="fill: #f5f3ff; stroke: #6b5b95; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_9">
     <path d="M 131.161846 201.282646 
@@ -130,7 +130,7 @@ Q 128.715231 170.118969 128.715231 172.485831
 L 128.715231 198.915785 
 Q 128.715231 201.282646 131.161846 201.282646 
 z
-" clip-path="url(#pc277cf29c8)" style="fill: #f5f3ff; stroke: #7c3aed; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pc277cf29c8)" style="fill: #f5f3ff; stroke: #6b5b95; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_10">
     <path d="M 127.528011 103.846846 
@@ -195,12 +195,12 @@ z
    <g id="patch_16">
     <path d="M 286.521923 50.618465 
 Q 286.521923 68.344255 286.521923 84.616602 
-" clip-path="url(#pc277cf29c8)" style="fill: none; stroke: #7c3aed; stroke-width: 1.3; stroke-linecap: round"/>
+" clip-path="url(#pc277cf29c8)" style="fill: none; stroke: #6b5b95; stroke-width: 1.3; stroke-linecap: round"/>
     <path d="M 288.721923 80.216602 
 L 286.521923 84.616602 
 L 284.321923 80.216602 
 z
-" clip-path="url(#pc277cf29c8)" style="fill: #7c3aed; stroke: #7c3aed; stroke-width: 1.3; stroke-linecap: round"/>
+" clip-path="url(#pc277cf29c8)" style="fill: #6b5b95; stroke: #6b5b95; stroke-width: 1.3; stroke-linecap: round"/>
    </g>
    <g id="patch_17">
     <path d="M 59.192655 133.182111 
@@ -224,7 +224,7 @@ z
    </g>
    <g id="text_1">
     <!-- Devedores -->
-    <g style="fill: #134e4a" transform="translate(37.092873 106.485855) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(37.092873 106.485855) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-19" d="M 613 0 
 L 1856 0 
@@ -340,7 +340,7 @@ z
      <use xlink:href="#HankenGrotesk-SemiBold-108" transform="translate(423.4375 0)"/>
     </g>
     <!-- (financiados) -->
-    <g style="fill: #134e4a" transform="translate(33.179982 116.64566) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(33.179982 116.64566) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-15d" d="M 1113 -325 
 L 1681 -325 
@@ -461,7 +461,7 @@ z
    </g>
    <g id="text_2">
     <!-- Originador -->
-    <g style="fill: #134e4a" transform="translate(150.861851 106.661461) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(150.861851 106.661461) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-53" d="M 2403 -59 
 C 3834 -59 4500 1006 4500 2209 
@@ -524,7 +524,7 @@ z
      <use xlink:href="#HankenGrotesk-SemiBold-104" transform="translate(437.984375 0)"/>
     </g>
     <!-- e vendedor -->
-    <g style="fill: #134e4a" transform="translate(150.037788 116.470055) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(150.037788 116.470055) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-175" transform="scale(0.015625)"/>
      </defs>
@@ -542,7 +542,7 @@ z
    </g>
    <g id="text_3">
     <!-- SPE -->
-    <g style="fill: #134e4a" transform="translate(278.633564 106.485855) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(278.633564 106.485855) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-69" d="M 1831 -47 
 C 2663 -47 3331 456 3331 1263 
@@ -597,7 +597,7 @@ z
      <use xlink:href="#HankenGrotesk-SemiBold-21" transform="translate(114.015625 0)"/>
     </g>
     <!-- (emissora) -->
-    <g style="fill: #134e4a" transform="translate(266.193876 116.64566) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(266.193876 116.64566) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-e8" d="M 494 0 
 L 1141 0 
@@ -636,7 +636,7 @@ z
    </g>
    <g id="text_4">
     <!-- Sênior -->
-    <g style="fill: #134e4a" transform="translate(377.72378 69.181813) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(377.72378 69.181813) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-b5" d="M 678 3447 
 L 1188 3447 
@@ -675,7 +675,7 @@ z
    </g>
    <g id="text_5">
     <!-- Mezanino -->
-    <g style="fill: #134e4a" transform="translate(371.000499 110.579566) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(371.000499 110.579566) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-4a" d="M 4075 4416 
 L 2800 1128 
@@ -719,7 +719,7 @@ z
    </g>
    <g id="text_6">
     <!-- Residual -->
-    <g style="fill: #134e4a" transform="translate(373.571124 151.999642) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(373.571124 151.999642) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-65" d="M 613 0 
 L 1284 0 
@@ -781,7 +781,7 @@ z
    </g>
    <g id="text_7">
     <!-- Agente fiduciário -->
-    <g style="fill: #134e4a" transform="translate(252.743798 33.656566) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(252.743798 33.656566) scale(0.09 -0.09)">
      <defs>
       <path id="HankenGrotesk-SemiBold-1" d="M 97 0 
 L 831 0 
@@ -867,7 +867,7 @@ z
    </g>
    <g id="text_8">
     <!-- Servicer (cobrança) -->
-    <g style="fill: #134e4a" transform="translate(136.181031 187.568317) scale(0.085 -0.085)">
+    <g style="fill: #0e1f38" transform="translate(136.181031 187.568317) scale(0.085 -0.085)">
      <defs>
       <path id="HankenGrotesk-SemiBold-a6" d="M 2128 -59 
 C 2984 -59 3463 691 3463 1563 
@@ -1333,7 +1333,7 @@ z
    </g>
    <g id="text_12">
     <!-- fiscaliza -->
-    <g style="fill: #7c3aed" transform="translate(290.599615 70.218923) scale(0.075 -0.075)">
+    <g style="fill: #6b5b95" transform="translate(290.599615 70.218923) scale(0.075 -0.075)">
      <defs>
       <path id="SourceSansPro-Regular-2e" d="M 1338 -77 
 Q 1005 -77 704 44 

@@ -1367,7 +1367,7 @@ L 175.871563 179.064
 L 210.397813 100.944 
 L 406.046563 12.408 
 L 406.046563 12.408 
-" clip-path="url(#pdaba57366f)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pdaba57366f)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_35">
     <path d="M 37.766563 179.064 
@@ -1375,19 +1375,19 @@ L 175.871563 179.064
 L 268.171738 74.79984 
 L 406.046563 12.408 
 L 406.046563 12.408 
-" clip-path="url(#pdaba57366f)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #f59e0b; stroke-width: 2"/>
+" clip-path="url(#pdaba57366f)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #b8902f; stroke-width: 2"/>
    </g>
    <g id="line2d_36">
     <path d="M 37.766563 179.064 
 L 176.101738 178.95984 
 L 406.046563 74.904 
 L 406.046563 74.904 
-" clip-path="url(#pdaba57366f)" style="fill: none; stroke: #2563eb; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pdaba57366f)" style="fill: none; stroke: #3b6ea8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_37">
     <path d="M 173.569813 89.4864 
 L 206.945188 100.944 
-" clip-path="url(#pdaba57366f)" style="fill: none; stroke: #0f766e; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#pdaba57366f)" style="fill: none; stroke: #1f3a5f; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_38">
     <path d="M 175.871563 179.064 
@@ -1429,7 +1429,7 @@ L 406.046563 179.064
    </g>
    <g id="text_20">
     <!-- flexível, -->
-    <g style="fill: #0f766e" transform="translate(145.297297 79.424) scale(0.085 -0.085)">
+    <g style="fill: #1f3a5f" transform="translate(145.297297 79.424) scale(0.085 -0.085)">
      <defs>
       <path id="SourceSansPro-Regular-33" d="M 90 0 
 L 1107 1626 
@@ -1496,7 +1496,7 @@ z
      <use xlink:href="#SourceSansPro-Regular-476" transform="translate(294.171875 0)"/>
     </g>
     <!-- catch-up de 100% -->
-    <g style="fill: #0f766e" transform="translate(109.213469 87.924) scale(0.085 -0.085)">
+    <g style="fill: #1f3a5f" transform="translate(109.213469 87.924) scale(0.085 -0.085)">
      <defs>
       <path id="SourceSansPro-Regular-23" d="M 525 0 
 L 525 4557 
@@ -1547,11 +1547,11 @@ z
    <g id="patch_5">
     <path d="M 263.943553 90.528 
 Q 260.036285 90.528 256.129016 90.528 
-" style="fill: none; stroke: #f59e0b; stroke-width: 0.8; stroke-linecap: round"/>
+" style="fill: none; stroke: #b8902f; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_21">
     <!-- flexível, catch-up de 50% -->
-    <g style="fill: #b45309" transform="translate(267.941563 92.784484) scale(0.085 -0.085)">
+    <g style="fill: #8a6a1c" transform="translate(267.941563 92.784484) scale(0.085 -0.085)">
      <use xlink:href="#SourceSansPro-Regular-21"/>
      <use xlink:href="#SourceSansPro-Regular-27" transform="translate(29.203125 0)"/>
      <use xlink:href="#SourceSansPro-Regular-20" transform="translate(54.703125 0)"/>
@@ -1581,7 +1581,7 @@ Q 260.036285 90.528 256.129016 90.528
    </g>
    <g id="text_22">
     <!-- rígido -->
-    <g style="fill: #2563eb" transform="translate(341.597563 120.7344) scale(0.085 -0.085)">
+    <g style="fill: #3b6ea8" transform="translate(341.597563 120.7344) scale(0.085 -0.085)">
      <use xlink:href="#SourceSansPro-Regular-2d"/>
      <use xlink:href="#SourceSansPro-Regular-13c" transform="translate(34.703125 0)"/>
      <use xlink:href="#SourceSansPro-Regular-22" transform="translate(59.296875 0)"/>

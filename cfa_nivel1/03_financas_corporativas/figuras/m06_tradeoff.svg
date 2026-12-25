@@ -1202,7 +1202,7 @@ z
     <path d="M 39.874297 172.372966 
 L 396.994297 19.435034 
 L 396.994297 19.435034 
-" clip-path="url(#pe94907fa1c)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #2563eb; stroke-width: 2"/>
+" clip-path="url(#pe94907fa1c)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #3b6ea8; stroke-width: 2"/>
    </g>
    <g id="line2d_30">
     <path d="M 39.874297 172.372966 
@@ -1244,11 +1244,11 @@ L 386.244865 135.55878
 L 394.605534 140.363563 
 L 396.994297 141.785379 
 L 396.994297 141.785379 
-" clip-path="url(#pe94907fa1c)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pe94907fa1c)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_31">
     <defs>
-     <path id="ma1d0fa069a" d="M 0 2.5 
+     <path id="m481fb797d6" d="M 0 2.5 
 C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
 C 2.236584 1.29895 2.5 0.663008 2.5 0 
 C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
@@ -1258,15 +1258,15 @@ C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0
 C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
 C -1.29895 2.236584 -0.663008 2.5 0 2.5 
 z
-" style="stroke: #0f766e"/>
+" style="stroke: #1f3a5f"/>
     </defs>
     <g clip-path="url(#pe94907fa1c)">
-     <use xlink:href="#ma1d0fa069a" x="39.874297" y="172.372966" style="fill: #0f766e; stroke: #0f766e"/>
-     <use xlink:href="#ma1d0fa069a" x="111.298297" y="144.232386" style="fill: #0f766e; stroke: #0f766e"/>
-     <use xlink:href="#ma1d0fa069a" x="182.722297" y="120.985821" style="fill: #0f766e; stroke: #0f766e"/>
-     <use xlink:href="#ma1d0fa069a" x="254.146297" y="105.080276" style="fill: #0f766e; stroke: #0f766e"/>
-     <use xlink:href="#ma1d0fa069a" x="325.570297" y="111.197793" style="fill: #0f766e; stroke: #0f766e"/>
-     <use xlink:href="#ma1d0fa069a" x="396.994297" y="141.785379" style="fill: #0f766e; stroke: #0f766e"/>
+     <use xlink:href="#m481fb797d6" x="39.874297" y="172.372966" style="fill: #1f3a5f; stroke: #1f3a5f"/>
+     <use xlink:href="#m481fb797d6" x="111.298297" y="144.232386" style="fill: #1f3a5f; stroke: #1f3a5f"/>
+     <use xlink:href="#m481fb797d6" x="182.722297" y="120.985821" style="fill: #1f3a5f; stroke: #1f3a5f"/>
+     <use xlink:href="#m481fb797d6" x="254.146297" y="105.080276" style="fill: #1f3a5f; stroke: #1f3a5f"/>
+     <use xlink:href="#m481fb797d6" x="325.570297" y="111.197793" style="fill: #1f3a5f; stroke: #1f3a5f"/>
+     <use xlink:href="#m481fb797d6" x="396.994297" y="141.785379" style="fill: #1f3a5f; stroke: #1f3a5f"/>
     </g>
    </g>
    <g id="line2d_32">
@@ -1286,7 +1286,7 @@ L 396.994297 184.608
    </g>
    <g id="text_17">
     <!-- MM com impostos -->
-    <g style="fill: #2563eb" transform="translate(150.601122 69.598676) scale(0.095 -0.095)">
+    <g style="fill: #3b6ea8" transform="translate(150.601122 69.598676) scale(0.095 -0.095)">
      <defs>
       <path id="SourceSansPro-Regular-e" d="M 576 0 
 L 576 4198 
@@ -1391,7 +1391,7 @@ z
    </g>
    <g id="text_18">
     <!-- com custos de -->
-    <g style="fill: #0f766e" transform="translate(400.565497 143.08089) scale(0.095 -0.095)">
+    <g style="fill: #1f3a5f" transform="translate(400.565497 143.08089) scale(0.095 -0.095)">
      <defs>
       <path id="SourceSansPro-Regular-30" d="M 1434 -77 
 Q 934 -77 707 230 
@@ -1429,7 +1429,7 @@ z
      <use xlink:href="#SourceSansPro-Regular-20" transform="translate(544.515625 0)"/>
     </g>
     <!-- dificuldade -->
-    <g style="fill: #0f766e" transform="translate(400.565497 152.58089) scale(0.095 -0.095)">
+    <g style="fill: #1f3a5f" transform="translate(400.565497 152.58089) scale(0.095 -0.095)">
      <defs>
       <path id="SourceSansPro-Regular-21" d="M 614 0 
 L 614 2682 
@@ -1484,11 +1484,11 @@ z
    <g id="patch_5">
     <path d="M 295.129318 140.796076 
 Q 275.391981 123.595422 255.654644 106.394767 
-" style="fill: none; stroke: #134e4a; stroke-width: 0.8; stroke-linecap: round"/>
+" style="fill: none; stroke: #0e1f38; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_20">
     <!-- maior valor: 805 -->
-    <g style="fill: #134e4a" transform="translate(275.573497 150.859494) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(275.573497 150.859494) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Regular-477" d="M 800 2233 
 Q 640 2233 528 2345 
@@ -1530,7 +1530,7 @@ z
      <use xlink:href="#SourceSansPro-Regular-444" transform="translate(623.140625 0)"/>
     </g>
     <!-- com dívida de 300 -->
-    <g style="fill: #134e4a" transform="translate(275.573497 160.137931) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(275.573497 160.137931) scale(0.09 -0.09)">
      <use xlink:href="#SourceSansPro-Regular-1e"/>
      <use xlink:href="#SourceSansPro-Regular-2a" transform="translate(43.5 0)"/>
      <use xlink:href="#SourceSansPro-Regular-28" transform="translate(97.703125 0)"/>

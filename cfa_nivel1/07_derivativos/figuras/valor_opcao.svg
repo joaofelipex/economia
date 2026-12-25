@@ -963,7 +963,7 @@ z
    </g>
    <g id="FillBetweenPolyCollection_1">
     <defs>
-     <path id="m91f8f1079a" d="M 46.623423 -35.712422 
+     <path id="m994538fa02" d="M 46.623423 -35.712422 
 L 46.623423 -35.7 
 L 47.357463 -35.7 
 L 48.091502 -35.7 
@@ -1569,7 +1569,7 @@ z
 "/>
     </defs>
     <g clip-path="url(#pfac1274bec)">
-     <use xlink:href="#m91f8f1079a" x="0" y="230.398828" style="fill: #0f766e; fill-opacity: 0.13"/>
+     <use xlink:href="#m994538fa02" x="0" y="230.398828" style="fill: #1f3a5f; fill-opacity: 0.13"/>
     </g>
    </g>
    <g id="line2d_29">
@@ -1578,7 +1578,7 @@ L 147.186849 194.698828
 L 147.920888 194.303918 
 L 266.101264 20.148419 
 L 266.101264 20.148419 
-" clip-path="url(#pfac1274bec)" style="fill: none; stroke: #f59e0b; stroke-width: 1.8; stroke-linecap: square"/>
+" clip-path="url(#pfac1274bec)" style="fill: none; stroke: #b8902f; stroke-width: 1.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_30">
     <path d="M 46.623423 194.686406 
@@ -1615,7 +1615,7 @@ L 247.750274 45.213571
 L 264.633185 21.10645 
 L 266.101264 18.994165 
 L 266.101264 18.994165 
-" clip-path="url(#pfac1274bec)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pfac1274bec)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_31">
     <path d="M 147.652906 194.698828 
@@ -1697,7 +1697,7 @@ z
    </g>
    <g id="text_18">
     <!-- Call europeia -->
-    <g style="fill: #134e4a" transform="translate(35.649531 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(35.649531 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-14" d="M 2400 -59 
 C 3272 -59 3950 378 4300 1191 
@@ -1857,7 +1857,7 @@ z
      <path d="M 43.299531 57.664484 
 L 51.799531 57.664484 
 L 60.299531 57.664484 
-" style="fill: none; stroke: #f59e0b; stroke-width: 1.8; stroke-linecap: square"/>
+" style="fill: none; stroke: #b8902f; stroke-width: 1.8; stroke-linecap: square"/>
     </g>
     <g id="text_19">
      <!-- Valor de exercício -->
@@ -1955,7 +1955,7 @@ z
      <path d="M 43.299531 70.414484 
 L 51.799531 70.414484 
 L 60.299531 70.414484 
-" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_20">
      <!-- Valor da opção -->
@@ -2080,7 +2080,7 @@ L 60.299531 86.139484
 L 60.299531 80.189484 
 L 43.299531 80.189484 
 z
-" style="fill: #0f766e; fill-opacity: 0.13"/>
+" style="fill: #1f3a5f; fill-opacity: 0.13"/>
     </g>
     <g id="text_21">
      <!-- Valor no tempo -->
@@ -2405,7 +2405,7 @@ L 532.800781 32.983008
    </g>
    <g id="FillBetweenPolyCollection_2">
     <defs>
-     <path id="ma37cd83647" d="M 302.349048 -184.593654 
+     <path id="m978322a875" d="M 302.349048 -184.593654 
 L 302.349048 -184.581231 
 L 303.083088 -183.49952 
 L 303.817127 -182.417809 
@@ -3011,7 +3011,7 @@ z
 "/>
     </defs>
     <g clip-path="url(#p05ba8c6350)">
-     <use xlink:href="#ma37cd83647" x="0" y="230.398828" style="fill: #0f766e; fill-opacity: 0.13"/>
+     <use xlink:href="#m978322a875" x="0" y="230.398828" style="fill: #1f3a5f; fill-opacity: 0.13"/>
     </g>
    </g>
    <g id="line2d_62">
@@ -3020,7 +3020,7 @@ L 402.912474 194.012027
 L 403.646513 194.698828 
 L 521.826889 194.698828 
 L 521.826889 194.698828 
-" clip-path="url(#p05ba8c6350)" style="fill: none; stroke: #f59e0b; stroke-width: 1.8; stroke-linecap: square"/>
+" clip-path="url(#p05ba8c6350)" style="fill: none; stroke: #b8902f; stroke-width: 1.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_63">
     <path d="M 302.349048 45.805174 
@@ -3057,7 +3057,7 @@ L 505.678018 192.844141
 L 518.156691 193.412556 
 L 521.826889 193.544574 
 L 521.826889 193.544574 
-" clip-path="url(#p05ba8c6350)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p05ba8c6350)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_64">
     <path d="M 403.378531 194.698828 
@@ -3086,7 +3086,7 @@ L 532.800781 194.698828
    </g>
    <g id="text_31">
     <!-- Put europeia -->
-    <g style="fill: #134e4a" transform="translate(291.375156 14.201953) scale(0.1 -0.1)">
+    <g style="fill: #0e1f38" transform="translate(291.375156 14.201953) scale(0.1 -0.1)">
      <defs>
       <path id="HankenGrotesk-SemiBold-62" d="M 613 0 
 L 1281 0 

@@ -306,7 +306,7 @@ L 126.284766 143.653333
 L 126.284766 7.2 
 L 31.424766 7.2 
 z
-" clip-path="url(#p9196f78991)" style="fill: #ecfdf5"/>
+" clip-path="url(#p9196f78991)" style="fill: #f1f6f4"/>
    </g>
    <g id="patch_4">
     <path d="M 126.284766 143.653333 
@@ -314,7 +314,7 @@ L 221.144766 143.653333
 L 221.144766 7.2 
 L 126.284766 7.2 
 z
-" clip-path="url(#p9196f78991)" style="fill: #d1fae5"/>
+" clip-path="url(#p9196f78991)" style="fill: #dcebe6"/>
    </g>
    <g id="patch_5">
     <path d="M 221.144766 143.653333 
@@ -389,7 +389,7 @@ L 400.404014 71.406662
 L 406.109878 70.71321 
 L 410.864766 69.968533 
 L 410.864766 69.968533 
-" clip-path="url(#p9196f78991)" style="fill: none; stroke: #0f766e; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p9196f78991)" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="patch_7">
     <path d="M 31.424766 143.653333 
@@ -530,7 +530,7 @@ z
    </g>
    <g id="text_3">
     <!-- Produto efetivo -->
-    <g style="fill: #0f766e" transform="translate(69.453659 71.605973) scale(0.085 -0.085)">
+    <g style="fill: #1f3a5f" transform="translate(69.453659 71.605973) scale(0.085 -0.085)">
      <defs>
       <path id="SourceSansPro-Regular-21" d="M 614 0 
 L 614 2682 
@@ -588,7 +588,7 @@ z
    </g>
    <g id="text_4">
     <!-- Recuperação -->
-    <g style="fill: #134e4a" transform="translate(53.843203 18.116267) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(53.843203 18.116267) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Semibold-13" d="M 531 0 
 L 531 4186 
@@ -919,7 +919,7 @@ z
    </g>
    <g id="text_5">
     <!-- Expansão -->
-    <g style="fill: #134e4a" transform="translate(155.242969 18.116267) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(155.242969 18.116267) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Semibold-6" d="M 531 0 
 L 531 4186 
@@ -1033,7 +1033,7 @@ z
    </g>
    <g id="text_6">
     <!-- Desaceleração -->
-    <g style="fill: #134e4a" transform="translate(240.756328 18.116267) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(240.756328 18.116267) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Semibold-5" d="M 531 0 
 L 531 4186 
@@ -1088,7 +1088,7 @@ z
    </g>
    <g id="text_7">
     <!-- Contração -->
-    <g style="fill: #134e4a" transform="translate(343.518047 18.116267) scale(0.09 -0.09)">
+    <g style="fill: #0e1f38" transform="translate(343.518047 18.116267) scale(0.09 -0.09)">
      <defs>
       <path id="SourceSansPro-Semibold-4" d="M 2202 -77 
 Q 1805 -77 1459 64 
@@ -1304,7 +1304,7 @@ L 126.284766 245.592
 L 126.284766 165.325333 
 L 31.424766 165.325333 
 z
-" clip-path="url(#p003dc60106)" style="fill: #ecfdf5"/>
+" clip-path="url(#p003dc60106)" style="fill: #f1f6f4"/>
    </g>
    <g id="patch_11">
     <path d="M 126.284766 245.592 
@@ -1312,7 +1312,7 @@ L 221.144766 245.592
 L 221.144766 165.325333 
 L 126.284766 165.325333 
 z
-" clip-path="url(#p003dc60106)" style="fill: #d1fae5"/>
+" clip-path="url(#p003dc60106)" style="fill: #dcebe6"/>
    </g>
    <g id="patch_12">
     <path d="M 221.144766 245.592 
@@ -1387,7 +1387,7 @@ L 402.305969 236.020931
 L 407.060856 236.269237 
 L 410.864766 236.330462 
 L 410.864766 236.330462 
-" clip-path="url(#p003dc60106)" style="fill: none; stroke: #ea580c; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p003dc60106)" style="fill: none; stroke: #a4501e; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_6">
     <path d="M 31.424766 205.458667 
