@@ -130,6 +130,11 @@ câmbio. Os capítulos 13 a 17 trazem exercícios resolvidos, resumos e
 exercícios para você resolver; o capítulo 18 reúne tudo num estudo de caso e
 o 19 lista os erros mais comuns.
 
+#strong[Sobre as taxas dos exemplos.] A Selic de 10,5%, o CDI de 13,25% e os
+demais preços de mercado são ilustrativos e de datas diferentes; por isso não
+coincidem entre si. Num caso real, consulte a taxa do dia no site do Banco
+Central.
+
 #line()
 
 == Capítulo 1 --- Introdução às Finanças
@@ -181,9 +186,12 @@ formam o tripé das finanças corporativas:
 #strong[Onde aplicar os recursos?] Quais projetos, máquinas, aquisições
 ou ativos gerarão o maior retorno ajustado ao risco.
 
-Envolve: - Estimativa de fluxos de caixa futuros - Análise de risco do
-projeto - Métricas de avaliação: VPL, TIR, Payback, IL - Priorização
-entre projetos concorrentes
+Envolve:
+
+- Estimativa de fluxos de caixa futuros
+- Análise de risco do projeto
+- Métricas de avaliação: VPL, TIR, Payback, IL
+- Priorização entre projetos concorrentes
 
 ==== Decisão de Financiamento (Estrutura de Capital)
 <decisão-de-financiamento-estrutura-de-capital>
@@ -191,17 +199,24 @@ entre projetos concorrentes
 próprio (ações, lucros retidos) e capital de terceiros (dívidas,
 debêntures, empréstimos).
 
-Envolve: - Custo de cada fonte de capital - WACC (Custo Médio Ponderado
-de Capital) - Teoria de Modigliani-Miller - Trade-off entre risco e
-benefício fiscal
+Envolve:
+
+- Custo de cada fonte de capital
+- WACC (Custo Médio Ponderado de Capital)
+- Teoria de Modigliani-Miller
+- Trade-off entre risco e benefício fiscal
 
 ==== Decisão de Dividendos
 <decisão-de-dividendos>
 #strong[Quanto distribuir aos acionistas vs reinvestir?] Qual a política
 ótima de distribuição de resultados.
 
-Envolve: - Pay-out ratio (percentual do lucro distribuído) - Dividend
-Yield - Recompra de ações - Teoria da irrelevância dos dividendos
+Envolve:
+
+- Pay-out ratio (percentual do lucro distribuído)
+- Dividend Yield
+- Recompra de ações
+- Teoria da irrelevância dos dividendos
 
 #exemplo("as três decisões no balanço patrimonial")[
   As três decisões fundamentais correspondem a três pontos do balanço:
@@ -229,10 +244,12 @@ O objetivo consensual da teoria financeira moderna é #strong[maximizar a
 riqueza dos acionistas] (shareholder wealth maximization). Isso se
 traduz em maximizar o preço das ações no longo prazo.
 
-#strong[Por que não maximizar o lucro?] - O lucro contábil é uma medida
-de curto prazo - O lucro não considera o risco - O lucro não considera o
-valor do dinheiro no tempo - O lucro pode ser manipulado por práticas
-contábeis
+#strong[Por que não maximizar o lucro?]
+
+- O lucro contábil é uma medida de curto prazo
+- O lucro não considera o risco
+- O lucro não considera o valor do dinheiro no tempo
+- O lucro pode ser manipulado por práticas contábeis
 
 #strong[Valor da empresa:]
 
@@ -413,11 +430,13 @@ $ R_t = frac(P_t - P_(t - 1) + D_t, P_(t - 1)) $
 esperado. Quanto maior a dispersão dos possíveis retornos, maior o
 risco.
 
-#strong[Métricas de risco:] - #strong[Variância:]
-$sigma^2 = E\[\(R - E\(R\)\)^2\]$ - #strong[Desvio padrão:]
-$sigma = sqrt(sigma^2)$ (mede o risco total) - #strong[Semidesvio:]
-considera apenas desvios negativos (downside risk) - #strong[Value at
-Risk (VaR):] perda máxima esperada em dado nível de confiança
+#strong[Métricas de risco:]
+
+- #strong[Variância:] $sigma^2 = E\[\(R - E\(R\)\)^2\]$
+- #strong[Desvio padrão:] $sigma = sqrt(sigma^2)$ (mede o risco total)
+- #strong[Semidesvio:] considera apenas desvios negativos (downside risk)
+- #strong[Value at Risk (VaR):] perda máxima esperada em dado nível de
+  confiança
 
 ```python
 import numpy as np
@@ -428,8 +447,9 @@ from scipy import stats
 
 # Baixar dados
 ticker = "PETR4.SA"
-dados = yf.download(ticker, start="2020-01-01", end="2024-01-01")
-precos = dados['Adj Close']
+dados = yf.download(ticker, start="2020-01-01", end="2024-01-01",
+                    auto_adjust=True, multi_level_index=False)
+precos = dados['Close']  # com auto_adjust=True, já vem ajustado por proventos
 retornos = precos.pct_change().dropna()
 
 # Estatísticas
@@ -607,9 +627,9 @@ Relação retorno/risco: 0.67
 
 === 2.3. Risco de uma Carteira (Portfólio)
 <risco-de-uma-carteira-portfólio>
-O risco de uma carteira #strong[não] é a média ponderada dos riscos
-individuais, pois a #strong[correlação] entre os ativos reduz (ou
-aumenta) o risco total.
+O risco de uma carteira em geral #strong[não] é a média ponderada dos
+riscos individuais. Quando a #strong[correlação] entre os ativos é menor
+que 1, parte das oscilações se cancela e o risco fica abaixo dessa média.
 
 #strong[Retorno da carteira:]
 
@@ -672,6 +692,7 @@ um limite mínimo --- o #strong[risco sistemático] (de mercado) --- que
 não pode ser eliminado por mais que se diversifique.
 
 ```
+Em variâncias:
 Risco Total = Risco Sistemático (mercado) + Risco Não-Sistemático (empresa)
 ```
 
@@ -704,7 +725,7 @@ Risco Total = Risco Sistemático (mercado) + Risco Não-Sistemático (empresa)
     table.header([Correlação $rho$], [Risco da carteira], [Comentário],),
     [+1,0], [25,00%], [Média ponderada dos riscos: sem ganho de diversificação],
     [+0,5], [21,79%], [],
-    [0,0], [18,03%], [Menor que ambos os pesos médios],
+    [0,0], [18,03%], [Menor que o risco de cada ativo isolado],
     [−0,5], [13,23%], [],
     [−1,0], [5,00%], [Hedge quase perfeito (e zero com pesos 60/40)],
   )
@@ -762,28 +783,32 @@ Piso (risco sistemático): 15.49%
 Desenvolvido por Sharpe (1964), Lintner (1965) e Mossin (1966), o CAPM é
 o modelo mais influente para precificação de ativos financeiros.
 
-#strong[Premissas do CAPM:] 1. Investidores são racionais e avessos ao
-risco 2. Mercados são perfeitos (sem custos de transação, sem impostos)
-\3. Todos os investidores têm o mesmo horizonte de investimento 4. Todos
-têm as mesmas expectativas sobre retornos e riscos 5. Existe um ativo
-livre de risco (Rf) 6. Todos podem tomar emprestado à taxa livre de
-risco
+#strong[Premissas do CAPM:]
+
++ Investidores são racionais e avessos ao risco
++ Mercados são perfeitos (sem custos de transação, sem impostos)
++ Todos os investidores têm o mesmo horizonte de investimento
++ Todos têm as mesmas expectativas sobre retornos e riscos
++ Existe um ativo livre de risco (Rf)
++ Todos podem tomar emprestado à taxa livre de risco
 
 #strong[Equação do CAPM:]
 
 $ E\(R_i\)= R_f + beta_i times\[E\(R_m\)- R_f\] $
 
-#strong[Onde:] - $R_f$ = taxa livre de risco (Selic, Treasury bond) -
-$E\(R_m\)$ = retorno esperado da carteira de mercado -
-$\[E\(R_m\)- R_f\]$ = prêmio de risco do mercado - $beta_i$ =
-sensibilidade do ativo i aos movimentos do mercado
+#strong[Onde:]
+
+- $R_f$ = taxa livre de risco (Selic, Treasury bond)
+- $E\(R_m\)$ = retorno esperado da carteira de mercado
+- $\[E\(R_m\)- R_f\]$ = prêmio de risco do mercado
+- $beta_i$ = sensibilidade do ativo i aos movimentos do mercado
 
 ```python
 def capm(rf, beta, premio_mercado):
     return rf + beta * premio_mercado
 
 rf = 0.105      # 10.5% (Selic nominal)
-premio = 0.055  # 5.5% prêmio histórico do Ibovespa
+premio = 0.055  # 5.5% prêmio de mercado adotado no exemplo
 
 print(f"Selic (Rf): {rf*100:.1f}%")
 print(f"Prêmio de risco: {premio*100:.1f}%\n")
@@ -862,12 +887,19 @@ O beta mede o #strong[risco sistemático] de um ativo:
 
 $ beta_i = frac(upright("Cov")\(R_i\,R_m\), upright("Var")\(R_m\)) $
 
-#strong[Interpretação:] - $beta = 1$: o ativo acompanha o mercado -
-$beta > 1$: o ativo é mais volátil que o mercado (ações de crescimento,
-small caps) - $0 < beta < 1$: o ativo é menos volátil que o mercado
-(utilidades, defensivas) - $beta = 0$: o ativo não tem correlação com o
-mercado (caixa) - $beta < 0$: o ativo se move na direção oposta ao
-mercado (ouro, alguns hedge funds)
+#block(sticky: true)[#strong[Interpretação:]]
+
+- $beta = 1$: o ativo tende a acompanhar o mercado
+- $beta > 1$: o ativo amplifica os movimentos do mercado (ações de
+  crescimento, small caps)
+- $0 < beta < 1$: o ativo reage menos que o mercado (utilidades,
+  defensivas)
+- $beta = 0$: o ativo não tem correlação com o mercado (caixa)
+- $beta < 0$: o ativo tende a se mover na direção oposta ao mercado (raro:
+  ouro em alguns períodos, alguns hedge funds)
+
+O beta não mede a volatilidade total. Uma ação pode oscilar mais que o
+mercado e ter beta menor que 1, se a correlação entre os dois for baixa.
 
 ```python
 def calcular_beta(dados_acao, dados_mercado):
@@ -895,8 +927,9 @@ def calcular_beta(dados_acao, dados_mercado):
     }
 
 # Exemplo de uso (com dados reais)
-# acao = yf.download("PETR4.SA")['Adj Close']
-# mercado = yf.download("^BVSP")['Adj Close']
+# opcoes = dict(period="5y", auto_adjust=True, multi_level_index=False)
+# acao = yf.download("PETR4.SA", **opcoes)['Close']
+# mercado = yf.download("^BVSP", **opcoes)['Close']
 # resultado = calcular_beta(acao, mercado)
 # print(f"Beta: {resultado['beta']:.2f}")
 # print(f"R²: {resultado['r_quadrado']:.3f}")
@@ -954,12 +987,15 @@ Hamada: beta_U 0,8 com D/E 0,5 e IR 34% -> beta alavancado 1.064
 + #strong[Anomalias:] fatores tamanho, valor, momentum explicam retornos
   melhor que o beta sozinho
 
-#strong[Alternativas ao CAPM:] - #strong[Modelo de 3 Fatores de
-Fama-French:] adiciona SMB (small minus big) e HML (high minus low) -
-#strong[Modelo de 4 Fatores (Carhart):] adiciona momentum -
-#strong[Modelo de 5 Fatores (Fama-French):] adiciona profitability e
-investment - #strong[APT (Arbitrage Pricing Theory):] múltiplos fatores
-macroeconômicos
+#strong[Alternativas ao CAPM:]
+
+- #strong[Modelo de 3 Fatores de Fama-French:] adiciona SMB (small minus
+  big) e HML (high minus low)
+- #strong[Modelo de 4 Fatores (Carhart):] adiciona momentum
+- #strong[Modelo de 5 Fatores (Fama-French):] adiciona profitability e
+  investment aos 3 fatores
+- #strong[APT (Arbitrage Pricing Theory):] múltiplos fatores
+  macroeconômicos
 
 #teoria("medidas de desempenho ajustadas ao risco")[
   Para comparar fundos com riscos diferentes, usam-se três medidas:
@@ -986,14 +1022,14 @@ Harry Markowitz (1952) demonstrou que existe um conjunto de carteiras
 que oferecem o #strong[máximo retorno para cada nível de risco] --- a
 #strong[fronteira eficiente].
 
-#strong[Problema de otimização:] - Dado um conjunto de ativos com
-retornos esperados, variâncias e covariâncias - Encontrar os pesos $w_i$
-que minimizam o risco para cada nível de retorno
+#strong[Problema de otimização:] dado um conjunto de ativos com retornos
+esperados, variâncias e covariâncias, encontrar os pesos $w_i$ que minimizam
+o risco para cada nível de retorno.
 
 ```python
-def fronteira_eficiente(retornos, cov_matrix, n_pontos=100):
+def fronteira_eficiente(retornos, cov_matrix, rf=0.10):
     """
-    Calcula a fronteira eficiente de Markowitz.
+    Simula carteiras aleatórias; a fronteira é a borda superior da nuvem.
     """
     n = len(retornos)
     resultados = {'risco': [], 'retorno': [], 'sharpe': [], 'pesos': []}
@@ -1004,7 +1040,7 @@ def fronteira_eficiente(retornos, cov_matrix, n_pontos=100):
         w = w / w.sum()
         ret = w @ retornos
         risco = np.sqrt(w @ cov_matrix @ w)
-        sharpe = ret / risco if risco > 0 else 0
+        sharpe = (ret - rf) / risco if risco > 0 else 0
         resultados['risco'].append(risco)
         resultados['retorno'].append(ret)
         resultados['sharpe'].append(sharpe)
@@ -1057,14 +1093,14 @@ print(f"  Sharpe: {min_vol['sharpe']:.3f}")
 
 ```
 Carteira de Máximo Sharpe:
-  Retorno: 11.86%
-  Risco: 14.35%
-  Sharpe: 0.827
+  Retorno: 13.96%
+  Risco: 19.67%
+  Sharpe: 0.201
 
 Carteira de Mínima Volatilidade:
   Retorno: 10.99%
   Risco: 13.82%
-  Sharpe: 0.795
+  Sharpe: 0.072
 ```
 
 #teoria("a fronteira, a linha de alocação de capital e a separação em dois fundos")[
@@ -1132,8 +1168,8 @@ Melhor Sharpe simulado (Rf 10%): 0.201 com pesos [0.232 0.436 0.004 0.328]
 )
 
 #resumo[
-  - Retorno composto: use média #strong[geométrica]; a volatilidade anual é $sigma_d sqrt(252)$.
-  - Risco de carteira depende da #strong[covariância]; diversificar elimina o risco
+  - Retorno composto: use média #strong[geométrica]\; a volatilidade anual é $sigma_d sqrt(252)$.
+  - Risco de carteira depende da #strong[covariância]\; diversificar elimina o risco
     específico, não o sistemático ($sigma sqrt(rho)$).
   - CAPM: $E(R) = R_f + beta (R_m - R_f)$. O beta é $"Cov"/"Var"$, a inclinação da
     regressão; desalavanca-se e realavanca-se pela fórmula de Hamada.
@@ -1240,9 +1276,11 @@ são dedutíveis do IR, usa-se o #strong[custo líquido]:
 
 $ upright("Kd")_(upright("líquido")) = upright("Kd")_(upright("bruto")) times\(1 - upright("IR")\) $
 
-#strong[Formas de estimar:] - Taxa de juros dos empréstimos bancários
-recentes - Yield to maturity (YTM) das debêntures da empresa - Spread
-sobre o CDI ou Selic
+#strong[Formas de estimar:]
+
+- Taxa de juros dos empréstimos bancários recentes
+- Yield to maturity (YTM) das debêntures da empresa
+- Spread sobre o CDI ou Selic
 
 ```python
 def custo_terceiros(kd_bruto, aliquota_ir):
@@ -1290,8 +1328,11 @@ O WACC é a média ponderada do custo de cada fonte de capital:
 
 $ upright("WACC") = E / V times upright("Ke") + D / V times upright("Kd") times\(1 - upright("IR")\) $
 
-Onde: - $E$ = valor de mercado do capital próprio (equity) - $D$ = valor
-de mercado da dívida (debt) - $V = E + D$ = valor total da empresa
+Onde:
+
+- $E$ = valor de mercado do capital próprio (equity)
+- $D$ = valor de mercado da dívida (debt)
+- $V = E + D$ = valor total da empresa
 
 ```python
 def wacc(ke, kd_bruto, ir, peso_pl, peso_divida):
@@ -1386,9 +1427,9 @@ otimo = grade[int(np.argmin(curva_w))]
 print(f"WACC mínimo: {min(curva_w):.2%} com D/V = {otimo:.0%}")
 
 plt.figure(figsize=(8.5, 4.2))
-plt.plot(grade * 100, curva_w, color="#1d4f91", linewidth=2, label="WACC")
-plt.plot(grade * 100, [wacc_realista(x)[0] for x in grade], color="#a33a1c", linestyle="--", label="Ke")
-plt.plot(grade * 100, [wacc_realista(x)[1] * (1 - 0.34) for x in grade], color="#1f6f4a", linestyle="--", label="Kd líquido")
+plt.plot(grade * 100, [w * 100 for w in curva_w], color="#1d4f91", linewidth=2, label="WACC")
+plt.plot(grade * 100, [wacc_realista(x)[0] * 100 for x in grade], color="#a33a1c", linestyle="--", label="Ke")
+plt.plot(grade * 100, [wacc_realista(x)[1] * (1 - 0.34) * 100 for x in grade], color="#1f6f4a", linestyle="--", label="Kd líquido")
 plt.axvline(otimo * 100, color="gray", linestyle=":")
 plt.xlabel("Dívida / valor da empresa (%)"); plt.ylabel("% a.a.")
 plt.title("WACC em função da estrutura de capital: a curva em U")
@@ -1457,7 +1498,7 @@ WACC = 16% -> Valor = R$625 milhões
   - Custo de capital = custo de oportunidade; depende do #strong[risco do projeto].
   - $K_e$ pelo CAPM (ou Gordon, ou $K_d$ + prêmio): os métodos devem ser reconciliados.
   - $K_d$ líquido $= K_d (1 - "IR")$, e só se há lucro tributável a deduzir.
-  - $"WACC" = (E/V) K_e + (D/V) K_d (1 - "IR")$ com pesos a #strong[valor de mercado]; a curva
+  - $"WACC" = (E/V) K_e + (D/V) K_d (1 - "IR")$ com pesos a #strong[valor de mercado]\; a curva
     real tem forma de U.
 ]
 
@@ -1492,10 +1533,12 @@ de caixa futuros:
 
 $ upright("EV") = sum_(t = 1)^n frac(upright("FCF")_t, \(1 + upright("WACC")\)^t) + frac(upright("VT"), \(1 + upright("WACC")\)^n) $
 
-#strong[Onde:] - $upright("EV")$ = Enterprise Value (valor da firma) -
-$upright("FCF")_t$ = Fluxo de Caixa Livre no ano t - $upright("WACC")$ =
-custo médio ponderado de capital - $upright("VT")$ = Valor Terminal
-(perpetuidade)
+#strong[Onde:]
+
+- $upright("EV")$ = Enterprise Value (valor da firma)
+- $upright("FCF")_t$ = Fluxo de Caixa Livre no ano t
+- $upright("WACC")$ = custo médio ponderado de capital
+- $upright("VT")$ = Valor Terminal (perpetuidade)
 
 #strong[Valor Terminal (Gordon):]
 
@@ -1576,7 +1619,7 @@ Equity_Value             : R$  1,459.94
   CapEx 120, $Delta "NCG"$ 30: $"FCFF" = 200 times "0,66" + 80 - 120 - 30 = 62$.
 
   Para avaliar #emph[apenas o acionista] (FCFE) subtrai-se também o serviço da
-  dívida e soma-se a nova captação, e desconta-se pelo $K_e$.
+  dívida (juros líquidos de IR e amortizações) e soma-se a nova captação, e desconta-se pelo $K_e$.
 ]
 
 #atencao[
@@ -1788,12 +1831,12 @@ usos do caixa, dividido em operacional, investimento e financiamento.
       [(−) Aumento de contas a receber], [−30],
       [(−) Aumento de estoques], [−20],
       [(+) Aumento de fornecedores], [+25],
-      [#strong[= Caixa operacional (CFO)]], [#strong[155]],
+      [#strong[\= Caixa operacional (CFO)]], [#strong[155]],
       [(−) Investimento em máquinas (CapEx)], [−120],
-      [#strong[= Caixa de investimento]], [#strong[−120]],
+      [#strong[\= Caixa de investimento]], [#strong[−120]],
       [(+) Captação de dívida], [+50],
       [(−) Dividendos pagos], [−40],
-      [#strong[= Caixa de financiamento]], [#strong[+10]],
+      [#strong[\= Caixa de financiamento]], [#strong[+10]],
       [#strong[Variação do caixa]], [#strong[+45]],
     )]
     , kind: table
@@ -1940,7 +1983,7 @@ Liquidez Imediata: 0.20 [ATENÇÃO]
 Liquidez Geral: 1.57 [OK]
 ```
 
-#teoria("como interpretar a liquidez --- e quando ela engana")[
+#teoria("como interpretar a liquidez — e quando ela engana")[
   Os quatro índices formam uma #strong[escada de rigor]: a liquidez corrente
   inclui estoques e outros itens de difícil conversão; a seca retira os estoques;
   a imediata considera só o caixa; a geral amplia para o longo prazo. Leitura
@@ -2009,7 +2052,7 @@ ICJ: 3.00
 Composição CP: 0.62
 ```
 
-#exemplo("dívida líquida e alavancagem operacional")[
+#exemplo("dívida líquida e alavancagem financeira")[
   Mais usado por bancos e agências de rating que a razão Dívida/PL é a
   #strong[Dívida Líquida/EBITDA]: quantos anos de geração operacional de
   caixa seriam necessários para quitar a dívida líquida. Com dívida bruta de R\$
@@ -2092,7 +2135,7 @@ Giro do Ativo: 1.25x
 
 #teoria("a relação entre ROE, ROIC e alavancagem")[
   O ROE e o ROIC medem retornos sobre bases diferentes: o ROE sobre o capital
-  #emph[do acionista]; o ROIC sobre #emph[todo] o capital investido (próprio + de
+  #emph[do acionista]\; o ROIC sobre #emph[todo] o capital investido (próprio + de
   terceiros). A ponte entre os dois é a alavancagem:
 
   $ "ROE" = "ROIC" + ("ROIC" - K_d (1 - "IR")) dot D/E $
@@ -2212,9 +2255,11 @@ amortização.
 
 $ upright("EBITDA") = upright("LAJIR") + upright("Depreciação") + upright("Amortização") $
 
-#strong[Importante:] o EBITDA não é fluxo de caixa, pois ignora: -
-Investimentos (CapEx) - Necessidade de Capital de Giro (NCG) - Impostos
-e juros (que são pagos em dinheiro)
+#strong[Importante:] o EBITDA não é fluxo de caixa, pois ignora:
+
+- Investimentos (CapEx)
+- Necessidade de Capital de Giro (NCG)
+- Impostos e juros (que são pagos em dinheiro)
 
 ```python
 def calcular_ebitda(lajir, depreciacao, amortizacao):
@@ -2269,7 +2314,7 @@ Margem EBITDA: 36.0%
   - As três demonstrações precisam fechar entre si; a DFC explica por que lucro #strong[não é] caixa.
   - Análise vertical (estrutura) e horizontal (dinâmica, CAGR).
   - Liquidez, endividamento e rentabilidade devem ser lidos #strong[por setor] e pela qualidade dos ativos.
-  - $"ROE" = "ROIC" + ("ROIC" - K_d(1 - "IR")) D/E$: a alavancagem amplifica o retorno só se o ROIC supera o $K_d$ líquido.
+  - $"ROE" = "ROIC" + ("ROIC" - K_d (1 - "IR")) D/E$: a alavancagem amplifica o retorno só se o ROIC supera o $K_d$ líquido.
   - DuPont estendido separa carga fiscal, juros, margem, giro e alavancagem.
   - EBITDA ignora CapEx, capital de giro, impostos e juros: não é fluxo de caixa.
 ]
@@ -2307,8 +2352,8 @@ $ V_L = V_U $
 
 #strong[Por que isso é verdade: o argumento da arbitragem (alavancagem
 caseira).] A prova original de Modigliani-Miller não é um resultado
-empírico --- é um argumento de #strong[não-arbitragem]: se as duas
-proposições fossem falsas, um investidor poderia montar uma operação
+empírico --- é um argumento de #strong[não-arbitragem]: se a
+Proposição I fosse falsa, um investidor poderia montar uma operação
 sem risco adicional que gera lucro garantido, o que não pode persistir
 em equilíbrio. Suponha que $V_L > V_U$ (a empresa alavancada valha mais
 que a desalavancada, para o mesmo fluxo de caixa operacional). Um
@@ -2501,9 +2546,11 @@ Valor da Empresa
       Ponto ótimo
 ```
 
-#strong[Custos de falência:] - #strong[Diretos:] honorários
-advocatícios, custas judiciais, perícias - #strong[Indiretos:] perda de
-clientes, fornecedores, funcionários; vendas a preços baixos
+#strong[Custos de falência:]
+
+- #strong[Diretos:] honorários advocatícios, custas judiciais, perícias
+- #strong[Indiretos:] perda de clientes, fornecedores, funcionários; vendas
+  a preços baixos
 
 #strong[A estrutura de capital ótima] está no ponto em que o benefício
 marginal da dívida se iguala ao custo marginal esperado de falência.
@@ -2575,10 +2622,13 @@ financiamento:
 + #strong[Ações] --- último recurso (sinal de que a ação pode estar
   sobrevalorizada)
 
-#strong[Previsões da Pecking Order:] - Empresas lucrativas se endividam
-#strong[menos] (têm mais recursos internos) - Empresas com muitas
-oportunidades de crescimento emitem menos ações - A estrutura de capital
-é resultado de decisões passadas, não de um alvo
+#strong[Previsões da Pecking Order:]
+
+- Empresas lucrativas se endividam #strong[menos] (têm mais recursos
+  internos)
+- Quando o investimento supera o caixa gerado, a empresa recorre primeiro à
+  dívida; a emissão de ações é rara
+- A estrutura de capital é resultado de decisões passadas, não de um alvo
 
 #figure(
   align(center)[#table(
@@ -2588,7 +2638,7 @@ oportunidades de crescimento emitem menos ações - A estrutura de capital
     [M&M (1958)], [Sem atritos, estrutura de capital é irrelevante], [Sem estrutura ótima], [Referência teórica; desvios existem],
     [M&M (1963)], [Escudo fiscal agrega $"IR" dot D$], [100% de dívida seria ótimo], [Empresas não se endividam ao máximo],
     [Trade-off], [Escudo fiscal × custos de falência], [Existe um alvo de endividamento por setor], [Convergência parcial ao alvo; setores diferem],
-    [Pecking order], [Assimetria de informação: recursos internos > dívida > ações], [Empresas lucrativas se endividam menos; emissões de ações são raras], [Boa explicação do comportamento de empresas de crescimento],
+    [Pecking order], [Assimetria de informação: recursos internos > dívida > ações], [Empresas lucrativas se endividam menos; emissões de ações são raras], [Funciona melhor em empresas grandes e maduras; as pequenas de alto crescimento emitem muitas ações (Frank e Goyal, 2003)],
   )]
   , kind: table
   )
@@ -2606,7 +2656,7 @@ oportunidades de crescimento emitem menos ações - A estrutura de capital
 
 #resumo[
   - M&M sem impostos: $V_L = V_U$ (arbitragem); $K_e = K_u + (K_u - K_d) D/E$; WACC constante.
-  - Com impostos: $V_L = V_U + "IR" dot D$; $"WACC" = K_u(1 - "IR" dot D/V)$ cai com a dívida.
+  - Com impostos: $V_L = V_U + "IR" dot D$; $"WACC" = K_u (1 - "IR" dot D/V)$ cai com a dívida.
   - Trade-off: escudo fiscal contra custos de falência; $D^* = "IR"/(2k)$ no modelo quadrático.
   - Pecking order: recursos internos, depois dívida, por último ações (assimetria de informação).
 ]
@@ -2639,7 +2689,7 @@ oportunidades de crescimento emitem menos ações - A estrutura de capital
 <métricas-de-dividendos>
 $ upright("DPA") = frac(upright("Dividendos") med upright("Totais"), upright("Número") med upright("de") med upright("Ações")) $
 
-$ upright("Pay") - upright("out") = frac(upright("Dividendos"), upright("Lucro") med upright("Líquido")) $
+$ upright("Pay-out") = frac(upright("Dividendos"), upright("Lucro") med upright("Líquido")) $
 
 $ upright("Dividend") med upright("Yield") = frac(upright("DPA"), upright("Preço") med upright("da") med upright("Ação")) $
 
@@ -2718,13 +2768,17 @@ for roe_p in (0.20, 0.15, 0.10):
 ]
 
 #mercado[
-  Pela Lei das S.A., o estatuto pode fixar o dividendo obrigatório; na
-  ausência de previsão, o mínimo é de #strong[25% do lucro líquido ajustado].
+  Pela Lei das S.A. (art. 202), o estatuto fixa o dividendo obrigatório. Se
+  o estatuto for omisso, o dividendo é de #strong[metade do lucro líquido
+  ajustado]. Se a assembleia alterar esse estatuto omisso para incluir a
+  regra, o percentual não pode ser menor que #strong[25%].
   A empresa também pode remunerar o acionista com #strong[juros sobre capital
-  próprio] (JCP): dedutíveis do IR da empresa (dentro de limites), com retenção de imposto na fonte para o
-  acionista. A tributação dos dividendos de pessoas físicas foi alvo de
-  reformas recentes; confirme as regras vigentes antes de basear uma
-  decisão nelas.
+  próprio] (JCP): dedutíveis do IR da empresa (dentro de limites), com
+  retenção de 17,5% na fonte para o acionista desde 2026 (Lei Complementar
+  224/2025; antes, 15%). Os dividendos também mudaram em janeiro de 2026
+  (Lei 15.270/2025): quando uma empresa paga à mesma pessoa física mais de
+  R\$ 50 mil em um mês, retém 10% sobre o total pago. Confirme as regras
+  vigentes antes de basear uma decisão nelas.
 ]
 
 === 7.3. Teoria da Irrelevância (M&M, 1961)
@@ -2806,9 +2860,14 @@ reduz o Ke e aumenta o valor da empresa.
 === 7.5. Efeito Clientela
 <efeito-clientela>
 Diferentes grupos de investidores preferem diferentes políticas de
-dividendos: - #strong[Aposentados:] preferem alta distribuição (renda) -
-#strong[Fundos de pensão:] podem preferir retenção (crescimento) -
-#strong[Empresas:] podem preferir recompra de ações (tributação menor)
+dividendos:
+
+- #strong[Aposentados:] preferem alta distribuição (renda)
+- #strong[Fundos de pensão:] podem preferir retenção (crescimento)
+- #strong[Empresas que são sócias de outras:] tendem a preferir dividendos.
+  No Brasil, em regra, a empresa que recebe dividendos de outra empresa
+  brasileira não paga imposto sobre eles, mas paga sobre o ganho na venda
+  das ações
 
 #figure(
   align(center)[#table(
@@ -2845,11 +2904,13 @@ $ upright("NCG") = upright("AC") med upright("Operacional") - upright("PC") med 
 
 $ upright("ST") = upright("CCL") - upright("NCG") $
 
-#strong[Onde:] - $upright("AC") med upright("Operacional")$ = contas a
-receber + estoques + adiantamentos -
-$upright("PC") med upright("Operacional")$ = fornecedores + salários +
-impostos a pagar - $upright("ST")$ (Saldo de Tesouraria) \> 0 indica
-folga financeira
+#strong[Onde:]
+
+- $upright("AC") med upright("Operacional")$ = contas a receber + estoques +
+  adiantamentos
+- $upright("PC") med upright("Operacional")$ = fornecedores + salários +
+  impostos a pagar
+- $upright("ST")$ (Saldo de Tesouraria) \> 0 indica folga financeira
 
 ```python
 def diagnostico_capital_giro(ac, pc, ac_op, pc_op):
@@ -3031,10 +3092,12 @@ Reduzir o PMR em 10 dias libera R$66.7 e economiza R$8.83/ano a 13,25% a.a.
 === 8.3. Capital de Giro Negativo
 <capital-de-giro-negativo>
 Algumas empresas operam com #strong[capital de giro negativo] (CCL \<
-0), o que significa que financiam seus ativos de curto prazo com
-passivos de curto prazo. Exemplos:
+0): o passivo circulante é maior que o ativo circulante. Nos casos
+saudáveis, isso vem de uma NCG negativa: fornecedores e clientes financiam
+a operação. Exemplos:
 
-- #strong[Supermercados:] vendem à vista, compram a prazo (PMP \> PMR)
+- #strong[Supermercados:] vendem à vista, compram a prazo (PMP \> PME +
+  PMR)
 - #strong[Aviação:] vendem passagens antes de pagar combustível e
   salários
 - #strong[Software:] recebem assinaturas antes de incorrer em custos
@@ -3076,8 +3139,8 @@ passivos de curto prazo. Exemplos:
     [#strong[Eficiência]], [Substituir gestão ineficiente],
     [#strong[Acesso a tecnologia]], [Comprar inovação em vez de
     desenvolver],
-    [#strong[Benefício fiscal]], [Usar prejuízos fiscais da empresa
-    alvo],
+    [#strong[Benefício fiscal]], [Aproveitar prejuízos fiscais (no Brasil, a
+    empresa que incorpora não pode compensar os prejuízos da incorporada)],
   )]
   , kind: table
   )
@@ -3202,7 +3265,7 @@ Vertical
 
 Conglomerado
     A + B (setores diferentes)
-    Ex: GE (vários setores)
+    Ex: GE até a divisão concluída em 2024 (vários setores)
 ```
 
 #mercado[
@@ -3262,11 +3325,12 @@ psicologia.
 
   A EMH não diz que os preços estão sempre "certos", mas que
   #strong[não se pode prever consistentemente os desvios]. As finanças
-  comportamentais contestam a premissa de racionalidade; os defensores da EMH
-  respondem com os #strong[limites da arbitragem]: mesmo que existam
+  comportamentais contestam a premissa de racionalidade e explicam por que os
+  erros persistem pelos #strong[limites da arbitragem]: mesmo que existam
   preços "errados", corrigir exige capital, tempo e tolerância ao risco de
   o erro aumentar antes de diminuir ("o mercado pode ficar irracional por mais
-  tempo do que você consegue ficar solvente").
+  tempo do que você consegue ficar solvente"). Os defensores da EMH respondem
+  que muitas anomalias somem fora da amostra ou depois dos custos.
 ]
 
 === 10.2. Principais Vieses
@@ -3279,8 +3343,9 @@ psicologia.
     table.hline(),
     [#strong[Excesso de Confiança]], [Superestimamos nossa
     capacidade], [Volume de negociação excessivo],
-    [#strong[Aversão a Perda]], [Perder dói 2x mais que ganhar
-    prazer], [Disposição effect (vender winners, segurar losers)],
+    [#strong[Aversão a Perda]], [Perder dói cerca de 2x mais do que
+    ganhar agrada], [Disposition effect (vender as ganhadoras, segurar as
+    perdedoras)],
     [#strong[Ancoragem]], [Prender-se a um preço de
     referência], [Sub-reação a novas informações],
     [#strong[Viés de Confirmação]], [Buscar o que confirma nossas
@@ -3391,7 +3456,7 @@ IPO                  -> IPOs têm performance inferior no longo prazo
 
 #resumo[
   - A EMH diz que desvios de preços não são previsíveis; os limites da arbitragem explicam por que erros de preço persistem.
-  - Teoria da perspectiva: ganhos e perdas relativos a uma referência; perdas pesam ~2,25 vezes mais.
+  - Teoria da perspectiva: ganhos e perdas relativos a uma referência; perdas pesam cerca de 2,25 vezes mais.
   - Vieses (excesso de confiança, aversão à perda, ancoragem, manada) geram negociação excessiva e bolhas.
   - Anomalias exigem ceticismo estatístico e econômico.
 ]
@@ -3441,16 +3506,24 @@ Sistema Financeiro Nacional
 
 === 11.2. Renda Fixa
 <renda-fixa>
-#strong[Títulos públicos federais (Tesouro Direto):] - #strong[Tesouro
-Selic (LFT):] pós-fixado (Selic) - #strong[Tesouro Prefixado (LTN):]
-taxa definida na emissão - #strong[Tesouro IPCA+ (NTN-B):] IPCA + taxa
-real
+#strong[Títulos públicos federais (Tesouro Direto):]
 
-#strong[Títulos privados:] - #strong[CDB:] Certificado de Depósito
-Bancário - #strong[RDB:] Recibo de Depósito Bancário - #strong[LCI/LCA:]
-Letra de Crédito Imobiliário/Agronegócio (isento IR PF) -
-#strong[Debêntures:] dívida de empresas não financeiras -
-#strong[CRI/CRA:] Certificado de Recebível Imobiliário/Agronegócio
+- #strong[Tesouro Selic (LFT):] pós-fixado (Selic)
+- #strong[Tesouro Prefixado (LTN):] taxa definida na compra
+- #strong[Tesouro IPCA+ (NTN-B):] IPCA + taxa real definida na compra
+
+#strong[Títulos privados:]
+
+- #strong[CDB:] Certificado de Depósito Bancário
+- #strong[RDB:] Recibo de Depósito Bancário
+- #strong[LCI/LCA:] Letra de Crédito Imobiliário/do Agronegócio
+- #strong[Debêntures:] dívida de empresas não financeiras
+- #strong[CRI/CRA:] Certificado de Recebíveis Imobiliários/do Agronegócio
+
+#strong[Imposto para a pessoa física.] Os rendimentos de LCI, LCA, CRI e CRA
+emitidos e integralizados até 31/12/2026 são isentos. Nos títulos emitidos a
+partir de 2027, há retenção de 5% (Lei 15.588/2026). A regra das debêntures
+incentivadas não mudou.
 
 ```python
 def calcular_tesouro_ipca(valor, vencimento_anos, taxa_real, ipca_projetado):
@@ -3488,10 +3561,10 @@ Taxa Total: 9.72%
 
   $ D_("Mac") = (sum_(t=1)^n t dot "VP"("FC"_t))/P quad "e" quad D_("mod") = D_("Mac")/(1 + y) $
 
-  Para pequenas variações, $Delta P/P approx -D_("mod") dot Delta y$. A
+  Para pequenas variações, $(Delta P)/P approx -D_("mod") dot Delta y$. A
   aproximação de primeira ordem subestima o preço quando os juros caem e
-  superestima a queda quando sobem, porque a relação preço × taxa é #strong[convexa];
-  o termo de #strong[convexidade] corrige: $Delta P/P approx -D_("mod") Delta y + 1/2
+  superestima a queda quando sobem, porque a relação preço × taxa é #strong[convexa]\;
+  o termo de #strong[convexidade] corrige: $(Delta P)/P approx -D_("mod") Delta y + 1/2
   "Conv" (Delta y)^2$. A duration é, em essência, o "prazo médio efetivo" do título:
   títulos de cupom zero têm duration igual ao prazo; cupons altos a reduzem.
 ]
@@ -3535,18 +3608,25 @@ Alta de 1 p.p. nos juros: variação real -3.602% | pela duration -3.692% | com 
   variações da taxa (marcação a mercado), como mostramos no capítulo 6 da apostila
   de Matemática Financeira. Um investidor com horizonte longo, que mantém o
   título até o vencimento, não sofre a oscilação --- mas quem precisa vender antes sim.
+  Se o título paga cupons, resta o risco de reinvestimento: os cupons podem ser
+  reaplicados a taxas menores. O título sem cupom, levado ao vencimento, não
+  tem esse risco.
 ]
 
 === 11.3. Renda Variável
 <renda-variável>
-#strong[Ações:] - #strong[ON (Ordinária):] com direito a voto -
-#strong[PN (Preferencial):] preferência no recebimento de dividendos,
-sem voto - #strong[Units:] conjunto de ON + PN negociado como um ativo
+#strong[Ações:]
 
-#strong[Derivativos:] - #strong[Opções:] direito de comprar (call) ou
-vender (put) a um preço fixo - #strong[Futuros:] obrigação de
-comprar/vender no futuro - #strong[Swaps:] troca de fluxos financeiros
-(ex: CDI x IPCA)
+- #strong[ON (Ordinária):] com direito a voto
+- #strong[PN (Preferencial):] preferência no recebimento de dividendos, em
+  geral sem voto
+- #strong[Units:] conjunto de ON + PN negociado como um ativo
+
+#strong[Derivativos:]
+
+- #strong[Opções:] direito de comprar (call) ou vender (put) a um preço fixo
+- #strong[Futuros:] obrigação de comprar/vender no futuro
+- #strong[Swaps:] troca de fluxos financeiros (ex: CDI x IPCA)
 
 #teoria("opções: payoffs, paridade put-call e Black-Scholes")[
   Uma #strong[opção de compra] (call) dá o direito de comprar o ativo a um preço de
@@ -3562,7 +3642,7 @@ comprar/vender no futuro - #strong[Swaps:] troca de fluxos financeiros
 
   $ C = S N(d_1) - K e^(-r T) N(d_2), quad d_1 = (ln(S\/K) + (r + sigma^2\/2) T)/(sigma sqrt(T)), quad d_2 = d_1 - sigma sqrt(T) $
 
-  onde $N(dot)$ é a distribuição normal acumulada. O valor da opção cresce com
+  onde $N(dot)$ é a distribuição normal acumulada. O valor da call cresce com
   a #strong[volatilidade] (mais incerteza, mais chance de ganho grande, e a
   perda é limitada), com o prazo e com a taxa de juros. O $N(d_1)$ é o #strong[delta]:
   quanto o preço da opção varia por R\$ 1 de variação do ativo.
@@ -3616,8 +3696,8 @@ def analisar_acao(ticker, periodo="5y"):
     """
     Análise fundamentalista básica de uma ação.
     """
-    dados = yf.download(ticker, period=periodo)
-    precos = dados['Adj Close']
+    dados = yf.download(ticker, period=periodo, auto_adjust=True, multi_level_index=False)
+    precos = dados['Close']  # já ajustado por proventos
     retornos = precos.pct_change().dropna()
 
     preco_atual = precos.iloc[-1]
@@ -3639,7 +3719,7 @@ def analisar_acao(ticker, periodo="5y"):
     print(f"Retorno anualizado: {retorno_anual*100:.2f}%")
     print(f"Volatilidade anual: {volatilidade*100:.2f}%")
     print(f"Drawdown máximo: {max_drawdown*100:.2f}%")
-    print(f"Retorno/Vol (Sharpe): {retorno_anual/volatilidade:.2f}")
+    print(f"Retorno/Vol (não é o Sharpe, falta descontar o Rf): {retorno_anual/volatilidade:.2f}")
 
 # analisar_acao("PETR4.SA", "3y")
 ```
@@ -3689,18 +3769,20 @@ Retorno anualizado: 22.43% | volatilidade: 29.51% | Sharpe (Rf 10%): 0.42 | draw
 <taxa-de-câmbio>
 #strong[Taxa de câmbio] = preço de uma moeda em termos de outra.
 
-$ R\$\/upright("US")\$= frac(R\$, upright("US")\$) $
+$ "Câmbio (R$/US$)" = "preço em reais"/"1 dólar" $
 
-#strong[Regimes cambiais:] - #strong[Fixo:] governo define a taxa -
-#strong[Flutuante:] mercado define (Brasil adota este) - #strong[Banda
-cambial:] flutuação dentro de limites
+#strong[Regimes cambiais:]
+
+- #strong[Fixo:] governo define a taxa
+- #strong[Flutuante:] mercado define (Brasil adota este)
+- #strong[Banda cambial:] flutuação dentro de limites
 
 ```python
 def paridade_descoberta_juros(taxa_juros_br, taxa_juros_usa, taxa_cambio_spot, periodo):
     """
     Taxa de câmbio futura esperada pela paridade descoberta de juros.
     """
-    taxa_cambio_futura = taxa_cambio_spot * ((1 + taxa_juros_br) / (1 + taxa_juros_usa))
+    taxa_cambio_futura = taxa_cambio_spot * ((1 + taxa_juros_br) / (1 + taxa_juros_usa)) ** periodo
     return taxa_cambio_futura
 
 spot = 5.20  # R$/US$
@@ -3708,16 +3790,16 @@ j_br = 0.1325  # Selic
 j_usa = 0.05  # Fed Funds
 futuro = paridade_descoberta_juros(j_br, j_usa, spot, 1)
 print(f"Câmbio spot: R${spot:.2f}")
-print(f"Juros Brasil: {j_br*100:.1f}%")
-print(f"Juros EUA: {j_usa*100:.1f}%")
+print(f"Juros Brasil: {j_br*100:.2f}%")
+print(f"Juros EUA: {j_usa*100:.2f}%")
 print(f"Câmbio futuro esperado (1 ano): R${futuro:.2f}")
 print(f"Desvalorização esperada: {(futuro/spot - 1)*100:.2f}%")
 ```
 
 ```
 Câmbio spot: R$5.20
-Juros Brasil: 13.2%
-Juros EUA: 5.0%
+Juros Brasil: 13.25%
+Juros EUA: 5.00%
 Câmbio futuro esperado (1 ano): R$5.61
 Desvalorização esperada: 7.86%
 ```
@@ -3754,6 +3836,8 @@ Desvalorização esperada: 7.86%
 <risco-país-embi>
 Prêmio de risco que o mercado exige para investir em títulos de um país.
 Medido pelo spread dos títulos soberanos sobre os Treasuries americanos.
+O índice mais citado foi o EMBI+, do J.P. Morgan, usado até meados de 2024;
+hoje é comum acompanhar o CDS soberano.
 
 #exemplo("do Ke em dólares ao Ke em reais, com risco-país")[
   O #strong[risco-país] (spread do EMBI sobre os Treasuries, ou o CDS soberano)
@@ -3778,13 +3862,13 @@ inflação:
 
 $ E_t / E_(t - 1) = frac(1 + pi_(upright("doméstica")), 1 + pi_(upright("estrangeira"))) $
 
-#exemplo("as cinco condições de paridade, juntas")[
+#exemplo("as quatro condições de paridade, juntas")[
   Brasil com inflação de 4,5% e EUA com 3,0%; juros de 13,25% (BR) e 5,0% (EUA);
   câmbio spot R\$ 5,20.
 
   - #strong[PPP relativa:] o real deve se desvalorizar pelo diferencial de
     inflação: $"1,045"/"1,03" - 1 = "1,46"%$ no ano.
-  - #strong[Efeito Fisher internacional:] as taxas nominais refletem as inflações
+  - #strong[Efeito Fisher:] as taxas nominais refletem as inflações
     esperadas mais uma taxa real; diferenças de juros nominais $approx$ diferenças
     de inflação esperada (mais prêmio de risco). Aqui, o diferencial de juros (7,86%)
     é muito maior que o de inflação (1,46%): o juro real brasileiro é bem mais alto.
@@ -3953,10 +4037,11 @@ Alavancagem Financeira: 2.50x
 ROE:                    22.50%
 ```
 
-A alavancagem financeira (2,50x) é a maior contribuidora isolada em
-magnitude, mas o giro do ativo (1,20x) já é razoável; a margem (7,5%) é
-o ponto mais baixo relativo --- um aumento nela teria o maior impacto
-marginal proporcional no ROE.
+Sem alavancagem, o retorno seria o ROA: $"7,5"% times "1,20" = "9,0"%$. A
+alavancagem financeira (2,50x) leva esse número a 22,5% e é a principal
+alavanca do retorno --- com mais risco para o acionista. Como o ROE é um
+produto, um aumento de 10% em qualquer um dos três fatores eleva o ROE nos
+mesmos 10%; o que muda é a dificuldade e o risco de melhorar cada um.
 
 #line()
 
@@ -4138,7 +4223,7 @@ equity value.
 #strong[Solução.] Para cada ano $t$, o FCFF é $(300 times "0,66" + 100 - 140 - 30) times "1,05"^t$
 $= 128 times "1,05"^t$: de R\$ 134,4 milhões (ano 1) a R\$ 155,6 milhões (ano 4). O valor terminal
 no ano 4 é $"155,6" times "1,03"/("0,11" - "0,03") = "2.003,2"$; descontado, vale 1.319,5. A soma
-dos FCFF descontados é R\$ 446,5. #strong[EV $=$ R\$ 1.766,0 milhões]; equity $= "1.766,0" - 400 = $
+dos FCFF descontados é R\$ 446,5. #strong[EV $=$ R\$ 1.766,0 milhões]\; equity $= "1.766,0" - 400 = $
 R\$ 1.366,0 milhões. O valor terminal responde por 75% do EV.
 
 ```python
@@ -4159,7 +4244,7 @@ EV = R$1,766.0 | equity = R$1,366.0 | valor terminal = 74.7% do EV
 #strong[E13.] Uma empresa tem ROIC de 14%, custo da dívida de 11% (IR de 34%) e D/E de 1,2.
 Qual o ROE? E se o ROIC cair para 6%?
 
-#strong[Solução.] $"ROE" = "ROIC" + ("ROIC" - K_d(1 - "IR")) D/E$. Com $K_d$ líquido
+#strong[Solução.] $"ROE" = "ROIC" + ("ROIC" - K_d (1 - "IR")) D/E$. Com $K_d$ líquido
 $= 11% times "0,66" = "7,26"%$: ROE $= 14% + (14% - "7,26"%) times "1,2" = "22,09"%$. Com ROIC de 6%:
 $6% + (6% - "7,26"%) times "1,2" = "4,49"%$ --- #strong[abaixo do próprio ROIC]. A alavancagem amplifica
 nos dois sentidos: acima do custo líquido da dívida, ajuda; abaixo, machuca.
@@ -4179,8 +4264,8 @@ ROIC 6% -> ROE 4.49%
 
 #line()
 
-#strong[E14.] Uma empresa vende R\$ 3.600 por ano e tem PME de 45 dias, PMR de 38 e PMP de
-30. Qual o ciclo financeiro, a NCG aproximada e o custo anual do financiamento a 14% a.a.?
+#strong[E14.] Uma empresa vende R\$ 3.600 por ano e tem PME de 45 dias, PMR de 38 dias e PMP de 30 dias.
+Qual o ciclo financeiro, a NCG aproximada e o custo anual do financiamento a 14% a.a.?
 
 #strong[Solução.] Ciclo financeiro $= 45 + 38 - 30 = 53$ dias. NCG $approx 3.600/360 times 53 = $ R\$ 530.
 Custo de financiá-la: $530 times 14% = $ R\$ 74,2 por ano. Cada dia de ciclo reduzido
@@ -4285,9 +4370,9 @@ Arbitragem: recebe US$203,961 -> vende a termo por R$1,080,992; dívida R$1,058,
     intrínseco],
     [#strong[Valor
     Terminal]], [$upright("VT") = upright("FCF")_n times\(1 + g\)\/\(upright("WACC") - g\)$], [Perpetuidade],
-    [#strong[P/L]], [$upright("PL") = upright("Preço")\/upright("LPA")$], [Múltiplo],
+    [#strong[P/L]], [$upright("P/L") = upright("Preço")\/upright("LPA")$], [Múltiplo],
     [#strong[MM I (s/ imposto)]], [$V_L = V_U$], [Irrelevância],
-    [#strong[MM II (c/
+    [#strong[MM I (c/
     imposto)]], [$V_L = V_U + D times upright("IR")$], [Benefício
     fiscal],
     [#strong[Dividend
@@ -4298,7 +4383,7 @@ Arbitragem: recebe US$203,961 -> vende a termo por R$1,080,992; dívida R$1,058,
     [#strong[CCL]], [$upright("AC") - upright("PC")$], [Capital de
     giro],
     [#strong[Fisher]], [$\(1 + i_n\)=\(1 + i_r\)times\(1 + pi\)$], [Inflação],
-    [#strong[PPP]], [$Delta E =\(1 + pi_(upright("dom"))\)\/\(1 + pi_(upright("est"))\)$], [Câmbio],
+    [#strong[PPP]], [$E_t\/E_(t - 1) =\(1 + pi_(upright("dom"))\)\/\(1 + pi_(upright("est"))\)$], [Câmbio],
   )]
   , kind: table
   )
@@ -4322,7 +4407,7 @@ Arbitragem: recebe US$203,961 -> vende a termo por R$1,080,992; dívida R$1,058,
     [P/L implícito], [$"payout"/(K_e - g)$], [Múltiplos],
     [M&M com impostos (WACC)], [$K_u (1 - "IR" dot D/V)$], [Estrutura de capital],
     [Dívida ótima (trade-off)], [$D^* = "IR"/(2k)$], [Modelo quadrático],
-    [ROE com alavancagem], [$"ROIC" + ("ROIC" - K_d(1 - "IR")) D/E$], [Ponte ROE–ROIC],
+    [ROE com alavancagem], [$"ROIC" + ("ROIC" - K_d (1 - "IR")) D/E$], [Ponte ROE–ROIC],
     [Crescimento sustentável], [$g = "ROE" times "retenção"$], [Política de dividendos],
     [Duration modificada], [$D_("Mac")/(1 + y)$], [Sensibilidade do preço],
     [Paridade coberta], [$F = S (1 + i_("BR"))/(1 + i_("EUA"))$], [Câmbio a termo],
@@ -4367,7 +4452,7 @@ Termos em ordem alfabética; os números entre parênteses indicam o capítulo.
     [#strong[Hamada (fórmula de)] (2, 3)], [Relação entre beta alavancado e desalavancado.],
     [#strong[Hedge] (12)], [Proteção contra movimentos adversos de preço.],
     [#strong[ICJ] (5)], [Índice de cobertura de juros: LAJIR / despesas financeiras.],
-    [#strong[JCP] (7)], [Juros sobre capital próprio: remuneração ao acionista dedutível do IR da empresa, dentro de limites.],
+    [#strong[JCP] (7)], [Juros sobre capital próprio: remuneração ao acionista dedutível do IR da empresa, dentro de limites, com retenção de 17,5% na fonte desde 2026.],
     [#strong[Ke / Kd] (3)], [Custo do capital próprio / custo da dívida.],
     [#strong[LPA / DPA] (7)], [Lucro por ação / dividendo por ação.],
     [#strong[M&M] (6, 7)], [Modigliani-Miller: irrelevância (sem atritos) da estrutura de capital e da política de dividendos.],
@@ -4387,7 +4472,7 @@ Termos em ordem alfabética; os números entre parênteses indicam o capítulo.
     [#strong[Sinergia] (9)], [Valor extra criado pela combinação de empresas.],
     [#strong[Spread] (3, 12)], [Diferença entre taxas (crédito sobre juro livre de risco, risco-país).],
     [#strong[Trade-off (teoria)] (6)], [Estrutura de capital ótima equilibra escudo fiscal e custos de falência.],
-    [#strong[Valor terminal] (4)], [Valor presente dos fluxos após o período explícito de projeção.],
+    [#strong[Valor terminal] (4)], [Valor, no último ano da projeção, de todos os fluxos posteriores; para entrar no EV, é trazido a valor presente.],
     [#strong[VaR] (2)], [Value at Risk: perda máxima esperada a um dado nível de confiança.],
     [#strong[VBM] (1)], [Gestão baseada em valor: decisões alinhadas à criação de valor ao acionista.],
     [#strong[WACC] (3)], [Custo médio ponderado de capital: $(E/V) K_e + (D/V) K_d (1 - "IR")$.],
@@ -4763,7 +4848,7 @@ formatado.
 empresa = {
     "receita": 2000, "cpv": 1150, "despesas_operacionais": 300,
     "deprec": 90, "amort": 40, "despesas_financeiras": 120,
-    "lucro_liquido": 260, "nopat": 380,
+    "lucro_liquido": 283.8, "nopat": 363,   # despesas_operacionais já inclui deprec e amort
     "ac": 900, "pc": 600, "estoques": 250, "disponivel": 120,
     "passivo_circ": 600, "passivo_ncirc": 500, "pl": 1100, "ativo_total": 2200,
     "capital_investido": 1600,
@@ -4843,7 +4928,7 @@ print("DuPont:", " × ".join(f"{n}: {v:.3f}" for n, v in dupont_c), f"= ROE {np.
 
 pme_a = caso["estoques"] / caso["cpv"] * 360
 pmr_a = caso["receber"] / caso["receita"] * 360
-pmp_a = caso["fornec"] / caso["cpv"] * 360
+pmp_a = caso["fornec"] / caso["cpv"] * 360   # sem o valor das compras, o CPV serve de aproximação
 print(f"PME {pme_a:.0f} d | PMR {pmr_a:.0f} d | PMP {pmp_a:.0f} d | ciclo financeiro {pme_a + pmr_a - pmp_a:.0f} dias")
 ```
 
@@ -4949,7 +5034,7 @@ EV/EBITDA setorial 7,0x: preço justo R$30.00
 ```
 
 #strong[FCD reverso: o que o mercado "precifica"?] Em vez de perguntar "quanto vale?", pergunta-se
-"#emph[que premissa] justificaria o preço de R\$ 22,00?". Primeiro testamos o #strong[crescimento]; depois a
+"#emph[que premissa] justificaria o preço de R\$ 22,00?". Primeiro testamos o #strong[crescimento]\; depois a
 #strong[taxa de desconto]:
 
 ```python
@@ -4985,36 +5070,38 @@ WACC que iguala o FCD ao preço de mercado (g = 8%): 12.30% (vs. 14.91% calculad
 
 === 18.6. Veredito
 <veredito-alfa>
-#strong[1. A empresa é saudável.] O balanço fecha; a margem EBITDA é de 25%. Liquidez
+#strong[\1. A empresa é saudável.] O balanço fecha; a margem EBITDA é de 25%. Liquidez
 corrente de 2,60 (seca de 1,72), dívida líquida de apenas 1,0x o EBITDA e cobertura de
-juros de 5,0x: bem abaixo de covenants típicos, com folga para se endividar mais.
+juros de 5,0x: longe dos limites de covenants típicos (3,0x e 2,0x, seção 5.4), com folga para
+se endividar mais.
 
-#strong[2. Cria valor.] O ROIC de 20,0% supera o WACC de 14,91% em 5,1 pontos
+#strong[\2. Cria valor.] O ROIC de 20,0% supera o WACC de 14,91% em 5,1 pontos
 percentuais, o que significa um #strong[EVA de R\$ 67 milhões por ano]. O ROE de 25,8% é o ROIC mais
 um pouco de alavancagem. O DuPont mostra de onde vem o retorno: margem EBIT de 20% (o ponto
 forte), giro de 1,29x e alavancagem moderada de 1,89x; a carga tributária (0,66) e os juros
 (0,80) consomem o resto.
 
-#strong[3. Há oportunidade no capital de giro.] O ciclo financeiro é de 86 dias.
+#strong[\3. Há oportunidade no capital de giro.] O ciclo financeiro é de 86 dias.
 Cada 10 dias a menos no prazo de recebimento liberam cerca de R\$ 56 milhões
 ($2.000/360 times 10$) --- um ganho de aproximadamente R\$ 8 milhões por ano ao custo de
 capital de 14,9%, sem vender nada a mais.
 
-#strong[4. O FCD dá R\$ 15,32 por ação, 30% abaixo do mercado.] O valor terminal
+#strong[\4. O FCD dá R\$ 15,32 por ação, 30% abaixo do mercado.] O valor terminal
 responde por 67,5% do EV. Duas leituras importantes da tabela de sensibilidade:
 (i) o valor é #strong[pouco sensível ao crescimento terminal] --- como o retorno do
 reinvestimento terminal (16%) está próximo do WACC (14,9%), #emph[crescer cria pouco valor]:
-ao passar o crescimento de 5 para 16% ao ano nos cinco primeiros anos, o preço sobe de
-R\$ 14,53 para R\$ 17,32; (ii) é #strong[muito sensível ao WACC]: cada 0,75 ponto
-percentual a mais ou a menos mexe no preço em cerca de R\$ 1,5 a 1,7 (aproximadamente 10%).
+passar o crescimento terminal de 2,5% para 4,5% só leva o preço de R\$ 15,09 para R\$ 15,56.
+O crescimento dos cinco primeiros anos pesa mais, porque o reinvestimento rende 20%: de 5% para
+16% ao ano, o preço sobe de R\$ 14,53 para R\$ 17,32; (ii) é #strong[muito sensível ao WACC]: cada 0,75 ponto
+percentual a mais ou a menos mexe no preço em R\$ 1,2 a R\$ 1,8 (cerca de 10%).
 A lição reforça o capítulo 1: crescer só cria valor se o retorno sobre o novo capital supera o
 custo de capital por uma margem relevante.
 
-#strong[5. Os múltiplos contam outra história.] O mercado negocia a Alfa a 5,40x
+#strong[\5. Os múltiplos contam outra história.] O mercado negocia a Alfa a 5,40x
 EV/EBITDA e a 10,4x o lucro. Múltiplos setoriais de 6x a 7x o EBITDA indicariam R\$ 25 a R\$ 30
 por ação; o FCD de base equivale a apenas 4,06x EBITDA.
 
-#strong[6. Reconciliando.] As duas abordagens divergem (de R\$ 15 a R\$ 30), e a divergência
+#strong[\6. Reconciliando.] As duas abordagens divergem (de R\$ 15 a R\$ 30), e a divergência
 é informativa. Para o FCD igualar o preço de mercado, o WACC teria de ser 12,3% (e não
 14,9%): o mercado usa uma taxa de desconto menor, ou espera retornos terminais e
 margens maiores que as do nosso cenário-base. Um múltiplo setorial, por sua vez, "herda" as
@@ -5075,7 +5162,7 @@ premissas implícitas dos pares --- que podem estar caras.
 + #strong[V ou F:] Aumentar o pay-out sempre aumenta o valor da ação. #strong[Falso.] Depende do ROE
   do reinvestimento comparado ao $K_e$.
 + #strong[V ou F:] Um título de maior duration tem preço mais sensível às taxas de juros.
-  #strong[Verdadeiro.] $Delta P/P approx -D_("mod") Delta y$.
+  #strong[Verdadeiro.] $(Delta P)/P approx -D_("mod") Delta y$.
 + #strong[V ou F:] Pela paridade coberta, a moeda de juro maior tem câmbio a termo mais desvalorizado.
   #strong[Verdadeiro.] $F = S (1 + i)/(1 + i^*)$.
 + #strong[V ou F:] O valor terminal pesa pouco no valuation por FCD. #strong[Falso.] Costuma pesar 60% a 80%.
