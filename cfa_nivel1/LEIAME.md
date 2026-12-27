@@ -16,3 +16,7 @@ registradas do CFA Institute.
 - `checar.py`: checagem de estrutura, quantidade de questões e distribuição do gabarito.
 - `verificacao/`: scripts que recalculam os números publicados.
 - `GUIA_AUTORES.md`: padrão de redação, regra de originalidade e conferência. `AUDITORIA.md`: o que foi conferido e o que não foi.
+
+## EPUB
+
+`python cfa_nivel1/epub.py` gera `cfa_nivel1_completo.epub` e um `.epub` por apostila. As fórmulas saem em MathML: use um leitor que o exiba (Apple Books, Thorium).
