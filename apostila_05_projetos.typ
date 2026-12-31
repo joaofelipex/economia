@@ -141,6 +141,8 @@ interpretação. Os #strong[Desafios] de cada projeto continuam sem solução: o
 #mercado[Como o projeto se conecta a um trabalho real de economista.]
 
 ```python
+import numpy as np
+import pandas as pd
 import statsmodels.api as sm
 import matplotlib.dates as mdates
 
@@ -169,7 +171,7 @@ principais indicadores.
 
 === Indicadores
 <indicadores>
-#figure(
+#block(breakable: false, width: 100%)[#figure(
   align(center)[#table(
     columns: 2,
     align: (auto,auto,),
@@ -182,7 +184,7 @@ principais indicadores.
     [PIB mensal], [4380],
   )]
   , kind: table
-  )
+  )]
 
 Todas as séries da tabela são mensais, para que cada linha do painel
 compare o mesmo período. Cuidado com os códigos: a série 11, que também
@@ -249,7 +251,7 @@ transmissão da política monetária.
 não estejam no script, dois índices simples costumam complementar um
 dashboard como este, e são bons candidatos para o Desafio:
 
-- #strong[Índice de Miséria] (Okun, 1962):
+- #strong[Índice de Miséria] (criado por Arthur Okun nos anos 1970):
   $upright("IM")_t = pi_t + u_t$, a soma simples da inflação e da taxa
   de desemprego --- uma medida informal (não derivada de um modelo
   formal de bem-estar) de quão "desconfortável" está a situação
@@ -371,7 +373,9 @@ print("\n📊 Dashboard salvo: dashboard_macro.png")
 === Desafio
 <desafio>
 Adicione mais 2 indicadores de sua escolha (pesquise códigos no site do
-BCB SGS).
+BCB SGS). Depois troque a soma de `IPCA_ACUM` pelo produto encadeado e
+compare os dois resultados com a série 13522 do BCB, que já traz o IPCA
+acumulado em 12 meses. Em que período a soma erra mais?
 
 #exemplo("laboratório do Projeto 1: um painel de indicadores com sinal e tendência")[
   Um dashboard útil não é uma coleção de gráficos: é uma #strong[tabela de decisão] que diz, para cada indicador, onde está, como
@@ -439,22 +443,22 @@ crescem mais rápido até convergir ao seu estado estacionário.
 #strong[Função de produção e acumulação de capital.] O modelo parte de
 uma função de produção neoclássica com retornos constantes de escala,
 tipicamente Cobb-Douglas, $Y = K^alpha\(upright("AL")\)^(1 - alpha)$ com
-$0 < alpha < 1$. Em termos per capita efetivo ($k = K\/upright("AL")$,
+$0 < alpha < 1$. Por unidade de trabalho efetivo ($k = K\/upright("AL")$,
 $y = Y\/upright("AL") = k^alpha$), a acumulação de capital segue:
 
 $ dot(k) = s thin k^alpha -\(n + g + delta\)thin k $
 
 Perto do estado estacionário $k^(*)$ (onde $dot(k) = 0$), a linearização
-dessa equação diferencial mostra que a velocidade de convergência é
-aproximadamente constante e proporcional à distância até o estado
-estacionário --- esse é o fundamento microeconômico por trás da equação
+dessa equação diferencial mostra que a economia fecha, a cada ano, uma
+fração aproximadamente constante da distância até o estado estacionário.
+Essa fração é a velocidade de convergência $lambda$, e daí vem a equação
 de β-convergência testada empiricamente.
 
 #strong[β-convergência (absoluta).] A forma reduzida, testável com uma
 regressão simples, relaciona o crescimento médio do PIB per capita entre
 dois períodos ao #emph[log] do PIB per capita inicial:
 
-$ g_(i\,\[0\,T\]) = alpha + beta ln\(y_(i\,0)\)+ epsilon_i\,#h(2em) g_(i\,\[0\,T\]) = 1 / T ln #h(-1em) (y_(i\,T) / y_(i\,0)) $
+$ g_(i\,\[0\,T\]) = alpha + beta ln\(y_(i\,0)\)+ epsilon_i\,#h(2em) g_(i\,\[0\,T\]) = 1 / T ln (y_(i\,T) / y_(i\,0)) $
 
 A convergência absoluta é confirmada se $hat(beta) < 0$ e
 estatisticamente significativo: países que partiram mais pobres
@@ -462,18 +466,24 @@ cresceram mais rápido. É exatamente essa regressão que `sm.OLS` estima
 no script. Da teoria de Solow linearizada, deriva-se uma relação entre
 $beta$ e a velocidade de convergência $lambda$:
 
-$ beta approx -\(1 - e^(- lambda T)\)quad arrow.r.double quad lambda = - frac(ln\(1 + beta\), T) $
+$ beta = - frac(1 - e^(- lambda T), T) quad arrow.r.double quad lambda = - frac(ln\(1 + beta T\), T) $
+
+O $T$ aparece junto de $beta$ porque $g$ é o crescimento médio #emph[por
+ano]. A fórmula pede $g$ em proporção: o script mede o crescimento em %,
+então divida o $beta$ dele por 100 antes de usá-la. Ela também exige
+$1 + beta T > 0$. Com os números sorteados do script isso não acontece, e
+$lambda$ não pode ser calculado.
 
 Um $lambda$ próximo de 2% ao ano é o resultado clássico de Barro e
 Sala-i-Martin (1992) em países e regiões --- a chamada "regra dos 2%".
 
-#strong[Exemplo numérico.] Suponha que a regressão do script produza
+#strong[Exemplo numérico.] Suponha que, com o crescimento em proporção, a regressão produza
 $hat(beta) = - "0,015"$ para uma janela de $T = 20$ anos (o mesmo
 horizonte 2000--2020 usado no código). A velocidade de convergência
-implícita seria $lambda = - ln\(1 - "0,015"\)\/20 approx "0,00076"$, ou
-cerca de 0,076% ao ano --- bem abaixo da "regra dos 2%", o que
-sinalizaria convergência extremamente lenta (o hiato entre países ricos
-e pobres levaria séculos para se fechar pela metade). Comparar o
+implícita seria
+$lambda = - ln\(1 - "0,015" times 20\)\/20 = - ln\("0,70"\)\/20 approx "0,0178"$,
+ou cerca de 1,8% ao ano --- perto da "regra dos 2%". Nesse ritmo, metade
+da distância se fecha em $\(ln 2\)\/"0,0178" approx 39$ anos. Comparar o
 $lambda$ implícito do seu resultado com esse benchmark de 2% é uma forma
 rápida de julgar se a magnitude encontrada é economicamente relevante, e
 não apenas estatisticamente significativa. Em código:
@@ -482,18 +492,19 @@ não apenas estatisticamente significativa. Em código:
 import numpy as np
 
 def velocidade_convergencia(beta, T):
-    """beta: coeficiente estimado da regressão; T: horizonte em anos."""
-    return -np.log(1 + beta) / T
+    """beta: coeficiente com o crescimento anual em proporção; T: horizonte em anos."""
+    return -np.log(1 + beta * T) / T
 
 lam = velocidade_convergencia(beta=-0.015, T=20)
-print(f"lambda = {lam:.5f} ({lam*100:.3f}% ao ano)")
+print(f"lambda = {lam:.4f} ({lam*100:.2f}% ao ano)")     # 0.0178 (1.78% ao ano)
+print(f"meia-vida = {np.log(2) / lam:.0f} anos")          # 39 anos
 ```
 
 #strong[Convergência absoluta vs.~condicional.] A regressão simples
 testa convergência #emph[absoluta]: a previsão de que todo país
 convergiria para o mesmo nível de renda per capita de longo prazo ---
-hipótese fortemente rejeitada em amostras heterogêneas de países ricos e
-pobres. A resposta da literatura é a convergência #emph[condicional]:
+hipótese rejeitada em amostras heterogêneas de países ricos e pobres no
+período dos estudos clássicos, que começa em 1960. A resposta da literatura é a convergência #emph[condicional]:
 cada país converge para o seu #strong[próprio] estado estacionário,
 condicional a variáveis de controle (poupança, educação, instituições):
 
@@ -610,7 +621,7 @@ depois --- a magnitude aumentou ou diminuiu?
   #emph[dispersão] da renda entre países #emph[diminua] ao longo do tempo (desvio padrão de $ln y$ cai). Beta é condição #emph[necessária]
   (mas não suficiente) para sigma: choques podem reabrir a dispersão. Da regressão sai a #strong[velocidade de convergência] $lambda$ e a
   #strong[meia-vida] (tempo para eliminar metade da distância ao estado estacionário): se $g$ é o crescimento médio anual em $T$ anos,
-  $beta = -(1 - e^(-lambda T))/T$, portanto $lambda = -ln(1 + beta T)/T$ e a meia-vida é $ln 2/lambda$.
+  $beta = -(1 - e^(-lambda T))/T$, portanto $lambda = -ln(1 + beta T)/T$ e a meia-vida é $(ln 2)/lambda$.
 ]
 
 ```python
@@ -639,7 +650,8 @@ Dispersão de ln y: inicial = 0.899 | final = 0.648 -> convergência sigma
   #strong[Convergência absoluta raramente se verifica em amostras amplas de países]: sem controlar por investimento, capital humano e
   instituições, o $beta$ costuma ser próximo de zero. A #strong[convergência condicional] (controlando por determinantes do estado estacionário)
   é a que a evidência empírica sustenta, com velocidades de cerca de 2% ao ano --- próximas da do exemplo simulado (1,7%). Com dados reais, desconfie
-  de $beta$ muito negativo calculado sem controles.
+  de $beta$ muito negativo calculado sem controles. O período importa: Kremer, Willis e You (2021) encontram convergência absoluta a partir de
+  2000, a um ritmo bem menor que 2% ao ano, e o resultado ainda é discutido.
 ]
 
 #line()
@@ -704,8 +716,10 @@ em #strong[log-log] ---
 $ln\(upright("CO")_2\)= beta_0 + beta_1 ln\(upright("PIB")\)+ beta_2\[ln\(upright("PIB")\)\]^2+ epsilon$
 --- porque essa forma funcional lida melhor com a distribuição
 tipicamente assimétrica (poucos países muito ricos, muitos países
-pobres) tanto do PIB per capita quanto das emissões, e os coeficientes
-passam a ter interpretação direta de elasticidade. O ponto de virada,
+pobres) tanto do PIB per capita quanto das emissões, e a
+elasticidade-renda das emissões sai dos coeficientes:
+$beta_1 + 2 beta_2 ln\(upright("PIB")\)$, que muda conforme a renda (o
+$beta_1$ sozinho não é a elasticidade). O ponto de virada,
 nesse caso, é obtido da mesma forma (derivada igual a zero), mas
 expresso em log do PIB --- depois é preciso desfazer o log
 ($e^(ln\(upright("PIB")^(*)\))$) para reportar o valor em dólares.
@@ -724,7 +738,7 @@ países ainda no ramo ascendente.
 === Antes de rodar
 <antes-de-rodar-2>
 - Para qual tipo de poluente (CO₂ global vs.~poluição do ar local) você
-  esperaria uma curva de Kuznets mais nítida, dado os incentivos
+  esperaria uma curva de Kuznets mais nítida, dados os incentivos
   políticos discutidos acima?
 - Os dados simulados já embutem uma relação quadrática
   (`0.5*pib - 0.000006*pib**2`). Calcule à mão o ponto de virada teórico
@@ -767,6 +781,7 @@ if b1 > 0 and b2 < 0:
     print(f"\nPonto de virada do PIB per capita: ${turning_point:,.0f}")
     print("✅ Evidência de Curva de Kuznets Ambiental")
 else:
+    turning_point = None
     print("❌ Sem evidência de U-invertido")
 
 # Gráfico
@@ -779,7 +794,8 @@ y_pred = modelo.params["const"] + modelo.params["pib"] * x_range + \
          modelo.params["pib2"] * x_range**2
 ax.plot(x_range, y_pred, color="red", linewidth=2, label="Ajuste quadrático")
 
-ax.axvline(turning_point, color="gray", linestyle=":", label=f"Ponto virada: ${turning_point:,.0f}")
+if turning_point is not None:
+    ax.axvline(turning_point, color="gray", linestyle=":", label=f"Ponto virada: ${turning_point:,.0f}")
 ax.legend()
 ax.set_xlabel("PIB per capita (US$)")
 ax.set_ylabel("Emissões de CO₂ per capita")
@@ -798,11 +814,11 @@ reais? Teste também uma especificação cúbica
 ($beta_3 thin upright("PIB")^3$) e verifique se ela é estatisticamente
 significativa --- isso mudaria sua conclusão sobre a forma da curva?
 
-#teoria("o ponto de inflexão da curva e o risco de extrapolar")[
+#teoria("o ponto de virada da curva e o risco de extrapolar")[
   A especificação quadrática $y = alpha + beta_1 x + beta_2 x^2 + epsilon$ com $beta_1 > 0$ e $beta_2 < 0$ gera um U invertido, com ponto de
   máximo em $x^* = -beta_1/(2 beta_2)$. Duas cautelas essenciais. #strong[(1)] O teste da hipótese de U invertido exige
-  $beta_2 < 0$ #emph[significativo] e $x^*$ #emph[dentro do intervalo observado] dos dados: se o ponto de inflexão está acima do maior $x$ da amostra,
-  o que se observa é só a parte ascendente --- e a "curva" é uma extrapolação. #strong[(2)] O ponto de inflexão tem incerteza própria
+  $beta_2 < 0$ #emph[significativo] e $x^*$ #emph[dentro do intervalo observado] dos dados: se o ponto de virada está acima do maior $x$ da amostra,
+  o que se observa é só a parte ascendente --- e a "curva" é uma extrapolação. #strong[(2)] O ponto de virada tem incerteza própria
   (é uma razão de coeficientes): reporte um intervalo (método delta ou bootstrap), não só o valor.
 ]
 
@@ -822,15 +838,15 @@ for _ in range(1500):
     idx = rng_boot.integers(0, n_k, n_k)
     mb = sm.OLS(emissao[idx], Xk[idx]).fit()
     picos.append(-mb.params[1] / (2 * mb.params[2]))
-print(f"b1 = {b1:.3f}, b2 = {b2:.4f} (p = {mk.pvalues[2]:.1e}) | ponto de inflexão = {pico_x:.1f} mil US$ (verdadeiro: {0.9 / (2 * 0.015):.0f})")
-print(f"IC 95% bootstrap do ponto de inflexão: ({np.percentile(picos, 2.5):.1f}, {np.percentile(picos, 97.5):.1f}) | maior PIB per capita da amostra: {pib_pc.max():.1f}")
-print("O ponto de inflexão está", "DENTRO" if pico_x < pib_pc.max() else "FORA", "do intervalo observado dos dados")
+print(f"b1 = {b1:.3f}, b2 = {b2:.4f} (p = {mk.pvalues[2]:.1e}) | ponto de virada = {pico_x:.1f} mil US$ (verdadeiro: {0.9 / (2 * 0.015):.0f})")
+print(f"IC 95% bootstrap do ponto de virada: ({np.percentile(picos, 2.5):.1f}, {np.percentile(picos, 97.5):.1f}) | maior PIB per capita da amostra: {pib_pc.max():.1f}")
+print("O ponto de virada está", "DENTRO" if pico_x < pib_pc.max() else "FORA", "do intervalo observado dos dados")
 ```
 
 ```
-b1 = 0.917, b2 = -0.0156 (p = 3.0e-20) | ponto de inflexão = 29.5 mil US$ (verdadeiro: 30)
-IC 95% bootstrap do ponto de inflexão: (27.6, 31.7) | maior PIB per capita da amostra: 39.0
-O ponto de inflexão está DENTRO do intervalo observado dos dados
+b1 = 0.917, b2 = -0.0156 (p = 3.0e-20) | ponto de virada = 29.5 mil US$ (verdadeiro: 30)
+IC 95% bootstrap do ponto de virada: (27.6, 31.7) | maior PIB per capita da amostra: 39.0
+O ponto de virada está DENTRO do intervalo observado dos dados
 ```
 
 #line()
@@ -868,7 +884,7 @@ sazonalidade anual em dados mensais --- por exemplo, reajustes
 concentrados em determinados meses).
 
 #strong[Identificando as ordens (p, q): ACF e PACF.] Antes de
-simplesmente "chutar" $\(1\,d\,1\)\("1,1"\,"1,12"\)$ como o script faz por
+simplesmente "chutar" $\(1\,d\,1\)\(1\,1\,1\)_12$ como o script faz por
 conveniência didática, a metodologia Box-Jenkins clássica identifica $p$
 e $q$ examinando dois gráficos da série já estacionária: a
 #strong[função de autocorrelação] (ACF),
@@ -898,10 +914,10 @@ fig.tight_layout()
 fig.savefig("acf_pacf_ipca.png", dpi=150)
 ```
 
-#strong[Por que testar estacionariedade antes de tudo: o teste ADF.] Um
-modelo ARIMA só é bem definido sobre uma série estacionária (média e
-variância constantes no tempo, autocovariância dependendo apenas da
-defasagem). O teste Aumentado de Dickey-Fuller (ADF) testa a hipótese
+#strong[Por que testar estacionariedade antes de tudo: o teste ADF.] A
+parte ARMA do modelo supõe uma série estacionária (média e variância
+constantes no tempo, autocovariância dependendo apenas da defasagem). Se
+a série não for, é preciso diferenciá-la antes ($d >= 1$). O teste Aumentado de Dickey-Fuller (ADF) testa a hipótese
 nula de #strong[raiz unitária] (não estacionariedade) contra a
 alternativa de estacionariedade, a partir da regressão:
 
@@ -914,8 +930,9 @@ distribuição não-padrão de Dickey-Fuller, motivo pelo qual `adfuller()`
 usa valores críticos tabelados separadamente.
 
 #strong[Por que a taxa de inflação (e não o índice de preços em nível)
-costuma já ser estacionária.] Séries de preços em nível têm tendência e,
-portanto, raiz unitária --- mas a taxa de inflação mensal, que já é uma
+costuma já ser estacionária.] Índices de preços em nível crescem ao longo do
+tempo e costumam ter raiz unitária (ter tendência, sozinho, não basta
+para isso: uma série pode oscilar em torno de uma tendência fixa) --- mas a taxa de inflação mensal, que já é uma
 variação percentual, frequentemente é estacionária em torno de uma média
 (ou próxima disso), o que explica por que o teste do script é aplicado
 sobre o IPCA mensal diretamente.
@@ -991,7 +1008,7 @@ mape = mean_absolute_percentage_error(test, forecast)
 
 print(f"\n📊 AVALIAÇÃO DO MODELO")
 print(f"Erro médio absoluto (MAE): {mae:.2f} pp")
-print(f"Erro percentual (MAPE): {mape:.2f}%")
+print(f"Erro percentual (MAPE): {mape * 100:.0f}%")  # o sklearn devolve proporção
 
 # 7. GRÁFICO
 fig, ax = plt.subplots(figsize=(12, 5))
@@ -1003,7 +1020,7 @@ ax.fill_between(forecast.index,
                 resultado.get_forecast(12).conf_int().iloc[:, 1],
                 alpha=0.2, color="red", label="IC 95%")
 ax.legend()
-ax.set_title("Previsão IPCA - SARIMA(1,1,1)(1,1,1,12)")
+ax.set_title(f"Previsão IPCA - SARIMA(1,{d},1)(1,1,1,12)")
 ax.set_ylabel("IPCA mensal (%)")
 ax.grid(True, alpha=0.3)
 fig.tight_layout()
@@ -1011,17 +1028,28 @@ fig.savefig("previsao_ipca.png", dpi=150)
 plt.close()
 
 print("\n📈 Gráfico salvo: previsao_ipca.png")
-print("\nPrevisões:")
-for data, valor in zip(forecast.index, forecast.values):
+
+# 8. PRÓXIMOS 12 MESES: reestima com a série completa
+final = SARIMAX(serie, order=(1, d, 1), seasonal_order=(1, 1, 1, 12),
+                enforce_stationarity=False,
+                enforce_invertibility=False).fit(disp=False)
+futuro = final.forecast(steps=12)
+print("\nPrevisão para os próximos 12 meses:")
+for data, valor in zip(futuro.index, futuro.values):
     print(f"  {data.date()}: {valor:.2f}%")
 ```
+
+A previsão da etapa 5 cobre os 12 meses de teste, que já aconteceram: ela
+serve para medir o erro. A previsão do futuro é a da etapa 8. Repare no
+MAPE: na rodada de dezembro de 2026 o MAE foi de 0,22 p.p. e o MAPE, de
+81%, porque alguns meses tiveram IPCA perto de zero.
 
 === Desafio
 <desafio-3>
 Compare o SARIMA do script com um modelo auto-selecionado (ex:
-`pmdarima.auto_arima`) e com um modelo ingênuo de referência
-(#emph[naive forecast], prever que o próximo valor será igual à média
-dos últimos 12 meses). O SARIMA supera o modelo ingênuo em MAE/MAPE fora
+`pmdarima.auto_arima`) e com dois modelos ingênuos de referência:
+repetir o último valor observado (#emph[naive forecast]) e prever a média
+dos últimos 12 meses. O SARIMA supera os modelos ingênuos em MAE/MAPE fora
 da amostra? Um modelo sofisticado que não supera uma referência simples
 é um resultado importante --- não descarte essa possibilidade.
 
@@ -1076,8 +1104,8 @@ Previsão para os próximos 12 meses: média = 0.55% a.m. | intervalo de 95% no 
 <projeto-5-regra-de-taylor>
 === Objetivo
 <objetivo-4>
-Estimar a regra de Taylor para o Brasil: SELIC resposta à inflação e ao
-hiato do produto.
+Estimar a regra de Taylor para o Brasil: a resposta da SELIC à inflação e
+ao hiato do produto.
 
 === Fundamentação teórica
 <fundamentação-teórica-4>
@@ -1098,7 +1126,7 @@ não derivados de otimização formal, mas como regra simples que descrevia
 bem o Fed da época.
 
 #strong[O Princípio de Taylor.] Para a regra estabilizar a inflação
-(evitar espirais auto-realizáveis), o banco central precisa mover o juro
+(evitar espirais autorrealizáveis), o banco central precisa mover o juro
 nominal #emph[mais que um para um] com a inflação. Na notação acima, o
 coeficiente total sobre $pi_t$ é $1 + phi.alt_pi$, de modo que a
 condição é $1 + phi.alt_pi > 1$, isto é, $phi.alt_pi > 0$. A intuição:
@@ -1371,15 +1399,16 @@ subestimaria a pressão em episódios em que o banco central "aguentou o
 tranco" gastando reservas. A formulação clássica combina as duas
 variáveis:
 
-$ upright("EMP")_t = frac(Delta e_t, e_(t - 1)) - 1 / sigma_(Delta r) dot.op frac(Delta r_t, r_(t - 1)) $
+$ upright("EMP")_t = 1 / sigma_(Delta e) dot.op frac(Delta e_t, e_(t - 1)) - 1 / sigma_(Delta r) dot.op frac(Delta r_t, r_(t - 1)) $
 
-onde $e_t$ é a taxa de câmbio nominal e $r_t$ as reservas
-internacionais. A normalização pelo desvio-padrão de cada componente é
+onde $e_t$ é a taxa de câmbio nominal, $r_t$ são as reservas
+internacionais, e $sigma_(Delta e)$ e $sigma_(Delta r)$ são os
+desvios-padrão das duas variações. A normalização pelo desvio-padrão de cada componente é
 necessária porque variações cambiais e de reservas têm escalas e
 volatilidades muito diferentes --- sem ela, o componente mais volátil
-dominaria o índice artificialmente. O script simplifica essa
-normalização, dividindo apenas o termo de reservas pelo desvio-padrão da
-própria série.
+dominaria o índice artificialmente. É preciso dividir #strong[os dois]
+termos: se só um for dividido, o resultado depende de o outro estar em %
+ou em proporção.
 
 #strong[Definindo "crise" a partir de um índice contínuo.] Como o EMP é
 uma variável contínua, é preciso uma regra para transformá-lo em evento
@@ -1396,22 +1425,21 @@ deixar passar crises reais.
 
 #strong[Um exemplo numérico simplificado.] Suponha que, em um mês, o
 câmbio se desvalorizou 3% ($Delta e\/e_(t - 1) = "0,03"$) enquanto as
-reservas caíram 1% ($Delta r\/r_(t - 1) = - "0,01"$), e que o
-desvio-padrão histórico da variação de reservas seja
+reservas caíram 1% ($Delta r\/r_(t - 1) = - "0,01"$), e que os
+desvios-padrão históricos sejam $sigma_(Delta e) = "0,04"$ (4%) e
 $sigma_(Delta r) = "0,02"$ (2%). O índice fica
-$upright("EMP") = "0,03" - frac(1, "0,02") times\(- "0,01"\)= "0,03" + "0,5" = "0,53"$,
-um valor bem acima de um mês "normal" (em que ambos os componentes ficam
-próximos de zero) --- ilustrando como uma queda de reservas
-relativamente pequena, mas grande frente à sua própria volatilidade
-histórica, pode contribuir tanto para o índice quanto uma desvalorização
-cambial notável.
+$upright("EMP") = frac("0,03", "0,04") - frac(- "0,01", "0,02") = "0,75" + "0,50" = "1,25"$,
+um valor acima do de um mês "normal" (em que ambos os componentes ficam
+próximos de zero). A queda de reservas é três vezes menor que a
+desvalorização, mas é grande frente à sua própria volatilidade histórica,
+e por isso responde por 40% do índice.
 
 ```python
-def emp_simplificado(delta_e_pct, delta_r_pct, sigma_delta_r_pct):
-    """Todos os argumentos em proporção (ex: 0.03 para 3%)."""
-    return delta_e_pct - (delta_r_pct / sigma_delta_r_pct)
+def emp_simplificado(delta_e, delta_r, sigma_e, sigma_r):
+    """Todos os argumentos na mesma unidade (ex: 0.03 para 3%)."""
+    return delta_e / sigma_e - delta_r / sigma_r
 
-print(emp_simplificado(0.03, -0.01, 0.02))  # 0.53
+print(emp_simplificado(0.03, -0.01, 0.04, 0.02))  # 1.25
 ```
 
 #strong[Modelos teóricos de crise cambial (contexto).] A literatura
@@ -1419,7 +1447,7 @@ distingue três "gerações": #strong[primeira geração] (Krugman, 1979), em
 que a crise resulta de fundamentos fiscais insustentáveis e o colapso do
 câmbio fixo é previsível; #strong[segunda geração] (Obstfeld, 1994,
 1996), em que a crise pode ocorrer mesmo com fundamentos razoáveis, por
-#strong[múltiplos equilíbrios auto-realizáveis] (um ataque coordenado se
+#strong[múltiplos equilíbrios autorrealizáveis] (um ataque coordenado se
 torna racional se investidores acreditam que outros vão atacar);
 #strong[terceira geração] (Krugman, 1999, pós-crise asiática de 1997),
 que incorpora fragilidade bancária e descasamento de moedas (dívida em
@@ -1454,9 +1482,10 @@ df.columns = ["cambio", "reservas"]
 df["cambio_var"] = df["cambio"].pct_change() * 100
 
 # Índice de Pressão Cambial (EMP)
-# Combina desvalorização cambial + perda de reservas
+# Combina desvalorização cambial + perda de reservas, cada uma em desvios-padrão
 df["reservas_var"] = df["reservas"].pct_change() * 100
-df["emp"] = df["cambio_var"] - df["reservas_var"] / df["reservas_var"].std()
+df["emp"] = (df["cambio_var"] / df["cambio_var"].std()
+             - df["reservas_var"] / df["reservas_var"].std())
 
 # Identificar crises: EMP > 2 desvios padrão
 threshold = df["emp"].mean() + 2 * df["emp"].std()
@@ -1491,10 +1520,10 @@ o trade-off entre falsos positivos e crises não detectadas.
 
 #teoria("o índice de pressão do mercado de câmbio (EMP): construção passo a passo")[
   Uma crise cambial é um episódio em que a pressão por depreciação é #emph[extrema], seja ela absorvida pela taxa de câmbio (a moeda cai), pelas reservas (o
-  Banco Central vende dólares) ou pelos juros (sobem para defender a moeda). O índice EMP combina os três, padronizando cada componente pelo
-  seu desvio padrão (para que nenhum domine só por escala):
+  Banco Central vende dólares) ou pelos juros (sobem para defender a moeda). O índice EMP completo combina os três. Aqui usamos os dois
+  primeiros, padronizando cada componente pelo seu desvio padrão (para que nenhum domine só por escala):
 
-  $ "EMP"_t = Delta e_t/e_(t-1) dot 1/(sigma_e) - Delta "Res"_t/"Res"_(t-1) dot 1/(sigma_"R") $
+  $ "EMP"_t = (Delta e_t)/e_(t-1) dot 1/(sigma_e) - (Delta "Res"_t)/"Res"_(t-1) dot 1/(sigma_"R") $
 
   O sinal negativo nas reservas reflete que #emph[queda] de reservas indica pressão. Os pesos $1\/sigma$ equalizam a contribuição de cada componente.
   Um episódio é classificado como crise quando o EMP supera a média por uma quantidade de desvios padrão. O código constrói o índice com
@@ -1673,13 +1702,13 @@ np.random.seed(42)
 SAVE_TABLES = True
 
 # 1. CARREGAR DADOS
-df = pd.read_csv("dados/painel_paises.csv", decimal=",")
+df = pd.read_csv("dados/painel_paises.csv", sep=";", decimal=",")
 print(f"Dados carregados: {df.shape[0]} observações, {df.shape[1]} variáveis")
 
 # 2. ESTATÍSTICAS DESCRITIVAS
 desc = df.describe().round(3)
 if SAVE_TABLES:
-    desc.to_csv("output/tabelas/descritivas.csv", decimal=",")
+    desc.to_csv("output/tabelas/descritivas.csv", sep=";", decimal=",")
 print("\nEstatísticas descritivas salvas")
 
 # 3. MODELO BASE
@@ -1696,7 +1725,7 @@ df_panel = df.set_index(["pais", "ano"])
 modelo_fe = PanelOLS.from_formula(
     "crescimento_pib ~ inflacao + educacao + investimento + EntityEffects",
     data=df_panel
-).fit()
+).fit(cov_type="clustered", cluster_entity=True)
 
 print("\nMODELO EFEITOS FIXOS")
 print("=" * 50)
@@ -1710,7 +1739,7 @@ coefs = pd.DataFrame({
     "p_valor": modelo_fe.pvalues.values,
     "erro_padrao": modelo_fe.std_errors.values
 })
-coefs.to_csv("output/tabelas/resultados_fe.csv", index=False, decimal=",")
+coefs.to_csv("output/tabelas/resultados_fe.csv", index=False, sep=";", decimal=",")
 print("\nResultados salvos em output/tabelas/")
 
 print("\n✅ Modelos estimados com sucesso!")
@@ -1771,8 +1800,8 @@ Standard errors in parentheses.
 ```
 
 #intuicao[
-  Observe o coeficiente de #emph[educ] ao longo das colunas: ele muda ao incluir controles. Se ele fosse #strong[estável] entre especificações plausíveis, seria uma
-  evidência de #emph[robustez]; se mudasse muito, o resultado depende do modelo --- e isso precisa ser discutido, não escondido. É a
+  Observe o coeficiente de #emph[educ] ao longo das colunas: ele quase não muda ao incluir controles (de 0,090 para 0,088). Ficar #strong[estável] entre especificações plausíveis é uma
+  evidência de #emph[robustez]; se mudasse muito, o resultado dependeria do modelo --- e isso precisaria ser discutido, não escondido. É a
   base da seção de #strong[robustez] de um TCC.
 ]
 
@@ -1794,7 +1823,7 @@ Standard errors in parentheses.
 - ☐ Dados brutos salvos em `dados/` (nunca modificá-los)
 - ☐ Scripts numerados na ordem de execução
 - ☐ Mesma seed (`np.random.seed(42)`) em todos os scripts
-- ☐ Tabelas exportadas para CSV com `decimal=","`
+- ☐ Tabelas exportadas para CSV com `sep=";"` e `decimal=","`
 - ☐ Gráficos em PNG 300dpi
 - ☐ Ambiente replicável (`environment.yml` ou `requirements.txt`)
 - ☐ README explicando como reproduzir
@@ -1860,7 +1889,7 @@ terceiros.
   p-valores e explique o padrão encontrado.
 
 + #strong[Curva de Phillips com dados atualizados.] Reestime a Curva de
-  Phillips (Apostila 4, Capítulo 4) usando os dados mais recentes
+  Phillips (Apostila 4, Capítulo 12) usando os dados mais recentes
   disponíveis de desemprego (PNAD Contínua) e inflação. O trade-off
   (inclinação negativa) se mantém na amostra mais recente?
 
@@ -1879,8 +1908,8 @@ terceiros.
 
 + #strong[Índice de pressão cambial para outro país.] Adapte o índice
   EMP do Projeto 6 para outro país emergente (ex: Argentina, Turquia)
-  usando série de câmbio e reservas de fontes públicas (FMI IFS, banco
-  central local). Os períodos de crise identificados coincidem com
+  usando série de câmbio e reservas de fontes públicas (portal de dados
+  do FMI, data.imf.org, ou banco central local). Os períodos de crise identificados coincidem com
   eventos históricos conhecidos desse país?
 
 + #strong[Regra de Taylor com suavização.] A partir do Projeto 5, estime
@@ -1909,8 +1938,8 @@ terceiros.
   ARIMA e compare com a ordem usada no script do Projeto 4.
 
 + #strong[AIC/BIC para seleção de modelo.] Ainda sobre a série de IPCA,
-  estime três ARIMAs com ordens diferentes (por exemplo, $\("1,1"\,1\)$,
-  $\("2,1"\,1\)$, $\("1,1"\,2\)$) e compare o AIC e o BIC de cada um. O
+  estime três ARIMAs com ordens diferentes (por exemplo, $\(1\,1\,1\)$,
+  $\(2\,1\,1\)$, $\(1\,1\,2\)$) e compare o AIC e o BIC de cada um. O
   modelo com menor AIC é o mesmo com menor BIC? Se não for, qual
   critério você prefere seguir, e por quê (pesquise a diferença de
   penalização entre os dois critérios)?
@@ -1943,13 +1972,16 @@ sete projetos, os textos originais (ou os manuais que os resumem) são:
   & Sala-i-Martin, X. (1992). "Convergence". #emph[Journal of Political
   Economy]. Barro & Sala-i-Martin também têm um livro-texto de
   referência, #emph[Economic Growth] (MIT Press), com um capítulo
-  inteiro dedicado a β- e σ-convergência.
+  inteiro dedicado a β- e σ-convergência. Kremer, M., Willis, J. & You,
+  Y. (2021). "Converging to Convergence". #emph[NBER Macroeconomics
+  Annual].
 - #strong[Projeto 3 (Kuznets Ambiental):] Kuznets, S. (1955). "Economic
   Growth and Income Inequality". #emph[American Economic Review].
   Grossman, G. & Krueger, A. (1991, 1995). "Environmental Impacts of a
   North American Free Trade Agreement" e "Economic Growth and the
-  Environment". Panayotou, T. (2000), levantamento crítico da EKC para a
-  OIT.
+  Environment". Panayotou, T. (2000). "Economic Growth and the Environment"
+  (Universidade Harvard, CID Working Paper 56), levantamento crítico da
+  EKC.
 - #strong[Projeto 4 (Box-Jenkins, SARIMA):] Box, G. & Jenkins, G.
   (1970). #emph[Time Series Analysis: Forecasting and Control] --- a
   referência original da metodologia. Dickey, D. & Fuller, W. (1979).
@@ -2005,7 +2037,7 @@ Sementes fixadas: random e numpy = 42 (registre-as no README)
     [1], [Dashboard sem data de referência de cada indicador], [Mostre a data e a defasagem de divulgação],
     [2], [Comparar variáveis de frequências diferentes sem alinhar], [`resample` ou `merge_asof`],
     [3], [Afirmar convergência sem controles], [Convergência condicional; reporte a velocidade e a meia-vida],
-    [4], [Curva de Kuznets com ponto de inflexão fora da amostra], [Verifique `x*` dentro do intervalo observado; intervalo de confiança],
+    [4], [Curva de Kuznets com ponto de virada fora da amostra], [Verifique `x*` dentro do intervalo observado; intervalo de confiança],
     [5], [Previsão sem intervalo e sem avaliação fora da amostra], [Intervalo de previsão e treino/teste no tempo],
     [6], [Resíduos autocorrelacionados ignorados (Ljung-Box)], [Ajustar a ordem do modelo],
     [7], [Tomar a regra de Taylor como veredito sobre o Banco Central], [Tratar como referência; discutir incerteza de $r^*$],
@@ -2030,21 +2062,21 @@ teoria por trás dela:
     align: (auto,auto,auto,),
     table.header([Projeto], [Técnicas], [Teoria econômica central],),
     table.hline(),
-    [1. Dashboard Macro], [API BCB, pandas, matplotlib], [Equação de
+    [1\. Dashboard Macro], [API BCB, pandas, matplotlib], [Equação de
     Fisher, transmissão de política monetária],
-    [2. β-Convergência], [Regressão, scatter], [Modelo de Solow-Swan, β-
+    [2\. β-Convergência], [Regressão, scatter], [Modelo de Solow-Swan, β-
     e σ-convergência],
-    [3. Curva de Kuznets], [Regressão quadrática], [Efeitos
+    [3\. Curva de Kuznets], [Regressão quadrática], [Efeitos
     escala/composição/técnica, EKC],
-    [4. Previsão IPCA], [SARIMA, séries temporais], [Box-Jenkins, raiz
+    [4\. Previsão IPCA], [SARIMA, séries temporais], [Box-Jenkins, raiz
     unitária, teste ADF],
-    [5. Regra de Taylor], [Econometria, filtro HP], [Princípio de
+    [5\. Regra de Taylor], [Econometria, filtro HP], [Princípio de
     Taylor, suavização de juros],
-    [6. Crise Cambial], [Análise de indicadores], [Índice EMP, modelos
+    [6\. Crise Cambial], [Análise de indicadores], [Índice EMP, modelos
     de crise cambial (1ª/2ª/3ª geração)],
-    [7. TCC], [Estrutura completa], [Dados em painel, efeitos fixos
+    [7\. TCC], [Estrutura completa], [Dados em painel, efeitos fixos
     vs.~aleatórios, teste de Hausman],
-    [8. Desafios adicionais], [13 exercícios curtos], [Revisão aplicada
+    [8\. Desafios adicionais], [17 exercícios curtos], [Revisão aplicada
     das Apostilas 1--4],
   )]
   , kind: table
