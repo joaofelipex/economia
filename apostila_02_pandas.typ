@@ -119,10 +119,12 @@ série da regra de Taylor (`taylor_rule_series.csv`). Rode os blocos na pasta do
 
 #atencao[
   #strong[Versão do pandas.] Os resultados desta apostila foram gerados com o #strong[pandas 2.2]. O
-  pandas 3.0 mudou três comportamentos relevantes: (1) o #strong[Copy-on-Write] passou a ser o padrão ---
+  pandas 3 mudou quatro comportamentos relevantes: (1) o #strong[Copy-on-Write] passou a ser o padrão ---
   a indexação encadeada deixa de funcionar e o `SettingWithCopyWarning` some (capítulo 5); (2) o tipo padrão
-  de texto passou a ser um `str` dedicado em vez de `object`; (3) alguns apelidos de frequência
-  (`"M"`, `"Q"`, `"A"`) foram substituídos por `"ME"`, `"QE"`, `"YE"`. Se seu resultado diferir em algum
+  de texto passou a ser um `str` dedicado em vez de `object`; (3) os apelidos de frequência `"M"`, `"Q"` e
+  `"Y"`, trocados por `"ME"`, `"QE"` e `"YE"` no pandas 2.2, agora dão erro em `resample` e `date_range`
+  (em `to_period` continuam valendo `"M"`, `"Q"` e `"Y"`); (4) datas lidas de texto viram `datetime64[us]`,
+  não `datetime64[ns]`. Se seu resultado diferir em algum
   detalhe (tipo `str` no lugar de `object`, por exemplo), verifique com `pd.__version__`.
 ]
 
@@ -167,7 +169,7 @@ do Excel: #strong[operações em pandas são vetorizadas por padrão]. Somar
 duas colunas inteiras (`df["a"] + df["b"]`) não percorre linha por linha
 em Python --- delega a soma inteira ao numpy, que a executa em C,
 elemento a elemento, de uma só vez. O ganho de velocidade para tabelas
-grandes (milhões de linhas, como o CADASTUR do BCB ou os microdados da
+grandes (milhões de linhas, como os microdados do Censo ou da
 PNAD) é de ordens de grandeza.
 
 ```
@@ -179,9 +181,10 @@ sem estrutura)             rápido em C)                cada uma com Index e nom
 ```
 
 A relação não é apenas histórica --- ela é prática todos os dias: sempre
-que você importa `import pandas as pd`, o numpy é importado junto
-(geralmente como `import numpy as np`), porque pandas depende dele
-internamente para quase toda operação numérica.
+que você roda `import pandas as pd`, o numpy é carregado junto, porque
+pandas depende dele internamente para quase toda operação numérica. Mas o
+nome `np` só existe no seu código se você também escrever
+`import numpy as np`.
 
 === 1.3. Os dois objetos centrais: Series e DataFrame
 <os-dois-objetos-centrais-series-e-dataframe>
@@ -290,7 +293,7 @@ Saída:
 ```
 2022    NaN
 2023    3.3
-2024    5.3
+2024    4.8
 2025    NaN
 dtype: float64
 ```
@@ -341,7 +344,7 @@ antes.
 
 ```python
 ipca_real = pd.Series(
-    [0.42, 0.83, 0.56, 0.44, 1.20],
+    [0.42, 0.83, 0.16, 0.38, 0.46],
     index=["2024-01", "2024-02", "2024-03", "2024-04", "2024-05"],
     name="ipca_real",
 )
@@ -364,7 +367,7 @@ Saída:
 ```
 2024-01    0.82
 2024-02    1.58
-2024-03    1.16
+2024-03    0.76
 2024-04     NaN
 2024-05     NaN
 dtype: float64
@@ -387,10 +390,10 @@ tratando-os com as ferramentas do Capítulo 8.
 #teoria("por que pandas é rápido: arrays tipados, vetorização e broadcasting")[
   Uma lista Python guarda #emph[referências] a objetos espalhados na memória; um array NumPy guarda os
   valores #strong[contíguos] e de #strong[um único tipo] (`dtype`). Operar sobre o array inteiro de uma só vez
-  (#strong[vetorização]) delega o laço a código compilado, centenas de vezes mais rápido que o `for` do Python.
+  (#strong[vetorização]) delega o laço a código compilado, dezenas de vezes mais rápido que o `for` do Python (às vezes, mais de cem).
   O #strong[broadcasting] estende operações entre arrays de formatos diferentes (por exemplo, subtrair a média de
-  cada coluna). O argumento `axis` indica #emph[em que direção] operar: `axis=0` percorre as #emph[linhas] (resulta uma
-  linha por coluna); `axis=1`, as #emph[colunas]. Todo `Series` é um array com rótulos; todo `DataFrame`, um conjunto
+  cada coluna). O argumento `axis` indica #emph[em que direção] operar: `axis=0` percorre as #emph[linhas] (resulta um
+  valor por coluna); `axis=1`, as #emph[colunas]. Todo `Series` é um array com rótulos; todo `DataFrame`, um conjunto
   de colunas-array de mesmo comprimento.
 ]
 
@@ -494,7 +497,7 @@ que `read_csv` precisa ser instruído a tratar:
     [`usecols`], [Lê só um subconjunto de
     colunas], [`usecols=["data", "valor"]`],
     [`dtype`], [Força o tipo de uma coluna na
-    leitura], [`dtype={"codigo_ibge": str}` --- evita que um código vire
+    leitura], [`dtype={"cnpj": str}` --- evita que um código vire
     número e perca zeros à esquerda],
   )]
   , kind: table
@@ -512,13 +515,13 @@ df = pd.read_csv(
 )
 ```
 
-#strong[Armadilha comum:] um código de município do IBGE como
-`"03550308"` (São Paulo) tem um zero à esquerda que carrega informação.
-Se `read_csv` não for instruído com `dtype={"codigo_ibge": str}`, pandas
-infere automaticamente que a coluna é numérica e #strong[descarta o zero
-à esquerda silenciosamente], virando `3550308` --- um erro sutil que só
+#strong[Armadilha comum:] um CNPJ como `"00000000000191"` (Banco do
+Brasil) tem zeros à esquerda que fazem parte do código.
+Se `read_csv` não for instruído com `dtype={"cnpj": str}`, pandas
+infere automaticamente que a coluna é numérica e #strong[descarta os zeros
+à esquerda silenciosamente], virando `191` --- um erro sutil que só
 aparece quando você tenta cruzar (merge) essa coluna com outra fonte que
-preservou o zero.
+preservou os zeros. O mesmo acontece com CPF e CEP.
 
 === 2.3. `read_excel`
 <read_excel>
@@ -559,8 +562,8 @@ elas aparecem em Python:
     compiladas em um só lugar, incluindo contas
     nacionais], [`ipeadatapy`], [`ipeadatapy.timeseries("PRECOS12_IPCA12")`],
     [#strong[IBGE SIDRA]], [Censo, PNAD Contínua, Contas Nacionais
-    Trimestrais, microdados
-    agregados], [`sidrapy`], [`sidrapy.get_table("1737", ...)`],
+    Trimestrais, em tabelas agregadas (os microdados ficam no
+    site do IBGE)], [`sidrapy`], [`sidrapy.get_table("1737", ...)`],
   )]
   , kind: table
   )
@@ -658,7 +661,7 @@ as duas primeiras linhas de metadado, um padrão extremamente comum em
 planilhas de órgãos públicos brasileiros, que costumam colocar título e
 fonte acima da tabela real.
 
-#exemplo("laboratório de `read_csv`: um arquivo \"à brasileira\" lido do jeito certo")[
+#exemplo([laboratório de `read_csv`: um arquivo "à brasileira" lido do jeito certo])[
   Arquivos brasileiros costumam usar `;` como separador, vírgula decimal, ponto de milhar, datas `dd/mm/aaaa` e
   marcadores de ausente como `N/D`. Cada convenção tem um parâmetro:
 
@@ -771,7 +774,7 @@ deveria ter sido usado), e (3) o uso de memória do DataFrame, relevante
 para bases muito grandes.
 
 ```python
-print(df.info())
+df.info()
 ```
 
 Saída típica:
@@ -812,7 +815,7 @@ diferentes) --- um sintoma comum de dados digitados manualmente.
 <tipos-de-dados-dtypes-do-pandas-mais-do-que-parece>
 Um `dtype` (data type) descreve como os bytes de uma coluna são
 interpretados na memória. Entender os principais evita bugs sutis (o
-próximo capítulo, sobre `NaN`, depende diretamente disso):
+Capítulo 8, sobre `NaN`, depende diretamente disso):
 
 #figure(
   align(center)[#table(
@@ -826,7 +829,7 @@ próximo capítulo, sobre `NaN`, depende diretamente disso):
     `inflacao`], [Aceita `NaN` nativamente (é o tipo padrão para colunas
     numéricas com dados faltantes)],
     [`bool`], [Verdadeiro/Falso], [`em_recessao`], [Também não aceita
-    `NaN` nativamente (mesma lógica do `int64`)],
+    `NaN` --- se um `NaN` entrar, a coluna inteira vira `object`],
     [`object`], [Texto (`str`) ou tipos mistos], [`pais`, `sigla`], [O
     "tipo genérico" --- qualquer coluna que não seja puramente numérica
     cai aqui, mesmo que só contenha texto],
@@ -840,7 +843,7 @@ próximo capítulo, sobre `NaN`, depende diretamente disso):
     datas)], [`data_fim - data_inicio`], [Resultado de subtrair duas
     colunas `datetime64`],
     [`Int64` (nullable, "I" maiúsculo)], [Inteiro que #strong[aceita]
-    `NaN`/`pd.NA`], [Introduzido no pandas 1.0], [Diferente de `int64`
+    `NaN`/`pd.NA`], [Introduzido no pandas 0.24 (o `pd.NA` veio no 1.0)], [Diferente de `int64`
     (minúsculo) --- resolve o problema de upcast a `float`],
   )]
   , kind: table
@@ -902,10 +905,12 @@ memory usage: 7.2+ KB
 
 + #strong[A coluna `ipca` está como `object` (texto), mas deveria ser
   numérica] --- e ainda por cima tem só 287 valores não-nulos em 300
-  linhas, contra 300/300 de `selic`. A causa mais provável: a coluna
-  `ipca` contém, em algumas linhas, um marcador de dado ausente que
-  `read_csv` não reconheceu como nulo (por exemplo, `"-"` ou `"ND"`), ou
-  usa vírgula decimal sem `decimal=","` especificado --- em ambos os
+  linhas, contra 300/300 de `selic`. Os 13 nulos são células que
+  `read_csv` já reconheceu como vazias; não são eles que travam a
+  conversão. O que mantém a coluna como texto são outras células: um
+  marcador de dado ausente que `read_csv` não conhece (por exemplo, `"-"`
+  ou `"ND"`) e que por isso conta como não-nulo, ou a vírgula decimal sem
+  `decimal=","` especificado --- em ambos os
   casos, pandas não consegue interpretar a coluna inteira como número e
   a mantém como texto (`object`). A correção:
 
@@ -973,7 +978,7 @@ Nulos por coluna: {'Servicos': 0, 'Administrados': 0, 'Livres': 0, 'Comercializa
 Memória: 2,408 bytes
 ```
 
-#teoria("tipos do pandas: `object`, `category`, tipos anuláveis e economia de memória")[
+#teoria([tipos do pandas: `object`, `category`, tipos anuláveis e economia de memória])[
   Colunas de texto vêm como `object` (referências a strings Python), que ocupam muita memória e são lentas. Se a
   coluna tem #strong[poucos valores distintos repetidos] (região, setor, rating), o tipo `category` guarda cada valor distinto
   #emph[uma vez] e um código inteiro por linha --- grande economia e ordenação lógica possível. Os tipos
@@ -1153,7 +1158,7 @@ pensando em "onde fisicamente" (posição) ou "o quê"
 (identificador/rótulo)]. Tarefa (d) pede explicitamente "a segunda
 linha, seja qual for seu rótulo" --- uma noção de posição, portanto
 `.iloc`. Tarefas (b) e (c) pedem por identidade (o país "Chile", a
-"Argentina") --- noção de rótulo, portanto `.loc`/`.at`. Usar `.iloc[1]`
+"Argentina") --- noção de rótulo, portanto `.loc`/`.at`. Usar `.iloc[2]`
 para a tarefa (b) funcionaria #emph[neste exemplo específico], porque o
 Chile por acaso está na posição 2 --- mas seria um código frágil, que
 quebraria silenciosamente se a ordem das linhas mudasse (por exemplo,
@@ -1234,7 +1239,7 @@ positivos["situacao"] = "cresceu" # passo 2: tenta atribuir na "fatia" resultant
 # SettingWithCopyWarning!
 ```
 
-O problema: `df[df["pib"] > 0]` #strong[pode] devolver uma nova cópia
+O problema: uma seleção `df[...]` #strong[pode] devolver uma nova cópia
 independente de `df`, ou #strong[pode] devolver uma #emph[view] (uma
 "janela" que aponta para os mesmos dados de `df`) --- e isso depende de
 detalhes internos (o tipo de operação, o dtype das colunas envolvidas)
@@ -1252,6 +1257,12 @@ e é exatamente essa ambiguidade --- silenciosa, sem quebrar o programa
 perigosa: ao contrário do aliasing de listas da Apostila 1, aqui você
 pode nem saber se o efeito colateral aconteceu ou não sem inspecionar
 manualmente.
+
+Neste exemplo, com máscara booleana, o pandas 2.x copia os dados, e `df`
+fica intocado. O risco de #emph[view] está em outras seleções, como a
+fatia `df[0:2]`. O aviso aparece nos dois casos. No pandas 3 toda seleção
+se comporta como cópia: o código acima roda sem aviso, e a coluna nova
+fica só em `positivos`.
 
 === 5.3. As duas formas corretas de resolver
 <as-duas-formas-corretas-de-resolver>
@@ -1364,7 +1375,9 @@ erro de fato (parar e reescrever, nunca silenciar com
   ouro (capítulo 5): faça a seleção e a atribuição numa só chamada, `df.loc[mascara, "col"] = 0`, ou use `.copy()`
   explícito. O #strong[Copy-on-Write] (CoW) elimina a ambiguidade: toda seleção se comporta como cópia, e a cópia
   real é adiada até a primeira modificação. No pandas 2.2 é possível ativá-lo para testar (`mode.copy_on_write`); no
-  3.0 é o padrão.
+  3.0 é o padrão. Se você rodar o código abaixo no pandas 3, a lista de avisos sai vazia, e a opção `mode.copy_on_write`
+  não muda nada: só gera um aviso de que está obsoleta. Lá, quem avisa é o `ChainedAssignmentError`, que aparece em
+  `df[mascara]["col"] = 0`.
 ]
 
 ```python
@@ -1456,7 +1469,7 @@ Um erro extremamente comum de quem vem da Apostila 1 é tentar escrever
 um erro:
 
 ```
-ValueError: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.any() or a.all().
+ValueError: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
 ```
 
 A razão: `and`/`or`/`not` do Python puro são desenhados para operar
@@ -1480,7 +1493,7 @@ avaliada na ordem errada.
       elemento)],),
     table.hline(),
     [E lógico], [`and`], [`&` (com parênteses em cada lado)],
-    [OU lógico], [`or`], [`\|` (com parênteses em cada lado)],
+    [OU lógico], [`or`], [`|` (com parênteses em cada lado)],
     [Negação], [`not`], [`~`],
     [Opera sobre], [Um `bool` por vez], [Uma Series/array inteira,
     célula a célula],
@@ -1564,10 +1577,10 @@ print(resultado)
 ```
 
 ```
-     pais  pib  inflacao
-0  Brasil  2.2       4.5
-2   Chile  3.1       3.8
-3  Colômbia 2.8       7.2
+       pais  pib  inflacao
+0    Brasil  2.2       4.5
+2     Chile  3.1       3.8
+3  Colômbia  2.8       7.2
 ```
 
 A forma equivalente com `.query()`, que evita os dois problemas de uma
@@ -1577,17 +1590,18 @@ vez (usa `and` normalmente e não exige parênteses adicionais):
 resultado = df.query("pib > 0 and inflacao < 10")
 ```
 
-#exemplo("filtros úteis: `isin`, `between`, `str.contains`, `~` e `query` com variáveis")[
+#exemplo([filtros úteis: `isin`, `between`, `str.contains`, `~` e `query` com variáveis])[
   Sobre a abertura do IPCA (acumulado em 12 meses). Cada filtro devolve uma #strong[máscara booleana]; combinam-se
-  com `&`, `|` e `~` (negação), sempre entre parênteses:
+  com `&`, `|` e `~` (negação), sempre entre parênteses. A meta de 3% com teto de 4,5% vale desde 2024; em 2023 a meta
+  era 3,25% e o teto, 4,75%. Para simplificar, o código usa 3% e 4,5% em todos os meses:
 ]
 
 ```python
-meta = 4.5
-acima_teto = grupos[grupos["IPCA cheio"] > meta]
+teto = 4.5
+acima_teto = grupos[grupos["IPCA cheio"] > teto]
 servicos_acima = grupos.query("Servicos > `IPCA cheio`")                 # crase para colunas com espaço
 faixa = grupos[grupos["IPCA cheio"].between(3.0, 4.5)]
-print(f"Meses com IPCA 12m acima do teto ({meta}%): {len(acima_teto)} de {len(grupos)}")
+print(f"Meses com IPCA 12m acima do teto ({teto}%): {len(acima_teto)} de {len(grupos)}")
 print(f"Serviços acima do IPCA cheio: {len(servicos_acima)} meses | IPCA entre a meta e o teto: {len(faixa)} meses")
 inflacao_serv_e_livres = grupos[(grupos["Servicos"] > 5) & ~(grupos["Administrados"] < 0)]
 print("Serviços > 5% e administrados NÃO negativos:", len(inflacao_serv_e_livres), "meses")
@@ -1619,9 +1633,9 @@ query com @limite: 36 meses
 === 7.1. Atribuição direta vetorizada (a forma preferida)
 <atribuição-direta-vetorizada-a-forma-preferida>
 ```python
-df["pib_per_capita"] = df["pib"] / df["populacao"] * 1000
-df["log_pib"] = np.log(df["pib"] + 10)
-df["inflacao_decimal"] = df["inflacao"] / 100   # atualiza coluna existente
+df["populacao_mil"] = df["populacao"] * 1000    # de milhões para milhares de pessoas
+df["log_populacao"] = np.log(df["populacao"])
+df["inflacao_decimal"] = df["inflacao"] / 100   # cria coluna nova; "inflacao" não muda
 ```
 
 Cada uma dessas linhas é vetorizada (Capítulo 1.2): a divisão,
@@ -1734,7 +1748,7 @@ df = df.drop("coluna_que_nao_quero", axis=1)
 df = df.drop(columns=["col_a", "col_b"])   # forma mais explícita, sem precisar de axis=1
 
 # Reordenar colunas (basta selecionar na ordem desejada)
-df = df[["pais", "pib", "inflacao", "populacao"]]
+df = df[["pais", "crescimento_pib", "inflacao", "populacao"]]
 ```
 
 #strong[Nota sobre `inplace=True`:] esse parâmetro modifica o DataFrame
@@ -1742,7 +1756,9 @@ no próprio objeto, sem exigir reatribuição
 (`df.rename(..., inplace=True)` em vez de `df = df.rename(...)`). Parece
 conveniente, mas tem o mesmo tipo de risco de ambiguidade visto no
 Capítulo 5: se `df` for, ele mesmo, uma #emph[view] de outro DataFrame,
-`inplace=True` pode disparar o mesmo `SettingWithCopyWarning`. A
+`inplace=True` pode disparar o mesmo `SettingWithCopyWarning`. No pandas
+3, usar `inplace=True` em uma coluna (`df["x"].fillna(0, inplace=True)`)
+nem altera `df`: escreva `df["x"] = df["x"].fillna(0)`. A
 comunidade pandas vem, gradualmente, recomendando #strong[evitar
 `inplace=True`] e preferir sempre a forma que retorna um novo objeto
 (`df = df.rename(...)`), por ser mais previsível e permitir encadeamento
@@ -1789,11 +1805,11 @@ print(df[["pais", "juro_real", "regime"]])
 ```
 
 ```
-       pais  juro_real               regime
-0    Brasil        6.3  Fortemente positivo
-1 Argentina      -40.0             Negativo
-2     Chile        1.7             Positivo
-3   Turquia      -10.0             Negativo
+        pais  juro_real               regime
+0     Brasil        6.3  Fortemente positivo
+1  Argentina      -40.0             Negativo
+2      Chile        1.7             Positivo
+3    Turquia      -10.0             Negativo
 ```
 
 O ganho de reescrever não é visível em 4 linhas --- é visível quando
@@ -1806,9 +1822,9 @@ transformação "linha a linha" pode ser reescrita como uma sequência de
 operações entre colunas inteiras (subtração + comparação), prefira essa
 forma.
 
-#exemplo("classificar em faixas: `pd.cut`, `rank`, `clip` e `where`")[
+#exemplo([classificar em faixas: `pd.cut`, `rank`, `clip` e `where`])[
   O IPCA acumulado em 12 meses, classificado em relação ao regime de metas (meta de 3% com tolerância de 1,5 ponto
-  percentual para cima e para baixo --- o intervalo de 1,5% a 4,5%):
+  percentual para cima e para baixo --- o intervalo de 1,5% a 4,5%, que vale desde 2024 e aqui é aplicado também a 2023):
 ]
 
 ```python
@@ -1881,7 +1897,7 @@ pandas está tentando tornar numérica, pandas geralmente o
 
 Desde a versão 1.0, pandas introduziu #strong[`pd.NA`], um marcador de
 ausência mais genérico, pensado para funcionar com os #strong[dtypes
-anuláveis] (`Int64`, `boolean`, `string` --- com letra maiúscula,
+anuláveis] (`Int64`, com "I" maiúsculo, `boolean` e `string` ---
 diferentes de `int64`, `bool`, `object`). Uma coluna `Int64` (nullable)
 pode ter um valor faltante #strong[sem] perder o tipo inteiro:
 
@@ -1951,7 +1967,7 @@ pulam:
 
 #figure(
   align(center)[#table(
-    columns: (22.22%, 57.78%, 20%),
+    columns: (24%, 28%, 48%),
     align: (auto,auto,auto,),
     table.header([Situação], [Estratégia recomendada], [Por quê],),
     table.hline(),
@@ -1979,31 +1995,36 @@ silenciosamente distorce qualquer média ou correlação calculada depois.
 
 === 8.5. Exemplo Resolvido --- Diagnosticando a causa de um `NaN` antes de tratá-lo
 <exemplo-resolvido-diagnosticando-a-causa-de-um-nan-antes-de-tratá-lo>
-#strong[Enunciado:] ao rodar `df.isnull().sum()` você obtém:
+#strong[Enunciado:] você tem duas tabelas do mesmo ano, `diario` (260
+dias úteis) e `mensal` (12 meses). Ao rodar `diario.isnull().sum()` e
+`mensal.isnull().sum()` você obtém:
 
 ```
-data        0
-selic       0
-ipca        2
-cambio     45
+data       0
+selic      0
+cambio    11
+dtype: int64
+
+data    0
+ipca    2
 dtype: int64
 ```
 
-A coluna `cambio` (câmbio diário) tem 45 valores faltantes em uma série
-de 260 dias úteis de um ano; a coluna `ipca` (mensal) tem 2 valores
+A coluna `cambio` (câmbio diário) tem 11 valores faltantes em 260 dias
+úteis; a coluna `ipca` (mensal) tem 2 valores
 faltantes em 12 meses. Antes de escolher `ffill`, `dropna` ou
 `interpolate`, que hipótese você investigaria para cada coluna, e como
 confirmaria cada hipótese em código?
 
 #strong[Solução comentada:]
 
-Para `cambio`: 45 em 260 dias úteis é compatível com feriados nacionais
-e municipais (não todo feriado é feriado bancário em todo lugar, mas a
-ordem de grandeza bate). A hipótese: os `NaN` se concentram em datas
+Para `cambio`: 11 em 260 dias úteis (4%) é compatível com os feriados
+nacionais, que tiram de 9 a 12 dias úteis por ano, contando o Carnaval.
+A hipótese: os `NaN` se concentram em datas
 específicas conhecidas (feriados), não espalhados aleatoriamente.
 
 ```python
-print(df[df["cambio"].isna()]["data"])   # inspeciona quais datas específicas faltam
+print(diario[diario["cambio"].isna()]["data"])   # inspeciona quais datas específicas faltam
 ```
 
 Se as datas baterem com feriados conhecidos, `ffill()` é apropriado (o
@@ -2011,17 +2032,17 @@ câmbio do último dia útil é a melhor aproximação para um dia sem
 pregão):
 
 ```python
-df["cambio"] = df["cambio"].ffill()
+diario["cambio"] = diario["cambio"].ffill()
 ```
 
-Para `ipca`: 2 em 12 meses é uma proporção muito mais alta (16%) para
+Para `ipca`: 2 em 12 meses é uma proporção muito mais alta (17%) para
 uma série mensal que deveria ser completa --- isso sugere um problema de
 importação (Capítulo 2.6/3.4), não uma ausência genuína de dado. A
 hipótese aqui é diferente: #strong[provavelmente não é dado realmente
 ausente, é erro de leitura].
 
 ```python
-print(df[df["ipca"].isna()])   # inspeciona as linhas inteiras — o valor bruto (antes do parse) ajuda
+print(mensal[mensal["ipca"].isna()])   # inspeciona as linhas inteiras — o valor bruto (antes do parse) ajuda
 ```
 
 Se a inspeção mostrar que essas duas linhas tinham um valor como `"-"`
@@ -2043,7 +2064,7 @@ causa.
   - #strong[MNAR] (missing not at random): depende do próprio valor ausente (quem tem renda alta omite a renda).
     Nenhuma técnica simples resolve; o viés é inevitável e deve ser reportado.
 
-  Em séries temporais há uma pergunta extra: a série é um #strong[fluxo suave] (câmbio, onde interpolar faz sentido) ou
+  Em séries temporais há uma pergunta extra: a série é #strong[suave] (população entre dois Censos, onde interpolar faz sentido) ou
   um #strong[degrau] (meta da Selic, que muda em reuniões, e onde preencher com o último valor é o certo)?
 ]
 
@@ -2134,7 +2155,7 @@ df.groupby("pais")["pib"].agg(["mean", "min", "max", "std"])
 
 # Nomeando as colunas de saída explicitamente (agregação nomeada,
 # a forma mais legível e recomendada em pandas moderno)
-df.groupby("pais")["pib"].agg(
+df.groupby("pais").agg(
     media_pib=("pib", "mean"),
     minimo_pib=("pib", "min"),
     volatilidade=("pib", "std"),
@@ -2259,7 +2280,7 @@ segunda agregação (a média das volatilidades) sobre o resultado já
 agregado, um padrão comum em análises de "agregação de agregações" (ex:
 volatilidade média entre países de uma região).
 
-#exemplo("agrupar por período: `Grouper`, `size` × `count`, `crosstab` e ranking dentro do grupo")[
+#exemplo([agrupar por período: `Grouper`, `size` × `count`, `crosstab` e ranking dentro do grupo])[
   Sobre a Selic diária (mudando a #emph[base] do agrupamento de país para #emph[tempo]):
 ]
 
@@ -2342,7 +2363,7 @@ pd.merge(pib_df, inf_df, on="pais", how="outer")
 
 #figure(
   align(center)[#table(
-    columns: (17.02%, 17.02%, 65.96%),
+    columns: (17%, 55%, 28%),
     align: (auto,auto,auto,),
     table.header([`how=`], [Mantém], [Analogia visual (conjuntos)],),
     table.hline(),
@@ -2361,7 +2382,8 @@ pd.merge(pib_df, inf_df, on="pais", how="outer")
 
 ```python
 # Quando os nomes das colunas-chave são diferentes entre as tabelas
-pd.merge(pib_df, inf_df, left_on="pais", right_on="country")
+inf_en = inf_df.rename(columns={"pais": "country"})
+pd.merge(pib_df, inf_en, left_on="pais", right_on="country")
 
 # indicator=True adiciona uma coluna "_merge" dizendo a origem de cada linha
 # ("left_only", "right_only", "both") -- ótimo para auditar merges
@@ -2398,7 +2420,7 @@ todos_anos = pd.concat([pib_2023, pib_2024], keys=["2023", "2024"])
 # ignore_index=True descarta os índices originais e cria um novo RangeIndex sequencial
 todos_anos = pd.concat([pib_2023, pib_2024], ignore_index=True)
 
-# Empilha colunas lado a lado (axis=1) -- exige que os índices estejam alinhados
+# Empilha colunas lado a lado (axis=1) -- alinha pelo Index; onde falta par, entra NaN
 lado_a_lado = pd.concat([pib_df.set_index("pais"), inf_df.set_index("pais")], axis=1)
 ```
 
@@ -2435,9 +2457,11 @@ cambio = pd.DataFrame({"pais": ["Brasil", "Chile", "Colômbia"], "cambio_medio":
 #strong[Solução comentada:]
 
 ```python
-# Passo 1: merge outer entre pib e inflacao, com nomes de coluna-chave diferentes
-etapa1 = pd.merge(pib, inflacao, left_on="pais", right_on="country", how="outer")
-etapa1 = etapa1.drop(columns="country")   # "country" é redundante após o merge
+# Passo 1: dar o mesmo nome à coluna-chave e fazer o merge outer entre pib e inflacao.
+# Com left_on/right_on, a linha da Colômbia (só em inflacao) ficaria com "pais" = NaN,
+# e apagar "country" perderia o nome do país.
+inflacao = inflacao.rename(columns={"country": "pais"})
+etapa1 = pd.merge(pib, inflacao, on="pais", how="outer")
 
 # Passo 2: merge outer do resultado com cambio
 completo = pd.merge(etapa1, cambio, on="pais", how="outer")
@@ -2445,25 +2469,25 @@ print(completo)
 ```
 
 ```
-       pais  pib  inflacao  cambio_medio
-0    Brasil  2.2       4.5          5.45
-1 Argentina -1.8      98.0           NaN
-2     Chile  3.1       NaN        950.20
-3      Peru  2.5       NaN           NaN
-4  Colômbia  NaN       7.2       4100.00
+        pais  pib  inflacao  cambio_medio
+0  Argentina -1.8      98.0           NaN
+1     Brasil  2.2       4.5          5.45
+2      Chile  3.1       NaN        950.20
+3   Colômbia  NaN       7.2       4100.00
+4       Peru  2.5       NaN           NaN
 ```
 
 ```python
 # Passo 3: identificar países com dado incompleto (algum NaN na linha)
 incompletos = completo[completo.isnull().any(axis=1)]
 print(incompletos["pais"].tolist())
-# ['Argentina', 'Chile', 'Peru', 'Colômbia']
+# ['Argentina', 'Chile', 'Colômbia', 'Peru']
 ```
 
 O uso de `how="outer"` em cascata (fonte 1 + fonte 2, depois esse
 resultado + fonte 3) é o padrão correto quando o objetivo é #strong[não
 perder nenhum país só porque uma fonte não o cobre] --- usar
-`how="inner"` aqui destruiria silenciosamente três dos cinco países,
+`how="inner"` aqui destruiria silenciosamente quatro dos cinco países,
 sobrando só o Brasil (única linha sem nenhum `NaN`).
 `df.isnull().any(axis=1)` retorna `True` para qualquer linha que tenha
 #strong[pelo menos um] `NaN` em qualquer coluna (`axis=1` pede para
@@ -2498,7 +2522,7 @@ pais  ano  pib     evento
   CL 2025  3.1 plebiscito
 ```
 
-#exemplo("`merge_asof`: juntando uma série diária com uma mensal pela data mais recente")[
+#exemplo([`merge_asof`: juntando uma série diária com uma mensal pela data mais recente])[
   Selic (diária) e IPCA 12m (mensal) têm frequências diferentes. O `merge_asof` associa, a cada linha de uma
   tabela, a observação #emph[mais recente anterior] da outra --- sem reamostrar nada:
 ]
@@ -2569,9 +2593,9 @@ uma coluna comum.
 === 11.3. `resample` --- mudando a frequência de uma série temporal
 <resample-mudando-a-frequência-de-uma-série-temporal>
 ```python
-df.resample("M").mean()    # agrega para frequência MENSAL, calculando a média de cada mês
-df.resample("Q").mean()    # trimestral
-df.resample("Y").mean()    # anual
+df.resample("ME").mean()   # agrega para frequência MENSAL, calculando a média de cada mês
+df.resample("QE").mean()   # trimestral
+df.resample("YE").mean()   # anual
 df.resample("D").mean()    # diário
 df.resample("W").sum()     # semanal, somando (não fazendo média) os valores de cada semana
 ```
@@ -2581,20 +2605,20 @@ dois seguem o mesmo paradigma split-apply-combine (Capítulo 9.1), mas
 `groupby` agrupa por #strong[valores discretos de uma coluna] (país,
 categoria), enquanto `resample` agrupa por #strong[intervalos de tempo
 fixos] (todo mês, todo trimestre) usando o `DatetimeIndex`.
-Tecnicamente, `df.resample("M").mean()` é equivalente a agrupar por
+Tecnicamente, `df.resample("ME").mean()` é equivalente a agrupar por
 `(df.index.year, df.index.month)` --- mas `resample` também
 #strong[preenche automaticamente períodos sem nenhuma observação] (um
 mês sem nenhum dado vira uma linha com `NaN`, em vez de simplesmente não
 aparecer), o que `groupby` não faz.
 
 #quote(block: true)[
-#strong[Nota de versão:] a partir do pandas 2.2, os aliases de
-frequência de calendário como `"M"` (mês) e `"Y"` (ano) foram renomeados
-para `"ME"` (#emph[month end]) e `"YE"` (#emph[year end]) para maior
-clareza, mantendo `"M"`/`"Y"` como sinônimos com aviso de depreciação em
-versões de transição. Ao escrever código novo, prefira as formas
-explícitas (`"ME"`, `"QE"`, `"YE"`) se sua versão de pandas já as
-suportar.
+#strong[Nota de versão:] no pandas 2.2, os apelidos de frequência `"M"`
+(mês), `"Q"` (trimestre) e `"Y"` (ano) foram renomeados para `"ME"`
+(#emph[month end]), `"QE"` (#emph[quarter end]) e `"YE"` (#emph[year
+end]). No 2.2 os nomes antigos ainda funcionam, com aviso; no pandas 3
+eles dão `ValueError` em `resample` e `date_range`. Se você tem uma versão
+anterior à 2.2, use os nomes antigos. Em `to_period` nada mudou: lá o
+certo continua sendo `"M"`, `"Q"` e `"Y"`.
 ]
 
 === 11.4. Defasagem (lag), diferenças e variação percentual
@@ -2634,8 +2658,8 @@ A diferença entre `rolling` e `expanding`: `rolling(window=N)` sempre
 olha para os últimos `N` pontos (uma "janela deslizante" de tamanho
 fixo); `expanding()` sempre olha para #strong[todos os pontos desde o
 início da série] (uma janela que cresce a cada linha) --- útil, por
-exemplo, para calcular a inflação acumulada desde o início do ano
-corrente, ou uma média histórica que se atualiza a cada novo mês sem
+exemplo, para calcular a inflação acumulada desde o primeiro mês da
+série, ou uma média histórica que se atualiza a cada novo mês sem
 "esquecer" o passado.
 
 === 11.6. Exemplo Resolvido --- IPCA acumulado em 12 meses, calculado do zero
@@ -2650,7 +2674,7 @@ usando `rolling`.
 ```python
 datas = pd.date_range("2023-01-01", periods=15, freq="MS")  # MS = início do mês
 ipca_mensal = pd.Series(
-    [0.53, 0.84, 0.71, 0.61, 0.23, 0.08, 0.12, 0.23, 0.26, 0.28, 0.28, 0.56,
+    [0.53, 0.84, 0.71, 0.61, 0.23, -0.08, 0.12, 0.23, 0.26, 0.24, 0.28, 0.56,
      0.42, 0.83, 0.16],
     index=datas,
     name="ipca",
@@ -2679,7 +2703,7 @@ print(ipca_acum_12m.tail())
 cada janela de 12 observações consecutivas --- diferente de
 `rolling(12).mean()`, que já vem pronta, aqui precisamos de uma
 composição multiplicativa, não uma média, então fornecemos nossa própria
-função. `janela.prod()` calcula o produtório dos 12 fatores
+função. `fatores.prod()` calcula o produtório dos 12 fatores
 `(1 + i/100)` dentro daquela janela específica --- exatamente a mesma
 lógica usada para compor juros mês a mês (Apostila 1, Capítulo 10.5), só
 que aplicada automaticamente a cada janela deslizante de 12 meses pela
@@ -2690,7 +2714,7 @@ completas por padrão, os 11 primeiros meses da série de saída vêm como
 `NaN` (Capítulo 8) --- não há 12 meses anteriores disponíveis para eles
 ainda.
 
-#exemplo("`Period`, trimestres, dias úteis, `shift` por frequência e média móvel exponencial")[
+#exemplo([`Period`, trimestres, dias úteis, `shift` e média móvel exponencial])[
   O pandas distingue o #emph[instante] (`Timestamp`) do #emph[período] (`Period`: "março de 2026" inteiro). Períodos
   facilitam agrupar por mês ou trimestre; `CustomBusinessDay` modela calendários com feriados:
 ]
@@ -2749,7 +2773,9 @@ df["pib"].kurtosis()   # curtose (peso das caudas da distribuição)
 
 Média e mediana:
 
-$ macron(x) = 1 / n sum_(i = 1)^n x_i #h(2em) #h(2em) upright("mediana") = x_((frac(n + 1, 2))) upright(" (valor central, dados ordenados)") $
+$ macron(x) = 1 / n sum_(i = 1)^n x_i #h(2em) #h(2em) upright("mediana") = x_((frac(n + 1, 2))) upright(" (dados ordenados, ") n upright(" ímpar)") $
+
+Com $n$ par, a mediana é a média dos dois valores centrais.
 
 #strong[Armadilha importante: `pandas.std()` e `numpy.std()` usam
 convenções diferentes por padrão.]
@@ -2758,7 +2784,7 @@ $ s_(upright("amostral")) = sqrt(frac(1, n - 1) sum_(i = 1)^n\(x_i - macron(x)\)
 
 #figure(
   align(center)[#table(
-    columns: (14.06%, 48.44%, 37.5%),
+    columns: (24%, 42%, 34%),
     align: (auto,auto,auto,),
     table.header([Chamada], [Convenção usada por padrão], [Parâmetro
       para mudar],),
@@ -2823,7 +2849,7 @@ muito mais fortes do que uma simples correlação.
 === 12.3. Exemplo Resolvido --- Comparando volatilidade entre duas décadas
 <exemplo-resolvido-comparando-volatilidade-entre-duas-décadas>
 #strong[Enunciado:] dada uma série de câmbio (R\$/US\$) diário, compare
-a volatilidade (desvio-padrão) do período 2010-2014 contra 2020-2024, e
+a volatilidade (desvio-padrão das variações diárias) do período 2010-2014 contra 2020-2024, e
 verifique se a diferença é grande o suficiente para não ser só ruído
 estatístico de amostra pequena (usando o raciocínio de `ddof` da Seção
 12.1 --- sem fazer teste de hipótese formal, que é assunto de
@@ -2841,9 +2867,14 @@ cambio = pd.Series(
 
 #strong[Solução comentada:]
 
+Volatilidade se mede nas #strong[variações], não no nível. O desvio-padrão
+do nível mede o quanto o câmbio se afastou da própria média no período, e
+isso depende da tendência, não só da oscilação do dia a dia.
+
 ```python
-periodo_1 = cambio.loc["2010":"2014"]
-periodo_2 = cambio.loc["2020":"2024"]
+variacao = cambio.diff().dropna()       # variação diária, em R$; com dados reais, use também pct_change()
+periodo_1 = variacao.loc["2010":"2014"]
+periodo_2 = variacao.loc["2020":"2024"]
 
 vol_1 = periodo_1.std()
 vol_2 = periodo_2.std()
@@ -2851,7 +2882,19 @@ vol_2 = periodo_2.std()
 print(f"Volatilidade 2010-2014: {vol_1:.4f}")
 print(f"Volatilidade 2020-2024: {vol_2:.4f}")
 print(f"n período 1: {len(periodo_1)}, n período 2: {len(periodo_2)}")
+print(f"Desvio do NÍVEL: {cambio.loc['2010':'2014'].std():.4f} e {cambio.loc['2020':'2024'].std():.4f}")
 ```
+
+```
+Volatilidade 2010-2014: 0.0099
+Volatilidade 2020-2024: 0.0101
+n período 1: 1303, n período 2: 1305
+Desvio do NÍVEL: 0.1999 e 0.0981
+```
+
+A série foi simulada com o mesmo desvio diário (0,01) o tempo todo, e as
+variações mostram isso. O desvio do nível sugeriria, por engano, que o
+primeiro período foi duas vezes mais volátil.
 
 Repare que ambos os `.std()` usam `ddof=1` (padrão do pandas)
 automaticamente --- o que é o correto aqui, porque estamos tratando cada
@@ -2936,7 +2979,7 @@ df.to_parquet("dados_processados.parquet")   # formato binário colunar -- mais 
 ```
 
 `to_parquet` merece menção mesmo sem ter sido usado nos capítulos
-anteriores: diferente de CSV (que é sempre texto, e por isso perde a
+anteriores (exige instalar o pacote `pyarrow`): diferente de CSV (que é sempre texto, e por isso perde a
 informação de `dtype` --- tudo volta a ser reinterpretado na leitura), o
 formato Parquet preserva tipos de dado exatamente, comprime melhor e é
 lido/escrito mais rápido. Para bases grandes (milhões de linhas, como
@@ -3053,8 +3096,9 @@ bugs sutis:
   manual.] Nessa ordem de preferência (Capítulo 7.3). Reserve
   `.apply()`/loops para lógica genuinamente impossível de vetorizar.
 
-- #strong[Trate `SettingWithCopyWarning` como um erro, nunca o
-  silencie.] Ele existe porque o pandas não consegue garantir a intenção
+- #strong[Trate `SettingWithCopyWarning` (pandas 2.x) e
+  `ChainedAssignmentError` (o aviso do pandas 3) como erros, nunca os
+  silencie.] O primeiro existe porque o pandas não consegue garantir a intenção
   do seu código (Capítulo 5) --- ignorá-lo é assinar um cheque em branco
   para um bug que vai aparecer mais tarde, em outro lugar do pipeline.
 
@@ -3177,7 +3221,7 @@ séries?
 
 === Exercício 3 --- Encontre o erro: `SettingWithCopyWarning`
 <exercício-3-encontre-o-erro-settingwithcopywarning>
-O trecho abaixo gera um `SettingWithCopyWarning`. Explique, em suas
+O trecho abaixo gera um `SettingWithCopyWarning` no pandas 2.x. Explique, em suas
 próprias palavras, por que o aviso ocorre (o que pandas não consegue
 garantir) e reescreva o código de duas formas diferentes: uma que
 garanta que `df` original seja modificado, e outra que garanta que `df`
@@ -3249,7 +3293,9 @@ bate com o que você esperava sobre inclusão/exclusão do limite final.
 <exercício-3-reproduzindo-o-settingwithcopywarning>
 Escreva deliberadamente um código que produza o aviso (indexação
 encadeada), confirme que o aviso aparece, e então reescreva-o de forma
-segura usando `.loc` em uma única chamada.
+segura usando `.loc` em uma única chamada. No pandas 3, use
+`df[mascara]["coluna"] = valor`: o aviso que aparece é o
+`ChainedAssignmentError`.
 
 === Exercício 4 --- Filtro composto
 <exercício-4-filtro-composto>
@@ -3341,8 +3387,8 @@ intervalo arbitrário de 10 dias.
 
 === Exercício 13 --- `resample` mensal a partir de dados diários
 <exercício-13-resample-mensal-a-partir-de-dados-diários>
-Usando a série do Exercício 12, calcule a média mensal (`resample("M")`)
-e a média trimestral. Compare o número de linhas resultante em cada
+Usando a série do Exercício 12, calcule a média mensal (`resample("ME")`)
+e a média trimestral (`resample("QE")`). Compare o número de linhas resultante em cada
 caso.
 
 === Exercício 14 --- Defasagem, diferença e variação percentual
@@ -3437,15 +3483,15 @@ Estruture o script em passos comentados, como no Capítulo 13.2.
     vetorizada], [`np.select([...], [...], default=...)`],
     [Checar/tratar nulos], [`df.isnull().sum()` / `df.fillna(...)` /
     `df.dropna(...)`],
-    [Agrupar], [`df.groupby("x")["y"].agg(media=("y","mean"))`],
+    [Agrupar], [`df.groupby("x").agg(media=("y", "mean"))`],
     [Desvio em relação ao
-    grupo], [`df.groupby("x")["y"].transform("mean")`],
+    grupo], [`df["y"] - df.groupby("x")["y"].transform("mean")`],
     [Juntar tabelas por
     chave], [`pd.merge(df1, df2, on="x", how="outer")`],
     [Empilhar tabelas], [`pd.concat([df1, df2], ignore_index=True)`],
     [Data como índice], [`df.set_index("data")`],
     [Filtrar por período], [`df.loc["2020-01":"2020-06"]`],
-    [Mudar frequência], [`df.resample("M").mean()`],
+    [Mudar frequência], [`df.resample("ME").mean()`],
     [Lag / diferença / variação %], [`df["x"].shift(1)` / `.diff()` /
     `.pct_change()`],
     [Média móvel], [`df["x"].rolling(3).mean()`],
