@@ -120,6 +120,9 @@ meses (`ipca_12m.json`), a abertura do IPCA por grupos (`ipca_abertura_grupos.cs
 
 ```python
 import matplotlib.dates as mdates
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
 
 def ler_bcb(caminho):
     d = pd.read_json(caminho, dtype=False)
@@ -151,10 +154,11 @@ linha para séries temporais e o gráfico de barras para comparação de
 categorias --- usando exatamente o problema que ainda hoje motiva este
 capítulo: mostrar a balança comercial da Inglaterra ao longo do tempo de
 um jeito que nenhuma tabela de números conseguiria comunicar tão rápido.
-Playfair escreveu, já em 1786, que uma tabela "cansa a atenção e
-confunde a memória", enquanto um gráfico bem feito "fala aos olhos".
+Playfair defendia que quem estuda uma tabela impressa guarda dela só uma
+ideia vaga e parcial, enquanto o gráfico deixa uma impressão nítida e
+duradoura.
 
-Mais de um século depois, Charles Minard desenhou o que Edward Tufte
+Mais de oitenta anos depois, em 1869, Charles Minard desenhou o que Edward Tufte
 (estatístico e teórico da visualização de dados) chamou de "talvez o
 melhor gráfico estatístico já feito": um único desenho que mostra,
 simultaneamente, o tamanho do exército de Napoleão na invasão da Rússia
@@ -188,9 +192,9 @@ import pandas as pd
 import numpy as np
 ```
 
-Praticamente todas as outras bibliotecas de visualização do ecossistema
-Python --- seaborn, pandas `.plot()`, statsmodels --- são construídas
-#strong[em cima] de matplotlib: elas simplificam a sintaxe para casos
+Várias outras ferramentas de visualização do ecossistema Python ---
+seaborn, pandas `.plot()`, statsmodels --- são construídas #strong[em
+cima] de matplotlib (Plotly, Bokeh e Altair não são). Elas simplificam a sintaxe para casos
 comuns, mas por baixo continuam gerando os mesmos objetos `Figure` e
 `Axes` que veremos a seguir. Entender matplotlib bem, portanto, não é
 aprender "mais uma biblioteca" --- é aprender a fundação sobre a qual
@@ -286,6 +290,10 @@ exemplos de fontes diferentes na internet.
 sobre ele:
 
 ```python
+from bcb import sgs
+
+ipca = sgs.get({"IPCA": 433}, start="2020-01-01")   # IPCA mensal; o download é explicado na Seção 1.6
+
 plt.plot(ipca.index, ipca["IPCA"])
 plt.title("IPCA")
 plt.ylabel("Variação (%)")
@@ -314,7 +322,7 @@ que você quer modificar, sem ambiguidade --- o mesmo princípio de
 
 #strong[Recomendação seguida em todo este material:] use sempre a
 interface orientada a objetos (`fig, ax = plt.subplots()`), mesmo para
-gráficos simples de um único `Axes`. O custo de escrever duas linhas a
+gráficos simples de um único `Axes`. O custo de escrever uma linha a
 mais (`fig, ax = plt.subplots()`) é irrelevante perto do ganho de
 previsibilidade quando o gráfico crescer --- e ele quase sempre cresce,
 seja para adicionar um segundo eixo Y, seja para criar subplots.
@@ -361,25 +369,26 @@ desenhada) dentro do `Axes` que já existia. Por fim, `fig.savefig(...)`
 folha inteira --- inclusive quando ela contém vários `Axes` lado a lado.
 `plt.close(fig)` é um hábito recomendado em scripts que geram muitos
 gráficos em sequência (por exemplo, um relatório automático mensal): sem
-fechar, cada figura permanece na memória, o que eventualmente deixa o
-script mais lento ou trava com "too many open figures".
+fechar, cada figura permanece na memória, o que pode deixar o script mais
+lento (com mais de 20 figuras abertas, matplotlib emite um aviso).
 
 #teoria("tinta de dados, memória visual e o que a figura precisa ter")[
   Edward Tufte propôs o conceito de #strong[razão tinta-dados]: a fração da "tinta" do gráfico que realmente
   representa dados. Grades pesadas, molduras, fundos coloridos e efeitos 3D consomem tinta sem informar: o gráfico
   ideal tem o máximo de dados e o mínimo de enfeite. Mas há um piso: a figura precisa ser #strong[autoexplicativa],
   com #emph[título que diz a conclusão], eixos com unidade, legenda ou rótulos diretos, e fonte dos dados. A figura
-  abaixo reúne esses elementos, ao mostrar o IPCA em 12 meses contra o intervalo do regime de metas (3% de meta, com
-  tolerância de 1,5 ponto percentual):
+  abaixo reúne esses elementos, ao mostrar o IPCA em 12 meses contra o intervalo do regime de metas (meta de 3,25%
+  em 2023 e de 3% desde 2024, com tolerância de 1,5 ponto percentual):
 ]
 
 ```python
+meta3 = pd.Series(np.where(ip3.index.year == 2023, 3.25, 3.0), index=ip3.index)   # a meta caiu em 2024
 fig, ax = plt.subplots(figsize=(7.2, 3.6))
-ax.axhspan(1.5, 4.5, color="#cfe3f5", alpha=0.6, label="Intervalo de tolerância (1,5% a 4,5%)")
-ax.axhline(3.0, color="#1d4f91", linestyle="--", linewidth=1, label="Meta (3,0%)")
+ax.fill_between(ip3.index, meta3 - 1.5, meta3 + 1.5, step="post", color="#cfe3f5", alpha=0.6, label="Intervalo de tolerância (meta ± 1,5 p.p.)")
+ax.step(ip3.index, meta3, where="post", color="#1d4f91", linestyle="--", linewidth=1, label="Meta (3,25% em 2023; 3,0% desde 2024)")
 ax.plot(ip3.index, ip3.values, color="#a33a1c", linewidth=2.2, label="IPCA acumulado em 12 meses")
 ax.set_title("O IPCA permaneceu acima do teto da meta em boa parte de 2025", loc="left", fontweight="bold", fontsize=11)
-ax.set_ylabel("% ao ano"); ax.set_ylim(0, 7); ax.grid(axis="y", alpha=0.3)
+ax.set_ylabel("% ao ano"); ax.set_ylim(0, 8); ax.grid(axis="y", alpha=0.3)   # folga no topo para a legenda
 ax.xaxis.set_major_formatter(mdates.DateFormatter("%m/%y"))
 ax.legend(loc="upper right", fontsize=8, frameon=False)
 for lado in ("top", "right"):
@@ -388,11 +397,11 @@ fig.text(0.01, 0.01, FONTE3, fontsize=7, color="gray")
 fig.tight_layout(rect=(0, 0.04, 1, 1))
 fig.savefig("figuras03/anatomia_ipca.png", dpi=160)
 plt.close(fig)
-print("Meses com IPCA 12m acima do teto:", int((ip3 > 4.5).sum()), "de", len(ip3))
+print("Meses com IPCA 12m acima do teto:", int((ip3 > meta3 + 1.5).sum()), "de", len(ip3))
 ```
 
 ```
-Meses com IPCA 12m acima do teto: 24 de 43
+Meses com IPCA 12m acima do teto: 20 de 43
 ```
 
 #figure(
@@ -424,8 +433,11 @@ menos precisa:
 + Volume
 + Cor / saturação
 
-Um gráfico de linha para uma série temporal explora exatamente os dois
-primeiros itens dessa lista --- #strong[posição] (onde está o ponto no
+(No artigo original, comprimento, direção e ângulo aparecem no mesmo
+nível; a ordem entre os três, aqui, é aproximada.)
+
+Um gráfico de linha para uma série temporal explora dois itens dessa
+lista, o primeiro e o quarto --- #strong[posição] (onde está o ponto no
 eixo Y para cada mês) e #strong[inclinação] (a taxa de variação entre um
 mês e o seguinte é literalmente a inclinação do segmento de reta). É por
 isso que uma linha comunica tão bem "o IPCA acelerou entre março e
@@ -479,13 +491,14 @@ com título longo ou rótulos de eixo grandes. É um hábito recomendado
 chamar `tight_layout()` (ou usar `bbox_inches="tight"` em `savefig`) em
 praticamente todo gráfico salvo em arquivo.
 
-=== 2.3. Densidade de dados e o problema do "espaguete"
+=== 2.3. Densidade de dados: quando a linha vira uma mancha
 <densidade-de-dados-e-o-problema-do-espaguete>
 Uma armadilha comum ao plotar séries longas: quando o número de pontos
 no eixo X é muito grande em relação à largura disponível (por exemplo,
 plotar dados diários de câmbio dos últimos 20 anos numa figura pequena),
-a linha vira uma massa visualmente ilegível de oscilações ---
-informalmente chamada de "gráfico espaguete". Três soluções, não
+a linha vira uma massa visualmente ilegível de oscilações. (O nome
+"gráfico espaguete" se refere a outro problema, o de muitas séries que se
+cruzam no mesmo painel, tratado no fim deste capítulo.) Três soluções, não
 excludentes:
 
 - #strong[Aumentar a figura] (`figsize=(16, 6)` em vez de `(6, 4)`),
@@ -501,11 +514,11 @@ excludentes:
 
 ```python
 cambio = sgs.get({"USDBRL": 1}, start="2015-01-01")
-cambio["media_movel_30d"] = cambio["USDBRL"].rolling(30).mean()
+cambio["media_movel_30d"] = cambio["USDBRL"].rolling(30).mean()   # 30 observações = 30 dias úteis
 
 fig, ax = plt.subplots(figsize=(14, 5))
 ax.plot(cambio.index, cambio["USDBRL"], color="steelblue", alpha=0.25, linewidth=0.8, label="Diário")
-ax.plot(cambio.index, cambio["media_movel_30d"], color="steelblue", linewidth=2, label="Média móvel 30 dias")
+ax.plot(cambio.index, cambio["media_movel_30d"], color="steelblue", linewidth=2, label="Média móvel 30 dias úteis")
 ax.legend()
 ax.set_title("Câmbio USD/BRL — Diário e Média Móvel")
 fig.tight_layout()
@@ -595,9 +608,11 @@ for col in gr3.columns:
     destaque = col in ("Servicos", "IPCA cheio")
     ax2.plot(gr3.index, gr3[col], linewidth=2.4 if destaque else 1.0,
              color={"Servicos": "#D55E00", "IPCA cheio": "#000000"}.get(col, "#bbbbbb"), zorder=3 if destaque else 1)
-ax2.text(gr3.index[-1], gr3["Servicos"].iloc[-1] + 0.25, "Serviços", color="#D55E00", fontsize=8, ha="right", fontweight="bold")
-ax2.text(gr3.index[-1], gr3["IPCA cheio"].iloc[-1] - 0.7, "IPCA cheio", color="#000000", fontsize=8, ha="right", fontweight="bold")
-ax2.set_title("Hierarquia: duas séries em destaque, o resto é contexto", loc="left", fontsize=10, fontweight="bold")
+fim = gr3.index[-1] + pd.Timedelta(days=20)                                # rótulos à direita da última observação
+ax2.text(fim, gr3["Servicos"].iloc[-1], "Serviços", color="#D55E00", fontsize=8, va="center", fontweight="bold")
+ax2.text(fim, gr3["IPCA cheio"].iloc[-1], "IPCA cheio", color="#000000", fontsize=8, va="center", fontweight="bold")
+ax2.set_xlim(right=gr3.index[-1] + pd.Timedelta(days=300))
+ax2.set_title("Hierarquia: duas em destaque, o resto em cinza", loc="left", fontsize=10, fontweight="bold")
 for ax in (ax1, ax2):
     ax.xaxis.set_major_locator(mdates.YearLocator()); ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y")); ax.grid(axis="y", alpha=0.25)
     ax.spines[["top", "right"]].set_visible(False)
@@ -687,7 +702,7 @@ o mesmo espaço de `ax1`, mas com um eixo Y independente à direita --- os
 dois `Axes` compartilham apenas o eixo X.
 
 #strong[A armadilha central de dois eixos Y], e o motivo pelo qual
-estatísticos como Tufte recomendam evitá-los sempre que possível:
+especialistas como Stephen Few recomendam evitá-los sempre que possível:
 #strong[a escala de cada eixo é uma escolha arbitrária de quem desenhou
 o gráfico], e escolhas diferentes de escala podem fazer duas séries
 #strong[sem nenhuma relação real] parecerem visualmente correlacionadas
@@ -905,13 +920,13 @@ A regra mais importante para escolher entre linha e barra não é estética
   a ideia de continuidade e taxa de variação entre pontos adjacentes
   (Capítulo 2.1).
 - Se o eixo X representa #strong[categorias discretas sem ordem natural]
-  (países, setores da economia, faixas de renda), uma #strong[barra] é
+  (países, setores da economia, regiões), uma #strong[barra] é
   apropriada: cada categoria é isolada e comparável apenas pela altura
   (ou comprimento) da barra, sem nenhuma implicação de "continuidade"
   entre uma categoria e a vizinha.
 
 ```python
-dados = {
+dados = {   # valores ilustrativos
     "pais": ["Brasil", "Argentina", "Chile", "Colômbia", "Peru"],
     "pib": [2.2, -1.8, 3.1, 2.8, 2.5]
 }
@@ -929,7 +944,7 @@ fig.tight_layout()
 ```
 
 Ligar os cinco países acima com uma #strong[linha] seria enganoso:
-sugeriria que "Argentina" está, de alguma forma, "entre" Brasil e Chile
+sugeriria que "Peru" está, de alguma forma, "entre" Brasil e Colômbia
 numa progressão contínua --- o que não faz sentido, já que a ordem no
 eixo X (aqui, por valor de PIB, para facilitar a leitura) é arbitrária e
 não representa nenhuma grandeza contínua.
@@ -939,8 +954,9 @@ não representa nenhuma grandeza contínua.
 Voltando à hierarquia de Cleveland-McGill (Capítulo 2.1): um gráfico de
 barras codifica cada valor como o #strong[comprimento] de um retângulo a
 partir de uma base comum (o zero) --- a terceira codificação mais
-precisa da hierarquia, atrás apenas de posição ao longo de uma escala
-comum. É exatamente por isso que barras são preferíveis a gráficos de
+precisa da hierarquia, atrás apenas das duas de posição. E, como todas as
+barras partem da mesma base, o leitor também pode comparar a posição das
+pontas em uma escala comum, a codificação mais precisa de todas. É exatamente por isso que barras são preferíveis a gráficos de
 pizza (que codificam por #strong[ângulo], quinto lugar na hierarquia) ou
 bolhas proporcionais por área (sexto lugar) quando o objetivo é permitir
 comparações numéricas precisas entre categorias.
@@ -957,20 +973,23 @@ O motivo é direto: como a barra comunica o valor pelo
 começando em 80 em vez de 0) distorce a proporção visual entre as barras
 de um jeito que não corresponde à proporção real dos valores. Uma barra
 de PIB de "4%" que parece #strong[quatro vezes maior] que uma barra de
-"1%" quando o eixo começa em zero pode parecer #strong[quarenta vezes
-maior], se o eixo for cortado para começar em 3,9% --- mesmo que os
+"1%" quando o eixo começa em zero passa a parecer #strong[31 vezes
+maior] se o eixo for cortado para começar em 0,9% (alturas visíveis de
+3,1 contra 0,1) --- mesmo que os
 números impressos ao lado das barras sejam honestos, a impressão visual
 instantânea (que é o que a maioria dos leitores realmente absorve) não
-é. Voltaremos a esse exemplo especificamente no Capítulo 10.
+é. Voltaremos a esse tema no Capítulo 10.
 
 ```python
 # ERRADO — distorce a comparação visual entre as barras
+fig, ax = plt.subplots()
 ax.bar(df["pais"], df["pib"])
-ax.set_ylim(1.5, 3.5)   # corta o eixo, exagerando as diferenças
+ax.set_ylim(1.5, 3.5)   # corta o eixo: exagera as diferenças e some com a Argentina (-1,8)
 
 # CORRETO — o eixo Y de uma barra deve incluir o zero
+fig, ax = plt.subplots()
 ax.bar(df["pais"], df["pib"])
-ax.set_ylim(0, df["pib"].max() * 1.1)  # margem de 10% acima do maior valor, mas começando em 0
+ax.set_ylim(min(0, df["pib"].min() * 1.1), df["pib"].max() * 1.1)  # começa em 0, ou abaixo, se houver valor negativo
 ```
 
 \(Nota: #strong[essa regra do eixo zero é específica de barras] --- para
@@ -1008,7 +1027,7 @@ dois anos diferentes, por país), existem duas variações:
 ```python
 import numpy as np
 
-paises = ["Brasil", "Chile", "Peru"]
+paises = ["Brasil", "Chile", "Peru"]   # valores ilustrativos
 pib_2024 = [3.1, 2.6, 3.3]
 pib_2025 = [2.2, 3.1, 2.9]
 
@@ -1054,7 +1073,7 @@ uma escolha arbitrária e não intrínseca ao dado). A alternativa correta
 é um gráfico de barras, ordenado pelo valor:
 
 ```python
-df = pd.DataFrame({
+df = pd.DataFrame({   # valores ilustrativos
     "pais": ["Brasil", "Argentina", "Chile", "Colômbia", "Peru", "Uruguai", "Paraguai", "Bolívia"],
     "pib_per_capita": [8917, 13700, 16500, 6800, 7500, 21700, 6100, 3700]
 }).sort_values("pib_per_capita")
@@ -1089,7 +1108,7 @@ ax.barh(ultimo.index, ultimo.values, color=cores)
 ax.axvline(0, color="black", linewidth=0.8)                              # base comum: o zero está sempre visível
 for y_, v_ in enumerate(ultimo.values):
     ax.text(v_ + (0.1 if v_ >= 0 else -0.1), y_, f"{v_:.2f}%".replace(".", ","), va="center", ha="left" if v_ >= 0 else "right", fontsize=8)
-ax.set_title(f"Serviços e não comercializáveis puxam o IPCA ({gr3.index[-1]:%m/%Y}, acumulado em 12 meses)", loc="left", fontsize=10, fontweight="bold")
+ax.set_title(f"IPCA em 12 meses: serviços são os que mais sobem ({gr3.index[-1]:%m/%Y})", loc="left", fontsize=10, fontweight="bold")
 ax.set_xlim(0, 7); ax.spines[["top", "right"]].set_visible(False); ax.grid(axis="x", alpha=0.25)
 fig.text(0.01, 0.01, FONTE3, fontsize=7, color="gray")
 fig.tight_layout(rect=(0, 0.04, 1, 1))
@@ -1123,7 +1142,7 @@ escolaridade vs.~PIB per capita, ou inflação vs.~desemprego (a clássica
 Curva de Phillips).
 
 ```python
-df = pd.DataFrame({
+df = pd.DataFrame({   # valores ilustrativos
     "educacao": [5.2, 6.1, 7.8, 8.3, 9.5, 10.2, 11.0, 12.1],
     "pib_per_capita": [3000, 4500, 5800, 7200, 8500, 10200, 12500, 15000]
 })
@@ -1157,6 +1176,12 @@ leitura aproximada de densidade sem nenhum cálculo estatístico
 adicional:
 
 ```python
+# 20 mil pontos simulados
+rng = np.random.default_rng(0)
+x_sim = rng.normal(0, 1, 20_000)
+df_grande = pd.DataFrame({"x": x_sim, "y": 0.5 * x_sim + rng.normal(0, 1, 20_000)})
+
+fig, ax = plt.subplots()
 ax.scatter(df_grande["x"], df_grande["y"], alpha=0.05, s=10, color="steelblue")
 ```
 
@@ -1250,7 +1275,8 @@ fig.tight_layout()
 
 A ressalva necessária: esta relação negativa entre desemprego e inflação
 é a Curva de Phillips #strong[na sua forma mais simples e mais antiga]
-(dados dos anos 1950-60) --- economias modernas mostram que essa relação
+(o artigo de A. W. Phillips, de 1958, relacionava desemprego e variação
+dos salários no Reino Unido, de 1861 a 1957) --- economias modernas mostram que essa relação
 não é estável ao longo do tempo (a "Curva de Phillips aumentada por
 expectativas", de Friedman e Phelps, argumenta que ela se desloca
 conforme as expectativas de inflação mudam). Um gráfico como este, sem
@@ -1276,10 +1302,10 @@ fig, ax = plt.subplots(figsize=(6.4, 3.8))
 ax.scatter(x_s, y_s, c=np.arange(len(x_s)), cmap="viridis", s=38, edgecolor="white", linewidth=0.6)
 xx = np.linspace(x_s.min(), x_s.max(), 50)
 ax.plot(xx, np.polyval(coef, xx), color="#D55E00", linewidth=1.6, linestyle="--", label=f"Tendência linear (r = {r_s:.2f})")
-ax.annotate(f"{tay3.index[-1]:%m/%Y}", (x_s.iloc[-1], y_s.iloc[-1]), xytext=(10, -22), textcoords="offset points",
+ax.annotate(f"{tay3.index[-1]:%m/%Y}", (x_s.iloc[-1], y_s.iloc[-1]), xytext=(-85, -3), textcoords="offset points",
             arrowprops=dict(arrowstyle="->", color="gray"), fontsize=8)
 ax.set_xlabel("IPCA acumulado em 12 meses (% a.a.)"); ax.set_ylabel("Selic meta (% a.a.)")
-ax.set_title("Selic × inflação: a cor mostra o tempo (do mais antigo ao mais recente)", loc="left", fontsize=10, fontweight="bold")
+ax.set_title("Selic × inflação: do mês mais antigo (roxo) ao mais recente (amarelo)", loc="left", fontsize=10, fontweight="bold")
 ax.legend(frameon=False, fontsize=8); ax.spines[["top", "right"]].set_visible(False)
 fig.text(0.01, 0.01, FONTE3, fontsize=7, color="gray")
 fig.tight_layout(rect=(0, 0.04, 1, 1))
@@ -1319,6 +1345,8 @@ IPCA entre 0,3% e 0,6%, ou os valores estão espalhados de forma mais
 uniforme?".
 
 ```python
+ipca = sgs.get({"IPCA": 433}, start="1995-01-01")   # série mais longa que a dos capítulos anteriores
+
 fig, ax = plt.subplots(figsize=(10, 5))
 ax.hist(ipca["IPCA"], bins=30, color="steelblue", edgecolor="black", alpha=0.7)
 ax.axvline(ipca["IPCA"].mean(), color="red", linestyle="--", label=f"Média = {ipca['IPCA'].mean():.2f}")
@@ -1362,6 +1390,7 @@ usada internamente por bibliotecas como `numpy` quando se passa
 `bins="fd"`:
 
 ```python
+fig, ax = plt.subplots(figsize=(10, 5))
 ax.hist(ipca["IPCA"], bins="fd", color="steelblue", edgecolor="black")  # numpy escolhe automaticamente
 ```
 
@@ -1401,18 +1430,22 @@ sozinho:
 
 É por isso que o Capítulo 6.1 traça #strong[as duas] linhas verticais
 (média e mediana) sobre o histograma: a distância entre elas é, por si
-só, um diagnóstico visual rápido de assimetria, sem precisar calcular o
-coeficiente de assimetria formalmente.
+só, um diagnóstico visual rápido de assimetria. É um indício, não uma
+prova: em amostras pequenas ou com vários picos, a relação da tabela pode
+falhar (o gráfico do fim deste capítulo é um caso).
 
 === 6.4. Sobrepondo distribuições para comparação
 <sobrepondo-distribuições-para-comparação>
 Para comparar a distribuição de uma variável entre dois grupos (por
 exemplo, IPCA antes e depois de uma mudança de regime monetário),
 sobrepor dois histogramas com transparência é mais direto do que
-alterná-los em subplots separados, desde que o número de observações dos
-dois grupos seja comparável:
+alterná-los em subplots separados, desde que cada histograma seja
+normalizado (`density=True`):
 
 ```python
+ipca_pre_2016 = ipca.loc[:"2016-12"]
+ipca_pos_2016 = ipca.loc["2017-01":]
+
 fig, ax = plt.subplots(figsize=(10, 5))
 ax.hist(ipca_pre_2016["IPCA"], bins=20, alpha=0.5, color="crimson", label="Até 2016", density=True)
 ax.hist(ipca_pos_2016["IPCA"], bins=20, alpha=0.5, color="steelblue", label="Após 2016", density=True)
@@ -1448,7 +1481,7 @@ ax1.hist(ipca["IPCA"], bins=30, color="steelblue", edgecolor="black")
 ax1.set_title("Histograma")
 ax1.set_xlabel("IPCA mensal (%)")
 
-ax2.boxplot(ipca["IPCA"], vert=False)
+ax2.boxplot(ipca["IPCA"], orientation="horizontal")   # matplotlib 3.10+; antes era vert=False
 ax2.set_title("Boxplot")
 ax2.set_xlabel("IPCA mensal (%)")
 
@@ -1460,8 +1493,8 @@ O histograma mostra a #strong[forma completa] da distribuição --- onde
 exatamente estão os picos, se há mais de um agrupamento de valores
 (bimodalidade, por exemplo, um IPCA "normal" e um IPCA de crise formando
 dois picos distintos), e o quão longa é a cauda. O boxplot, em
-contrapartida, resume a mesma distribuição em cinco números (mínimo,
-primeiro quartil, mediana, terceiro quartil, máximo, além dos outliers)
+contrapartida, resume a mesma distribuição em cinco números (as pontas dos
+dois bigodes, os dois quartis e a mediana), além de marcar os outliers,
 e é muito mais compacto --- o que o torna a ferramenta certa quando o
 objetivo é comparar #strong[várias] distribuições lado a lado (o
 Capítulo 7 explora exatamente esse caso), mas pior quando o objetivo é
@@ -1471,7 +1504,7 @@ entender os detalhes finos da forma de uma única distribuição.
   O histograma depende da largura das caixas (#emph[bins]). Poucos bins escondem a forma; muitos criam ruído. Regras práticas: a de
   #strong[Sturges] ($k approx 1 + log_2 n$, adequada para amostras pequenas e distribuições próximas da normal) e a de
   #strong[Freedman-Diaconis] (largura $= 2 dot "IQR"/n^(1\/3)$, robusta a outliers). A figura compara bins demais e de menos para
-  a mesma série e marca a média e a mediana (a distância entre elas denuncia assimetria):
+  a mesma série e marca a média e a mediana (a distância entre elas costuma indicar assimetria):
 ]
 
 ```python
@@ -1502,6 +1535,11 @@ n = 43 | assimetria = 0.88 | bins pela regra de Freedman-Diaconis: 8
   caption: [A mesma série em três escolhas de bins: a forma da distribuição só "aparece" no meio.],
 )
 
+Repare que aqui a regra da Seção 6.3 falha: o coeficiente de assimetria é
+positivo (0,88), por causa dos poucos meses perto de 8%, mas a média (5,78)
+fica um pouco #emph[abaixo] da mediana (5,84). Olhe sempre a forma inteira,
+não só a distância entre as duas linhas.
+
 #line()
 
 == Capítulo 7 --- Boxplot: resumo estatístico visual
@@ -1528,8 +1566,8 @@ terceiro quartil (75% dos dados abaixo dele).
     [Topo da caixa], [Terceiro quartil ($Q_3$)],
     [Altura da caixa], [Intervalo interquartil (IQR) --- onde estão os
     50% centrais dos dados],
-    ["Bigodes" (#emph[whiskers])], [Tipicamente até
-    $Q_1 - 1.5 dot.op upright("IQR")$ e
+    ["Bigodes" (#emph[whiskers])], [Vão até a última observação dentro
+    dos limites $Q_1 - 1.5 dot.op upright("IQR")$ e
     $Q_3 + 1.5 dot.op upright("IQR")$],
     [Pontos isolados além dos bigodes], [Outliers --- observações
     atípicas],
@@ -1539,7 +1577,7 @@ terceiro quartil (75% dos dados abaixo dele).
 
 ```python
 fig, ax = plt.subplots(figsize=(8, 5))
-ax.boxplot(ipca["IPCA"], vert=True)
+ax.boxplot(ipca["IPCA"])   # vertical é o padrão
 ax.set_title("Boxplot do IPCA mensal")
 ax.set_ylabel("Variação (%)")
 fig.tight_layout()
@@ -1601,8 +1639,8 @@ colocá-la no mesmo eixo Y "achata" visualmente as duas outras caixas ---
 o mesmo problema de escala visto no Capítulo 3.2 com `twinx()`. Quando
 as magnitudes são tão diferentes, considerar subplots separados (um
 boxplot por país, com escalas independentes) ou uma transformação
-logarítmica do eixo Y é mais honesto do que forçar todas as caixas no
-mesmo eixo linear.
+logarítmica do eixo Y (só possível se todos os valores forem positivos) é
+mais honesto do que forçar todas as caixas no mesmo eixo linear.
 
 === 7.4. Exemplo Resolvido --- Diagnosticando outliers antes de descartá-los
 <exemplo-resolvido-diagnosticando-outliers-antes-de-descartá-los>
@@ -1624,12 +1662,17 @@ print(outliers)
 ```
 
 O raciocínio: antes de descartar esses pontos, é preciso perguntar
-#strong[quando] eles ocorreram. Se `outliers.index` mostrar que todos os
-valores marcados caem em 2002-2003 (crise cambial) ou em 2015-2016
-(recessão com forte depreciação do câmbio), isso não é ruído estatístico
---- é um regime econômico genuinamente diferente, e a "distribuição" do
-IPCA nesses períodos não deveria ser tratada como pertencente à mesma
-população dos períodos de estabilidade. Um outlier estatístico (definido
+#strong[quando] eles ocorreram. Com os dados até novembro de 2026,
+`outliers` traz 15 meses: nove de 1995 (o primeiro ano completo do Plano
+Real), julho de 2000, novembro de 2002 a fevereiro de 2003 (crise cambial)
+e março de 2022 (choque de combustíveis e alimentos). Quase todos se
+concentram em dois episódios conhecidos. Isso não é ruído estatístico
+--- são momentos econômicos genuinamente diferentes, e o IPCA desses
+períodos não deveria ser tratado como pertencente à mesma população dos
+períodos de estabilidade. Repare também no que #emph[não] aparece: nenhum
+mês de 2015-2016 passa do limite (1,40%), embora a inflação em 12 meses
+tenha superado 10%. O histograma do Capítulo 6 ajuda a ver se os pontos
+formam uma cauda contínua ou um grupo separado do resto. Um outlier estatístico (definido
 apenas pela regra do IQR) e um dado errado (erro de digitação, falha de
 coleta) são coisas diferentes, e só o segundo deveria ser removido da
 análise; o primeiro, quando genuíno, geralmente é o dado #strong[mais
@@ -1637,7 +1680,7 @@ informativo] da série, não o menos.
 
 #teoria("anatomia do boxplot e comparação entre grupos")[
   O boxplot (Tukey) resume uma distribuição em cinco números: mínimo (do bigode), primeiro quartil, #strong[mediana], terceiro
-  quartil e máximo do bigode; os pontos além de $"1,5" times "IQR"$ são marcados como #emph[outliers]. Ele #emph[comprime] a forma
+  quartil e máximo do bigode; os pontos a mais de $"1,5" times "IQR"$ da caixa são marcados como #emph[outliers]. Ele #emph[comprime] a forma
   (não mostra bimodalidade) mas é imbatível para #strong[comparar muitos grupos] lado a lado --- por exemplo, os seis componentes
   do IPCA. Sobrepor os pontos individuais (#emph[strip plot]) devolve a informação que a caixa esconde:
 ]
@@ -1645,14 +1688,14 @@ informativo] da série, não o menos.
 ```python
 fig, ax = plt.subplots(figsize=(8, 3.6))
 ordem = gr3.median().sort_values().index
-ax.boxplot([gr3[c] for c in ordem], vert=False, tick_labels=ordem, widths=0.5, patch_artist=True,
+ax.boxplot([gr3[c] for c in ordem], orientation="horizontal", tick_labels=ordem, widths=0.5, patch_artist=True,
            boxprops=dict(facecolor="#d6eaf8", edgecolor="#1d4f91"), medianprops=dict(color="#D55E00", linewidth=2),
            flierprops=dict(marker="o", markerfacecolor="#a33a1c", markersize=4, markeredgecolor="none"))
 rng_b = np.random.default_rng(1)
 for i_, c in enumerate(ordem, start=1):
     ax.scatter(gr3[c], rng_b.normal(i_, 0.07, len(gr3)), s=10, color="#1d4f91", alpha=0.35, zorder=3)
 ax.set_xlabel("Variação acumulada em 12 meses (% a.a.)")
-ax.set_title("Os preços administrados são os mais dispersos; serviços, os mais altos e estáveis", loc="left", fontsize=10, fontweight="bold")
+ax.set_title("Comercializáveis têm a caixa mais larga; serviços, a maior mediana", loc="left", fontsize=10, fontweight="bold")
 ax.spines[["top", "right"]].set_visible(False); ax.grid(axis="x", alpha=0.25)
 fig.text(0.01, 0.01, FONTE3, fontsize=7, color="gray")
 fig.tight_layout(rect=(0, 0.04, 1, 1))
@@ -1703,7 +1746,7 @@ divergente centrada em zero.
 corr = df.corr(numeric_only=True)
 
 fig, ax = plt.subplots(figsize=(8, 6))
-im = ax.imshow(corr, cmap="RdBu_r", vmin=-1, vmax=1)  # RdBu_r: vermelho (negativo) - branco (zero) - azul (positivo)
+im = ax.imshow(corr, cmap="RdBu_r", vmin=-1, vmax=1)  # RdBu_r: azul (negativo) - branco (zero) - vermelho (positivo)
 
 ax.set_xticks(range(len(corr.columns)))
 ax.set_yticks(range(len(corr.columns)))
@@ -1783,7 +1826,7 @@ cor com o número exato é preferível.
 === 8.4. Exemplo Resolvido --- Corrigindo um heatmap mal projetado
 <exemplo-resolvido-corrigindo-um-heatmap-mal-projetado>
 #strong[Enunciado:] o código abaixo gera um heatmap de correlação, mas
-comete três erros de projeto vistos neste capítulo. Identifique-os e
+comete ao menos três erros de projeto vistos neste capítulo. Identifique-os e
 corrija.
 
 ```python
@@ -1804,6 +1847,8 @@ comparações entre matrizes diferentes enganosas (Seção 8.1); (3) nenhum
 valor numérico escrito dentro das células --- o leitor depende
 inteiramente da cor (fim da hierarquia perceptual) para julgar a
 intensidade de cada correlação, sem meio de confirmar o valor exato.
+Falta ainda o básico da Seção 8.3: os eixos não têm os nomes das
+variáveis, e a versão corrigida os inclui.
 
 ```python
 corr = df.corr(numeric_only=True)
@@ -1851,7 +1896,7 @@ fig.text(0.01, 0.01, FONTE3, fontsize=7, color="gray")
 fig.tight_layout(rect=(0, 0.04, 1, 1))
 fig.savefig("figuras03/heatmap_jet_vs_divergente.png", dpi=160)
 plt.close(fig)
-mais_alta = corr.where(np.triu(np.ones(corr.shape), 1).astype(bool)).stack().sort_values()
+mais_alta = corr.where(np.triu(np.ones(corr.shape), 1).astype(bool)).stack().dropna().sort_values()
 print(f"Maior correlação entre grupos: {mais_alta.index[-1]} = {mais_alta.iloc[-1]:.2f} | menor: {mais_alta.index[0]} = {mais_alta.iloc[0]:.2f}")
 ```
 
@@ -1918,8 +1963,9 @@ categórica.
 === 9.3. Daltonismo e paletas seguras
 <daltonismo-e-paletas-seguras>
 Aproximadamente um em cada doze homens (e uma em cada duzentas mulheres)
-tem alguma forma de daltonismo, sendo a deuteranopia (dificuldade em
-distinguir vermelho de verde) a mais comum. Um gráfico que codifica
+tem alguma forma de daltonismo, sendo a deuteranomalia (percepção alterada
+do verde, que dificulta distingui-lo do vermelho) a mais comum; a
+deuteranopia, a forma completa, atinge cerca de 1% dos homens. Um gráfico que codifica
 "positivo = verde, negativo = vermelho" --- um padrão extremamente comum
 em gráficos econômicos (Capítulo 2.4) --- é exatamente o par de cores
 mais problemático para essa parcela da audiência: as duas cores podem
@@ -1973,6 +2019,11 @@ e branco. A correção soma uma segunda codificação (forma do marcador) à
 cor, criando redundância:
 
 ```python
+df = pd.DataFrame({   # valores ilustrativos
+    "x": [2.0, 3.5, 5.1, 6.4, 7.8, 9.0],
+    "y": [8.2, 6.9, 7.1, 5.0, 4.4, 3.1],
+    "pib": [-1.8, 2.2, -0.5, 3.1, 2.8, 2.5]
+})
 recessao = df[df["pib"] < 0]
 expansao = df[df["pib"] >= 0]
 
@@ -1994,7 +2045,8 @@ duplica, o significado.
   Cerca de 8% dos homens têm alguma forma de daltonismo (mais comum, a confusão vermelho--verde). Uma paleta acessível
   precisa que as cores se distingam #emph[por luminosidade] mesmo em escala de cinza, e que o gráfico #strong[nunca dependa só
   da cor]: use também #strong[estilo de linha, marcador e rótulos diretos]. A paleta de Okabe-Ito (usada aqui) foi
-  desenhada para ser distinguível por quase todos. A figura codifica cada série com cor, traço e marcador --- e o título e
+  desenhada para ser distinguível por quase todos os leitores, mas não resolve o preto e branco: em cinza, o verde e o
+  laranja-avermelhado da figura ficam quase iguais, e é o traço que os separa. A figura codifica cada série com cor, traço e marcador --- e o título e
   os rótulos diretos dispensam a legenda:
 ]
 
@@ -2047,7 +2099,7 @@ frequente: cortar o eixo Y de um gráfico de barras (não começar em zero)
 exagera visualmente as diferenças proporcionais entre categorias.
 
 ```python
-# Versão enganosa: sugere que o PIB "quase dobrou"
+# Versão enganosa: a barra de 2025 fica três vezes mais alta
 fig, ax = plt.subplots()
 ax.bar(["2024", "2025"], [2.9, 3.1])
 ax.set_ylim(2.8, 3.2)  # eixo cortado: a diferença de 0.2 p.p. parece enorme
@@ -2060,8 +2112,8 @@ ax.set_ylim(0, 3.5)  # a diferença de 0.2 p.p. aparece na proporção real
 
 Um `PIB de 2,9%` para `3,1%` é um aumento real de cerca de 7% em termos
 relativos --- uma diferença moderada. Com o eixo cortado entre 2,8 e
-3,2, a barra de 2025 ocupa visualmente #strong[quatro vezes] a altura da
-de 2024, uma distorção grosseira que nenhum número na legenda desfaz
+3,2, a barra de 2025 ocupa visualmente #strong[três vezes] a altura da
+de 2024 (0,3 contra 0,1), uma distorção grosseira que nenhum número na legenda desfaz
 completamente na primeira impressão do leitor.
 
 === 10.3. Área e raio em vez de valor: o erro dos "círculos proporcionais"
@@ -2070,7 +2122,7 @@ Um erro comum, e frequentemente não intencional, em infográficos:
 representar um valor pelo #strong[raio] de um círculo, quando a área
 (que é o que o olho realmente compara) cresce com o #strong[quadrado] do
 raio. Se o PIB de um país é o dobro do de outro, e o círculo
-representando o segundo tem o dobro do raio do primeiro, a área do
+representando o primeiro tem o dobro do raio do segundo, a área do
 círculo maior é, na verdade, #strong[quatro vezes] maior --- uma
 distorção multiplicativa embutida na própria geometria do gráfico, não
 corrigida por nenhuma legenda.
@@ -2088,11 +2140,12 @@ areas = valores  # escala linear na ÁREA, não no raio
 raios = np.sqrt(areas / np.pi)  # deriva o raio a partir da área desejada
 
 fig, ax = plt.subplots()
-for i, (r, v) in enumerate(zip(raios, valores)):
-    ax.add_patch(plt.Circle((i, 0), r, color="steelblue", alpha=0.6))
-    ax.annotate(str(v), (i, 0), ha="center", va="center")
-ax.set_xlim(-1, 3)
-ax.set_ylim(-3, 3)
+centros = [0, 5.5, 13]  # espaçados para os círculos não se sobreporem
+for x, r, v in zip(centros, raios, valores):
+    ax.add_patch(plt.Circle((x, 0), r, color="steelblue", alpha=0.6))
+    ax.annotate(str(v), (x, 0), ha="center", va="center")
+ax.set_xlim(-3, 18)
+ax.set_ylim(-5, 5)
 ax.set_aspect("equal")
 ```
 
@@ -2130,12 +2183,17 @@ vales coincidam visualmente.
 
 ```python
 # Mesmo dado, dois gráficos com impressões completamente diferentes
+serie_a, serie_b = cambio["USDBRL"], ipca12m["IPCA12M"]
+fig, ax1 = plt.subplots()
+ax1.plot(serie_a.index, serie_a, color="darkgreen")
+ax2 = ax1.twinx()
+ax2.plot(serie_b.index, serie_b, color="crimson")
 
 # Versão 1: escalas "neutras" (cada eixo cobre o intervalo natural dos próprios dados)
 ax2.set_ylim(serie_b.min() * 0.9, serie_b.max() * 1.1)
 
 # Versão 2: escala escolhida especificamente para alinhar visualmente os picos com a série A
-ax2.set_ylim(valor_arbitrario_1, valor_arbitrario_2)  # "encaixado" a olho para parecer correlacionado
+ax2.set_ylim(-20, 14)  # números "encaixados" a olho para parecer correlacionado
 ```
 
 Uma defesa prática contra essa armadilha, tanto para quem desenha quanto
@@ -2160,6 +2218,9 @@ uma leitura completamente diferente da intuição padrão de "reta =
 crescimento constante em unidades absolutas".
 
 ```python
+anos = np.arange(2000, 2026)
+pib_nominal = 1.2e12 * 1.09 ** (anos - 2000)  # simulado: cresce 9% ao ano
+
 fig, ax = plt.subplots()
 ax.plot(anos, pib_nominal)
 ax.set_yscale("log")  # crucial indicar isso no título ou rótulo do eixo!
@@ -2215,8 +2276,8 @@ honesta.
 
 Dois problemas simultâneos: (1) o eixo Y cortado (de 7% a 8%, não de 0%
 a algo acima de 7,6%) faz uma diferença real de 0,4 ponto percentual ---
-um aumento relativo de cerca de 5,6% --- parecer uma barra quase 4 vezes
-maior; (2) o título ("Explosão") já entrega uma interpretação carregada
+um aumento relativo de cerca de 5,6% --- parecer uma barra 3 vezes
+maior (0,6 contra 0,2 de altura visível); (2) o título ("Explosão") já entrega uma interpretação carregada
 antes mesmo de o leitor examinar os números, reforçando a impressão
 distorcida criada pelo eixo cortado.
 
@@ -2274,7 +2335,7 @@ Diferença real: +1.0% | diferença que o gráfico cortado sugere: +123% | fator
 
 #figure(
   image("figuras03/eixo_cortado.png", width: 92%),
-  caption: [As mesmas três barras: o corte do eixo multiplica visualmente uma diferença pequena.],
+  caption: [As mesmas duas barras (2026 vai de janeiro a setembro): o corte do eixo multiplica visualmente uma diferença pequena.],
 )
 
 #line()
@@ -2307,7 +2368,7 @@ fig, ax = plt.subplots(figsize=(13, 5))
 ax.plot(ipca.index, ipca["IPCA"], color="crimson", linewidth=1.2)
 
 eventos = {
-    "2016-01-01": "Teto de gastos\n(EC 95)",
+    "2016-12-15": "Teto de gastos\n(EC 95)",
     "2020-03-01": "Início da\npandemia",
 }
 
@@ -2358,14 +2419,14 @@ ax.plot(cambio.index, cambio["USDBRL"])
 fig, ax = plt.subplots(figsize=(13, 5))
 ax.plot(cambio.index, cambio["USDBRL"], color="darkgreen", linewidth=1.3)
 
-eventos = {"2015-09-01": "Rebaixamento\nde rating", "2020-03-01": "Início da\npandemia"}
+eventos = {"2015-09-09": "Rebaixamento\nde rating", "2020-03-01": "Início da\npandemia"}
 for data, texto in eventos.items():
     ax.axvline(pd.Timestamp(data), color="gray", linestyle="--", linewidth=0.8)
     ax.annotate(texto, xy=(pd.Timestamp(data), cambio["USDBRL"].max() * 0.95),
                 fontsize=8, ha="center", color="dimgray")
 
 ax.set_title("Câmbio USD/BRL: Duas Depreciações Marcantes (2015 e 2020)", fontsize=13, fontweight="bold")
-ax.set_ylabel("R$ por US$")
+ax.set_ylabel(r"R\$ por US\$")   # sem a barra, o texto entre dois $ vira fórmula
 ax.grid(True, alpha=0.25)
 fig.text(0.99, 0.01, "Fonte: BCB (SGS 1) — dados extraídos em 28/07/2026", ha="right", fontsize=8, color="gray")
 fig.tight_layout()
@@ -2470,7 +2531,7 @@ ax.xaxis.set_major_locator(mdates.YearLocator(2))
 ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
 
 # Eixo Y com separador de milhar
-ax.yaxis.set_major_formatter(ticker.FuncFormatter(lambda x, _: f"{x:,.0f}"))
+ax.yaxis.set_major_formatter(ticker.FuncFormatter(lambda x, _: f"{x:,.0f}".replace(",", ".")))  # 120.000, no padrão brasileiro
 
 # Eixo Y como percentual (multiplica por 100 e adiciona %)
 ax.yaxis.set_major_formatter(ticker.PercentFormatter(xmax=1.0))
@@ -2522,11 +2583,10 @@ fig.savefig("publication_ready.png", dpi=300, bbox_inches="tight")
 plt.close(fig)
 ```
 
-`ax.set_axisbelow(True)` é um detalhe fácil de esquecer: sem ele, a
-grade é desenhada #strong[por cima] das linhas de dados (já que grades
-são adicionadas depois, por padrão), tornando a grade visualmente
-competitiva com a própria informação que deveria estar em primeiro
-plano. `fill_between(..., 0, alpha=0.1, ...)` preenche a área entre a
+`ax.set_axisbelow(True)` é um detalhe fácil de esquecer: por padrão, a
+grade fica atrás das linhas, mas #strong[por cima] das barras e das áreas
+preenchidas (como a do `fill_between` acima). Com `True`, ela vai para trás
+de tudo, e a informação fica em primeiro plano. `fill_between(..., 0, alpha=0.1, ...)` preenche a área entre a
 curva do IPCA e o eixo zero com baixa opacidade --- uma técnica comum
 para destacar visualmente qual das duas séries é a "protagonista" do
 gráfico, sem escurecer a leitura da segunda linha.
@@ -2541,14 +2601,16 @@ gráfico, sem escurecer a leitura da segunda linha.
 
 ```python
 estilo = {"font.size": 9, "axes.spines.top": False, "axes.spines.right": False, "axes.grid": True, "grid.alpha": 0.25,
-          "axes.titleweight": "bold", "axes.titlelocation": "left"}
+          "axes.titleweight": "bold", "axes.titlelocation": "left", "axes.titlesize": 10.5, "axes.labelsize": 9}
 with plt.rc_context(estilo):
     fig, ax = plt.subplots(figsize=(7.4, 3.8))
     ax.plot(tay3.index, tay3["selic"], color="#0072B2", linewidth=2.2)
     ax.plot(tay3.index, tay3["taylor_selic"], color="#D55E00", linewidth=2.2)
     ax.fill_between(tay3.index, tay3["selic"], tay3["taylor_selic"], where=tay3["selic"] >= tay3["taylor_selic"], color="#0072B2", alpha=0.12)
-    ax.text(tay3.index[-1], tay3["selic"].iloc[-1] + 0.35, "Selic meta", color="#0072B2", ha="right", fontweight="bold", fontsize=9)
-    ax.text(tay3.index[-1], tay3["taylor_selic"].iloc[-1] - 0.75, "Regra de Taylor", color="#D55E00", ha="right", fontweight="bold", fontsize=9)
+    fim = tay3.index[-1] + pd.Timedelta(days=15)                        # rótulos à direita da última observação
+    ax.text(fim, tay3["selic"].iloc[-1], "Selic meta", color="#0072B2", va="center", fontweight="bold", fontsize=9)
+    ax.text(fim, tay3["taylor_selic"].iloc[-1], "Regra de Taylor", color="#D55E00", va="center", fontweight="bold", fontsize=9)
+    ax.set_xlim(right=tay3.index[-1] + pd.Timedelta(days=260))
     ax.set_title("A Selic ficou sistematicamente acima do que a regra de Taylor sugeria")
     ax.set_ylabel("% ao ano"); ax.set_ylim(7, 16)
     ax.xaxis.set_major_formatter(mdates.DateFormatter("%m/%y"))
@@ -2616,6 +2678,11 @@ sns.lineplot(data=selic, x=selic.index, y="SELIC", color="navy", ax=ax)
 fig.tight_layout()
 
 # Função de figura: cria a Figure e os Axes sozinha, dividindo por categoria
+df_paises = pd.DataFrame({   # valores ilustrativos
+    "ano": ["2022", "2023", "2024"] * 3,
+    "pais": ["Brasil"] * 3 + ["Chile"] * 3 + ["Peru"] * 3,
+    "pib": [3.0, 2.9, 3.4, 2.1, 0.3, 2.6, 2.7, -0.4, 3.3]
+})
 sns.relplot(data=df_paises, x="ano", y="pib", col="pais", kind="line", col_wrap=3)
 ```
 
@@ -2628,6 +2695,11 @@ confiança de 95%, por padrão, estimado por #emph[bootstrap]) em uma
 puro:
 
 ```python
+df = pd.DataFrame({   # os mesmos dados do Capítulo 5.1
+    "educacao": [5.2, 6.1, 7.8, 8.3, 9.5, 10.2, 11.0, 12.1],
+    "pib_per_capita": [3000, 4500, 5800, 7200, 8500, 10200, 12500, 15000]
+})
+
 fig, ax = plt.subplots(figsize=(8, 6))
 sns.regplot(data=df, x="educacao", y="pib_per_capita", ax=ax,
             scatter_kws={"alpha": 0.6, "color": "steelblue"},
@@ -2652,7 +2724,15 @@ diagonal --- uma forma rápida de fazer uma primeira exploração visual de
 várias variáveis simultaneamente, antes de qualquer modelagem:
 
 ```python
-sns.pairplot(df[["pib", "inflacao", "desemprego", "populacao"]])
+rng = np.random.default_rng(0)   # 60 países simulados
+desemprego = rng.normal(8, 2, 60)
+df_macro = pd.DataFrame({
+    "pib": 6 - 0.4 * desemprego + rng.normal(0, 1, 60),
+    "inflacao": 9 - 0.5 * desemprego + rng.normal(0, 1, 60),
+    "desemprego": desemprego,
+    "populacao": rng.lognormal(3, 1, 60)   # milhões
+})
+sns.pairplot(df_macro[["pib", "inflacao", "desemprego", "populacao"]])
 ```
 
 Essa é tipicamente uma das primeiras coisas a rodar ao receber uma base
@@ -2666,7 +2746,7 @@ que merecem investigação antes de qualquer modelo.
 <boxplot-com-seaborn-menos-código-mesmo-resultado>
 ```python
 fig, ax = plt.subplots(figsize=(8, 5))
-sns.boxplot(data=df, ax=ax, palette="Set2")
+sns.boxplot(data=df_macro[["pib", "inflacao", "desemprego"]], ax=ax, palette="Set2")   # todas em %
 ax.set_title("Distribuição — seaborn")
 fig.tight_layout()
 ```
@@ -3036,7 +3116,7 @@ Recrie o Exercício 2 usando `subplots(2, 1, sharex=True)` em vez de
 <exercício-4-barras-com-regra-do-eixo-zero>
 Crie um gráfico de barras comparando o PIB de 10 países em 2025.
 Destaque em uma cor os que tiveram PIB negativo e em outra os positivos,
-com o eixo Y começando em zero.
+com o zero sempre visível no eixo Y.
 
 === Exercício 5 --- Barras horizontais ordenadas
 <exercício-5-barras-horizontais-ordenadas>
