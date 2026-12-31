@@ -108,7 +108,9 @@ os erros ficam legíveis.
 Cada tópico segue três camadas: #strong[(1) o porquê] (o que acontece "por baixo"),
 #strong[(2) o exemplo] (código curto, #emph[executado] --- os resultados impressos
 foram obtidos rodando o código) e #strong[(3) a prática] (exercícios no fim, sem
-gabarito, para você resolver). Caixas coloridas:
+gabarito, para você resolver). Os números dos exemplos (PIB, Selic, câmbio) são
+ilustrativos e podem não coincidir com os oficiais; só o Capítulo 18 trabalha
+com dados reais. Caixas coloridas:
 
 #exemplo("modelo")[Um exemplo executado e comentado.]
 
@@ -254,10 +256,11 @@ Isso tem duas consequências práticas:
   resultado --- sem esperar uma compilação. É por isso que Python é tão
   usado para exploração de dados: o ciclo "tentei algo → vi o resultado
   → ajustei" é curtíssimo.
-- #strong[Erros aparecem só quando a linha é executada.] Um script pode
-  ter um erro de sintaxe na linha 200 e ainda assim rodar perfeitamente
-  até chegar lá, porque o interpretador não analisa o arquivo inteiro de
-  antemão da mesma forma que um compilador analisaria.
+- #strong[Muitos erros aparecem só quando a linha é executada.] Um script
+  pode usar uma variável que não existe na linha 200 e ainda assim rodar
+  normalmente até chegar lá. A exceção é o erro de sintaxe (um parêntese
+  que não fecha, por exemplo): o Python lê o arquivo inteiro antes de
+  começar e, se a sintaxe estiver errada, não executa nenhuma linha.
 
 Tecnicamente, o interpretador CPython (a implementação padrão de Python)
 primeiro traduz seu código para uma representação intermediária chamada
@@ -422,7 +425,7 @@ apontar para ele.
 ```python
 ipca_junho = 0.16
 selic = 10.50
-pib_2025 = 3.2
+pib_2025 = 2.2
 
 print(ipca_junho)   # 0.16
 print(selic)        # 10.5
@@ -441,17 +444,22 @@ iniciantes, como o fato de duas variáveis poderem apontar para o
 
 === 3.2. Regras e convenções de nomenclatura
 <regras-e-convenções-de-nomenclatura>
-Regras (o Python exige, senão dá erro): - Pode conter letras, números e
-underscore `_` - Não pode começar com número - Não pode ser uma palavra
-reservada (`if`, `for`, `class`, etc.) - Maiúsculas e minúsculas são
-diferentes (`IPCA` ≠ `ipca`)
+Regras (o Python exige, senão dá erro):
+
+- Pode conter letras, números e underscore `_`
+- Não pode começar com número
+- Não pode ser uma palavra reservada (`if`, `for`, `class`, etc.)
+- Maiúsculas e minúsculas são diferentes (`IPCA` ≠ `ipca`)
 
 Convenções (o Python não exige, mas a comunidade segue --- o guia
-oficial de estilo chama-se #strong[PEP 8]): - Nomes de variáveis em
-`snake_case`: `taxa_juros`, não `taxaJuros` nem `TaxaJuros` - Nomes
-claros em vez de abreviações obscuras: `taxa_juros` é melhor que `tj` -
-Constantes (valores que não mudam) em maiúsculas:
-`TAXA_SELIC_META = 10.50`
+oficial de estilo chama-se #strong[PEP 8]):
+
+- Nomes de variáveis em `snake_case`: `taxa_juros`, não `taxaJuros` nem
+  `TaxaJuros`
+- Nomes claros em vez de abreviações obscuras: `taxa_juros` é melhor que
+  `tj`
+- Constantes (valores que não mudam) em maiúsculas:
+  `TAXA_SELIC_META = 10.50`
 
 Seguir PEP 8 não é purismo estético: em economia, código é
 frequentemente compartilhado (com coautores, orientadores, revisores), e
@@ -544,7 +552,7 @@ b = a                  # outro rótulo para o MESMO objeto
 c = list(a)            # cópia: novo objeto com os mesmos valores
 b.append(4)
 print(f"a = {a} | b = {b} | c = {c}")
-print(f"a is b: {a is b} | a is c: {a is c} | a == c (valores): {a == [1, 2, 3, 4]} / c == [1, 2, 3]: {c == [1, 2, 3]}")
+print(f"a is b: {a is b} | a is c: {a is c} | a == b (valores): {a == b} | a == c (valores): {a == c}")
 
 x, y = 256, 256
 m, n = 10_000, 10_000
@@ -553,7 +561,7 @@ print(f"Inteiros pequenos (256) são reaproveitados; para 10_000 isso é um deta
 
 ```
 a = [1, 2, 3, 4] | b = [1, 2, 3, 4] | c = [1, 2, 3]
-a is b: True | a is c: False | a == c (valores): True / c == [1, 2, 3]: True
+a is b: True | a is c: False | a == b (valores): True | a == c (valores): False
 Inteiros pequenos (256) são reaproveitados; para 10_000 isso é um detalhe de implementação: x == y -> True
 ```
 
@@ -657,7 +665,7 @@ True
 ```python
 pais = "Brasil"
 sigla = 'BR'   # aspas simples ou duplas — tanto faz, desde que combinem no início e fim
-mensagem = "O PIB cresceu 3.2% em 2025"
+mensagem = "O PIB cresceu 2.2% em 2025"
 ```
 
 Strings em Python são sequências de caracteres Unicode, o que significa
@@ -912,9 +920,9 @@ Estagflação?
 
 === 5.4. Exemplo Resolvido --- Juro real exato (Fisher) vs.~aproximado
 <exemplo-resolvido-juro-real-exato-fisher-vs.-aproximado>
-#strong[Enunciado:] no Capítulo 5.1 usamos `selic - ipca` como
-aproximação do juro real (equação de Fisher #strong[aproximada]). A
-fórmula #strong[exata] é:
+#strong[Enunciado:] a conta rápida do juro real é `selic - ipca`
+(equação de Fisher #strong[aproximada], que reaparece nos Capítulos 6.2
+e 11.4). A fórmula #strong[exata] é:
 
 $ i_(upright("real")) = frac(1 + i_(upright("nominal")), 1 + upright("inflação")) - 1 $
 
@@ -958,17 +966,18 @@ rigor.
     align: (center, left, left),
     table.header([Nível], [Operadores (do que "amarra" mais para o que amarra menos)], [Exemplo],),
     [1], [`**` (potência)], [`2 ** 3 ** 2` = 512],
-    [2], [`+x`, `-x` (sinal), `not`], [`-2 ** 2` = −4],
+    [2], [`+x`, `-x` (sinal)], [`-2 ** 2` = −4],
     [3], [`*`, `/`, `//`, `%`], [`10 + 6 / 2` = 13,0],
     [4], [`+`, `-`], [],
     [5], [`<`, `<=`, `>`, `>=`, `==`, `!=`, `is`, `in`], [`1 < 2 == 2` encadeia],
-    [6], [`and`], [],
-    [7], [`or`], [`a or b and c` = `a or (b and c)`],
+    [6], [`not`], [`not 1 > 2` = `not (1 > 2)`],
+    [7], [`and`], [],
+    [8], [`or`], [`a or b and c` = `a or (b and c)`],
   )]
   , kind: table
   )
 
-#teoria("divisão inteira e módulo com números negativos; `and`/`or` devolvem operandos")[
+#teoria([divisão inteira e módulo com números negativos; `and`/`or` devolvem operandos])[
   `//` arredonda em direção a #strong[menos infinito] (não em direção a zero) e `%` herda o sinal do divisor,
   de modo que vale sempre `a == (a // b) * b + a % b`. E `and`/`or` não devolvem sempre `True`/`False`:
   devolvem #strong[um dos operandos], o que permite a expressão "valor padrão": `x or padrao`.
@@ -1116,7 +1125,7 @@ econômicos de um CSV ou de uma API, é comum vir texto com espaços
 indesejados (`" Brasil "`) ou valores concatenados (`"2024-Q1"`) que
 precisam ser separados. Esses dois métodos resolvem 90% desses casos.
 
-=== 6.6. Exemplo Resolvido --- Relatório formatado com alinhamento
+=== 6.5. Exemplo Resolvido --- Relatório formatado com alinhamento
 <exemplo-resolvido-relatório-formatado-com-alinhamento>
 #strong[Enunciado:] dado o dicionário `pib` abaixo, imprima uma tabela
 de texto simples com o nome do país alinhado à esquerda em 12 caracteres
@@ -1152,7 +1161,7 @@ exatamente o que gera tabelas de texto legíveis em relatórios impressos
 no terminal, sem precisar de nenhuma biblioteca externa.
 
 #teoria("texto, bytes e acentos: Unicode e normalização")[
-  Uma `str` é uma sequência de #strong[pontos de código Unicode]; para gravar em arquivo ou transmitir, ela é
+  Uma `str` é uma sequência de #strong[pontos de código Unicode]\; para gravar em arquivo ou transmitir, ela é
   convertida em #strong[bytes] por uma codificação (UTF-8 é o padrão atual). Ler um arquivo com a
   codificação #emph[errada] gera o clássico "mojibake" (`SÃ£o Paulo`). Além disso, um mesmo caractere
   acentuado pode ter duas representações Unicode (composta e decomposta), e `==` as considera #emph[diferentes] ---
@@ -1179,7 +1188,7 @@ Após normalizar (NFC): True
 casefold: True | lower: False
 ```
 
-#exemplo("extraindo campos com expressões regulares (módulo `re`)")[
+#exemplo([extraindo campos com expressões regulares (módulo `re`)])[
   Quando o formato de uma string é regular, mas variável, `split` e fatiamento ficam frágeis. Uma
   #strong[expressão regular] descreve o padrão. Exemplo: datas no formato brasileiro `dd/mm/aaaa`, com
   validação de formato:
@@ -1259,6 +1268,7 @@ um afeta o outro, porque só existe uma lista. Isso é chamado de
 #strong[aliasing]. Para criar uma cópia de verdade:
 
 ```python
+inflacoes_2024 = [0.5, 0.7, 0.9]          # recomeça com a lista original
 inflacoes_copia = inflacoes_2024.copy()   # ou list(inflacoes_2024), ou inflacoes_2024[:]
 inflacoes_copia.append(1.2)
 print(inflacoes_2024)   # [0.5, 0.7, 0.9] — agora não muda
@@ -1266,8 +1276,8 @@ print(inflacoes_copia)  # [0.5, 0.7, 0.9, 1.2]
 ```
 
 ```
+[0.5, 0.7, 0.9]
 [0.5, 0.7, 0.9, 1.2]
-[0.5, 0.7, 0.9, 1.2, 1.2]
 ```
 
 \(Isso é uma cópia #strong[rasa] --- "shallow copy". Se a lista contiver
@@ -1296,7 +1306,7 @@ Repare a diferença entre `remove()` (remove por #strong[valor]) e
 `pop()` (remove por #strong[índice], e ainda devolve o valor removido)
 --- os nomes parecidos costumam confundir.
 
-=== 7.6. Exemplo Resolvido --- Corrigindo outliers sem afetar a lista original
+=== 7.5. Exemplo Resolvido --- Corrigindo outliers sem afetar a lista original
 <exemplo-resolvido-corrigindo-outliers-sem-afetar-a-lista-original>
 #strong[Enunciado:] dada uma lista de inflações mensais, escreva uma
 função `capar_outliers` que devolva uma #strong[lista nova] onde
@@ -1409,13 +1419,13 @@ percorre todos os $n$ elementos). Duas consequências práticas dessa
 implementação:
 
 - #strong[Colisões existem e são tratadas automaticamente.] Duas chaves
-  diferentes podem, por acaso, mapear para o mesmo balde (`hash("Brasil")
-  % tamanho_tabela == hash("Chile") % tamanho_tabela`); o Python resolve
+  diferentes podem, por acaso, mapear para o mesmo balde (o resto de
+  `hash("Brasil") % tamanho` igual ao de `hash("Chile") % tamanho`); o Python resolve
   isso internamente, mas é o motivo de a complexidade $O(1)$ ser uma
   #emph[média], não uma garantia absoluta.
 - #strong[A chave precisa ser hasheável, e portanto imutável.] É por
-  isso que listas não podem ser chave de dicionário (`TypeError:
-  unhashable type: 'list'`) --- se o conteúdo da chave pudesse mudar
+  isso que listas não podem ser chave de dicionário
+  (`TypeError: unhashable type: 'list'`) --- se o conteúdo da chave pudesse mudar
   depois de guardada, seu hash mudaria, e o Python não conseguiria mais
   encontrá-la no balde certo. Tuplas (Capítulo 11.6), strings e números
   podem ser chave; listas e dicionários, não.
@@ -1517,10 +1527,11 @@ entender o que o pandas faz por baixo dos panos.
 
 === 8.6. Exemplo Resolvido --- Combinando dois dicionários
 <exemplo-resolvido-combinando-dois-dicionários>
-#strong[Enunciado:] dados dois dicionários com o PIB do mesmo conjunto
-de países em anos diferentes, escreva uma função `variacao_percentual`
-que retorne um #strong[novo dicionário] `{país: variação}` com a
-diferença entre os dois anos, país por país.
+#strong[Enunciado:] dados dois dicionários com o crescimento do PIB (em
+%) do mesmo conjunto de países em anos diferentes, escreva uma função
+`diferenca_pp` que retorne um #strong[novo dicionário]
+`{país: diferença}` com a diferença entre os dois anos, em
+#strong[pontos percentuais], país por país.
 
 ```python
 pib_2024 = {"Brasil": 3.1, "Chile": 2.6, "Peru": 3.3}
@@ -1530,21 +1541,22 @@ pib_2025 = {"Brasil": 2.2, "Chile": 3.1, "Peru": 2.9}
 #strong[Solução comentada:]
 
 ```python
-def variacao_percentual(dados_ano1, dados_ano2):
+def diferenca_pp(dados_ano1, dados_ano2):
     resultado = {}
     for pais in dados_ano1:
-        resultado[pais] = dados_ano2[pais] - dados_ano1[pais]
+        # round() limpa a sobra do float (sem ele, sairia -0.8999999999999999)
+        resultado[pais] = round(dados_ano2[pais] - dados_ano1[pais], 1)
     return resultado
 
 pib_2024 = {"Brasil": 3.1, "Chile": 2.6, "Peru": 3.3}
 pib_2025 = {"Brasil": 2.2, "Chile": 3.1, "Peru": 2.9}
 
-print(variacao_percentual(pib_2024, pib_2025))
+print(diferenca_pp(pib_2024, pib_2025))
 # {'Brasil': -0.9, 'Chile': 0.5, 'Peru': -0.4}
 ```
 
 ```
-{'Brasil': -0.8999999999999999, 'Chile': 0.5, 'Peru': -0.3999999999999999}
+{'Brasil': -0.9, 'Chile': 0.5, 'Peru': -0.4}
 ```
 
 Repare que `for pais in dados_ano1` itera diretamente sobre as
@@ -1605,10 +1617,10 @@ if ipca > 1.0:
     print("Inflação alta")
 elif ipca > 0.5:
     print("Inflação moderada")
-elif ipca > 0.2:
+elif ipca >= 0:
     print("Inflação controlada")
 else:
-    print("Deflação")
+    print("Deflação")          # só há deflação quando o índice é negativo
 ```
 
 ```
@@ -1727,7 +1739,7 @@ outras linguagens onde isso silenciosamente viraria `False`). Usar
 `None` é um valor único e especial na linguagem, e `is` verifica
 identidade exata, não apenas igualdade.
 
-#teoria("verdadeiro e falso em Python (truthiness) e o `match`")[
+#teoria([verdadeiro e falso em Python (truthiness) e o `match`])[
   Em `if x:`, o Python converte `x` em booleano. São #strong[falsos]: `False`, `None`, `0`, `0.0`, `""` (string vazia),
   `[]`, `{}`, `()`, `set()`. Todo o resto é verdadeiro --- inclusive `"0"` e `[0]`. Para decisões em vários
   casos mutuamente exclusivos, o Python 3.10 trouxe o `match`/`case`, mais legível que uma cadeia de `elif` quando se
@@ -1954,12 +1966,13 @@ dele" --- aqui, só precisamos repetir o bloco `meses` vezes, sem usar o
 parâmetro `start` desloca a contagem para começar em 1 em vez de 0,
 evitando o `+1` manual usado em exemplos anteriores.
 
-#teoria("iteradores e geradores: o que `for` faz de verdade")[
+#teoria([iteradores e geradores: o que `for` faz de verdade])[
   Um laço `for x in colecao` pede à coleção um #strong[iterador] e chama repetidamente `next()` até
   uma exceção `StopIteration`. Qualquer objeto que ofereça essa interface é #strong[iterável]: listas, strings,
   dicionários, arquivos, `range`. Um #strong[gerador] (função com `yield`) produz os valores #emph[sob demanda], um de cada
-  vez, sem guardar todos na memória --- essencial para arquivos enormes. Funções como `enumerate`, `zip`,
-  `reversed` e `range` são iteradores "preguiçosos" (#emph[lazy]).
+  vez, sem guardar todos na memória --- essencial para arquivos enormes. `enumerate`, `zip` e `reversed`
+  devolvem iteradores "preguiçosos" (#emph[lazy]), que se esgotam depois de percorridos. O `range` também calcula
+  os valores sob demanda, mas não é um iterador: é uma sequência, e pode ser percorrido várias vezes.
 ]
 
 ```python
@@ -2045,23 +2058,24 @@ Bem-vindo ao analisador econômico
 === 11.3. Parâmetros e retorno
 <parâmetros-e-retorno>
 ```python
-def calcular_cambio_real(pib, cambio):
-    """Calcula taxa de câmbio real simplificada"""
-    return cambio * (1 + pib / 100)
+def calcular_cambio_real(cambio, precos_externos, precos_internos):
+    """Câmbio real: câmbio nominal vezes preços externos sobre preços internos (índices)"""
+    return cambio * precos_externos / precos_internos
 
-cambio_real = calcular_cambio_real(3.2, 5.45)
-print(f"Câmbio real ajustado: {cambio_real:.2f}")
+# desde a data-base, os preços subiram 5% lá fora e 10% aqui
+cambio_real = calcular_cambio_real(5.45, 105, 110)
+print(f"Câmbio real: {cambio_real:.2f}")
 ```
 
 ```
-Câmbio real ajustado: 5.62
+Câmbio real: 5.20
 ```
 
 === 11.4. Vários parâmetros
 <vários-parâmetros>
 ```python
 def taxa_juros_real(selic, ipca_esperado):
-    """Calcula taxa de juros real (Fischer simplificado)"""
+    """Calcula taxa de juros real (Fisher simplificado)"""
     return selic - ipca_esperado
 
 juro_real = taxa_juros_real(10.5, 4.5)
@@ -2352,7 +2366,7 @@ comprehension é mais compacta; a versão com `for` explícito costuma ser
 mais fácil de depurar quando a lógica cresce (por exemplo, se fosse
 necessário um `if` adicional dentro do loop interno).
 
-#exemplo("dict/set comprehension, expressões geradoras e `any`/`all`")[
+#exemplo([dict/set comprehension, expressões geradoras e `any`/`all`])[
   A sintaxe de compreensão vale para #emph[dicionários] e #emph[conjuntos]. Uma #strong[expressão geradora] (parênteses
   em vez de colchetes) não materializa a lista, e funções como `sum`, `any` e `all` a consomem aos poucos:
 ]
@@ -2499,7 +2513,7 @@ em vez de um `except` genérico que trataria "chave ausente" e "valor
 inválido" da mesma forma, escondendo qual dos dois problemas realmente
 aconteceu.
 
-#teoria("hierarquia de exceções, `finally`, exceções próprias e log")[
+#teoria([hierarquia de exceções, `finally`, exceções próprias e log])[
   As exceções formam uma #strong[hierarquia]: `except ArithmeticError` captura `ZeroDivisionError`, porque este
   é um tipo de `ArithmeticError`. Capturar `Exception` indiscriminadamente (ou, pior, um `except:` vazio) engole
   erros de programação junto com os esperados. O bloco `finally` roda #emph[sempre], com ou sem erro (fechar arquivos,
@@ -2557,7 +2571,7 @@ já, evitam retrabalho:
   de código três vezes mudando só um número, isso deveria ser uma função
   com um parâmetro.
 - #strong[Comente o "porquê", não o "o quê"]:
-  `# ajuste porque o BCB muda a metodologia do IPCA em 2020` é útil;
+  `# ajuste porque o IBGE trocou os pesos do IPCA em 2020` é útil;
   `# soma 1 a x` (quando o código já diz isso) não é.
 - #strong[Funções pequenas e com um único propósito]: se o nome da
   função tem "e" no meio (`calcula_e_salva_e_plota`), considere dividir
@@ -2573,7 +2587,7 @@ já, evitam retrabalho:
     [Linhas], [Até 79 a 100 caracteres; quebre dentro de parênteses],
     [Imports], [No topo do arquivo, um por linha: biblioteca padrão, depois terceiros, depois o seu código],
     [Docstrings], [Toda função pública descreve o que faz, os parâmetros e o que devolve],
-    [Comentários], [Expliquem o #emph[porquê]; atualizem-se junto com o código],
+    [Comentários], [Expliquem o #emph[porquê]\; atualizem-se junto com o código],
   )]
   , kind: table
   )
@@ -2780,7 +2794,8 @@ desemprego baixo (\<8%) → `"expansão saudável"`\; qualquer outro caso →
 
 === Exercício 10 --- Séries "lado a lado" com list comprehension
 <exercício-10-séries-lado-a-lado-com-list-comprehension>
-Dadas duas listas de mesma extensão (IPCA e SELIC mês a mês), use list
+Dadas duas listas de mesma extensão, com a SELIC e o IPCA acumulado em 12
+meses observados a cada mês (os dois em % ao ano), use list
 comprehension para criar uma terceira lista com o juro real aproximado
 (SELIC − IPCA) de cada mês, e depois outra lista comprehension para
 filtrar apenas os meses em que o juro real foi negativo.
@@ -2862,18 +2877,19 @@ quanto o de ano inexistente, com #strong[um único bloco `try/except`]
 === Exercício 20 --- Projeto integrador: painel mensal
 <exercício-20-projeto-integrador-painel-mensal>
 Este exercício combina praticamente tudo do capítulo. Dada a lista de
-dicionários abaixo (um por mês), escreva um programa que: (1) calcule o
+dicionários abaixo (um por mês; Selic e IPCA em 12 meses, os dois em % ao
+ano), escreva um programa que: (1) calcule o
 juro real de cada mês (`selic - ipca`); (2) identifique o mês com maior
 IPCA; (3) conte quantos meses tiveram juro real negativo; (4) imprima um
 resumo formatado.
 
 ```python
 painel = [
-    {"mes": "jan", "selic": 10.5, "ipca": 0.42},
-    {"mes": "fev", "selic": 10.5, "ipca": 0.83},
-    {"mes": "mar", "selic": 10.75, "ipca": 0.56},
-    {"mes": "abr", "selic": 10.75, "ipca": 0.44},
-    {"mes": "mai", "selic": 11.0, "ipca": 1.20},
+    {"mes": "jan", "selic": 10.5, "ipca": 4.2},
+    {"mes": "fev", "selic": 10.5, "ipca": 4.5},
+    {"mes": "mar", "selic": 10.75, "ipca": 4.8},
+    {"mes": "abr", "selic": 10.75, "ipca": 5.1},
+    {"mes": "mai", "selic": 11.0, "ipca": 11.5},
 ]
 ```
 
@@ -2961,15 +2977,20 @@ r = resumo_serie(ipca12)
 print(f"Média: {r['media']:.2f}%")
 print(f"Máximo: {r['maximo'][1]:.2f}% em {r['maximo'][0][1]:02d}/{r['maximo'][0][0]}")
 print(f"Mínimo: {r['minimo'][1]:.2f}% em {r['minimo'][0][1]:02d}/{r['minimo'][0][0]}")
-print(f"Meses acima do teto da banda (4,5%): {len(r['meses_acima_do_teto'])} de {len(ipca12)}")
+print(f"Meses acima de 4,5%: {len(r['meses_acima_do_teto'])} de {len(ipca12)}")
 ```
 
 ```
 Média: 4.61%
 Máximo: 5.77% em 01/2023
 Mínimo: 3.16% em 06/2023
-Meses acima do teto da banda (4,5%): 24 de 43
+Meses acima de 4,5%: 24 de 43
 ```
+
+#atencao[
+  O número 4,5% é o teto da meta (3% mais 1,5 ponto) #strong[a partir de 2024]. Em 2023 a meta era 3,25% e o teto, 4,75%. Com o teto
+  de cada ano, seriam 20 meses acima, e não 24. Antes de comparar uma série longa com um limite fixo, veja se o limite mudou.
+]
 
 === 18.3. Relatório formatado e tratamento de erro
 <relatorio-formatado>
