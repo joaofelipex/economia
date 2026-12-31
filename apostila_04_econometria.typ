@@ -102,7 +102,7 @@
 A quarta apostila da série trata de #strong[inferência estatística aplicada a dados econômicos]. Pressupõe as Apostilas 1
 a 3 e noções de estatística (média, variância, distribuição normal). O desafio da econometria não é rodar a regressão ---
 isso é uma linha de código --- e sim saber #emph[quando o resultado merece confiança]. Por isso, ao final de cada capítulo
-há um bloco de #strong[aprofundamento] que usa #strong[simulação de Monte Carlo]: criamos dados cujo mecanismo verdadeiro
+há um bloco de #strong[aprofundamento] (que muitas vezes já prepara o tema do capítulo seguinte) que usa #strong[simulação de Monte Carlo]: criamos dados cujo mecanismo verdadeiro
 conhecemos, repetimos o experimento milhares de vezes e #emph[vemos] o que acontece com o estimador. Assim, "viés",
 "erro-padrão", "erro tipo I" e "multicolinearidade" deixam de ser palavras e viram números que você pode reproduzir (todos
 os resultados impressos vêm da execução do código, com semente fixa).
@@ -117,8 +117,8 @@ os resultados impressos vêm da execução do código, com semente fixa).
 
 #mercado[Como o conceito aparece em trabalhos aplicados e em análises de política econômica.]
 
-#strong[O fluxo de uma análise econométrica.] (1) Formular a #emph[pergunta] e o #emph[mecanismo]; (2) escolher o #emph[modelo] e as
-variáveis; (3) coletar e limpar os dados; (4) #emph[estimar]; (5) #emph[diagnosticar] as premissas; (6) corrigir
+#strong[O fluxo de uma análise econométrica.] (1) Formular a #emph[pergunta] e o #emph[mecanismo]\; (2) escolher o #emph[modelo] e as
+variáveis; (3) coletar e limpar os dados; (4) #emph[estimar]\; (5) #emph[diagnosticar] as premissas; (6) corrigir
 (erros robustos, outras variáveis, transformações); (7) #emph[interpretar] com cuidado (efeito, incerteza, causalidade).
 Os passos 5 e 7 são os que separam análise de ritual.
 
@@ -226,6 +226,7 @@ econômica exige.
 ```python
 import pandas as pd
 import numpy as np
+import matplotlib.pyplot as plt
 import statsmodels.api as sm
 import statsmodels.formula.api as smf
 from statsmodels.tsa.stattools import adfuller
@@ -248,7 +249,7 @@ consumo keynesiana, a Curva de Phillips, a equação de Mincer para
 retornos à educação --- porque econometria sem uma pergunta econômica
 por trás é apenas álgebra linear.
 
-#teoria("OLS em forma matricial: o que o `summary()` faz por baixo")[
+#teoria([OLS em forma matricial: o que o `summary()` faz por baixo])[
   Para o modelo $y = X beta + epsilon$, com $X$ a matriz de regressores (incluindo uma coluna de 1 para o intercepto), o estimador
   de Mínimos Quadrados Ordinários minimiza a soma dos quadrados dos resíduos, $min_beta (y - X beta)^T (y - X beta)$. A condição de
   primeira ordem dá as #strong[equações normais] $X^T X hat(beta) = X^T y$, e portanto
@@ -256,7 +257,7 @@ por trás é apenas álgebra linear.
   $ hat(beta) = (X^T X)^(-1) X^T y quad "e" quad hat("Var")(hat(beta)) = hat(sigma)^2 (X^T X)^(-1), quad hat(sigma)^2 = (hat(epsilon)^T hat(epsilon))/(n - k) $
 
   No caso simples ($y = beta_0 + beta_1 x$), isso se reduz a
-  $hat(beta)_1 = "Cov"(x, y) / "Var"(x)$ e $hat(beta)_0 = bar(y) - hat(beta)_1 bar(x)$. O `statsmodels` faz exatamente essas contas;
+  $hat(beta)_1 = "Cov"(x, y) / "Var"(x)$ e $hat(beta)_0 = macron(y) - hat(beta)_1 macron(x)$. O `statsmodels` faz exatamente essas contas;
   o código abaixo refaz tudo "à mão" com NumPy para demonstrar que não há mistério.
 ]
 
@@ -423,9 +424,9 @@ print(modelo2.params)  # idênticos aos de "modelo" acima
 === 2.4. Exemplo Resolvido --- Interpretando os coeficientes da função consumo
 <exemplo-resolvido-interpretando-os-coeficientes-da-função-consumo>
 #strong[Enunciado:] rodando o modelo do item 2.3, o statsmodels retorna
-aproximadamente $hat(beta)_0 = "226,72"$ e $hat(beta)_1 = "0,796"$.
+aproximadamente $hat(beta)_0 = "248,60"$ e $hat(beta)_1 = "0,7993"$.
 Interprete cada um em português econômico, e calcule o consumo previsto
-para uma renda de `R\$ 7.500`.
+para uma renda de R\$ 7.500.
 
 #strong[Solução comentada:]
 
@@ -439,23 +440,30 @@ consumo_previsto = beta0 + beta1 * renda_nova
 print(f"Consumo previsto para renda = {renda_nova}: {consumo_previsto:.2f}")
 ```
 
-- $hat(beta)_0 = "226,72"$: é o consumo previsto quando a renda é zero
+```
+Consumo autônomo (const): 248.60
+Propensão marginal a consumir (renda): 0.7993
+Consumo previsto para renda = 7500: 6243.43
+```
+
+- $hat(beta)_0 = "248,60"$: é o consumo previsto quando a renda é zero
   --- o #strong[consumo autônomo]. Note que essa interpretação literal
   só faz sentido dentro (ou perto) do intervalo de renda observado nos
-  dados (`R\$ 1.000` a `R\$ 10.000`); extrapolar para renda = 0 é um
+  dados (R\$ 1.000 a R\$ 10.000); extrapolar para renda = 0 é um
   exercício algébrico, não necessariamente uma afirmação econômica
-  confiável (esse problema tem nome --- #strong[extrapolação fora da
-  amostra] --- e reaparecerá na Apostila 6/7 ao falar de previsão).
-- $hat(beta)_1 = "0,796"$: para cada `R\$ 1,00` adicional de renda, o
-  consumo aumenta, em média, `R\$ 0,796`, #strong[mantendo tudo o mais
-  constante] (aqui, "tudo o mais" é vazio, porque é regressão simples
-  --- a expressão ganha peso reforçado no Capítulo 6, regressão
-  múltipla). O valor está dentro do intervalo teórico esperado pela
+  confiável (esse problema tem nome: #strong[extrapolação fora da
+  amostra]).
+- $hat(beta)_1 = "0,7993"$: para cada R\$ 1,00 adicional de renda, o
+  consumo é, em média, R\$ 0,80 maior. Cuidado: a regressão simples
+  #strong[não mantém nada constante]. Tudo o que afeta o consumo e ficou
+  de fora está no erro $u_i$; só a regressão múltipla (Capítulo 6)
+  permite dizer "mantendo as outras variáveis do modelo constantes". O valor está dentro do intervalo teórico esperado pela
   Teoria Geral de Keynes ($0 < c < 1$), o que é uma checagem de sanidade
   útil: um $hat(beta)_1$ estimado fora desse intervalo (negativo, ou
   maior que 1) pediria investigação antes de aceitar o resultado.
-- O consumo previsto para renda `R\$ 7.500` é
-  $"226,72" + "0,796" times 7500 approx upright("R$") 6.196\,72$.
+- O consumo previsto para renda de R\$ 7.500 é
+  $"248,60" + "0,7993" times 7500 approx upright("R$ 6.243,35")$ (o código
+  dá 6.243,43 porque usa os coeficientes sem arredondar).
 
 #teoria("o que significa \"não viesado\" e \"erro-padrão\": a distribuição amostral")[
   O estimador $hat(beta)_1$ é uma #strong[variável aleatória]: se coletássemos outra amostra, obteríamos outro valor. Dizer que o OLS
@@ -531,8 +539,8 @@ desta apostila) não é burocracia acadêmica: é o que separa uma
 estimativa confiável de um número sem sentido estatístico, ainda que o
 `summary()` pareça, à primeira vista, igualmente "sério" nos dois casos.
 
-O #strong[Teorema de Gauss-Markov] afirma que, sob um conjunto de seis
-premissas, o estimador de OLS é o #strong[BLUE] --- #emph[Best Linear
+O #strong[Teorema de Gauss-Markov] afirma que, sob as cinco primeiras das
+seis premissas listadas abaixo, o estimador de OLS é o #strong[BLUE] --- #emph[Best Linear
 Unbiased Estimator] (Melhor Estimador Linear Não Viesado). Cada palavra
 desse acrônimo carrega um significado técnico preciso:
 
@@ -630,11 +638,11 @@ que invalida os testes t e F e os intervalos de confiança relatados no
 que você tem nele (o p-valor) pode estar errada. A correção ---
 erros-padrão robustos --- é o assunto do Capítulo 9.
 
-#teoria("R², F, t e intervalo de confiança: refazendo o `summary()` na mão")[
+#teoria([R², F, t e intervalo de confiança: refazendo o `summary()` na mão])[
   A variação total se decompõe em explicada e residual: $"SST" = "SSE" + "SSR"$ (soma dos quadrados total = explicada + dos
   resíduos). Daí $R^2 = "SSE"/"SST" = 1 - "SSR"/"SST"$ e $R^2_("aj") = 1 - (1 - R^2)(n - 1)/(n - k)$, que penaliza regressores
-  inúteis. A estatística $t = hat(beta)_j / "ep"(hat(beta)_j)$ testa $H_0: beta_j = 0$; o #strong[intervalo de confiança] de 95% é
-  $hat(beta)_j plus.minus t_(0,975; n-k) dot "ep"(hat(beta)_j)$; a estatística $F$ testa a significância #emph[conjunta]:
+  inúteis (nesta caixa, $k$ conta também a constante; no Capítulo 4.2, não). A estatística $t = hat(beta)_j / "ep"(hat(beta)_j)$ testa $H_0: beta_j = 0$; o #strong[intervalo de confiança] de 95% é
+  $hat(beta)_j plus.minus t_("0,975"; n-k) dot "ep"(hat(beta)_j)$; a estatística $F$ testa a significância #emph[conjunta]:
   $F = ("SSE"\/(k-1))/("SSR"\/(n-k))$. Tudo calculável com poucas linhas:
 ]
 
@@ -663,8 +671,8 @@ F = 2660.5 (statsmodels: 2660.5) | note: com um só regressor, F = t² = 2660.5
 
 #atencao[
   #strong[R² alto não é sinônimo de bom modelo.] Regredir duas séries que crescem no tempo produz R² próximo de 1 sem qualquer relação
-  causal (capítulo 14). E um R² baixo não invalida o resultado: em dados micro (renda individual), R² de "0,10" a "0,30" é comum e os
-  coeficientes podem ser estimados com precisão. O R² mede #emph[ajuste]; a causalidade e a adequação do modelo se julgam por outros meios.
+  causal (capítulo 14). E um R² baixo não invalida o resultado: em dados micro (renda individual), R² de 0,10 a 0,30 é comum e os
+  coeficientes podem ser estimados com precisão. O R² mede #emph[ajuste]\; a causalidade e a adequação do modelo se julgam por outros meios.
 ]
 
 #line()
@@ -674,22 +682,22 @@ F = 2660.5 (statsmodels: 2660.5) | note: com um só regressor, F = t² = 2660.5
 === 4.1. O `summary()` completo
 <o-summary-completo>
 ```python
-modelo = sm.OLS(y, X).fit()
+modelo = sm.OLS(df["consumo"], sm.add_constant(df["renda"])).fit()   # o modelo do Capítulo 2.3
 print(modelo.summary())
 ```
 
 ```
                             OLS Regression Results
 ==============================================================================
-Dep. Variable:                consumo   R-squared:                       0.996
-Model:                            OLS   Adj. R-squared:                  0.995
-Method:                 Least Squares   F-statistic:                     1782.
-Date:                                   Prob (F-statistic):           2.58e-10
+Dep. Variable:                consumo   R-squared:                       0.999
+Model:                            OLS   Adj. R-squared:                  0.999
+Method:                 Least Squares   F-statistic:                     8970.
+Date:                                   Prob (F-statistic):           1.72e-13
 ==============================================================================
                  coef    std err          t      P>|t|      [0.025      0.975]
 ------------------------------------------------------------------------------
-const        226.7169     67.233      3.372      0.010      69.812     383.622
-renda          0.7959      0.019     42.214      0.000       0.752       0.840
+const        248.6013     52.365      4.747      0.001     127.847     369.355
+renda          0.7993      0.008     94.712      0.000       0.780       0.819
 ==============================================================================
 ```
 
@@ -704,11 +712,11 @@ onde $upright("SQT") = sum\(y_i - macron(y)\)^2$ é a soma dos quadrados
 totais (a variação de $y$ em torno de sua média),
 $upright("SQE") = sum\(hat(y)_i - macron(y)\)^2$ é a soma dos quadrados
 explicados pelo modelo, e $upright("SQR") = sum hat(u)_i^2$ é a soma dos
-quadrados dos resíduos (o que sobra, não explicado). $R^2 = 0\,996$
-significa que "99,6"% da variação do consumo entre as observações é
+quadrados dos resíduos (o que sobra, não explicado). $R^2 = "0,999"$
+significa que 99,9% da variação do consumo entre as observações é
 explicada pela variação da renda --- um valor artificialmente alto aqui
 porque os dados foram simulados com pouco ruído; em dados reais de corte
-transversal com uma única variável explicativa, $R^2$ acima de "0,5" já
+transversal com uma única variável explicativa, $R^2$ acima de 0,5 já
 costuma ser considerado alto.
 
 #strong[Gotcha:] $R^2$ #strong[sempre aumenta] (ou, no limite, permanece
@@ -741,9 +749,10 @@ $ t = frac(hat(beta)_1 - 0, upright("se")\(hat(beta)_1\)) $
 O #strong[p-valor] é a probabilidade de observar uma estatística t tão
 extrema quanto a calculada (ou mais), #strong[assumindo que a hipótese
 nula é verdadeira]. A convenção universal (mas arbitrária --- ver
-Capítulo 5.4) é rejeitar $H_0$ quando $p < 0\,05$: para `renda`,
-$p < 0\,001$, uma evidência estatística muito forte de que a renda afeta
-o consumo.
+Capítulo 5.4) é rejeitar $H_0$ quando $p < "0,05"$: para `renda`,
+$p < "0,001"$, uma evidência estatística muito forte de que o
+coeficiente da renda não é zero (se ele é #emph[causal] é outra pergunta,
+do Capítulo 7).
 
 #strong[Gotcha de interpretação, frequente até em trabalhos publicados:]
 p-valor #strong[não é] "a probabilidade de $H_0$ ser verdadeira". É a
@@ -780,7 +789,7 @@ coeficientes (exceto a constante) são simultaneamente zero:
 
 $ H_0 : beta_1 = beta_2 = dots.h = beta_k = 0 quad upright("vs.") quad H_1 : upright("pelo menos um ") beta_j eq.not 0 $
 
-`Prob (F-statistic)` extremamente baixo (`2.58e-10`) rejeita fortemente
+`Prob (F-statistic)` extremamente baixo (`1.72e-13`) rejeita fortemente
 $H_0$ --- o modelo, como um todo, tem poder explicativo estatisticamente
 significativo. Isso importa especialmente em regressão múltipla: é
 possível (embora incomum) que nenhum coeficiente individual seja
@@ -805,12 +814,12 @@ modelo.f_pvalue       # p-valor da estatística F
 === 4.7. Exemplo Resolvido --- Lendo uma saída de regressão fornecida como texto
 <exemplo-resolvido-lendo-uma-saída-de-regressão-fornecida-como-texto>
 #strong[Enunciado:] um colega enviou apenas o texto abaixo, resultado de
-uma regressão de salário (em milhares de `R\$` por ano) contra anos de
+uma regressão de salário (em milhares de R\$ por ano) contra anos de
 escolaridade e experiência, com $n = 200$ observações. Sem rodar nenhum
 código, responda: (a) qual o efeito estimado de mais um ano de
 escolaridade sobre o salário? (b) o coeficiente de experiência é
 estatisticamente significativo a 5%? (c) o modelo como um todo é
-significativo? (d) o que representa o `R-squared` de "0,312" neste
+significativo? (d) o que representa o `R-squared` de 0,312 neste
 contexto?
 
 ```
@@ -820,7 +829,7 @@ const          8.2000      1.500      5.467      0.000
 escolaridade    2.1000      0.310      6.774      0.000
 experiencia     0.4500      0.290      1.552      0.122
 ==============================================================================
-R-squared: 0.312           F-statistic: 44.68        Prob (F-statistic): 1.2e-16
+R-squared: 0.312           F-statistic: 44.68        Prob (F-statistic): 1.0e-16
 ```
 
 #strong[Solução comentada:]
@@ -828,10 +837,10 @@ R-squared: 0.312           F-statistic: 44.68        Prob (F-statistic): 1.2e-16
 #block[
 #set enum(numbering: "(a)", start: 1)
 + Mantendo a experiência constante, cada ano adicional de escolaridade
-  está associado, em média, a um aumento de `R\$ "2.100,00"` por ano no
+  está associado, em média, a um aumento de R\$ 2.100,00 por ano no
   salário (o coeficiente `2.100` está em milhares de reais).
 
-+ Não. O p-valor de `experiencia` é `"0,122"`, maior que `"0,05"` --- não há
++ Não. O p-valor de `experiencia` é 0,122, maior que 0,05 --- não há
   evidência estatística suficiente, a 5% de significância, para rejeitar
   a hipótese de que o efeito da experiência sobre o salário é zero,
   #strong[neste modelo e nesta amostra]. Importante: isso #strong[não
@@ -841,24 +850,24 @@ R-squared: 0.312           F-statistic: 44.68        Prob (F-statistic): 1.2e-16
   ou por tamanho de amostra insuficiente para detectar um efeito
   verdadeiro, mas pequeno).
 
-+ Sim. `Prob (F-statistic) = 1.2e-16` é essencialmente zero ---
++ Sim. `Prob (F-statistic) = 1.0e-16` é essencialmente zero ---
   rejeita-se fortemente a hipótese conjunta de que escolaridade e
   experiência juntas não têm efeito nenhum sobre o salário, mesmo que,
   isoladamente, `experiencia` não tenha passado no teste t individual.
 
-+ $R^2 = 0\,312$ significa que "31,2"% da variação do salário entre os 200
++ $R^2 = "0,312"$ significa que 31,2% da variação do salário entre os 200
   indivíduos da amostra é explicada pelas duas variáveis do modelo. Isso
   é um valor tipicamente razoável (não alto) para dados de corte
   transversal de indivíduos --- salário depende de dezenas de fatores
   não observados (habilidade inata, rede de contatos, sorte, setor de
-  atuação), então é esperado que a maior parte da variação ("68,8"%) fique
+  atuação), então é esperado que a maior parte da variação (68,8%) fique
   no termo de erro.
 ]
 
 #teoria("erro tipo I, poder e a distribuição do p-valor sob a hipótese nula")[
-  Se $H_0$ é #emph[verdadeira], o p-valor tem distribuição #strong[uniforme] em $[0, 1]$: em 5% dos casos ele cai abaixo de "0,05" por puro
+  Se $H_0$ é #emph[verdadeira], o p-valor tem distribuição #strong[uniforme] em $[0, 1]$: em 5% dos casos ele cai abaixo de 0,05 por puro
   acaso. É o #strong[erro tipo I] --- rejeitar uma hipótese nula verdadeira --- e sua taxa é, por construção, o nível de significância
-  $alpha$. O #strong[poder] do teste é a probabilidade de rejeitar $H_0$ quando ela é #emph[falsa]; cresce com o tamanho do efeito, o
+  $alpha$. O #strong[poder] do teste é a probabilidade de rejeitar $H_0$ quando ela é #emph[falsa]\; cresce com o tamanho do efeito, o
   tamanho da amostra e diminui com o ruído. Simulação: um regressor #strong[sem nenhum efeito] (erro tipo I) e outros com efeitos
   crescentes (poder), em amostras de 100:
 ]
@@ -889,7 +898,7 @@ efeito verdadeiro = 0.4 -> rejeita H0 em 97.0% das amostras (poder)
 
 #exemplo("o problema das comparações múltiplas")[
   Se você testa 20 variáveis #strong[sem nenhum efeito real] a 5% de significância, a probabilidade de encontrar #emph[pelo menos uma]
-  "significativa" é $1 - 0,95^20 approx 64%$. É assim que "mineração de dados" produz "descobertas" espúrias. Correções simples: o ajuste de
+  "significativa" é $1 - "0,95"^20 approx 64%$. É assim que "mineração de dados" produz "descobertas" espúrias. Correções simples: o ajuste de
   #strong[Bonferroni] (usar $alpha\/m$) ou, melhor, #strong[pré-registrar] as hipóteses antes de olhar os dados.
 ]
 
@@ -915,7 +924,7 @@ emprestada da estatística clássica (Neyman-Pearson): formula-se uma
 efeito" ou "o status quo"\; formula-se uma #strong[hipótese alternativa]
 ($H_1$); calcula-se uma estatística de teste a partir dos dados; e
 compara-se essa estatística (ou o p-valor associado) contra um limiar de
-significância pré-definido, geralmente $alpha = 0\,05$.
+significância pré-definido, geralmente $alpha = "0,05"$.
 
 Em regressão, a hipótese nula mais comum é $H_0 : beta_j = 0$ --- a
 variável $x_j$ não tem efeito sobre $y$. Rejeitar $H_0$ não "prova" que
@@ -939,9 +948,9 @@ $beta_j$ realmente fosse zero".
   , kind: table
   )
 
-Escolher $alpha = 0\,05$ significa aceitar, por convenção, uma chance de
+Escolher $alpha = "0,05"$ significa aceitar, por convenção, uma chance de
 5% de rejeitar $H_0$ quando ela é, na verdade, verdadeira. Reduzir
-$alpha$ (para "0,01", por exemplo) torna o teste mais "conservador" ---
+$alpha$ (para 0,01, por exemplo) torna o teste mais "conservador" ---
 reduz o erro Tipo I, mas aumenta o erro Tipo II (menos poder para
 detectar efeitos verdadeiros pequenos). Não existe almoço grátis: a
 escolha de $alpha$ é uma escolha sobre qual tipo de erro você está mais
@@ -980,6 +989,7 @@ $upright("SQR")_(upright("ir"))$ são as somas dos quadrados dos resíduos
 dos modelos restrito e irrestrito, respectivamente.
 
 ```python
+# esquema: supõe um df com as colunas ipca, ipca_lag1, desemprego e cambio
 modelo_irrestrito = smf.ols("ipca ~ desemprego + ipca_lag1 + cambio", data=df).fit()
 modelo_restrito = smf.ols("ipca ~ ipca_lag1", data=df).fit()
 
@@ -988,15 +998,15 @@ f_test = modelo_irrestrito.compare_f_test(modelo_restrito)
 print(f"F-statistic: {f_test[0]:.4f}, p-valor: {f_test[1]:.4f}")
 ```
 
-=== 5.4. O debate sobre o limiar de "0,05"
+=== 5.4. O debate sobre o limiar de 0,05
 <o-debate-sobre-o-limiar-de-005>
-Vale um comentário honesto: o limiar $alpha = 0\,05$ é uma convenção
+Vale um comentário honesto: o limiar $alpha = "0,05"$ é uma convenção
 histórica (popularizada por Ronald Fisher nos anos 1920), não uma lei da
 natureza. A American Statistical Association publicou, em 2016, um
 posicionamento oficial alertando contra o uso mecânico de "p \< 0,05 =
 significativo, p \> 0,05 = não significativo" como critério binário de
-"verdade" --- um efeito com $p = 0\,06$ não é qualitativamente diferente
-de um com $p = 0\,04$\; é uma diferença de grau, não de natureza. Em
+"verdade" --- um efeito com $p = "0,06"$ não é qualitativamente diferente
+de um com $p = "0,04"$\; é uma diferença de grau, não de natureza. Em
 pesquisa econômica aplicada, é considerada boa prática reportar o
 p-valor exato (não apenas "significativo/não significativo") e discutir
 a #strong[magnitude econômica] do efeito (o coeficiente em si), não
@@ -1041,8 +1051,22 @@ if coef < 0:
     p_unilateral = p_bilateral / 2
     print(f"p-valor (unilateral): {p_unilateral:.4f}")
 else:
-    print("Coeficiente com sinal contrário ao esperado — não rejeita H0 de forma alguma")
+    p_unilateral = 1 - p_bilateral / 2
+    print(f"Sinal contrário ao de H1 — p-valor (unilateral): {p_unilateral:.4f}, não rejeita H0")
 ```
+
+```
+Coeficiente desemprego: 0.0008
+p-valor (bilateral, reportado pelo statsmodels): 0.9247
+Sinal contrário ao de H1 — p-valor (unilateral): 0.5376, não rejeita H0
+```
+
+Com os dados disponíveis em dezembro de 2026 (abril de 2012 a outubro de
+2026), o coeficiente é praticamente zero e não rejeitamos $H_0$: esta
+regressão simples #strong[não encontra] a Curva de Phillips. Isso não
+prova que ela não exista. O modelo deixa de fora as expectativas de
+inflação e os choques de oferta (câmbio, alimentos, energia), que mexem
+com os preços e escondem o efeito do desemprego.
 
 O ponto conceitual central: o `summary()` do statsmodels sempre reporta
 o p-valor de um teste #strong[bilateral] ($H_1 : beta eq.not 0$), porque
@@ -1110,6 +1134,7 @@ vale memorizar precisamente: sem ela, a interpretação de um coeficiente
 múltiplo perde o sentido.
 
 ```python
+df = pd.DataFrame({"renda": renda, "consumo": consumo})   # de volta aos dados do Capítulo 2.3
 df["poupanca"] = df["renda"] - df["consumo"]
 df["juros"] = 5 + np.random.normal(0, 1, len(df))
 
@@ -1145,6 +1170,13 @@ multipla = sm.OLS(df["consumo"], sm.add_constant(df[["renda", "juros", "poupanca
 
 print(f"Beta_renda (simples):  {simples.params['renda']:.4f}")
 print(f"Beta_renda (múltipla): {multipla.params['renda']:.4f}")
+print(f"Beta_poupanca (múltipla): {multipla.params['poupanca']:.4f} | R² = {multipla.rsquared:.4f}")
+```
+
+```
+Beta_renda (simples):  0.7993
+Beta_renda (múltipla): 1.0000
+Beta_poupanca (múltipla): -1.0000 | R² = 1.0000
 ```
 
 Em geral, #strong[não] são exatamente iguais --- e essa é a regra, não a
@@ -1152,13 +1184,13 @@ exceção. O coeficiente de `renda` muda entre as duas especificações na
 exata medida em que `renda` é correlacionada com as variáveis
 adicionadas (`juros`, `poupanca`) #strong[e] essas variáveis adicionadas
 têm efeito próprio sobre `consumo`. Neste exemplo específico, `poupanca`
-foi construída como `renda - consumo` --- ou seja, é quase uma
-transformação determinística das próprias variáveis já no modelo, o que
-tende a inflar a colinearidade (assunto do próximo capítulo) e tornar os
-coeficientes individualmente instáveis, mesmo que o ajuste conjunto do
-modelo pareça bom. Isso ilustra, de forma propositalmente exagerada, por
-que a escolha de quais variáveis incluir numa regressão múltipla é uma
-decisão teórica, não apenas mecânica.
+foi construída como `renda - consumo`, e portanto `consumo` é exatamente
+`renda - poupanca`. A regressão só devolve essa conta: coeficientes 1 e
+−1 e $R^2 = 1$. O 1,0000 #strong[não é] a propensão marginal a consumir;
+o ajuste perfeito é sinal de erro, não de bom modelo. A lição, aqui de
+forma propositalmente exagerada: não se usa como regressor uma variável
+calculada a partir da própria variável dependente. Escolher o que entra
+numa regressão múltipla é uma decisão teórica, não apenas mecânica.
 
 #teoria("a fórmula do viés de variável omitida")[
   Suponha o modelo verdadeiro $y = beta_0 + beta_1 x + beta_2 z + epsilon$, mas o analista omite $z$ e regride $y$ só em $x$. O coeficiente
@@ -1299,9 +1331,8 @@ não à correlação simples.
 === 7.5. Exemplo Resolvido --- Identificando um confounder plausível
 <exemplo-resolvido-identificando-um-confounder-plausível>
 #strong[Enunciado:] uma regressão simples mostra correlação positiva e
-estatisticamente significativa entre `numero_de_bancos_centrais_no_pais`
-(sempre 1, então descartado) --- na verdade, entre
-`gasto_militar_per_capita` e `expectativa_de_vida` entre países. Antes
+estatisticamente significativa entre `gasto_militar_per_capita` e
+`expectativa_vida`, numa amostra de países. Antes
 de concluir que gasto militar aumenta expectativa de vida, que variável
 de confusão óbvia deveria ser investigada, e por quê?
 
@@ -1329,6 +1360,7 @@ depender de quão bem controlados estão os confounders plausíveis.
 
 ```python
 # Passo mínimo de investigação: comparar coeficiente com e sem o confounder
+# (esquema: supõe um df com uma linha por país e as três colunas abaixo)
 simples = smf.ols("expectativa_vida ~ gasto_militar_per_capita", data=df).fit()
 controlado = smf.ols("expectativa_vida ~ gasto_militar_per_capita + pib_per_capita", data=df).fit()
 
@@ -1336,14 +1368,14 @@ print(f"Sem controle:  {simples.params['gasto_militar_per_capita']:.4f}")
 print(f"Com controle:  {controlado.params['gasto_militar_per_capita']:.4f}")
 # Se o coeficiente cair para perto de zero (ou perder significância) ao
 # controlar por PIB, isso reforça a hipótese de que a correlação original
-# era espúria, mediada pelo PIB per capita.
+# era espúria, causada pelo PIB per capita (que afeta as duas variáveis).
 ```
 
 #teoria("VIF e a inflação do erro-padrão")[
   A multicolinearidade #strong[não viesa] os coeficientes; ela #strong[infla seus erros-padrão]. O fator de inflação da variância do regressor
   $j$ é $"VIF"_j = 1/(1 - R_j^2)$, onde $R_j^2$ vem da regressão de $x_j$ nos demais regressores; então
-  $"ep"(hat(beta)_j) approx sqrt("VIF"_j) times "ep"_("sem colinearidade")$. Um VIF de 10 multiplica o erro-padrão por $sqrt(10) approx 3,2$. O experimento
-  varia a correlação entre dois regressores de 0 a "0,99":
+  $"ep"(hat(beta)_j) approx sqrt("VIF"_j) times "ep"_("sem colinearidade")$. Um VIF de 10 multiplica o erro-padrão por $sqrt(10) approx "3,2"$. O experimento
+  varia a correlação entre dois regressores de 0 a 0,99:
 ]
 
 ```python
@@ -1370,7 +1402,7 @@ for rho in (0.0, 0.5, 0.9, 0.99):
 ```
 
 #intuicao[
-  A média de $hat(beta)_1$ continua em "1,0" (sem viés), mas o erro-padrão explode quando as variáveis se confundem: o modelo "não
+  A média de $hat(beta)_1$ continua em 1,0 (sem viés), mas o erro-padrão explode quando as variáveis se confundem: o modelo "não
   sabe" qual das duas é responsável pelo efeito. É um problema de #emph[informação insuficiente], não de erro de método: a saída é mais
   dados, combinar as variáveis (índice) ou aceitar que só o efeito #emph[conjunto] é identificado.
 ]
@@ -1390,8 +1422,8 @@ para que o OLS seja não viesado (desde que não haja colinearidade
 instáveis: pequenas mudanças na amostra podem alterar substancialmente
 $hat(beta)_1$ e $hat(beta)_2$, e às vezes até seus sinais.
 
-A intuição: se `renda` e `poupanca` são quase colineares (como no
-exemplo do Capítulo 6.3), o modelo tem dificuldade em "separar" o efeito
+A intuição: se `renda` e `poupanca` são quase colineares (nos dados do
+Capítulo 6.1, a correlação entre elas é 0,99), o modelo tem dificuldade em "separar" o efeito
 de uma da outra --- geometricamente, as duas variáveis se movem quase
 juntas, então não há variação independente suficiente em cada uma para
 estimar seu efeito isolado com precisão.
@@ -1412,7 +1444,7 @@ $ upright("VIF")_j = frac(1, 1 - R_j^2) $
 onde $R_j^2$ é o $R^2$ de uma regressão auxiliar de $x_j$ contra todas
 as demais variáveis explicativas do modelo. Um $upright("VIF")_j = 1$
 indica ausência de colinearidade; a regra prática mais citada na
-literatura é que $upright("VIF") > 10$ (equivalente a $R_j^2 > 0\,9$ na
+literatura é que $upright("VIF") > 10$ (equivalente a $R_j^2 > "0,9"$ na
 regressão auxiliar) sinaliza multicolinearidade preocupante, embora
 alguns autores usem o limiar mais conservador de 5.
 
@@ -1570,12 +1602,13 @@ $ H_0 : upright("homocedasticidade") quad upright("vs.") quad H_1 : upright("het
 ```python
 from statsmodels.stats.diagnostic import het_breuschpagan
 
+modelo = modelo_corrigido                 # o modelo do Capítulo 8.4 (y contra juros)
 residuos = modelo.resid
 bp_test = het_breuschpagan(residuos, modelo.model.exog)
 labels = ["LM Statistic", "LM p-valor", "F Statistic", "F p-valor"]
 print(dict(zip(labels, bp_test)))
-# Se p > 0.05: não rejeita H0 (homocedástico)
-# Se p < 0.05: rejeita H0 (heterocedástico)
+# Se p > 0.05: não rejeita H0 (sem evidência de heterocedasticidade)
+# Se p < 0.05: rejeita H0 (evidência de heterocedasticidade)
 ```
 
 O #strong[teste de White] é uma generalização mais flexível (inclui
@@ -1596,7 +1629,7 @@ por consequência os testes t/F e intervalos de confiança, mudam.
 
 ```python
 # Erros-padrão robustos a heterocedasticidade (HC1 é uma correção comum)
-modelo_robusto = sm.OLS(y, X).fit(cov_type="HC1")
+modelo_robusto = sm.OLS(df_vif["y"], X_corrigido).fit(cov_type="HC1")
 print(modelo_robusto.summary())
 
 # Compare os erros-padrão "normais" com os robustos
@@ -1640,15 +1673,21 @@ print(f"Breusch-Pagan p-valor: {bp_test[1]:.6f}")  # tipicamente muito < 0.05
 
 modelo_robusto = sm.OLS(y, X).fit(cov_type="HC1")
 
-print(f"SE(renda) usual:   {modelo.bse['renda']:.5f}")
-print(f"SE(renda) robusto:  {modelo_robusto.bse['renda']:.5f}")
+print(f"SE(renda) usual:   {modelo.bse['renda']:.7f}")
+print(f"SE(renda) robusto: {modelo_robusto.bse['renda']:.7f}")
+```
+
+```
+Breusch-Pagan p-valor: 0.000000
+SE(renda) usual:   0.0000601
+SE(renda) robusto: 0.0000649
 ```
 
 O teste de Breusch-Pagan rejeita fortemente a homocedasticidade (p-valor
-muito abaixo de "0,05"), confirmando o padrão de "leque" esperado por
+muito abaixo de 0,05), confirmando o padrão de "leque" esperado por
 construção dos dados. Nesse tipo de heterocedasticidade (variância
 crescendo com o nível de $x$), é comum que o erro-padrão robusto seja
-#strong[maior] que o usual --- o que significa que o modelo OLS
+#strong[maior] que o usual (aqui, 8% maior) --- o que significa que o modelo OLS
 "ingênuo" estava #strong[superestimando a precisão] do coeficiente de
 `renda`, um erro que, sem o teste e a correção, passaria despercebido no
 `summary()` padrão.
@@ -1697,6 +1736,7 @@ uma variável que assume valor 1 quando uma categoria está presente, e 0
 caso contrário.
 
 ```python
+# esquema: supõe um df com uma coluna "regiao"
 df["dummy_sul"] = (df["regiao"] == "Sul").astype(int)
 # ou, de forma automática para múltiplas categorias:
 dummies = pd.get_dummies(df["regiao"], prefix="regiao", drop_first=True)
@@ -1710,10 +1750,10 @@ Brasil), deve-se incluir no modelo apenas $m - 1$ dummies, nunca as $m$
 #emph[baseline]), contra a qual todas as demais são comparadas. Incluir
 as $m$ dummies #strong[e] o intercepto gera colinearidade perfeita (a
 soma de todas as dummies é sempre igual a 1, exatamente igual à coluna
-de constante) --- o software geralmente detecta isso e descarta uma
-coluna automaticamente, mas contar com esse comportamento automático é
-frágil; melhor especificar `drop_first=True` explicitamente, como no
-Capítulo 10.1.
+de constante). Alguns programas, como o Stata e o R, detectam isso e
+descartam uma coluna. O `statsmodels` #strong[não descarta]: ele estima
+assim mesmo e devolve coeficientes que não têm interpretação. Por isso,
+especifique `drop_first=True`, como no Capítulo 10.1.
 
 === 10.3. A Equação de Mincer: retornos à educação
 <a-equação-de-mincer-retornos-à-educação>
@@ -1735,7 +1775,7 @@ escolaridade = np.random.randint(4, 18, n)
 experiencia = np.random.randint(0, 40, n)
 mulher = np.random.binomial(1, 0.5, n)
 
-# Hiato salarial simulado de -15% para mulheres, ceteris paribus
+# Hiato simulado: -0.15 no log do salário (cerca de -14%) para mulheres, ceteris paribus
 log_salario = (7.0 + 0.10 * escolaridade + 0.03 * experiencia
                - 0.0004 * experiencia**2 - 0.15 * mulher
                + np.random.normal(0, 0.3, n))
@@ -1771,9 +1811,13 @@ print(f"Efeito aproximado: {efeito_aproximado:.2f}%")
 print(f"Efeito exato:       {efeito_exato:.2f}%")
 ```
 
-Para $hat(beta)_(upright("mulher")) approx - 0\,15$, a aproximação
-simples ($- 15\,0 %$) e a fórmula exata (algo em torno de $- 13\,9 %$)
-já divergem de forma perceptível --- a diferença cresce com a magnitude
+```
+Efeito aproximado: -18.83%
+Efeito exato:       -17.16%
+```
+
+A aproximação simples ($-"18,8"%$) e a fórmula exata ($-"17,2"%$) já
+divergem de forma perceptível --- a diferença cresce com a magnitude
 do coeficiente, e é mais um motivo para preferir sempre a fórmula exata
 em variáveis dummy, cujo coeficiente costuma ser maior, em valor
 absoluto, do que os coeficientes de variáveis contínuas.
@@ -1821,10 +1865,17 @@ print(f"Hiato salarial estimado: {hiato_exato:.2f}%")
 print(f"p-valor: {p_valor:.4f}")
 ```
 
-O modelo estima um hiato de aproximadamente 14% (mulheres ganhando, em
-média, 14% menos que homens de mesma escolaridade e experiência), com
-p-valor tipicamente muito baixo dado o tamanho da amostra simulada
-(n=500) --- estatisticamente significativo.
+```
+Hiato salarial estimado: -17.16%
+p-valor: 0.0000
+```
+
+O modelo estima um hiato de aproximadamente 17% (mulheres ganhando, em
+média, 17% menos que homens de mesma escolaridade e experiência), com
+p-valor muito baixo --- estatisticamente significativo. O hiato
+verdadeiro da simulação é −0,15 no log, ou −13,9%; a diferença é erro
+amostral, e o intervalo de 95% do coeficiente (−0,241 a −0,135) contém o
+−0,15.
 
 O ponto de discussão crítica: o coeficiente de `mulher` captura
 #strong[toda] a diferença salarial entre os grupos que não é explicada
@@ -1837,9 +1888,10 @@ de economia do trabalho sobre o tema é extensa precisamente por essa
 dificuldade de identificação). Isso é exatamente o problema de
 #strong[viés de variável omitida] do Capítulo 7.2 aplicado a este
 contexto específico: o coeficiente de uma dummy num modelo com controles
-limitados é, na melhor das hipóteses, um limite superior para o
-componente puramente discriminatório do hiato --- não uma medida isolada
-e definitiva dele.
+limitados não mede a discriminação. Ele pode superestimá-la (se faltam
+fatores que explicam parte da diferença) ou subestimá-la (se a própria
+discriminação reduz a experiência ou o acesso aos cargos usados como
+controle).
 
 #exemplo("recuperando os parâmetros da equação de Mincer em dados simulados")[
   Gera-se um salário com retorno à educação de 9% por ano, retorno à experiência de 4% (com rendimentos decrescentes) e verifica-se se a
@@ -1884,7 +1936,7 @@ Experiência em que o salário para de crescer (pico): 35.6 anos
     , kind: table
     )
 
-  A aproximação $Delta ln y approx Delta y/y$ vale para variações pequenas; para variações grandes, usa-se $e^beta - 1$. O logaritmo
+  A aproximação $Delta ln y approx (Delta y)/y$ vale para variações pequenas; para variações grandes, usa-se $e^beta - 1$. O logaritmo
   também #strong[comprime a assimetria] de variáveis como renda e preços e tende a estabilizar a variância, o que aproxima os
   dados das premissas do OLS.
 ]
@@ -2022,10 +2074,10 @@ else:
     print("Demanda INELÁSTICA (variação percentual na quantidade < variação no preço)")
 ```
 
-A elasticidade estimada deve ficar próxima de $- 1\,3$ (o valor usado
+A elasticidade estimada deve ficar próxima de $- "1,3"$ (o valor usado
 para simular os dados), confirmando demanda #strong[elástica]: um
 aumento de 1% no preço reduz a quantidade demandada em aproximadamente
-"1,3"%. Isso tem implicação direta de política de precificação: para um
+1,3%. Isso tem implicação direta de política de precificação: para um
 bem com demanda elástica, um aumento de preço reduz a #strong[receita
 total] ($P times Q$), porque a queda percentual em $Q$ supera o aumento
 percentual em $P$ --- o tipo de conclusão que só emerge naturalmente de
@@ -2089,10 +2141,13 @@ período em que ocorrem, gerando erros correlacionados ao longo do tempo
 mesmo quando o modelo está corretamente especificado.
 
 Assim como a heterocedasticidade, a autocorrelação não viesa
-$hat(beta)$, mas invalida os erros-padrão usuais do OLS --- tipicamente
-#strong[subestimando-os], o que faz variáveis parecerem mais
-significativas do que realmente são (o oposto do padrão mais comum de
-heterocedasticidade).
+$hat(beta)$ quando os regressores são exógenos, mas invalida os
+erros-padrão usuais do OLS --- tipicamente #strong[subestimando-os], o
+que faz variáveis parecerem mais significativas do que realmente são. Há
+uma exceção importante: se a variável dependente #strong[defasada]
+($y_(t-1)$) está entre os regressores, o erro autocorrelacionado fica
+correlacionado com ela, e o OLS passa a ser #strong[inconsistente]. Aí
+corrigir só o erro-padrão não resolve.
 
 === 12.2. Testando autocorrelação: Durbin-Watson
 <testando-autocorrelação-durbin-watson>
@@ -2103,8 +2158,23 @@ $ upright("DW") = frac(sum_(t = 2)^n\(hat(u)_t - hat(u)_(t - 1)\)^2, sum_(t = 1)
 ```python
 from statsmodels.stats.stattools import durbin_watson
 
+ipca = sgs.get({"ipca": 433}, start="2012-01-01")
+desemprego = sgs.get({"desemprego": 24369}, start="2012-01-01")
+df = pd.merge(ipca, desemprego, on="Date")
+df["ipca_lag1"] = df["ipca"].shift(1)     # será usado no item 12.4
+df = df.dropna()
+
+# Curva de Phillips estática: IPCA mensal contra desemprego, sem defasagem
+y = df["ipca"]
+X = sm.add_constant(df[["desemprego"]])
+modelo = sm.OLS(y, X).fit()
+
 dw = durbin_watson(modelo.resid)
 print(f"Durbin-Watson: {dw:.4f}")
+```
+
+```
+Durbin-Watson: 0.9664
 ```
 
 #figure(
@@ -2114,9 +2184,9 @@ print(f"Durbin-Watson: {dw:.4f}")
     table.header([Valor de DW], [Interpretação],),
     table.hline(),
     [Próximo de 2], [Sem evidência de autocorrelação],
-    [Próximo de 0 (\< "1,5", regra prática)], [Autocorrelação positiva
+    [Próximo de 0 (\< 1,5, regra prática)], [Autocorrelação positiva
     forte (erro de hoje parecido com o de ontem)],
-    [Próximo de 4 (\> "2,5", regra prática)], [Autocorrelação negativa
+    [Próximo de 4 (\> 2,5, regra prática)], [Autocorrelação negativa
     (erro de hoje tende a ser oposto ao de ontem)],
   )]
   , kind: table
@@ -2125,8 +2195,9 @@ print(f"Durbin-Watson: {dw:.4f}")
 O teste de Durbin-Watson tem uma limitação relevante: só testa
 autocorrelação de #strong[primeira ordem] (defasagem de 1 período) e
 exige que o modelo tenha intercepto e não tenha a variável dependente
-defasada como regressor. Para defasagens múltiplas, usa-se o teste de
-#strong[Breusch-Godfrey], mais geral.
+defasada como regressor (nesse caso ele fica enviesado para perto de 2 e
+esconde o problema). Para defasagens múltiplas, ou quando há $y$ defasado
+no modelo, usa-se o teste de #strong[Breusch-Godfrey], mais geral.
 
 === 12.3. Correção: erros-padrão de Newey-West
 <correção-erros-padrão-de-newey-west>
@@ -2136,14 +2207,14 @@ simultaneamente) --- os erros-padrão de #strong[Newey-West] (HAC ---
 #emph[Heteroskedasticity and Autocorrelation Consistent]):
 
 ```python
-modelo_hac = sm.OLS(y, X).fit(cov_type="HAC", cov_kwds={"maxlags": 2})
+modelo_hac = sm.OLS(y, X).fit(cov_type="HAC", cov_kwds={"maxlags": 4})
 print(modelo_hac.summary())
 ```
 
 O parâmetro `maxlags` define até que defasagem a autocorrelação é
 considerada na correção --- uma escolha que, na prática, costuma seguir
-a regra empírica $upright("maxlags") approx 0\,75 dot.op n^(1\/3)$
-(Newey e West, 1994) ou ser fixada com base na periodicidade dos dados
+a regra de bolso $upright("maxlags") approx "0,75" dot.op n^(1\/3)$, do
+livro-texto de Stock e Watson (com $n = 175$, dá 4), ou ser fixada com base na periodicidade dos dados
 (por exemplo, 12 para dados mensais, quando se espera sazonalidade
 residual nos erros).
 
@@ -2151,52 +2222,47 @@ residual nos erros).
 <exemplo-resolvido-a-curva-de-phillips-completa-com-diagnóstico>
 #strong[Enunciado:] estime a Curva de Phillips com dados reais do BCB
 (IPCA contra taxa de desemprego e IPCA defasado), teste autocorrelação
-nos resíduos, e reporte o modelo com a correção apropriada se
-necessário.
+nos resíduos, e diga o que fazer se ela aparecer.
 
 #strong[Solução comentada:]
 
 ```python
-ipca = sgs.get({"ipca": 433}, start="2012-01-01")
-desemprego = sgs.get({"desemprego": 24369}, start="2012-01-01")
+from statsmodels.stats.diagnostic import acorr_breusch_godfrey
 
-df = pd.merge(ipca, desemprego, on="Date")
-df["ipca_lag1"] = df["ipca"].shift(1)
-df = df.dropna()
-
+# df, y: os mesmos dados do item 12.2, agora com o IPCA do mês anterior
 X = sm.add_constant(df[["desemprego", "ipca_lag1"]])
-y = df["ipca"]
 modelo = sm.OLS(y, X).fit()
 
-dw = durbin_watson(modelo.resid)
-print(f"Durbin-Watson: {dw:.4f}")
+# com y defasado no modelo, o teste certo é Breusch-Godfrey, e não Durbin-Watson
+for defasagens in (1, 12):
+    p_bg = acorr_breusch_godfrey(modelo, nlags=defasagens)[1]
+    print(f"Breusch-Godfrey até a defasagem {defasagens}: p-valor = {p_bg:.4f}")
 
-if dw < 1.5 or dw > 2.5:
-    print("Evidência de autocorrelação — recorrendo a erros-padrão HAC")
-    modelo_final = sm.OLS(y, X).fit(cov_type="HAC", cov_kwds={"maxlags": 4})
-else:
-    print("Sem evidência forte de autocorrelação — erros-padrão usuais são razoáveis")
-    modelo_final = modelo
-
-print(modelo_final.summary())
-print(f"\nCoeficiente desemprego: {modelo_final.params['desemprego']:.4f}")
-print(f"P-valor (com correção, se aplicável): {modelo_final.pvalues['desemprego']:.4f}")
+for nome in ("desemprego", "ipca_lag1"):
+    print(f"{nome}: coeficiente = {modelo.params[nome]:.4f} | p-valor = {modelo.pvalues[nome]:.4f}")
 ```
 
-Dados de inflação mensal frequentemente exibem `Durbin-Watson` abaixo de
-"1,5", refletindo a persistência natural de choques inflacionários (um
-choque de custos, por exemplo, tende a se propagar por vários meses via
-reajustes de contratos e expectativas). Isso reforça por que a inclusão
-de `ipca_lag1` como regressor já é, em parte, uma tentativa de capturar
-essa dinâmica dentro do próprio modelo --- mas mesmo assim é prudente
-checar se ainda resta autocorrelação residual não capturada, e reportar
-erros-padrão HAC quando ela persistir, em vez de confiar cegamente nos
-erros-padrão do OLS simples.
+```
+Breusch-Godfrey até a defasagem 1: p-valor = 0.1641
+Breusch-Godfrey até a defasagem 12: p-valor = 0.2757
+desemprego: coeficiente = 0.0008 | p-valor = 0.9247
+ipca_lag1: coeficiente = 0.5130 | p-valor = 0.0000
+```
+
+Na regressão sem defasagem do item 12.2, o Durbin-Watson de 0,97 mostra a
+persistência natural da inflação mensal: um choque de custos, por
+exemplo, se espalha por vários meses via reajustes de contratos e
+expectativas. Com `ipca_lag1` no modelo, essa dinâmica entra na própria
+equação, e o Breusch-Godfrey já não encontra autocorrelação nos resíduos.
+Se ainda encontrasse, o remédio seria incluir #strong[mais defasagens]:
+com $y$ defasado entre os regressores, erros-padrão HAC não bastam (item
+12.1). Quanto à economia, o resultado do Capítulo 5.5 se mantém: nesta
+amostra, o desemprego não ajuda a explicar o IPCA do mês.
 
 #teoria("efeitos fixos por dentro: a transformação \"within\" é igual às dummies de unidade")[
   No modelo $y_(i t) = alpha_i + beta x_(i t) + epsilon_(i t)$, o efeito específico $alpha_i$ (cultura, geografia, qualidade das instituições)
   é #emph[constante no tempo] e, se correlacionado com $x$, enviesa o OLS agrupado. O estimador de #strong[efeitos fixos] elimina $alpha_i$ subtraindo de cada
-  variável a média da própria unidade (transformação #emph[within]): $y_(i t) - bar(y)_i = beta (x_(i t) - bar(x)_i) + (epsilon_(i t) - bar(epsilon)_i)$.
+  variável a média da própria unidade (transformação #emph[within]): $y_(i t) - macron(y)_i = beta (x_(i t) - macron(x)_i) + (epsilon_(i t) - macron(epsilon)_i)$.
   É numericamente idêntico a incluir uma dummy para cada unidade (LSDV). A simulação cria um painel onde #strong[países mais ricos em $alpha_i$ têm maior $x$],
   e o verdadeiro efeito é $beta = 1$:
 ]
@@ -2277,7 +2343,8 @@ para cada unidade (país), absorvendo qualquer característica não
 observada que seja #strong[constante no tempo] para aquela unidade:
 
 ```python
-X_fe = sm.add_constant(pd.get_dummies(df_painel[["inflacao", "pais"]], columns=["pais"], drop_first=True))
+X_fe = sm.add_constant(pd.get_dummies(df_painel[["inflacao", "pais"]], columns=["pais"],
+                                      drop_first=True, dtype=float))
 y = df_painel["pib"]
 fe = sm.OLS(y, X_fe).fit()
 print("\nEFEITOS FIXOS (via dummies)")
@@ -2295,7 +2362,8 @@ df_idx = df_painel.set_index(["pais", "ano"])
 fe = PanelOLS.from_formula("pib ~ inflacao + EntityEffects", data=df_idx)
 print(fe.fit())
 
-re = RandomEffects.from_formula("pib ~ inflacao", data=df_idx)
+# o linearmodels NÃO põe a constante sozinho: é preciso escrever o "1 +"
+re = RandomEffects.from_formula("pib ~ 1 + inflacao", data=df_idx)
 print(re.fit())
 ```
 
@@ -2310,9 +2378,28 @@ for. O #strong[Teste de Hausman] compara os dois formalmente:
 
 $ H_0 : upright("efeitos aleatórios são consistentes (não há correlação entre efeito individual e regressores)") $
 
+O `compare` do `linearmodels` só põe os dois modelos lado a lado. O teste
+em si não vem pronto, mas é uma conta curta: a distância entre os
+coeficientes, medida pela diferença das variâncias.
+
+$ H = (hat(beta)_"FE" - hat(beta)_"RE")^T (hat(V)_"FE" - hat(V)_"RE")^(-1) (hat(beta)_"FE" - hat(beta)_"RE") tilde.op chi^2_k $
+
 ```python
 from linearmodels.panel import compare
-print(compare({"FE": fe.fit(), "RE": re.fit()}))
+fe_fit, re_fit = fe.fit(), re.fit()
+print(compare({"FE": fe_fit, "RE": re_fit}))
+```
+
+```python
+comuns = ["inflacao"]                     # coeficientes presentes nos dois modelos, sem a constante
+dif = fe_fit.params[comuns] - re_fit.params[comuns]
+dif_cov = fe_fit.cov.loc[comuns, comuns] - re_fit.cov.loc[comuns, comuns]
+H = dif @ np.linalg.inv(dif_cov) @ dif
+print(f"Hausman: H = {H:.2f} | p-valor = {sps.chi2.sf(H, len(comuns)):.4f}")
+```
+
+```
+Hausman: H = 12.65 | p-valor = 0.0004
 ```
 
 Regra prática de decisão: se o teste de Hausman #strong[rejeita] $H_0$
@@ -2337,11 +2424,17 @@ pooled = sm.OLS(df_painel["pib"], X_pooled).fit()
 
 df_idx = df_painel.set_index(["pais", "ano"])
 fe_res = PanelOLS.from_formula("pib ~ inflacao + EntityEffects", data=df_idx).fit()
-re_res = RandomEffects.from_formula("pib ~ inflacao", data=df_idx).fit()
+re_res = RandomEffects.from_formula("pib ~ 1 + inflacao", data=df_idx).fit()
 
 print(f"Pooled OLS: {pooled.params['inflacao']:.4f}")
 print(f"Efeitos Fixos: {fe_res.params['inflacao']:.4f}")
 print(f"Efeitos Aleatórios: {re_res.params['inflacao']:.4f}")
+```
+
+```
+Pooled OLS: 0.1020
+Efeitos Fixos: -0.0452
+Efeitos Aleatórios: 0.0577
 ```
 
 Como, por construção, `efeito_fixo` afeta tanto `pib` quanto `inflacao`
@@ -2352,15 +2445,17 @@ de Efeitos Fixos, ao introduzir uma dummy por país, absorve exatamente
 essa fonte de viés (qualquer característica constante do país, observada
 ou não, é removida da comparação), tornando o coeficiente de `inflacao`
 estimado #strong[dentro de cada país ao longo do tempo] --- mais próximo
-do verdadeiro efeito causal simulado, neste caso controlado. O modelo de
+do verdadeiro efeito causal simulado, que aqui é #strong[zero]:
+`inflacao` não entra na conta que gera o `pib`. (O −0,045 estimado não é
+estatisticamente diferente de zero: o erro-padrão é 0,099.) O modelo de
 Efeitos Aleatórios, por assumir (incorretamente, neste exemplo) que o
 efeito individual não é correlacionado com `inflacao`, tende a ficar
 mais próximo do Pooled OLS viesado do que do Efeitos Fixos ---
-exatamente o cenário em que o Teste de Hausman rejeitaria a adequação de
-efeitos aleatórios.
+exatamente o cenário em que o Teste de Hausman rejeita a adequação de
+efeitos aleatórios (p-valor de 0,0004 no item 13.3).
 
 #teoria("a regressão espúria de Granger e Newbold")[
-  Duas séries #strong[independentes] com raiz unitária (passeios aleatórios) costumam produzir, ao serem regredidas uma na outra, R² alto e
+  Duas séries #strong[independentes] com raiz unitária (passeios aleatórios) costumam produzir, ao serem regredidas uma na outra, R² bem acima de zero e
   estatísticas $t$ "significativas" --- um resultado puramente #emph[espúrio], porque os erros herdam a não estacionariedade e a inferência padrão
   deixa de valer (Granger e Newbold, 1974). É a razão central para testar estacionariedade (ADF) antes de regredir séries em níveis, e para
   trabalhar com diferenças (ou testar cointegração). A simulação regride 1.000 pares de passeios aleatórios #strong[independentes]:
@@ -2407,9 +2502,9 @@ da #strong[regressão espúria]: $R^2$ e estatísticas t enganosamente
 altos entre duas séries que não têm nenhuma relação causal real, apenas
 porque ambas têm tendência.
 
-O exemplo didático clássico (Granger e Newbold, 1974): regredir o PIB do
-Brasil contra a população da Índia ao longo do tempo produziria, quase
-certamente, um coeficiente "significativo" --- porque ambas as séries
+O fenômeno foi mostrado por Granger e Newbold (1974) com séries simuladas,
+como na caixa acima. Um exemplo com dados reais: regredir o PIB do Brasil
+contra a população da Índia ao longo do tempo produziria, quase certamente, um coeficiente "significativo" --- porque ambas as séries
 #strong[crescem] ao longo do tempo (tendência), não porque exista
 qualquer relação causal.
 
@@ -2428,7 +2523,7 @@ O teste mais usado para diagnosticar raiz unitária é o #strong[ADF]:
 $ H_0 : upright("a série tem raiz unitária (não é estacionária)") quad upright("vs.") quad H_1 : upright("a série é estacionária") $
 
 Repare que a hipótese nula do ADF é o #strong[oposto] do padrão usual em
-outros testes deste capítulo (onde $H_0$ costuma ser "nenhum problema")
+outros testes desta apostila (onde $H_0$ costuma ser "nenhum problema")
 --- aqui, $H_0$ é "a série TEM o problema" (raiz unitária). Isso
 significa que #strong[não rejeitar] $H_0$ (p-valor alto) é a má notícia
 (série não estacionária), e #strong[rejeitar] $H_0$ (p-valor baixo) é a
@@ -2462,10 +2557,20 @@ estacionárias em nível são $I\(0\)$. Esse "$d$" (grau de diferenciação
 necessário) é exatamente o parâmetro $d$ do modelo ARIMA($p\,d\,q$),
 assunto do próximo capítulo.
 
+O IPCA mensal do item anterior já é estacionário e #strong[não] deve ser
+diferenciado. Quem precisa da diferença é o #strong[nível] de preços, o
+número-índice que se obtém acumulando as taxas mensais. A diferença do
+log desse índice é, de volta, a inflação do mês:
+
 ```python
-ipca_diff = ipca["ipca"].diff().dropna()
-result_diff = adfuller(ipca_diff)
-print(f"ADF (série diferenciada) p-valor: {result_diff[1]:.4f}")
+log_indice = np.log((1 + ipca["ipca"] / 100).cumprod())    # nível de preços (em log)
+print(f"ADF (nível de preços) p-valor: {adfuller(log_indice)[1]:.4f}")
+print(f"ADF (primeira diferença) p-valor: {adfuller(log_indice.diff().dropna())[1]:.4f}")
+```
+
+```
+ADF (nível de preços) p-valor: 0.3880
+ADF (primeira diferença) p-valor: 0.0000
 ```
 
 === 14.5. Exemplo Resolvido --- Diagnosticando estacionariedade da Selic
@@ -2493,6 +2598,12 @@ if result_nivel[1] > 0.05:
     print(f"Selic (diferenciada) — p-valor ADF: {result_diff[1]:.4f}")
 ```
 
+```
+Selic (nível) — p-valor ADF: 0.1504
+Não estacionária em nível — diferenciando...
+Selic (diferenciada) — p-valor ADF: 0.0000
+```
+
 É comum que a Selic em #strong[nível] não rejeite a hipótese de raiz
 unitária --- faz sentido econômico, já que a taxa de juros passa longos
 períodos em patamares específicos definidos pela política monetária, sem
@@ -2506,7 +2617,7 @@ desce a taxa ao longo dos ciclos, então $Delta upright("Selic")$ oscila
 em torno de zero, sem tendência de longo prazo.
 
 #exemplo("simulando um AR(1), recuperando o parâmetro e separando treino de teste")[
-  Gera-se uma série AR(1), $y_t = 0,7 y_(t-1) + epsilon_t$, ajusta-se um ARIMA("1,0",0) e compara-se a previsão com a de um modelo ingênuo
+  Gera-se uma série AR(1), $y_t = "0,7" y_(t-1) + epsilon_t$, ajusta-se um ARIMA(1,0,0) e compara-se a previsão com a de um modelo ingênuo
   ("amanhã igual a hoje"). Em séries temporais, a avaliação #strong[respeita a ordem do tempo]: treina-se no passado e testa-se no futuro
   (embaralhar as observações vaza informação do futuro para o treino).
 ]
@@ -2537,10 +2648,10 @@ Previsão a 10 passos: 0.41 (a série tende à média, 0) com IC 95% = (-2.07, 2
 ```
 
 #intuicao[
-  O ARIMA tem erro de previsão menor que o ingênuo porque #emph[usa a estrutura] da série (reversão à média com $phi = 0,7$): o
+  O ARIMA tem erro de previsão menor que o ingênuo porque #emph[usa a estrutura] da série (reversão à média com $phi = "0,7"$): o
   ingênuo carrega o ruído de hoje inteiro para amanhã. A diferença é modesta (a série é muito ruidosa), e em alguns trechos curtos o
   ingênuo pode ganhar por acaso --- um motivo para avaliar com #strong[muitas] previsões fora da amostra, e não com poucas. Note também
-  que o intervalo de confiança a #strong[10 passos] é muito mais largo: a incerteza cresce com o horizonte.
+  que o intervalo de previsão a #strong[10 passos] é muito mais largo: a incerteza cresce com o horizonte.
 ]
 
 #atencao[
@@ -2588,18 +2699,22 @@ print("Previsão para os próximos 12 meses:")
 print(forecast)
 ```
 
-A seleção de $\(p\,d\,q\)$ pode ser guiada visualmente pelos gráficos
-ACF/PACF, ou automatizada por busca em grade, escolhendo a combinação
-com menor #strong[AIC] (Critério de Informação de Akaike, que penaliza
+O $d$ se decide antes, com o teste ADF (Capítulo 14): para o IPCA mensal,
+$d = 0$. Já $p$ e $q$ podem ser escolhidos visualmente pelos gráficos
+ACF/PACF, ou por busca em grade, ficando com a combinação de menor
+#strong[AIC] (Critério de Informação de Akaike, que penaliza
 modelos com mais parâmetros, análogo em espírito ao $R^2$ ajustado do
-Capítulo 4.2):
+Capítulo 4.2). O AIC #strong[não serve] para escolher $d$: diferenciar
+muda a própria série que está sendo explicada, e os valores deixam de ser
+comparáveis.
 
 ```python
 import itertools
 
 melhor_aic = float("inf")
 melhor_ordem = None
-for p, d, q in itertools.product(range(4), range(2), range(4)):
+d = 0                                     # decidido antes, pelo ADF
+for p, q in itertools.product(range(4), range(4)):
     try:
         res = ARIMA(ipca["ipca"], order=(p, d, q)).fit()
         if res.aic < melhor_aic:
@@ -2608,6 +2723,10 @@ for p, d, q in itertools.product(range(4), range(2), range(4)):
         continue
 
 print(f"Melhor ARIMA{melhor_ordem} com AIC = {melhor_aic:.2f}")
+```
+
+```
+Melhor ARIMA(1, 0, 0) com AIC = 179.53
 ```
 
 === 15.2. Cointegração: quando duas séries não estacionárias "andam juntas"
@@ -2638,47 +2757,125 @@ else:
     print("Sem evidência de cointegração")
 ```
 
+```
+Teste de Cointegração (Engle-Granger) — p-valor: 0.9640
+Sem evidência de cointegração
+```
+
+Câmbio e Selic são, cada um, não estacionários nesta amostra, mas não
+andam juntos no longo prazo: o teste nem chega perto de rejeitar a
+hipótese nula, que é a de #strong[não] cointegração. Regredir um no outro
+em nível seria uma regressão espúria.
+
 === 15.3. Modelos VAR e Função Impulso-Resposta
 <modelos-var-e-função-impulso-resposta>
 Um #strong[VAR (Vetor Autorregressivo)] generaliza o AR de uma única
 série para um sistema de várias séries que se afetam mutuamente, sem
 impor de antemão qual variável é "causa" e qual é "efeito" --- cada
 variável do sistema é modelada como função de valores passados de si
-mesma #strong[e] de todas as outras variáveis do sistema:
+mesma #strong[e] de todas as outras variáveis do sistema.
+
+O VAR pede séries estacionárias, e a escolha da série de atividade
+importa. O PIB mensal do SGS (4380) está em R\$ milhões #strong[nominais]
+e sem ajuste sazonal: ele sobe com a própria inflação e oscila com o
+calendário, o que contamina o modelo. Usamos o IBC-Br com ajuste sazonal
+(24364), que mede a atividade #strong[real], em variação percentual
+mensal. O IPCA já é uma variação mensal. A Selic entra em variação, como
+indicou o Capítulo 14.5:
 
 ```python
 from statsmodels.tsa.api import VAR
 
-pib = sgs.get({"pib": 4380}, start="2005-01-01")
+ibc = sgs.get({"ibc": 24364}, start="2005-01-01")     # IBC-Br com ajuste sazonal (atividade real)
 ipca = sgs.get({"ipca": 433}, start="2005-01-01")
 selic = sgs.get({"selic": 4189}, start="2005-01-01")  # % ao ano, mensal
 
-df_var = pd.merge(pib, ipca, on="Date")
-df_var = pd.merge(df_var, selic, on="Date").dropna()
-df_var.columns = ["pib", "ipca", "selic"]
+base = ibc.join(ipca).join(selic).dropna()
+df_var = pd.DataFrame({
+    "atividade": 100 * np.log(base["ibc"]).diff(),    # variação mensal, em %
+    "ipca": base["ipca"],                              # variação mensal, em %
+    "d_selic": base["selic"].diff(),                   # variação mensal, em pontos percentuais
+}).dropna()
+
+for coluna in df_var:
+    print(f"ADF de {coluna}: p-valor = {adfuller(df_var[coluna])[1]:.4f}")
 
 modelo_var = VAR(df_var)
 resultado_var = modelo_var.fit(maxlags=6, ic="aic")
-print(f"Defasagens ótimas: {resultado_var.k_ar}")
-print(resultado_var.summary())
+print(f"Defasagens ótimas: {resultado_var.k_ar} | estável: {resultado_var.is_stable()}")
+# resultado_var.summary() mostra as três equações estimadas
+```
 
+```
+ADF de atividade: p-valor = 0.0000
+ADF de ipca: p-valor = 0.0000
+ADF de d_selic: p-valor = 0.0011
+Defasagens ótimas: 4 | estável: True
+```
+
+```python
 # Função Impulso-Resposta: como um choque em uma variável se propaga às demais
 irf = resultado_var.irf(12)
-fig = irf.plot()
+fig = irf.plot(orth=True)        # orth=True: choque de um desvio-padrão, ortogonalizado (Cholesky)
 fig.tight_layout()
+
+choque = df_var.columns.get_loc("d_selic")
+resposta = pd.DataFrame(irf.orth_irfs[:, :, choque], columns=df_var.columns)
+print("Resposta a um choque de um desvio-padrão na Selic, por mês:")
+print(resposta.loc[[0, 1, 3, 6, 12]].round(3))
+print("Acumulado em 12 meses:")
+print(resposta.sum().round(3).to_string())
 
 forecast = resultado_var.forecast(df_var.values[-resultado_var.k_ar:], steps=6)
 forecast_df = pd.DataFrame(forecast, columns=df_var.columns)
 print("Previsão 6 meses:")
-print(forecast_df)
+print(forecast_df.round(2))
+```
+
+```
+Resposta a um choque de um desvio-padrão na Selic, por mês:
+    atividade   ipca  d_selic
+0       0.000  0.000    0.178
+1       0.033  0.017    0.085
+3       0.007  0.035    0.138
+6      -0.029  0.031    0.083
+12     -0.017  0.008    0.021
+Acumulado em 12 meses:
+atividade   -0.282
+ipca         0.268
+d_selic      0.989
+Previsão 6 meses:
+   atividade  ipca  d_selic
+0       1.01  0.41    -0.13
+1       0.09  0.49    -0.11
+2       0.18  0.40    -0.10
+3       0.22  0.46    -0.06
+4       0.16  0.44    -0.07
+5       0.17  0.43    -0.05
 ```
 
 A #strong[Função Impulso-Resposta] (IRF) responde a uma pergunta central
 de política econômica: "se a Selic sofrer um choque de um desvio-padrão
-hoje, como o PIB e o IPCA reagem nos próximos meses?" --- é a ferramenta
-padrão para simular o efeito dinâmico de um choque de política monetária
-num sistema macroeconômico, sem precisar especificar a priori a direção
-da causalidade entre as variáveis.
+hoje, como a atividade e o IPCA reagem nos próximos meses?" --- é a
+ferramenta padrão para simular o efeito dinâmico de um choque de política
+monetária. Ela #strong[não] dispensa hipóteses sobre a direção da
+causalidade. Na ortogonalização de Cholesky, a #strong[ordem das colunas]
+é uma hipótese: aqui, a Selic (a última) reage no mesmo mês à atividade e
+ao IPCA, e os dois só reagem à Selic a partir do mês seguinte. Trocar a
+ordem pode mudar o resultado.
+
+#strong[Lendo o resultado] (dados até outubro de 2026, baixados em
+dezembro de 2026; com dados novos os números mudam um pouco). O choque é
+uma alta de 0,18 ponto percentual, que o Copom costuma continuar: em 12
+meses a Selic sobe cerca de 1 ponto. A atividade cai pouco, 0,28% no
+acumulado, e com muita incerteza. Já o IPCA #strong[sobe] depois da alta
+de juros, o contrário do que a teoria prevê. Esse resultado é conhecido
+como #emph[price puzzle]: o Banco Central sobe os juros porque #emph[prevê]
+inflação, o modelo não enxerga essa previsão, e a inflação que já vinha
+aparece como se fosse efeito dos juros. É um bom lembrete do Capítulo 7:
+a IRF só tem leitura causal se as hipóteses de identificação forem boas.
+VARs usados em pesquisa incluem expectativas de inflação e preços de
+commodities justamente por isso.
 
 === 15.4. Causalidade de Granger
 <causalidade-de-granger>
@@ -2691,11 +2888,21 @@ Se sim, diz-se que "$x$ Granger-causa $y$".
 ```python
 from statsmodels.tsa.stattools import grangercausalitytests
 
-gc = grangercausalitytests(df_var[["ipca", "selic"]], maxlag=6)
+# testa se a SEGUNDA coluna ajuda a prever a PRIMEIRA
+gc = grangercausalitytests(df_var[["ipca", "d_selic"]], maxlag=6)
 
 for lag in range(1, 7):
     p = gc[lag][0]["ssr_ftest"][1]
     print(f"Lag {lag}: p-valor = {p:.4f} {'Selic Granger-causa IPCA' if p < 0.05 else 'Não causa (Granger)'}")
+```
+
+```
+Lag 1: p-valor = 0.0258 Selic Granger-causa IPCA
+Lag 2: p-valor = 0.1290 Não causa (Granger)
+Lag 3: p-valor = 0.1581 Não causa (Granger)
+Lag 4: p-valor = 0.0781 Não causa (Granger)
+Lag 5: p-valor = 0.0473 Selic Granger-causa IPCA
+Lag 6: p-valor = 0.0491 Selic Granger-causa IPCA
 ```
 
 #strong[Gotcha importante:] causalidade de Granger é sobre
@@ -2710,8 +2917,8 @@ de mal-entendidos --- o próprio Clive Granger, ao propor o teste em
 
 === 15.5. Exemplo Resolvido --- Selic causa IPCA no sentido de Granger?
 <exemplo-resolvido-selic-causa-ipca-no-sentido-de-granger>
-#strong[Enunciado:] usando os dados de `df_var` do item 15.3, teste se a
-Selic Granger-causa o IPCA e, separadamente, se o IPCA Granger-causa a
+#strong[Enunciado:] usando os dados de `df_var` do item 15.3 (com a Selic em
+variação mensal), teste se a Selic Granger-causa o IPCA e, separadamente, se o IPCA Granger-causa a
 Selic. Interprete o resultado à luz da lógica de transmissão de política
 monetária (a Selic deveria afetar a inflação com defasagem, dado o
 mecanismo de transmissão da política monetária).
@@ -2720,26 +2927,45 @@ mecanismo de transmissão da política monetária).
 
 ```python
 print("SELIC -> IPCA")
-gc_selic_ipca = grangercausalitytests(df_var[["ipca", "selic"]], maxlag=6)
+gc_selic_ipca = grangercausalitytests(df_var[["ipca", "d_selic"]], maxlag=6)
 for lag in range(1, 7):
     p = gc_selic_ipca[lag][0]["ssr_ftest"][1]
     print(f"  Lag {lag}: p = {p:.4f}")
 
 print("\nIPCA -> SELIC")
-gc_ipca_selic = grangercausalitytests(df_var[["selic", "ipca"]], maxlag=6)
+gc_ipca_selic = grangercausalitytests(df_var[["d_selic", "ipca"]], maxlag=6)
 for lag in range(1, 7):
     p = gc_ipca_selic[lag][0]["ssr_ftest"][1]
     print(f"  Lag {lag}: p = {p:.4f}")
 ```
 
-Um resultado tipicamente esperado (e consistente com a teoria de
-transmissão de política monetária, que prevê defasagens de vários meses
-até trimestres entre a decisão do Copom e seu efeito pleno sobre a
-inflação) é encontrar Granger-causalidade de `selic` para `ipca` em
-defasagens intermediárias (por exemplo, 3 a 6 meses), e possivelmente
-também de `ipca` para `selic` em defasagens curtas --- o que faria
-sentido, já que o Copom #strong[reage] à inflação corrente e esperada ao
-definir a Selic (a chamada regra de Taylor, Apostila 5). Encontrar
+```
+SELIC -> IPCA
+  Lag 1: p = 0.0258
+  Lag 2: p = 0.1290
+  Lag 3: p = 0.1581
+  Lag 4: p = 0.0781
+  Lag 5: p = 0.0473
+  Lag 6: p = 0.0491
+
+IPCA -> SELIC
+  Lag 1: p = 0.0469
+  Lag 2: p = 0.0026
+  Lag 3: p = 0.0054
+  Lag 4: p = 0.0135
+  Lag 5: p = 0.0178
+  Lag 6: p = 0.0419
+```
+
+De `ipca` para `d_selic` a relação é significativa a 5% em todas as
+defasagens. Faz sentido: o Copom #strong[reage] à inflação corrente e
+esperada ao definir a Selic (a chamada regra de Taylor, Apostila 5). De
+`d_selic` para `ipca` a evidência é frágil: os p-valores ficam em torno
+de 5%, ora abaixo, ora acima, conforme a defasagem, e fazer seis testes
+aumenta a chance de um falso positivo (Capítulo 4). Além disso, o sinal é
+o do #emph[price puzzle] do item 15.3: a alta de juros antecede inflação
+#strong[maior], porque o Copom se adianta a ela. Isto é previsão, não
+prova de que os juros causam inflação. Encontrar
 Granger-causalidade nas duas direções não é uma contradição: reflete
 exatamente a natureza de retroalimentação entre política monetária e
 inflação, que é a razão pela qual o VAR (que modela as duas variáveis
@@ -2776,8 +3002,8 @@ código. Resolva no papel. #strong[As soluções não estão neste documento]
 === Exercício 1 --- Interpretando um coeficiente log-linear
 <exercício-1-interpretando-um-coeficiente-log-linear>
 Uma regressão estima
-$ln\(upright("salário")\)= 6\,2 + 0\,085 dot.op upright("escolaridade")$.
-Interprete o coeficiente `"0,085"` em português econômico (use tanto a
+$ln\(upright("salário")\)= "6,2" + "0,085" dot.op upright("escolaridade")$.
+Interprete o coeficiente 0,085 em português econômico (use tanto a
 aproximação simples quanto a fórmula exata de Halvorsen-Palmquist, e
 compare os dois valores numericamente).
 
@@ -2829,11 +3055,11 @@ explicitamente a variável de confusão mais plausível.
 === Exercício 6 --- Comparando dois intervalos de confiança
 <exercício-6-comparando-dois-intervalos-de-confiança>
 Dois modelos estimam o efeito da escolaridade sobre o salário: Modelo A,
-com $n = 50$, encontra $hat(beta) = 0\,09$ com IC 95%
-$\[0\,01\;0\,17\]$\; Modelo B, com $n = 2000$, encontra
-$hat(beta) = 0\,07$ com IC 95% $\[0\,065\;0\,075\]$. Qual estimativa
+com $n = 50$, encontra $hat(beta) = "0,09"$ com IC 95%
+$\["0,01"\;"0,17"\]$\; Modelo B, com $n = 2000$, encontra
+$hat(beta) = "0,07"$ com IC 95% $\["0,065"\;"0,075"\]$. Qual estimativa
 você reportaria como mais confiável e por quê? A diferença de magnitude
-entre os dois pontos estimados ($0\,09$ vs.~$0\,07$) é necessariamente
+entre os dois pontos estimados ($"0,09"$ vs.~$"0,07"$) é necessariamente
 evidência de que um dos dois modelos está "errado"?
 
 #line()
@@ -2898,13 +3124,15 @@ modelo original.
 
 === Exercício 9 --- Durbin-Watson em dados reais
 <exercício-9-durbin-watson-em-dados-reais>
-Baixe o IPCA mensal do BCB (`sgs.get({"ipca": 433}, ...)`), regrida-o
-contra sua própria defasagem de 1 mês, e calcule o Durbin-Watson dos
-resíduos com `durbin_watson`.
+Baixe o IPCA mensal do BCB (`sgs.get({"ipca": 433}, ...)`) e o câmbio
+médio do mês (SGS 3698) desde 2010. Regrida o IPCA contra a variação
+percentual mensal do câmbio e calcule o Durbin-Watson dos resíduos com
+`durbin_watson`. Depois inclua o IPCA do mês anterior como regressor: por
+que, nesse segundo modelo, o teste certo é o de Breusch-Godfrey?
 
 === Exercício 10 --- Erros-padrão de Newey-West (HAC)
 <exercício-10-erros-padrão-de-newey-west-hac>
-Usando o modelo do Exercício 9, se o Durbin-Watson indicar
+Usando o primeiro modelo do Exercício 9 (sem o IPCA defasado), se o Durbin-Watson indicar
 autocorrelação, reestime com `cov_type="HAC"` e
 `cov_kwds={"maxlags": 4}`. Compare o p-valor do coeficiente antes e
 depois da correção.
@@ -2955,23 +3183,25 @@ longo prazo entre as duas?
 
 === Exercício 17 --- Ajustando um ARIMA e prevendo
 <exercício-17-ajustando-um-arima-e-prevendo>
-Baixe o IPCA mensal desde 2010. Ajuste um `ARIMA("1,0",1)`, gere uma
+Baixe o IPCA mensal desde 2010. Ajuste um ARIMA(1,0,1), gere uma
 previsão de 12 meses com `.forecast(steps=12)`, e plote o histórico dos
 últimos 24 meses junto com a previsão.
 
 === Exercício 18 --- Selecionando a melhor ordem ARIMA por AIC
 <exercício-18-selecionando-a-melhor-ordem-arima-por-aic>
-Repita o Exercício 17, mas faça uma busca em grade (`itertools.product`)
-sobre `p` em `range("0,4")`, `d` em `range("0,2")`, `q` em `range("0,4")`,
-escolhendo a combinação de menor AIC.
+Repita o Exercício 17, mas escolha antes o `d` com o teste ADF e faça uma
+busca em grade (`itertools.product`) sobre `p` e `q` em `range(0, 4)`,
+ficando com a combinação de menor AIC. Por que o `d` não entra na busca?
 
 === Exercício 19 --- Modelo VAR e Função Impulso-Resposta
 <exercício-19-modelo-var-e-função-impulso-resposta>
-Monte um DataFrame com PIB, IPCA e Selic mensais (SGS 4380, 433 e 4189).
-Estime um `VAR`
-com `maxlags=6` e `ic="aic"`. Plote a função impulso-resposta
-(`resultado.irf(12).plot()`) e descreva, em texto, o que acontece com o
-PIB após um choque na Selic.
+Monte um DataFrame com atividade, IPCA e Selic mensais (SGS 24364, 433 e
+4189), com as transformações do Capítulo 15.3: variação percentual do
+IBC-Br, IPCA do mês e variação da Selic. Estime um `VAR` com `maxlags=6`
+e `ic="aic"`. Plote a função impulso-resposta
+(`resultado.irf(12).plot(orth=True)`) e descreva, em texto, o que
+acontece com a atividade após um choque na Selic. Depois troque a ordem
+das colunas e veja se a conclusão muda.
 
 === Exercício 20 --- Causalidade de Granger nas duas direções
 <exercício-20-causalidade-de-granger-nas-duas-direções>
@@ -2990,9 +3220,10 @@ Rode Pooled OLS e Efeitos Fixos (via dummies ou via
 === Exercício 22 --- Teste de Hausman
 <exercício-22-teste-de-hausman>
 Usando os dados do Exercício 21, rode também o modelo de Efeitos
-Aleatórios com `RandomEffects` e compare os dois modelos com
-`linearmodels.panel.compare`. Com base na comparação, qual dos dois
-modelos (FE ou RE) parece mais adequado?
+Aleatórios com `RandomEffects` (não esqueça o `1 +` na fórmula), ponha os
+dois lado a lado com `linearmodels.panel.compare` e calcule a estatística
+de Hausman como no Capítulo 13.3. Qual dos dois modelos (FE ou RE) é mais
+adequado?
 
 #line()
 
@@ -3006,23 +3237,24 @@ modelos (FE ou RE) parece mais adequado?
     table.hline(),
     [OLS simples/múltiplo], [`sm.OLS(y, sm.add_constant(X)).fit()`],
     [Regressão por fórmula], [`smf.ols("y ~ x1 + x2", data=df).fit()`],
-    [Coeficientes / p-valores / R²], [`modelo.params` / `modelo.pvalues`
+    [Coeficientes / p-valores / R² ajustado], [`modelo.params` / `modelo.pvalues`
     \/ `modelo.rsquared_adj`],
     [Intervalo de confiança], [`modelo.conf_int(alpha=0.05)`],
     [VIF
     (multicolinearidade)], [`variance_inflation_factor(X.values, i)`],
     [Teste de Breusch-Pagan], [`het_breuschpagan(resid, exog)`],
-    [Erros-padrão robustos (HC)], [`modelo.fit(cov_type="HC1")`],
+    [Erros-padrão robustos (HC)], [`sm.OLS(y, X).fit(cov_type="HC1")`],
     [Durbin-Watson], [`durbin_watson(modelo.resid)`],
+    [Breusch-Godfrey (com $y$ defasado)], [`acorr_breusch_godfrey(modelo, nlags=k)`],
     [Erros-padrão HAC
-    (Newey-West)], [`modelo.fit(cov_type="HAC", cov_kwds={"maxlags": k})`],
+    (Newey-West)], [`sm.OLS(y, X).fit(cov_type="HAC", cov_kwds={"maxlags": k})`],
     [Dummy / interação], [`pd.get_dummies(..., drop_first=True)` /
     `"y ~ x * dummy"`],
     [Painel --- Efeitos
     Fixos], [`PanelOLS.from_formula("y ~ x + EntityEffects", data=df)`],
     [Painel --- Efeitos
-    Aleatórios], [`RandomEffects.from_formula("y ~ x", data=df)`],
-    [Teste de Hausman], [`compare({"FE": fe.fit(), "RE": re.fit()})`],
+    Aleatórios], [`RandomEffects.from_formula("y ~ 1 + x", data=df)`],
+    [Teste de Hausman], [conta do Capítulo 13.3 (o `compare` só põe FE e RE lado a lado)],
     [Teste ADF (estacionariedade)], [`adfuller(serie)`],
     [ARIMA], [`ARIMA(y, order=(p,d,q)).fit()`],
     [Cointegração], [`coint(y1, y2)`],
@@ -3066,10 +3298,10 @@ separa um uso ingênuo de um uso rigoroso de regressão em economia.
 
 === 18.2. Teste rápido: verdadeiro ou falso (com gabarito)
 <teste-rapido-verdadeiro-ou-falso-econ>
-+ #strong[V ou F:] Sob $H_0$ verdadeira, 5% dos p-valores ficam abaixo de "0,05". #strong[Verdadeiro.] É o erro tipo I.
++ #strong[V ou F:] Sob $H_0$ verdadeira, 5% dos p-valores ficam abaixo de 0,05. #strong[Verdadeiro.] É o erro tipo I.
 + #strong[V ou F:] A multicolinearidade viesa os coeficientes. #strong[Falso.] Infla os erros-padrão; não gera viés.
 + #strong[V ou F:] Com heterocedasticidade, o OLS deixa de ser não viesado. #strong[Falso.] Continua não viesado; o erro-padrão usual é que fica errado.
-+ #strong[V ou F:] Uma regressão com R² de "0,95" entre duas séries em nível prova relação causal. #strong[Falso.] Pode ser espúria (raiz unitária).
++ #strong[V ou F:] Uma regressão com R² de 0,95 entre duas séries em nível prova relação causal. #strong[Falso.] Pode ser espúria (raiz unitária).
 + #strong[V ou F:] Omitir uma variável correlacionada com $x$ e que afeta $y$ viesa o coeficiente de $x$. #strong[Verdadeiro.]
 + #strong[V ou F:] Em log-log, $beta$ é uma elasticidade. #strong[Verdadeiro.]
 + #strong[V ou F:] O Durbin-Watson próximo de 2 indica autocorrelação forte. #strong[Falso.] Indica ausência.
