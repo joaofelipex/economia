@@ -2694,7 +2694,7 @@ Como o IR incide sobre o ganho *nominal* (inclusive a parcela que é só inflaç
 
 === Nível 1 — Tesouro Selic com IR e custódia
 
-Você aplica *R\$ 10.000* no Tesouro Selic e, após *400 dias*, o rendimento bruto é de *R\$ 600*. O prazo está na faixa de 361 a 720 dias: IR de 17,5% $= "R$" 105$. No Tesouro Selic, a B3 não cobra custódia sobre os primeiros R\$ 10.000 por CPF, só sobre o excedente, aqui desprezível. Líquido do rendimento: $600 - 105 = "R\$" 495$, ou *4,95% sobre o capital* no período.
+Você aplica *R\$ 10.000* no Tesouro Selic e, após *400 dias*, o rendimento bruto é de *R\$ 600*. O prazo está na faixa de 361 a 720 dias: IR de 17,5% $= "R$" 105$. No Tesouro Selic, a B3 não cobra custódia sobre os primeiros R\$ 10.000 por CPF, só sobre o excedente, aqui desprezível. Líquido do rendimento: $600 - 105 = "R$" 495$, ou *4,95% sobre o capital* no período.
 
 === Nível 2 — Venda de ações no mês
 

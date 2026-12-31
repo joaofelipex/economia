@@ -1591,7 +1591,7 @@ resultado = df.query("pib > 0 and inflacao < 10")
 ```
 
 #exemplo([filtros úteis: `isin`, `between`, `str.contains`, `~` e `query` com variáveis])[
-  Sobre a abertura do IPCA (acumulado em 12 meses). Cada filtro devolve uma #strong[máscara booleana]; combinam-se
+  Sobre a abertura do IPCA (acumulado em 12 meses). Cada filtro devolve uma #strong[máscara booleana]\; combinam-se
   com `&`, `|` e `~` (negação), sempre entre parênteses. A meta de 3% com teto de 4,5% vale desde 2024; em 2023 a meta
   era 3,25% e o teto, 4,75%. Para simplificar, o código usa 3% e 4,5% em todos os meses:
 ]
@@ -2933,7 +2933,7 @@ Maior |z|: 2.56 (em 02/2023)
 ```
 
 #exemplo("correlação de Pearson × Spearman e o paradoxo de Simpson")[
-  A correlação de Pearson mede associação #emph[linear]; a de Spearman, associação #emph[monotônica] (usa postos, é robusta a
+  A correlação de Pearson mede associação #emph[linear]\; a de Spearman, associação #emph[monotônica] (usa postos, é robusta a
   outliers). E uma correlação calculada sobre a base inteira pode #emph[inverter o sinal] dentro de cada subgrupo --- o
   #strong[paradoxo de Simpson], armadilha clássica em comparações entre regiões:
 ]

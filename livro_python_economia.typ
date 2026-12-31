@@ -1778,7 +1778,7 @@ df = wb.download(country=paises, indicator=indicadores,
 + Salve em CSV com ponto e vírgula e vírgula como decimal.
 
 #teoria("por que pandas é rápido, e como ler um arquivo \"à brasileira\"")[
-  Um array NumPy guarda valores #strong[contíguos] e de #strong[um único tipo]; a operação sobre o array inteiro (#strong[vetorização]) delega o laço a código
+  Um array NumPy guarda valores #strong[contíguos] e de #strong[um único tipo]\; a operação sobre o array inteiro (#strong[vetorização]) delega o laço a código
   compilado. O pandas constrói tabelas sobre esses arrays. Para ler arquivos brasileiros (separador `;`, vírgula decimal, ponto de milhar, datas
   `dd/mm/aaaa`, `N/D` como ausente), cada convenção tem um parâmetro de `read_csv`:
 ]

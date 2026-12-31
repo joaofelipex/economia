@@ -5620,7 +5620,7 @@ A *franquia* (ou dedutível) é o valor do sinistro que fica por conta do segura
 
 === Credibilidade e bônus por não sinistralidade
 
-Como saber quanto pesa o histórico individual na tarifa? A *credibilidade de Bühlmann* combina a experiência do segurado com a média do grupo: $ P = Z bar(x) + (1 - Z) mu $, com $Z = n / (n + k)$, em que $n$ é o número de anos de observação, $bar(x)$ a média do segurado, $mu$ a média do grupo e $k$ a razão entre a variabilidade dentro e entre os segurados. Com prêmio médio do grupo de R\$ 1.000, sinistros médios do segurado de R\$ 600 por ano, $n = 3$ e $k = 4$, $Z = "0,429"$ e o prêmio individual é de $"0,429" times 600 + "0,571" times 1.000 = "R$" "828,6"$. Com $n = 6$ anos, $Z = "0,6"$ e o prêmio cai para R\$ 760. O mecanismo de *bônus por ausência de sinistros* (e de *malus* após sinistros) aplica a mesma lógica: premia o bom histórico, reduz a seleção adversa e incentiva o cuidado. Os esquemas reais de bônus são definidos pelas regras de cada mercado e seguradora.
+Como saber quanto pesa o histórico individual na tarifa? A *credibilidade de Bühlmann* combina a experiência do segurado com a média do grupo: $ P = Z overline(x) + (1 - Z) mu $, com $Z = n / (n + k)$, em que $n$ é o número de anos de observação, $overline(x)$ a média do segurado, $mu$ a média do grupo e $k$ a razão entre a variabilidade dentro e entre os segurados. Com prêmio médio do grupo de R\$ 1.000, sinistros médios do segurado de R\$ 600 por ano, $n = 3$ e $k = 4$, $Z = "0,429"$ e o prêmio individual é de $"0,429" times 600 + "0,571" times 1.000 = "R$" "828,6"$. Com $n = 6$ anos, $Z = "0,6"$ e o prêmio cai para R\$ 760. O mecanismo de *bônus por ausência de sinistros* (e de *malus* após sinistros) aplica a mesma lógica: premia o bom histórico, reduz a seleção adversa e incentiva o cuidado. Os esquemas reais de bônus são definidos pelas regras de cada mercado e seguradora.
 
 === Reservas e a promessa de longo prazo
 
@@ -9245,7 +9245,7 @@ Como o IR incide sobre o ganho *nominal* (inclusive a parcela que é só inflaç
 
 === Nível 1 — Tesouro Selic com IR e custódia
 
-Você aplica *R\$ 10.000* no Tesouro Selic e, após *400 dias*, o rendimento bruto é de *R\$ 600*. O prazo está na faixa de 361 a 720 dias: IR de 17,5% $= "R$" 105$. No Tesouro Selic, a B3 não cobra custódia sobre os primeiros R\$ 10.000 por CPF, só sobre o excedente, aqui desprezível. Líquido do rendimento: $600 - 105 = "R\$" 495$, ou *4,95% sobre o capital* no período.
+Você aplica *R\$ 10.000* no Tesouro Selic e, após *400 dias*, o rendimento bruto é de *R\$ 600*. O prazo está na faixa de 361 a 720 dias: IR de 17,5% $= "R$" 105$. No Tesouro Selic, a B3 não cobra custódia sobre os primeiros R\$ 10.000 por CPF, só sobre o excedente, aqui desprezível. Líquido do rendimento: $600 - 105 = "R$" 495$, ou *4,95% sobre o capital* no período.
 
 === Nível 2 — Venda de ações no mês
 

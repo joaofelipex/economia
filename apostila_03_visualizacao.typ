@@ -2303,7 +2303,7 @@ difíceis de perceber a olho nu sem um checklist como este.
 #teoria("eixo cortado: a inflação visual de uma diferença")[
   Em gráficos de #strong[barras], o comprimento codifica o valor; cortar o eixo (começar em 14,3, em vez de 0) faz o
   #emph[comprimento] deixar de ser proporcional ao valor: uma diferença de 1% pode parecer mais que o dobro. O "fator de mentira"
-  (Tufte) é a razão entre o tamanho do efeito #emph[no gráfico] e o efeito #emph[nos dados]; o ideal é 1. Em #emph[linhas], cortar o eixo é
+  (Tufte) é a razão entre o tamanho do efeito #emph[no gráfico] e o efeito #emph[nos dados]\; o ideal é 1. Em #emph[linhas], cortar o eixo é
   aceitável (a posição é o que importa), desde que o corte seja evidente. Veja a Selic média de 2025 e de 2026 nos dois desenhos:
 ]
 

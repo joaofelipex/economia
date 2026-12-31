@@ -179,9 +179,9 @@ No Brasil, a estrutura de gerenciamento de riscos e de capital de instituições
 
 === 16.1 Medindo o retorno
 
-#strong[Retorno simples e acumulado.] Para uma série de retornos $R_1, dots, R_n$, o retorno acumulado é $product_t (1 + R_t) - 1$, e a taxa equivalente por período é a #strong[média geométrica] $[product_t (1 + R_t)]^(1/n) - 1$. A média aritmética $bar(R)$ sempre excede a geométrica quando há variação, e para retornos aproximadamente lognormais
-$ R_"geom" approx bar(R) - 1/2 sigma^2. $
-O termo $1/2 sigma^2$ é o #emph[arrasto de volatilidade]. Um ativo que sobe 50% e depois cai 50% tem média aritmética de 0%, mas retorno acumulado de $"1,5" times "0,5" - 1 = -"25%"$, ou $-"13,4%"$ ao período em média geométrica. Com $bar(R) = "10%"$ e $sigma = "20%"$, a taxa geométrica é cerca de 8%. Por isso, projeções de patrimônio de longo prazo devem usar retornos #emph[geométricos], e não aritméticos.
+#strong[Retorno simples e acumulado.] Para uma série de retornos $R_1, dots, R_n$, o retorno acumulado é $product_t (1 + R_t) - 1$, e a taxa equivalente por período é a #strong[média geométrica] $[product_t (1 + R_t)]^(1/n) - 1$. A média aritmética $overline(R)$ sempre excede a geométrica quando há variação, e para retornos aproximadamente lognormais
+$ R_"geom" approx overline(R) - 1/2 sigma^2. $
+O termo $1/2 sigma^2$ é o #emph[arrasto de volatilidade]. Um ativo que sobe 50% e depois cai 50% tem média aritmética de 0%, mas retorno acumulado de $"1,5" times "0,5" - 1 = -"25%"$, ou $-"13,4%"$ ao período em média geométrica. Com $overline(R) = "10%"$ e $sigma = "20%"$, a taxa geométrica é cerca de 8%. Por isso, projeções de patrimônio de longo prazo devem usar retornos #emph[geométricos], e não aritméticos.
 
 #strong[Retorno ponderado pelo tempo e pelo dinheiro.] O #strong[retorno ponderado pelo tempo] (TWR) encadeia os retornos de subperíodos delimitados pelos fluxos externos (aportes e resgates), neutralizando o efeito do tamanho e do momento dos fluxos: $"TWR" = product_k (1 + R_k) - 1$. Mede a habilidade do gestor, que não controla os fluxos do cliente. O #strong[retorno ponderado pelo dinheiro] (MWR) é a taxa interna de retorno do fluxo de caixa do investidor (aportes e resgates, mais o valor final): mede a experiência do investidor, incorporando seu #emph[timing].
 

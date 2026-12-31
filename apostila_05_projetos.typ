@@ -1801,7 +1801,7 @@ Standard errors in parentheses.
 
 #intuicao[
   Observe o coeficiente de #emph[educ] ao longo das colunas: ele quase não muda ao incluir controles (de 0,090 para 0,088). Ficar #strong[estável] entre especificações plausíveis é uma
-  evidência de #emph[robustez]; se mudasse muito, o resultado dependeria do modelo --- e isso precisaria ser discutido, não escondido. É a
+  evidência de #emph[robustez]\; se mudasse muito, o resultado dependeria do modelo --- e isso precisaria ser discutido, não escondido. É a
   base da seção de #strong[robustez] de um TCC.
 ]
 
